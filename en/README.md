@@ -43,6 +43,7 @@ Business Central (formerly Navision) is a different product with its own guide: 
 - [List of all tables](https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, how to reach the data, basic concepts and code lists](guide/tables.md)
 - [Reports](reports/README.md): aging, balances, trial balance, account transactions, stock, open orders, monthly sales, slow-moving stock, production, tax, fixed assets, bank, profitability, inventory turnover, purchasing performance, VAT check
+- How to: [Dynamics 365 F&O (AX): open sales orders query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dynamics-365-fo-acik-siparisler.html), [Dynamics 365 F&O (AX): customer balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dynamics-365-fo-musteri-bakiyesi.html), [Dynamics 365 F&O (AX): which table holds on-hand inventory?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dynamics-365-fo-stok-miktari.html)
 - [Table relations](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (Turkish)
