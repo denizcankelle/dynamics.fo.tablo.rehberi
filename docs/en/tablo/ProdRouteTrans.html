@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdRouteTrans table: Production route transactions | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProdRouteTrans: Production route transactions. Descriptions and types of its 49 fields: ActivityNumber, Amount, Calculated, Cancelled, CategoryId, DateCalc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdRouteTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m15">Production</a></nav>
+<h1><code>ProdRouteTrans</code> table</h1>
+<p>Production route transactions. Part of the Production module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>DateWIP</code>, <code>PostingCalcIssue</code>, <code>PostingCalcIssueOffset</code>, <code>PostingWIPIssue</code>, <code>PostingWIPValuation</code>, <code>ServiceInventDimId</code>, <code>ServiceItemId</code>, <code>VoucherWIP</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>Amount</code></td><td>Amount</td><td>numeric</td></tr>
+<tr><td><code>Calculated</code></td><td>Calculated</td><td>int</td></tr>
+<tr><td><code>Cancelled</code></td><td>Cancelled</td><td>int</td></tr>
+<tr><td><code>CategoryId</code></td><td>Category ID</td><td>nvarchar</td></tr>
+<tr><td><code>DateCalc</code></td><td>Date calculation</td><td>datetime</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>ErrorCause</code></td><td>Error cause</td><td>int</td></tr>
+<tr><td><code>ExecutedPct</code></td><td>Executed percent</td><td>numeric</td></tr>
+<tr><td><code>FromTime</code></td><td>From time</td><td>int</td></tr>
+<tr><td><code>HourPrice</code></td><td>Hour price</td><td>numeric</td></tr>
+<tr><td><code>Hours</code></td><td>Hours</td><td>numeric</td></tr>
+<tr><td><code>IssueLedgerDimension</code></td><td>Issue account</td><td>bigint</td></tr>
+<tr><td><code>IssueOffsetLedgerDimension</code></td><td>Issue offset account</td><td>bigint</td></tr>
+<tr><td><code>JobFinished</code></td><td>Job finished</td><td>int</td></tr>
+<tr><td><code>JobId</code></td><td>Job ID</td><td>nvarchar</td></tr>
+<tr><td><code>JobType</code></td><td>Job type</td><td>int</td></tr>
+<tr><td><code>OprFinished</code></td><td>Operation finished</td><td>int</td></tr>
+<tr><td><code>OprId</code></td><td>Operation ID</td><td>nvarchar</td></tr>
+<tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
+<tr><td><code>OprPriority</code></td><td>Operation priority</td><td>int</td></tr>
+<tr><td><code>PdsCWQtyError</code></td><td>Catch weight quantity error</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQtyGood</code></td><td>Catch weight quantity good</td><td>numeric</td></tr>
+<tr><td><code>PeriodDate</code></td><td>Period date</td><td>datetime</td></tr>
+<tr><td><code>ProdUnitId</code></td><td>Production unit ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td>Project line property ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesCurrencyId</code></td><td>Project sales currency ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesPrice</code></td><td>Project sales price</td><td>numeric</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td>Project tax group ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td>Project tax item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransDate</code></td><td>Project transaction date</td><td>datetime</td></tr>
+<tr><td><code>ProjTransId</code></td><td>Project transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>QtyError</code></td><td>Quantity error</td><td>numeric</td></tr>
+<tr><td><code>QtyGood</code></td><td>Quantity good</td><td>numeric</td></tr>
+<tr><td><code>QtyPrice</code></td><td>Quantity price</td><td>numeric</td></tr>
+<tr><td><code>ResourceGroup</code></td><td>Resource group</td><td>bigint</td></tr>
+<tr><td><code>ToTime</code></td><td>To time</td><td>int</td></tr>
+<tr><td><code>TransRefId</code></td><td>Transaction reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransRefType</code></td><td>Transaction reference type</td><td>int</td></tr>
+<tr><td><code>TransType</code></td><td>Transaction type</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>VoucherCalc</code></td><td>Voucher calculation</td><td>nvarchar</td></tr>
+<tr><td><code>WIPIssueLedgerDimension</code></td><td>WIP issue account</td><td>bigint</td></tr>
+<tr><td><code>WIPValuationLedgerDimension</code></td><td>WIP valuation account</td><td>bigint</td></tr>
+<tr><td><code>Worker</code></td><td>Worker</td><td>bigint</td></tr>
+<tr><td><code>WrkCtrId</code></td><td>Resource ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>OprId</code></td><td><a href="RouteOprTable.html"><code>RouteOprTable</code></a></td><td>matches OprId</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>matches LinePropertyId</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+<tr><td><code>WrkCtrId</code></td><td><a href="WrkCtrTable.html"><code>WrkCtrTable</code></a></td><td>matches WrkCtrId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/16-uretim.md#prodroutetrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProdRouteTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

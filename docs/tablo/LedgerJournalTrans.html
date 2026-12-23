@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerJournalTrans tablosu: Günlük satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 LedgerJournalTrans tablosu: Günlük satırları. 143 alanın Türkçe açıklaması ve tipi: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LedgerJournalTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>LedgerJournalTrans</code> tablosu</h1>
+<p>Günlük satırları. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankReconcileAccountAtPost</code>, <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashDocRepresPersonId</code>, <code>RCashDocRepresType</code>, <code>RCashPayTransType</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>RevRecNewValuesFromReallocation</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PoolRecId</code></td><td>Havuz kaydı</td><td>bigint</td></tr>
+<tr><td><code>PaymentAccount</code></td><td>Ödeme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>Company</code></td><td>Şirket</td><td>nvarchar</td></tr>
+<tr><td><code>AccountType</code></td><td>Hesap türü (0 muhasebe, 1 müşteri, 2 satıcı, 3 proje, 5 duran varlık, 6 banka)</td><td>int</td></tr>
+<tr><td><code>AcknowledgementDate</code></td><td>Onay bildirimi tarihi</td><td>datetime</td></tr>
+<tr><td><code>AmountCurCredit</code></td><td>İşlem para birimiyle alacak tutarı</td><td>numeric</td></tr>
+<tr><td><code>AmountCurDebit</code></td><td>İşlem para birimiyle borç tutarı</td><td>numeric</td></tr>
+<tr><td><code>Approved</code></td><td>Onaylandı</td><td>int</td></tr>
+<tr><td><code>Approver</code></td><td>Onaylayan</td><td>bigint</td></tr>
+<tr><td><code>BankAccountId</code></td><td>Banka hesabı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BankBillOfExchangeNum</code></td><td>Bankadaki senet numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeCode</code></td><td>Merkez bankası amaç kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeText</code></td><td>Merkez bankası amaç metni</td><td>nvarchar</td></tr>
+<tr><td><code>BankChequeDepositTransRefRecID</code></td><td>Yatırılan çekin kaynak hareketi</td><td>bigint</td></tr>
+<tr><td><code>BankChequeNum</code></td><td>Çek numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BankCurrency</code></td><td>Banka hesabının para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>BankCurrencyAmount</code></td><td>Banka para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>BankDepositNum</code></td><td>Banka yatırma fişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BankDepositVoucher</code></td><td>Banka yatırma fişi</td><td>int</td></tr>
+<tr><td><code>BankNegInstRecipientName</code></td><td>Senedin alıcısı</td><td>nvarchar</td></tr>
+<tr><td><code>BankPromissoryNoteNum</code></td><td>Borç senedi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BankRemittanceFileId</code></td><td>Banka gönderi dosyası</td><td>nvarchar</td></tr>
+<tr><td><code>BankRemittanceType</code></td><td>Banka gönderi türü</td><td>int</td></tr>
+<tr><td><code>BankTransType</code></td><td>Banka hareket türü</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetSourceLedgerEntryUnposted</code></td><td>Kaydedilmemiş bütçe kaynağı satırı</td><td>bigint</td></tr>
+<tr><td><code>Cancel</code></td><td>İptal</td><td>int</td></tr>
+<tr><td><code>CashDiscAmount</code></td><td>Nakit indirimi tutarı</td><td>numeric</td></tr>
+<tr><td><code>CashDiscBaseDate</code></td><td>Nakit indiriminin başladığı tarih</td><td>datetime</td></tr>
+<tr><td><code>CashDiscBaseDays</code></td><td>Nakit indirimi gün esası</td><td>int</td></tr>
+<tr><td><code>CashDiscCode</code></td><td>Nakit indirimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscPercent</code></td><td>Nakit indirimi yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CustBankAccount</code></td><td>Müşterinin banka hesabı</td><td>bigint</td></tr>
+<tr><td><code>CustTransId</code></td><td>Müşteri hareketi</td><td>bigint</td></tr>
+<tr><td><code>CustVendBankAccountId</code></td><td>Cari banka hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>CustVendNegInstProtestReason</code></td><td>Senet protesto nedeni</td><td>int</td></tr>
+<tr><td><code>DateCashDisc</code></td><td>Nakit indirimi tarihi</td><td>datetime</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>DocumentDate</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>DocumentNum</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Due</code></td><td>Vade</td><td>datetime</td></tr>
+<tr><td><code>EnterpriseNumber</code></td><td>Kurum numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ErrorCodePayment</code></td><td>Ödeme hata kodu</td><td>nvarchar</td></tr>
+<tr><td><code>EUSalesList</code></td><td>AB satış listesinde</td><td>nvarchar</td></tr>
+<tr><td><code>ExchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecond</code></td><td>İkinci kur</td><td>numeric</td></tr>
+<tr><td><code>FileCreated</code></td><td>Dosya oluşturuldu</td><td>datetime</td></tr>
+<tr><td><code>ForeignCompany</code></td><td>Yabancı şirket</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignVoucher</code></td><td>Karşı şirketteki fiş</td><td>nvarchar</td></tr>
+<tr><td><code>FreqCode</code></td><td>Sıklık kodu</td><td>int</td></tr>
+<tr><td><code>FreqValue</code></td><td>Sıklık değeri</td><td>int</td></tr>
+<tr><td><code>FurtherPostingRecId</code></td><td>İleri kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>FurtherPostingType</code></td><td>İleri kayıt türü</td><td>int</td></tr>
+<tr><td><code>ImportDate</code></td><td>İçe aktarma tarihi</td><td>datetime</td></tr>
+<tr><td><code>Invisible</code></td><td>Görünmez</td><td>int</td></tr>
+<tr><td><code>Invoice</code></td><td>Fatura</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceReleaseDate</code></td><td>Faturanın serbest kalacağı tarih</td><td>datetime</td></tr>
+<tr><td><code>JournalNum</code></td><td>Günlük numarası</td><td>nvarchar</td></tr>
+<tr><td><code>LastTransferred</code></td><td>Son aktarım</td><td>datetime</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>Listcode</code></td><td>AB satış listesi kodu</td><td>int</td></tr>
+<tr><td><code>LoadingDate</code></td><td>Yükleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>MainAccountType</code></td><td>Ana hesap türü</td><td>varbinary</td></tr>
+<tr><td><code>MarkedInvoice</code></td><td>İşaretlenen fatura</td><td>nvarchar</td></tr>
+<tr><td><code>MarkedInvoiceCompany</code></td><td>İşaretlenen faturanın şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>MarkedInvoiceRecId</code></td><td>İşaretlenen faturanın kaydı</td><td>bigint</td></tr>
+<tr><td><code>MCRPaymOrderID</code></td><td>Ödeme emri kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>MCRPrintTxtOnCheck</code></td><td>Çeke yazılacak metin</td><td>int</td></tr>
+<tr><td><code>MCRRefPaymID</code></td><td>Bağlı ödeme kimliği</td><td>bigint</td></tr>
+<tr><td><code>NegInstId</code></td><td>Kıymetli evrak kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>NoEdit</code></td><td>Düzenlenemez</td><td>int</td></tr>
+<tr><td><code>OffsetAccountType</code></td><td>Karşı hesap türü (0 muhasebe, 1 müşteri, 2 satıcı, 3 proje, 5 duran varlık, 6 banka)</td><td>int</td></tr>
+<tr><td><code>OffsetCompany</code></td><td>Karşı hesabın şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetDefaultDimension</code></td><td>Karşı hesabın varsayılan boyutları</td><td>bigint</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Karşı hesap ve boyut birleşimi</td><td>bigint</td></tr>
+<tr><td><code>OffsetTxt</code></td><td>Karşı hareket metni</td><td>nvarchar</td></tr>
+<tr><td><code>Payment</code></td><td>Ödeme koşulu</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentNotes</code></td><td>Ödeme notları</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentSequenceNum</code></td><td>Ödeme sıra numarası</td><td>int</td></tr>
+<tr><td><code>PaymentStatus</code></td><td>Ödeme durumu</td><td>int</td></tr>
+<tr><td><code>PaymId</code></td><td>Ödeme kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>PaymInstruction1</code></td><td>Ödeme yönergesi 1</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction2</code></td><td>Ödeme yönergesi 2</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction3</code></td><td>Ödeme yönergesi 3</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction4</code></td><td>Ödeme yönergesi 4</td><td>bigint</td></tr>
+<tr><td><code>PaymMode</code></td><td>Ödeme yöntemi</td><td>nvarchar</td></tr>
+<tr><td><code>PaymReference</code></td><td>Ödeme referans numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSpec</code></td><td>Ödeme belirtimi</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Kayıt profili</td><td>nvarchar</td></tr>
+<tr><td><code>Prepayment</code></td><td>Avans (peşin ödeme)</td><td>int</td></tr>
+<tr><td><code>Price</code></td><td>Fiyat</td><td>numeric</td></tr>
+<tr><td><code>PurchIdRange</code></td><td>Satınalma numara aralığı</td><td>nvarchar</td></tr>
+<tr><td><code>PurchLedgerPosting</code></td><td>Satınalmanın muhasebe kaydı</td><td>int</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td>Neden kaydı</td><td>bigint</td></tr>
+<tr><td><code>ReleaseDate</code></td><td>Serbest bırakma tarihi</td><td>datetime</td></tr>
+<tr><td><code>ReleaseDateComment</code></td><td>Serbest bırakma tarihi açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>RemainAmount</code></td><td>Kalan tutar</td><td>numeric</td></tr>
+<tr><td><code>RemittanceAddress</code></td><td>Ödeme gönderme adresi</td><td>bigint</td></tr>
+<tr><td><code>RemittanceLocation</code></td><td>Ödeme gönderme yeri</td><td>bigint</td></tr>
+<tr><td><code>RemitteeCurrency</code></td><td>Lehtarın para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ReverseDate</code></td><td>Ters kayıt tarihi</td><td>datetime</td></tr>
+<tr><td><code>ReverseEntry</code></td><td>Ters kayıt</td><td>int</td></tr>
+<tr><td><code>RevRecId</code></td><td>Gelir tanıma kimliği</td><td>bigint</td></tr>
+<tr><td><code>SettleVoucher</code></td><td>Kapatma fişi</td><td>int</td></tr>
+<tr><td><code>SkipBlockedForManualEntryCheck</code></td><td>Elle giriş engelini atla</td><td>int</td></tr>
+<tr><td><code>TaxCode</code></td><td>Vergi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxDirectionControl</code></td><td>Vergi yönü denetimi</td><td>int</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdGroup</code></td><td>Stopaj grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionType</code></td><td>İşlemin türü</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>Transfer</code></td><td>Aktarım</td><td>int</td></tr>
+<tr><td><code>Transferred</code></td><td>Aktarıldı</td><td>int</td></tr>
+<tr><td><code>TransferredBy</code></td><td>Aktaran</td><td>nvarchar</td></tr>
+<tr><td><code>TransferredOn</code></td><td>Aktarılma zamanı</td><td>datetime</td></tr>
+<tr><td><code>TransferredTo</code></td><td>Aktarıldığı yer</td><td>nvarchar</td></tr>
+<tr><td><code>Triangulation</code></td><td>Üçgen işlem</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Açıklama metni</td><td>nvarchar</td></tr>
+<tr><td><code>VATNumJournal</code></td><td>Günlükteki vergi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VendBankAccount</code></td><td>Satıcının banka hesabı</td><td>bigint</td></tr>
+<tr><td><code>VendTransId</code></td><td>Satıcı hareketi</td><td>bigint</td></tr>
+<tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DelayTaxCalculation</code></td><td>Vergiyi sonradan hesapla</td><td>int</td></tr>
+<tr><td><code>DirectDebitMandate</code></td><td>Doğrudan borçlandırma talimatı</td><td>bigint</td></tr>
+<tr><td><code>OldLineNum</code></td><td>Eski satır numarası</td><td>numeric</td></tr>
+<tr><td><code>LedgerDimensionName</code></td><td>Hesap ve boyutların metni</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Raporlama döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Raporlama ikinci kuru</td><td>numeric</td></tr>
+<tr><td><code>ElectronicPaymentNumber</code></td><td>Elektronik ödeme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SalesOrderId</code></td><td>Satış siparişi kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>CreditCardAuthTransRefId</code></td><td>Kredi kartı yetki kaydı</td><td>bigint</td></tr>
+<tr><td><code>AssetLeaseStatus</code></td><td>Varlık kiralama durumu</td><td>int</td></tr>
+<tr><td><code>AssetLeasePostingTypes</code></td><td>Varlık kiralama kayıt türleri</td><td>int</td></tr>
+<tr><td><code>RevRecDeferredLine</code></td><td>Ertelenmiş gelir satırı</td><td>bigint</td></tr>
+<tr><td><code>RevRecDeferredRecognizedQty</code></td><td>Gelir yazılan miktar</td><td>numeric</td></tr>
+<tr><td><code>RevRecDeferredType</code></td><td>Ertelenmiş gelir türü</td><td>int</td></tr>
+<tr><td><code>RevRecLedgerPostingType</code></td><td>Gelir tanıma kayıt türü</td><td>int</td></tr>
+<tr><td><code>RevRecSalesId</code></td><td>Gelir tanımanın satış siparişi</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BankAccountId</code></td><td><a href="BankAccountTable.html"><code>BankAccountTable</code></a></td><td>AccountID ile eşleşir</td></tr>
+<tr><td><code>CashDiscCode</code></td><td><a href="CashDisc.html"><code>CashDisc</code></a></td><td>CashDiscCode ile eşleşir</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>CustBankAccount</code></td><td><a href="CustBankAccount.html"><code>CustBankAccount</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>JournalNum</code></td><td><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a></td><td>JournalNum ile eşleşir</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>Payment</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>PaymTermId ile eşleşir</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="CustPaymModeTable.html"><code>CustPaymModeTable</code></a></td><td>PaymMode ile eşleşir</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="CustLedger.html"><code>CustLedger</code></a></td><td>PostingProfile ile eşleşir</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>TaxCode</code></td><td><a href="TaxTable.html"><code>TaxTable</code></a></td><td>TaxCode ile eşleşir</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>VendBankAccount</code></td><td><a href="VendBankAccount.html"><code>VendBankAccount</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LedgerJournalTransTaxExtensionIN.html"><code>LedgerJournalTransTaxExtensionIN</code></a>, <a href="ProjCostTrans.html"><code>ProjCostTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#ledgerjournaltrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LedgerJournalTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

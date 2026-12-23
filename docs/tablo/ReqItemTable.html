@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReqItemTable tablosu: Stokun karşılama ayarları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ReqItemTable tablosu: Stokun karşılama ayarları. 21 alanın Türkçe açıklaması ve tipi: AuthorizationTimeFence, CapacityTimeFence, CovInventDimId, CovPeriod, CovRule, CovTimeFence.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqItemTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ReqItemTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m16">Ana Planlama</a></nav>
+<h1><code>ReqItemTable</code> tablosu</h1>
+<p>Stokun karşılama ayarları. Dynamics 365 veritabanında, Ana Planlama modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>MinSafetyKeyId</code>, <code>CalendarDaysProduction</code>, <code>CalendarDaysPurchase</code>, <code>CalendarDaysTransfer</code>, <code>CovFieldsActive</code>, <code>ItemCovFieldsActive</code>, <code>LeadTimeProduction</code>, <code>LeadTimeProductionActive</code>, <code>LeadTimePurchase</code>, <code>LeadTimePurchaseActive</code>, <code>LeadTimeTransfer</code>, <code>LeadTimeTransferActive</code>, <code>MaxInventOnhand</code>, <code>MaxSafetyKeyId</code>, <code>MinInventOnhand</code>, <code>MinSafetyPeriod</code>, <code>MinSatisfy</code>, <code>PmfPlanPriorityDateChanged</code>, <code>PmfPlanPriorityDefault</code>, <code>ReqPOTypeActive</code>, <code>TimeFenceFieldsActive</code>, <code>OnHandActive</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AuthorizationTimeFence</code></td><td>Onaylama süre sınırı</td><td>int</td></tr>
+<tr><td><code>CapacityTimeFence</code></td><td>Kapasite planlama süresi</td><td>int</td></tr>
+<tr><td><code>CovInventDimId</code></td><td>Karşılama stok boyutu</td><td>nvarchar</td></tr>
+<tr><td><code>CovPeriod</code></td><td>Karşılama süresi</td><td>int</td></tr>
+<tr><td><code>CovRule</code></td><td>Karşılama yöntemi</td><td>int</td></tr>
+<tr><td><code>CovTimeFence</code></td><td>Karşılama süre sınırı</td><td>int</td></tr>
+<tr><td><code>ExplosionTimeFence</code></td><td>Açılım süre sınırı</td><td>int</td></tr>
+<tr><td><code>InventLocationIdReqMain</code></td><td>Ana ikmal deposu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LockingTimeFence</code></td><td>Dondurma süresi</td><td>int</td></tr>
+<tr><td><code>MaxNegativeDays</code></td><td>En fazla eksi gün</td><td>int</td></tr>
+<tr><td><code>MaxPositiveDays</code></td><td>En fazla artı gün</td><td>int</td></tr>
+<tr><td><code>PmfPlanningItemId</code></td><td>Planlama stoku</td><td>nvarchar</td></tr>
+<tr><td><code>PmfPlanPriorityCurrent</code></td><td>Geçerli plan önceliği</td><td>int</td></tr>
+<tr><td><code>ReqGroupId</code></td><td>Karşılama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ReqPOType</code></td><td>Planlı sipariş türü</td><td>int</td></tr>
+<tr><td><code>TimeFenceBackRequisition</code></td><td>Talep geriye dönük süre sınırı</td><td>int</td></tr>
+<tr><td><code>VendId</code></td><td>Satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>OnHandConsumptionStrategy</code></td><td>Eldeki stok tüketim yöntemi</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CovInventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>InventLocationIdReqMain</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>PmfPlanningItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/17-planlama.md#reqitemtable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ReqItemTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

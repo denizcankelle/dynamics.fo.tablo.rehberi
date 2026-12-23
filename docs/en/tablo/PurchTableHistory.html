@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PurchTableHistory table: Purchase order versions | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table PurchTableHistory: Purchase order versions. Descriptions and types of its 101 fields: LineDisc, OrderAccount, AccountingDate, AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTableHistory.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchTableHistory.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTableHistory.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PurchTableHistory", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTableHistory.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m11">Procurement</a></nav>
+<h1><code>PurchTableHistory</code> table</h1>
+<p>Purchase order versions. Part of the Procurement module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CXMLOrderEnable</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LineDisc</code></td><td>Line discount</td><td>nvarchar</td></tr>
+<tr><td><code>OrderAccount</code></td><td>Order account (the party that ordered)</td><td>nvarchar</td></tr>
+<tr><td><code>AccountingDate</code></td><td>Accounting date</td><td>datetime</td></tr>
+<tr><td><code>AccountingDistributionTemplate</code></td><td>Accounting distribution template</td><td>bigint</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Address record reference</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
+<tr><td><code>AutoSummaryModuleType</code></td><td>Auto summary module type</td><td>int</td></tr>
+<tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
+<tr><td><code>BankDocumentType</code></td><td>Bank document type</td><td>int</td></tr>
+<tr><td><code>CashDisc</code></td><td>Cash discount</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscPercent</code></td><td>Cash discount percent</td><td>numeric</td></tr>
+<tr><td><code>ConfirmedDlvEarliest</code></td><td>Confirmed delivery earliest</td><td>datetime</td></tr>
+<tr><td><code>ConfirmingPO</code></td><td>Confirming PO</td><td>bigint</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
+<tr><td><code>CountyOrigDest</code></td><td>County original destination</td><td>nvarchar</td></tr>
+<tr><td><code>CovStatus</code></td><td>Coverage status</td><td>int</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DeliveryDate</code></td><td>Delivery date</td><td>datetime</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Delivery name</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
+<tr><td><code>DeliveryType</code></td><td>Delivery type</td><td>int</td></tr>
+<tr><td><code>DiscPercent</code></td><td>Discount percent</td><td>numeric</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>DocumentState</code></td><td>Document state</td><td>int</td></tr>
+<tr><td><code>DocumentStatus</code></td><td>Document status</td><td>int</td></tr>
+<tr><td><code>Email</code></td><td>Email</td><td>nvarchar</td></tr>
+<tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
+<tr><td><code>EnterpriseNumber</code></td><td>Enterprise number</td><td>nvarchar</td></tr>
+<tr><td><code>FinalizeClosingDate</code></td><td>Finalize closing date</td><td>datetime</td></tr>
+<tr><td><code>FixedDueDate</code></td><td>Fixed due date</td><td>datetime</td></tr>
+<tr><td><code>FixedExchRate</code></td><td>Fixed exchange rate</td><td>numeric</td></tr>
+<tr><td><code>FreightSlipType</code></td><td>Freight slip type</td><td>int</td></tr>
+<tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
+<tr><td><code>InclTax</code></td><td>Incl tax</td><td>int</td></tr>
+<tr><td><code>InterCompanyAllowIndirectCreation</code></td><td>Intercompany allow indirect creation</td><td>int</td></tr>
+<tr><td><code>InterCompanyCompanyId</code></td><td>Intercompany company ID</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyCustPurchOrderFormNum</code></td><td>Intercompany customer purchase order form number</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyDirectDelivery</code></td><td>Intercompany direct delivery</td><td>int</td></tr>
+<tr><td><code>InterCompanyOrder</code></td><td>Intercompany order</td><td>int</td></tr>
+<tr><td><code>InterCompanyOrigin</code></td><td>Intercompany origin</td><td>int</td></tr>
+<tr><td><code>InterCompanyOriginalCustAccount</code></td><td>Intercompany original customer account</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyOriginalSalesId</code></td><td>Intercompany original sales ID</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanySalesId</code></td><td>Intercompany sales ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
+<tr><td><code>IsEncumbranceRequired</code></td><td>Is encumbrance required?</td><td>int</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td>Item buyer group ID</td><td>nvarchar</td></tr>
+<tr><td><code>LanguageId</code></td><td>Language ID</td><td>nvarchar</td></tr>
+<tr><td><code>Listcode</code></td><td>EU sales list code</td><td>int</td></tr>
+<tr><td><code>MarkupGroup</code></td><td>Markup group</td><td>nvarchar</td></tr>
+<tr><td><code>MatchingAgreement</code></td><td>Matching agreement</td><td>bigint</td></tr>
+<tr><td><code>MultiLineDisc</code></td><td>Multi line discount</td><td>nvarchar</td></tr>
+<tr><td><code>NumberSequenceGroup</code></td><td>Number sequence group</td><td>nvarchar</td></tr>
+<tr><td><code>OneTimeVendor</code></td><td>One time vendor</td><td>int</td></tr>
+<tr><td><code>Payment</code></td><td>Terms of payment</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentSched</code></td><td>Payment scheduled</td><td>nvarchar</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
+<tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>PriceGroupId</code></td><td>Price group ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>PurchaseType</code></td><td>Purchase type</td><td>int</td></tr>
+<tr><td><code>PurchId</code></td><td>Purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>PurchName</code></td><td>Purchase name</td><td>nvarchar</td></tr>
+<tr><td><code>PurchPoolId</code></td><td>Purchase pool ID</td><td>nvarchar</td></tr>
+<tr><td><code>PurchStatus</code></td><td>Purchase status (0 none, 1 open order, 2 received, 3 invoiced, 4 canceled)</td><td>int</td></tr>
+<tr><td><code>ReasonTableRef</code></td><td>Reason table reference</td><td>bigint</td></tr>
+<tr><td><code>ReceiptDateConfirmed</code></td><td>Receipt date confirmed</td><td>datetime</td></tr>
+<tr><td><code>ReqAttention</code></td><td>Requirement attention</td><td>nvarchar</td></tr>
+<tr><td><code>Requester</code></td><td>Requester</td><td>bigint</td></tr>
+<tr><td><code>ReturnItemNum</code></td><td>Return item number</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnReasonCodeId</code></td><td>Return reason code ID</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnReplacementCreated</code></td><td>Return replacement created</td><td>int</td></tr>
+<tr><td><code>SettleVoucher</code></td><td>Settle voucher</td><td>int</td></tr>
+<tr><td><code>ShippingDateConfirmed</code></td><td>Shipping date confirmed</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>Shipping date requested</td><td>datetime</td></tr>
+<tr><td><code>SkipUpdate</code></td><td>Skip update</td><td>int</td></tr>
+<tr><td><code>SourceDocumentHeader</code></td><td>Source document header</td><td>bigint</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
+<tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>TransportationDocument</code></td><td>Transportation document</td><td>bigint</td></tr>
+<tr><td><code>URL</code></td><td>URL</td><td>nvarchar</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>datetime</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>datetime</td></tr>
+<tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>VendGroup</code></td><td>Vendor group</td><td>nvarchar</td></tr>
+<tr><td><code>VendorRef</code></td><td>Vendor reference</td><td>nvarchar</td></tr>
+<tr><td><code>WorkerPurchPlacer</code></td><td>Worker purchase placer</td><td>bigint</td></tr>
+<tr><td><code>PurchaseOrderHeaderCreationMethod</code></td><td>Purchase order header creation method</td><td>int</td></tr>
+<tr><td><code>PurchOrderFormNum</code></td><td>Purchase order form number</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Reporting currency fixed exchange rate</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CashDisc</code></td><td><a href="CashDisc.html"><code>CashDisc</code></a></td><td>matches CashDiscCode</td></tr>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>matches ContactPersonId</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>matches SiteId</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td><a href="InventBuyerGroup.html"><code>InventBuyerGroup</code></a></td><td>matches Group</td></tr>
+<tr><td><code>MarkupGroup</code></td><td><a href="MarkupGroup.html"><code>MarkupGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>Payment</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>matches PaymTermId</td></tr>
+<tr><td><code>PaymentSched</code></td><td><a href="PaymSched.html"><code>PaymSched</code></a></td><td>matches Name</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="VendPaymModeTable.html"><code>VendPaymModeTable</code></a></td><td>matches PaymMode</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="VendLedger.html"><code>VendLedger</code></a></td><td>matches PostingProfile</td></tr>
+<tr><td><code>PriceGroupId</code></td><td><a href="PriceDiscGroup.html"><code>PriceDiscGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>matches PurchId</td></tr>
+<tr><td><code>PurchPoolId</code></td><td><a href="PurchPool.html"><code>PurchPool</code></a></td><td>matches PurchPoolId</td></tr>
+<tr><td><code>ReasonTableRef</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ReturnReasonCodeId</code></td><td><a href="ReturnReasonCode.html"><code>ReturnReasonCode</code></a></td><td>matches ReasonCodeId</td></tr>
+<tr><td><code>SourceDocumentHeader</code></td><td><a href="SourceDocumentHeader.html"><code>SourceDocumentHeader</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>VendGroup</code></td><td><a href="VendGroup.html"><code>VendGroup</code></a></td><td>matches VendGroup</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/12-satinalma.md#purchtablehistory">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PurchTableHistory.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerJournalTrans_Asset tablosu: Günlük satırının duran varlık bilgisi | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 LedgerJournalTrans_Asset tablosu: Günlük satırının duran varlık bilgisi. 14 alanın Türkçe açıklaması ve tipi: AssetId, BookId, BudgetModel, BudgetPostingStatus, Company, DepreciationStartDate.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans_Asset.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans_Asset.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans_Asset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LedgerJournalTrans_Asset", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans_Asset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>LedgerJournalTrans_Asset</code> tablosu</h1>
+<p>Günlük satırının duran varlık bilgisi. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ConsumptionQuantity</code>, <code>DepreciationTime</code>, <code>IsAdjustedDepreciation</code>, <code>RefAssetID</code>, <code>AmountCreditReportingCurrency</code>, <code>AmountDebitReportingCurrency</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BookId</code></td><td>Defter kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetModel</code></td><td>Bütçe modeli</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetPostingStatus</code></td><td>Bütçe kaydının durumu</td><td>int</td></tr>
+<tr><td><code>Company</code></td><td>Şirket</td><td>nvarchar</td></tr>
+<tr><td><code>DepreciationStartDate</code></td><td>Amortisman başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>IsPriorYear</code></td><td>Önceki yıl kaydı mı?</td><td>int</td></tr>
+<tr><td><code>RefRecId</code></td><td>Referans kaydın RecId değeri</td><td>bigint</td></tr>
+<tr><td><code>ReserveTransId</code></td><td>Rezerve eden lot</td><td>bigint</td></tr>
+<tr><td><code>RevaluationAmount</code></td><td>Yeniden değerleme tutarı</td><td>numeric</td></tr>
+<tr><td><code>RevaluationTrans</code></td><td>Yeniden değerleme hareketi</td><td>int</td></tr>
+<tr><td><code>TransType</code></td><td>Hareket türü</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>AssetId ile eşleşir</td></tr>
+<tr><td><code>BookId</code></td><td><a href="AssetBookTable.html"><code>AssetBookTable</code></a></td><td>BookId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#ledgerjournaltrans_asset">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LedgerJournalTrans_Asset.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

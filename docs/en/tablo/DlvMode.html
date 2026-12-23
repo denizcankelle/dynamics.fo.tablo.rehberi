@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DlvMode table: Modes of delivery | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table DlvMode: Modes of delivery. Descriptions and types of its 10 fields: Code, MarkupGroup, ShipCarrierAccountCode, ShipCarrierDlvType, ShipCarrierId, ShipCarrierName.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DlvMode.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DlvMode.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DlvMode.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DlvMode", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DlvMode.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m8">Sales</a></nav>
+<h1><code>DlvMode</code> table</h1>
+<p>Modes of delivery. Part of the Sales module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>MCRExpedite</code>, <code>DOMPriority</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Code</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>MarkupGroup</code></td><td>Markup group</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierAccountCode</code></td><td>Carrier account code</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierDlvType</code></td><td>Carrier delivery type</td><td>int</td></tr>
+<tr><td><code>ShipCarrierId</code></td><td>Carrier ID</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierName</code></td><td>Carrier name</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MarkupGroup</code></td><td><a href="MarkupGroup.html"><code>MarkupGroup</code></a></td><td>matches GroupId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CustTable.html"><code>CustTable</code></a>, <a href="CustInvoiceJour.html"><code>CustInvoiceJour</code></a>, <a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="VendTable.html"><code>VendTable</code></a>, <a href="VendInvoiceJour.html"><code>VendInvoiceJour</code></a>, <a href="SalesTable.html"><code>SalesTable</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationTable.html"><code>SalesQuotationTable</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationJour.html"><code>CustQuotationJour</code></a>, <a href="CustConfirmJour.html"><code>CustConfirmJour</code></a>, <a href="CustPackingSlipJour.html"><code>CustPackingSlipJour</code></a>, <a href="SalesParmTable.html"><code>SalesParmTable</code></a>, <a href="SalesParmLine.html"><code>SalesParmLine</code></a>, <a href="smmBusRelTable.html"><code>smmBusRelTable</code></a>, <a href="PurchTable.html"><code>PurchTable</code></a>, <a href="PurchTableHistory.html"><code>PurchTableHistory</code></a>, <a href="PurchRFQCaseTable.html"><code>PurchRFQCaseTable</code></a>, <a href="PurchRFQTable.html"><code>PurchRFQTable</code></a>, <a href="PurchRFQReplyTable.html"><code>PurchRFQReplyTable</code></a>, <a href="VendPackingSlipJour.html"><code>VendPackingSlipJour</code></a>, <a href="VendReceiptsListJour.html"><code>VendReceiptsListJour</code></a>, <a href="InventTransferTable.html"><code>InventTransferTable</code></a>, <a href="InventTransferJour.html"><code>InventTransferJour</code></a>, <a href="CustVendTransportCalendarSetup.html"><code>CustVendTransportCalendarSetup</code></a>, <a href="WMSPickingRoute.html"><code>WMSPickingRoute</code></a>, <a href="TMSCarrierService.html"><code>TMSCarrierService</code></a>, <a href="ProjInvoiceJour.html"><code>ProjInvoiceJour</code></a>, <a href="ProjProposalJour.html"><code>ProjProposalJour</code></a>, <a href="RetailParameters.html"><code>RetailParameters</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/09-satis.md#dlvmode">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DlvMode.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

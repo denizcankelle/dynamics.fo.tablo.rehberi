@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjOnAccTrans table: On-account transactions | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProjOnAccTrans: On-account transactions. Descriptions and types of its 20 fields: ActivityNumber, CurrencyId, DefaultDimension, Description, ProjID, PSAIsOnAccount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjOnAccTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjOnAccTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjOnAccTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjOnAccTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjOnAccTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m17">Project Management</a></nav>
+<h1><code>ProjOnAccTrans</code> table</h1>
+<p>On-account transactions. Part of the Project Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>IsMilestoneComplete</code>, <code>PSAContractLineNum</code>, <code>PSAProjProgressInvoice</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyId</code></td><td>Currency ID</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>ProjID</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>PSAIsOnAccount</code></td><td>Is on account?</td><td>int</td></tr>
+<tr><td><code>PSARefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
+<tr><td><code>PSARefRecIdBudgetTrans</code></td><td>Reference record ID budget transaction</td><td>bigint</td></tr>
+<tr><td><code>PSARefTableIdBudgetTrans</code></td><td>Reference table ID budget transaction</td><td>int</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>TaxGroupId</code></td><td>Tax group ID</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupId</code></td><td>Tax item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>TotalSalesAmountCur</code></td><td>Total sales amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>TransactionOrigin</code></td><td>Transaction origin</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TransId</code></td><td>Transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>AdjRefTransId</code></td><td>Adjustment reference transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransIdRef</code></td><td>Transaction ID reference</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>TaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projonacctrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProjOnAccTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

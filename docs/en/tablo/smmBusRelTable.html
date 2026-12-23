@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>smmBusRelTable table: Prospects | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table smmBusRelTable: Prospects. Descriptions and types of its 29 fields: Blocked, BusRelAccount, BusRelTypeId, CreditMax, CreditRating, Currency.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmBusRelTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmBusRelTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmBusRelTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "smmBusRelTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmBusRelTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m10">Sales and Marketing (CRM)</a></nav>
+<h1><code>smmBusRelTable</code> table</h1>
+<p>Prospects. Part of the Sales and Marketing (CRM) module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CompanyChain</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>MCRPackedExtensions</code>, <code>OneTimeRelation</code>, <code>SalesDistrict</code>, <code>Segment</code>, <code>Subsegment</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Blocked</code></td><td>Blocked</td><td>int</td></tr>
+<tr><td><code>BusRelAccount</code></td><td>Bus rel account</td><td>nvarchar</td></tr>
+<tr><td><code>BusRelTypeId</code></td><td>Bus rel type ID</td><td>nvarchar</td></tr>
+<tr><td><code>CreditMax</code></td><td>Credit max</td><td>numeric</td></tr>
+<tr><td><code>CreditRating</code></td><td>Credit rating</td><td>nvarchar</td></tr>
+<tr><td><code>Currency</code></td><td>Currency</td><td>nvarchar</td></tr>
+<tr><td><code>CustGroup</code></td><td>Customer group</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DestinationCodeId</code></td><td>Destination code ID</td><td>nvarchar</td></tr>
+<tr><td><code>DirectMail</code></td><td>Direct mail</td><td>int</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>FiscalCode</code></td><td>Fiscal code</td><td>nvarchar</td></tr>
+<tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
+<tr><td><code>Imported</code></td><td>Imported</td><td>int</td></tr>
+<tr><td><code>InclTax</code></td><td>Incl tax</td><td>int</td></tr>
+<tr><td><code>LineOfBusinessId</code></td><td>Line of business ID</td><td>nvarchar</td></tr>
+<tr><td><code>MainContactWorker</code></td><td>Main contact worker</td><td>bigint</td></tr>
+<tr><td><code>MandatoryCreditLimit</code></td><td>Mandatory credit limit</td><td>int</td></tr>
+<tr><td><code>Memo</code></td><td>Memo</td><td>nvarchar</td></tr>
+<tr><td><code>OpenFromTime</code></td><td>Open from time</td><td>int</td></tr>
+<tr><td><code>OpenToTime</code></td><td>Open to time</td><td>int</td></tr>
+<tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
+<tr><td><code>SalesCalendarId</code></td><td>Sales calendar ID</td><td>nvarchar</td></tr>
+<tr><td><code>Status</code></td><td>Status</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>VendGroup</code></td><td>Vendor group</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Currency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CustGroup</code></td><td><a href="CustGroup.html"><code>CustGroup</code></a></td><td>matches CustGroup</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>Party</code></td><td><a href="DirPartyTable.html"><code>DirPartyTable</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>SalesCalendarId</code></td><td><a href="WorkCalendarTable.html"><code>WorkCalendarTable</code></a></td><td>matches CalendarId</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>VendGroup</code></td><td><a href="VendGroup.html"><code>VendGroup</code></a></td><td>matches VendGroup</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/11-crm.md#smmbusreltable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/smmBusRelTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

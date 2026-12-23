@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BankGroup tablosu: Banka grupları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 BankGroup tablosu: Banka grupları. 24 alanın Türkçe açıklaması ve tipi: BankCodeType, BankContractAccount, BankGroupId, BankStatementFormat, BankStatementName, BankSuffix.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankGroup.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankGroup.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankGroup.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BankGroup", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankGroup.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m5">Kasa ve Banka</a></nav>
+<h1><code>BankGroup</code> tablosu</h1>
+<p>Banka grupları. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>TemplateRefRecId</code>, <code>CurrencyTemplateRefRecId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BankCodeType</code></td><td>Banka kodu türü</td><td>int</td></tr>
+<tr><td><code>BankContractAccount</code></td><td>Banka sözleşme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>BankGroupId</code></td><td>Banka grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BankStatementFormat</code></td><td>Banka ekstresi biçimi</td><td>bigint</td></tr>
+<tr><td><code>BankStatementName</code></td><td>Banka ekstresi adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankSuffix</code></td><td>Banka hesap son eki</td><td>nvarchar</td></tr>
+<tr><td><code>BankTransferCode</code></td><td>Banka transfer kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CellularPhone</code></td><td>Cep telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyPaymId</code></td><td>Şirketin ödeme kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>ContactPerson</code></td><td>İlgili kişi</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Email</code></td><td>E-posta</td><td>nvarchar</td></tr>
+<tr><td><code>Location</code></td><td>Konum</td><td>bigint</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>Pager</code></td><td>Çağrı cihazı</td><td>nvarchar</td></tr>
+<tr><td><code>Phone</code></td><td>Telefon</td><td>nvarchar</td></tr>
+<tr><td><code>PhoneLocal</code></td><td>Dahili telefon</td><td>nvarchar</td></tr>
+<tr><td><code>RegistrationNum</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SMS</code></td><td>SMS numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Telefax</code></td><td>Faks</td><td>nvarchar</td></tr>
+<tr><td><code>Telex</code></td><td>Teleks</td><td>nvarchar</td></tr>
+<tr><td><code>URL</code></td><td>Web adresi</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CustBankAccount.html"><code>CustBankAccount</code></a>, <a href="BankAccountTable.html"><code>BankAccountTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/06-banka.md#bankgroup">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BankGroup.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

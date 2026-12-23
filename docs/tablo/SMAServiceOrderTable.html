@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMAServiceOrderTable tablosu: Servis emirleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 SMAServiceOrderTable tablosu: Servis emirleri. 18 alanın Türkçe açıklaması ve tipi: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SMAServiceOrderTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m18">Servis ve Varlık Bakımı</a></nav>
+<h1><code>SMAServiceOrderTable</code> tablosu</h1>
+<p>Servis emirleri. Dynamics 365 veritabanında, Servis ve Varlık Bakımı modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>Progress</code>, <code>ServiceAddressName</code>, <code>ServiceDateTime</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code>, <code>StageId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ActivityTypeId</code></td><td>Aktivite türü</td><td>nvarchar</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Adresin kaynak kaydı</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Adresin kaynak tablosu</td><td>int</td></tr>
+<tr><td><code>AgreementId</code></td><td>Sözleşme kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>CertifiedPayroll</code></td><td>Onaylı bordro gerekli</td><td>int</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CustAccount</code></td><td>Müşteri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>Origin</code></td><td>Kaynak</td><td>int</td></tr>
+<tr><td><code>Priority</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceOrderId</code></td><td>Servis emri</td><td>nvarchar</td></tr>
+<tr><td><code>SignOff</code></td><td>İmza onayı</td><td>int</td></tr>
+<tr><td><code>WorkerPreferredTechnician</code></td><td>Tercih edilen teknisyen</td><td>bigint</td></tr>
+<tr><td><code>WorkerResponsible</code></td><td>Sorumlu çalışan</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AgreementId</code></td><td><a href="SMAAgreementTable.html"><code>SMAAgreementTable</code></a></td><td>AgreementId ile eşleşir</td></tr>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>ContactPersonId ile eşleşir</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/19-servis.md#smaserviceordertable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SMAServiceOrderTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

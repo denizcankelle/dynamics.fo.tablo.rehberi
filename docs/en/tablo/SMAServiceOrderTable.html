@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMAServiceOrderTable table: Service orders | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table SMAServiceOrderTable: Service orders. Descriptions and types of its 18 fields: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SMAServiceOrderTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m18">Service and Asset Management</a></nav>
+<h1><code>SMAServiceOrderTable</code> table</h1>
+<p>Service orders. Part of the Service and Asset Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>Progress</code>, <code>ServiceAddressName</code>, <code>ServiceDateTime</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code>, <code>StageId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>ActivityTypeId</code></td><td>Activity type ID</td><td>nvarchar</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Address record reference</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
+<tr><td><code>AgreementId</code></td><td>Agreement ID</td><td>nvarchar</td></tr>
+<tr><td><code>CertifiedPayroll</code></td><td>Certified payroll</td><td>int</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
+<tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>Origin</code></td><td>Origin</td><td>int</td></tr>
+<tr><td><code>Priority</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceOrderId</code></td><td>Service order ID</td><td>nvarchar</td></tr>
+<tr><td><code>SignOff</code></td><td>Sign off</td><td>int</td></tr>
+<tr><td><code>WorkerPreferredTechnician</code></td><td>Worker preferred technician</td><td>bigint</td></tr>
+<tr><td><code>WorkerResponsible</code></td><td>Worker responsible</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AgreementId</code></td><td><a href="SMAAgreementTable.html"><code>SMAAgreementTable</code></a></td><td>matches AgreementId</td></tr>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>matches ContactPersonId</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/19-servis.md#smaserviceordertable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SMAServiceOrderTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

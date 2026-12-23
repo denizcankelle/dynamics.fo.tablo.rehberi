@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AssetTrans table: Fixed asset transactions (acquisition, depreciation, disposal) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table AssetTrans: Fixed asset transactions (acquisition, depreciation, disposal). Descriptions and types of its 32 fields: AmountCur, AmountMST, Approver, AssetGroup, AssetId, BookId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AssetTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m7">Fixed Assets</a></nav>
+<h1><code>AssetTrans</code> table</h1>
+<p>Fixed asset transactions (acquisition, depreciation, disposal). Part of the Fixed Assets module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AmountCur</code></td><td>Amount in transaction currency</td><td>numeric</td></tr>
+<tr><td><code>AmountMST</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>Approver</code></td><td>Approver</td><td>bigint</td></tr>
+<tr><td><code>AssetGroup</code></td><td>Asset group</td><td>nvarchar</td></tr>
+<tr><td><code>AssetId</code></td><td>Asset ID</td><td>nvarchar</td></tr>
+<tr><td><code>BookId</code></td><td>Book ID</td><td>nvarchar</td></tr>
+<tr><td><code>ConsumptionQty</code></td><td>Consumption quantity</td><td>numeric</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>IsPriorYear</code></td><td>Is prior year?</td><td>int</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>ReasonRefRecId</code></td><td>Reason record reference</td><td>bigint</td></tr>
+<tr><td><code>Reclassification</code></td><td>Reclassification</td><td>int</td></tr>
+<tr><td><code>ReserveTransferDone</code></td><td>Reserve transfer done</td><td>int</td></tr>
+<tr><td><code>ReserveTransId</code></td><td>Reserve transaction ID</td><td>bigint</td></tr>
+<tr><td><code>RevaluationAmount</code></td><td>Revaluation amount</td><td>numeric</td></tr>
+<tr><td><code>RevaluationDone</code></td><td>Revaluation done</td><td>int</td></tr>
+<tr><td><code>RevaluationTrans</code></td><td>Revaluation transaction</td><td>int</td></tr>
+<tr><td><code>RevaluedTransID</code></td><td>Revalued transaction ID</td><td>bigint</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TransType</code></td><td>Transaction type</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscBaseTransId</code></td><td>Cash discount base transaction ID</td><td>bigint</td></tr>
+<tr><td><code>CashDiscBaseAmountMST</code></td><td>Cash discount base amount (company currency)</td><td>numeric</td></tr>
+<tr><td><code>DisposalTransaction</code></td><td>Disposal transaction</td><td>int</td></tr>
+<tr><td><code>InterestAmount</code></td><td>Interest amount</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyAmount</code></td><td>Reporting currency amount</td><td>numeric</td></tr>
+<tr><td><code>IsReportingCurrencyAmountUpdated</code></td><td>Is reporting currency amount updated?</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AssetGroup</code></td><td><a href="AssetGroup.html"><code>AssetGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>matches AssetId</td></tr>
+<tr><td><code>BookId</code></td><td><a href="AssetBookTable.html"><code>AssetBookTable</code></a></td><td>matches BookId</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="AssetLedger.html"><code>AssetLedger</code></a></td><td>matches PostingProfile</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/08-duran-varlik.md#assettrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AssetTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjFundingSource table: Project funding sources | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProjFundingSource: Project funding sources. Descriptions and types of its 15 fields: ContactPersonId, CustAccount, CustPurchaseOrder, CustRef, DefaultDimension, GiroType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjFundingSource.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjFundingSource.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjFundingSource.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjFundingSource", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjFundingSource.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m17">Project Management</a></nav>
+<h1><code>ProjFundingSource</code> table</h1>
+<p>Project funding sources. Part of the Project Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CashDiscountId</code>, <code>ContractId</code>, <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>FundingSourceId</code>, <code>FundingType</code>, <code>InvoiceName</code>, <code>PaymentscheduleId</code>, <code>PaymentTermsId</code>, <code>ProjGrant</code>, <code>PSACustRetentionTermId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
+<tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>CustPurchaseOrder</code></td><td>Customer purchase order</td><td>nvarchar</td></tr>
+<tr><td><code>CustRef</code></td><td>Customer reference</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>GiroType</code></td><td>Giro type</td><td>int</td></tr>
+<tr><td><code>IndividualBuffer</code></td><td>Individual buffer</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceLocation</code></td><td>Invoice location</td><td>bigint</td></tr>
+<tr><td><code>LanguageId</code></td><td>Language ID</td><td>nvarchar</td></tr>
+<tr><td><code>NumberSequenceGroupId</code></td><td>Number sequence group ID</td><td>nvarchar</td></tr>
+<tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>PSAInvoiceFormats</code></td><td>Invoice formats</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>matches ContactPersonId</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>Party</code></td><td><a href="DirPartyTable.html"><code>DirPartyTable</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="CustLedger.html"><code>CustLedger</code></a></td><td>matches PostingProfile</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="ForecastSales.html"><code>ForecastSales</code></a>, <a href="ProjTransPosting.html"><code>ProjTransPosting</code></a>, <a href="ProjForecastEmpl.html"><code>ProjForecastEmpl</code></a>, <a href="ProjForecastCost.html"><code>ProjForecastCost</code></a>, <a href="ProjForecastRevenue.html"><code>ProjForecastRevenue</code></a>, <a href="ProjForecastOnAcc.html"><code>ProjForecastOnAcc</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projfundingsource">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProjFundingSource.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

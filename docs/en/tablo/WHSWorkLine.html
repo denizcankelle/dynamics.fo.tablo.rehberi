@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSWorkLine table: Warehouse work lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table WHSWorkLine: Warehouse work lines. Descriptions and types of its 43 fields: ActualTime, AskForNewLicensePlate, AvailPhysical, ContainerId, EstimatedTime, FEFOBatchId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSWorkLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m14">Warehouse Management</a></nav>
+<h1><code>WHSWorkLine</code> table</h1>
+<p>Warehouse work lines. Part of the Warehouse Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ExtraInventHandlingQty</code>, <code>WMHEWorkLinePairId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActualTime</code></td><td>Actual time</td><td>numeric</td></tr>
+<tr><td><code>AskForNewLicensePlate</code></td><td>Ask for new license plate</td><td>int</td></tr>
+<tr><td><code>AvailPhysical</code></td><td>Avail physical</td><td>numeric</td></tr>
+<tr><td><code>ContainerId</code></td><td>Container ID</td><td>nvarchar</td></tr>
+<tr><td><code>EstimatedTime</code></td><td>Estimated time</td><td>numeric</td></tr>
+<tr><td><code>FEFOBatchId</code></td><td>FEFO batch ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventQtyRemain</code></td><td>Inventory quantity remaining</td><td>numeric</td></tr>
+<tr><td><code>InventQtyWork</code></td><td>Inventory quantity work</td><td>numeric</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>IsAnchored</code></td><td>Is anchored?</td><td>int</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadLineRefRecId</code></td><td>Load line record reference</td><td>bigint</td></tr>
+<tr><td><code>LocatedLPId</code></td><td>Located LP ID</td><td>nvarchar</td></tr>
+<tr><td><code>Mandatory</code></td><td>Mandatory</td><td>int</td></tr>
+<tr><td><code>OrderNum</code></td><td>Order number</td><td>nvarchar</td></tr>
+<tr><td><code>QtyRemain</code></td><td>Quantity remaining</td><td>numeric</td></tr>
+<tr><td><code>QtyWork</code></td><td>Quantity work</td><td>numeric</td></tr>
+<tr><td><code>ReplenDemand</code></td><td>Replen demand</td><td>int</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
+<tr><td><code>Skipped</code></td><td>Skipped</td><td>int</td></tr>
+<tr><td><code>sortCode</code></td><td>Sort code</td><td>int</td></tr>
+<tr><td><code>UnitId</code></td><td>Unit ID</td><td>nvarchar</td></tr>
+<tr><td><code>UserId</code></td><td>User ID</td><td>nvarchar</td></tr>
+<tr><td><code>WMSLocationId</code></td><td>Location ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkClassId</code></td><td>Work class ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkClosedUTCDateTime</code></td><td>Work closed date time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkId</code></td><td>Work ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkInProcessUTCDateTime</code></td><td>Work in process date time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkStatus</code></td><td>Work status</td><td>int</td></tr>
+<tr><td><code>WorkStop</code></td><td>Work stop</td><td>int</td></tr>
+<tr><td><code>WorkTemplateLineRecId</code></td><td>Work template line record reference</td><td>bigint</td></tr>
+<tr><td><code>WorkType</code></td><td>Work type</td><td>int</td></tr>
+<tr><td><code>WorkTypeCustomCode</code></td><td>Work type custom code</td><td>nvarchar</td></tr>
+<tr><td><code>ZoneId</code></td><td>Zone ID</td><td>nvarchar</td></tr>
+<tr><td><code>CapturedWeight</code></td><td>Captured weight</td><td>numeric</td></tr>
+<tr><td><code>OutboundSortPosition</code></td><td>Outbound sort position</td><td>bigint</td></tr>
+<tr><td><code>InventTransOriginIdSupply</code></td><td>Inventory transaction origin ID supply</td><td>bigint</td></tr>
+<tr><td><code>OrderCommittedInventDimId</code></td><td>Order committed inventory dim ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>matches LoadId</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>matches ShipmentId</td></tr>
+<tr><td><code>WMSLocationId</code></td><td><a href="WMSLocation.html"><code>WMSLocation</code></a></td><td>matches wMSLocationId</td></tr>
+<tr><td><code>WorkId</code></td><td><a href="WHSWorkTable.html"><code>WHSWorkTable</code></a></td><td>matches WorkId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/15-depo.md#whsworkline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WHSWorkLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

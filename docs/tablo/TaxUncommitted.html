@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaxUncommitted tablosu: Henüz kaydedilmemiş belge vergileri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 TaxUncommitted tablosu: Henüz kaydedilmemiş belge vergileri. 53 alanın Türkçe açıklaması ve tipi: SourceCurrencyCode, Company, CurrencyCode, EUROTriangulation, ExchRate, ExchRateSecond.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxUncommitted.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxUncommitted.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxUncommitted.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TaxUncommitted", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxUncommitted.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m6">Vergi</a></nav>
+<h1><code>TaxUncommitted</code> tablosu</h1>
+<p>Henüz kaydedilmemiş belge vergileri. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CalculationDate</code>, <code>ExchangeRateSourceBaseAmountRegulated</code>, <code>ExchangeRateSourceRegulateAmount</code>, <code>ExchangeRateTaxAmount</code>, <code>ExchangeRateTaxBaseAmount</code>, <code>HeadingRecId</code>, <code>IsOffset</code>, <code>ManualInsertedTax</code>, <code>OperationLedgerDimension</code>, <code>OperationPostingType</code>, <code>SourceBaseAmountCurCalculated</code>, <code>SourceBaseAmountCurRaw</code>, <code>SourceTaxAmountCurReal</code>, <code>TaxBaseAmountOrig</code>, <code>TaxBaseAmountRaw</code>, <code>TaxCodeCombinationId</code>, <code>TaxLimitReached</code>, <code>TaxReports</code>, <code>Warning</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SourceCurrencyCode</code></td><td>Kaynak para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>Company</code></td><td>Şirket</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>EUROTriangulation</code></td><td>Euro üzerinden çapraz kur</td><td>int</td></tr>
+<tr><td><code>ExchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecond</code></td><td>İkinci kur</td><td>numeric</td></tr>
+<tr><td><code>ExemptTax</code></td><td>Vergiden muaf</td><td>int</td></tr>
+<tr><td><code>HeadingTableId</code></td><td>Üst kaydın tablosu</td><td>int</td></tr>
+<tr><td><code>IntracomVAT</code></td><td>AB içi KDV</td><td>int</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceRecId</code></td><td>Fatura kaydı</td><td>bigint</td></tr>
+<tr><td><code>IsDeleted</code></td><td>Silindi mi?</td><td>int</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>NegativeTax</code></td><td>Eksi vergi</td><td>int</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>int</td></tr>
+<tr><td><code>PostponeVAT</code></td><td>Vergiyi ertele</td><td>int</td></tr>
+<tr><td><code>Prepayment</code></td><td>Avans (peşin ödeme)</td><td>int</td></tr>
+<tr><td><code>Source</code></td><td>Kaynağı</td><td>int</td></tr>
+<tr><td><code>SourceBaseAmountCur</code></td><td>Vergi matrahı (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>SourceBaseAmountCurRegulated</code></td><td>Düzenlenen vergi matrahı (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td>Kaynak belge satırı kaydı</td><td>bigint</td></tr>
+<tr><td><code>SourceRecId</code></td><td>Kaynak kayıt</td><td>bigint</td></tr>
+<tr><td><code>SourceRegulateAmountCur</code></td><td>Düzenlenen kaynak vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>SourceTableId</code></td><td>Kaynak tablo</td><td>int</td></tr>
+<tr><td><code>SourceTaxAmountCur</code></td><td>Kaynak vergi tutarı (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>TaxAmount</code></td><td>Vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>TaxAmountCur</code></td><td>Vergi tutarı (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>TaxAmountRep</code></td><td>Vergi tutarı (raporlama)</td><td>numeric</td></tr>
+<tr><td><code>TaxAutogenerated</code></td><td>Vergi otomatik oluştu</td><td>int</td></tr>
+<tr><td><code>TaxBaseAmount</code></td><td>Vergi matrahı</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseAmountCur</code></td><td>Vergi matrahı (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseAmountRep</code></td><td>Vergi matrahı (raporlama)</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseQty</code></td><td>Vergi matrahı miktarı</td><td>numeric</td></tr>
+<tr><td><code>TaxCode</code></td><td>Vergi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxDirection</code></td><td>Vergi yönü</td><td>int</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxInCostPrice</code></td><td>Maliyete eklenen vergi</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceCur</code></td><td>Maliyete eklenen vergi (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceRep</code></td><td>Maliyete eklenen vergi (raporlama)</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceMST</code></td><td>Maliyete eklenen vergi (şirket para birimi)</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceRegulated</code></td><td>Maliyete eklenen düzenlenmiş vergi</td><td>numeric</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxOffsetUseTaxLedgerDimension</code></td><td>Kullanım vergisi karşı hesabı</td><td>bigint</td></tr>
+<tr><td><code>TaxOrigin</code></td><td>Verginin kaynağı</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>Txt</code></td><td>Açıklama metni</td><td>nvarchar</td></tr>
+<tr><td><code>UnrealizedTax</code></td><td>Gerçekleşmemiş vergi</td><td>int</td></tr>
+<tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Raporlama ikinci kuru</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Raporlama döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SourceCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>TaxCode</code></td><td><a href="TaxTable.html"><code>TaxTable</code></a></td><td>TaxCode ile eşleşir</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/07-vergi.md#taxuncommitted">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TaxUncommitted.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SubledgerJournalAccountEntry table: Subledger journal entry lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table SubledgerJournalAccountEntry: Subledger journal entry lines. Descriptions and types of its 12 fields: AccountingCurrencyAmount, ExchangeRateDate, HistoricalExchangeRateDate, IsCorrection, LedgerDimension, PostingType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SubledgerJournalAccountEntry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SubledgerJournalAccountEntry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SubledgerJournalAccountEntry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SubledgerJournalAccountEntry", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SubledgerJournalAccountEntry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>SubledgerJournalAccountEntry</code> table</h1>
+<p>Subledger journal entry lines. Part of the General Ledger module in the Dynamics 365 database.</p>
+<p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
+<p class="not">Fields without a description: <code>ExchangeRate1</code>, <code>ExchangeRate2</code>, <code>IsTransferredInDetail</code>, <code>OriginalTransferPolicy</code>, <code>ReportingExchangeRate1</code>, <code>ReportingExchangeRate2</code>, <code>Side</code>, <code>AccountEntryEventRole</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccountingCurrencyAmount</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>ExchangeRateDate</code></td><td>Exchange rate date</td><td>datetime</td></tr>
+<tr><td><code>HistoricalExchangeRateDate</code></td><td>Historical exchange rate date</td><td>datetime</td></tr>
+<tr><td><code>IsCorrection</code></td><td>Is correction?</td><td>int</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting type</td><td>int</td></tr>
+<tr><td><code>ReportingCurrencyAmount</code></td><td>Reporting currency amount</td><td>numeric</td></tr>
+<tr><td><code>SubledgerJournalEntry</code></td><td>Subledger journal entry</td><td>bigint</td></tr>
+<tr><td><code>TransactionCurrency</code></td><td>Transaction currency</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCurrencyAmount</code></td><td>Transaction currency amount</td><td>numeric</td></tr>
+<tr><td><code>GeneralJournalAccountEntry</code></td><td>General journal account entry</td><td>bigint</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>SubledgerJournalEntry</code></td><td><a href="SubledgerJournalEntry.html"><code>SubledgerJournalEntry</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TransactionCurrency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>GeneralJournalAccountEntry</code></td><td><a href="GeneralJournalAccountEntry.html"><code>GeneralJournalAccountEntry</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SubledgerJournalAccountEntryDistribution.html"><code>SubledgerJournalAccountEntryDistribution</code></a>, <a href="TaxTransGeneralJournalAccountEntry.html"><code>TaxTransGeneralJournalAccountEntry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#subledgerjournalaccountentry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SubledgerJournalAccountEntry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

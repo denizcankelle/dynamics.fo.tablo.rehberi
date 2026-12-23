@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AssetBook tablosu: Varlığın defterleri ve amortisman bilgisi | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 AssetBook tablosu: Varlığın defterleri ve amortisman bilgisi. 29 alanın Türkçe açıklaması ve tipi: AcquisitionDate, AssetGroup, AssetId, BookId, CheckMaxPercentRB, CustAccount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetBook.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AssetBook", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m7">Duran Varlık</a></nav>
+<h1><code>AssetBook</code> tablosu</h1>
+<p>Varlığın defterleri ve amortisman bilgisi. Dynamics 365 veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AcquisitionMethod</code>, <code>AcquisitionPrice</code>, <code>AssetFairValue</code>, <code>ConsumptionFactorId</code>, <code>ConsumptionQtyEstimated</code>, <code>ConsumptionUnitId</code>, <code>DepreciationAmountUnit</code>, <code>DisposalDate</code>, <code>LastDepreciationDate</code>, <code>LastDepreciationDateExtraOrd</code>, <code>LifeTimeRest</code>, <code>MaxPercentRB</code>, <code>RBSLFactor</code>, <code>ReplacementDate</code>, <code>ReserveTypeId</code>, <code>RevaluationGroupId</code>, <code>SaleValue</code>, <code>ScrapValue</code>, <code>UsedFromDate</code>, <code>VendInvoiceId</code>, <code>AcquisitionPriceReportingCurrency</code>, <code>ScrapValueReportingCurrency</code>, <code>DepreciationAmountUnitReportingCurrency</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AcquisitionDate</code></td><td>Edinme tarihi</td><td>datetime</td></tr>
+<tr><td><code>AssetGroup</code></td><td>Varlık grubu</td><td>nvarchar</td></tr>
+<tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BookId</code></td><td>Defter kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CheckMaxPercentRB</code></td><td>En yüksek yüzde denetimi</td><td>int</td></tr>
+<tr><td><code>CustAccount</code></td><td>Müşteri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>CustInvoiceId</code></td><td>Müşteri faturası numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>Depreciation</code></td><td>Amortismana tabi</td><td>int</td></tr>
+<tr><td><code>DepreciationConvention</code></td><td>Amortisman kuralı</td><td>int</td></tr>
+<tr><td><code>DepreciationStartDate</code></td><td>Amortisman başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>ExceedingNetBookValue</code></td><td>Net defter değerini aşabilir</td><td>int</td></tr>
+<tr><td><code>IsDisposalSameYear</code></td><td>Aynı yıl elden çıkarıldı mı?</td><td>int</td></tr>
+<tr><td><code>IsTrueUpDepreciation</code></td><td>Düzeltme amortismanı mı?</td><td>int</td></tr>
+<tr><td><code>LifeTime</code></td><td>Ömür</td><td>int</td></tr>
+<tr><td><code>NegativeNetBookValue</code></td><td>Eksi net defter değeri</td><td>int</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Kayıt profili</td><td>nvarchar</td></tr>
+<tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceLife</code></td><td>Faydalı ömür (yıl)</td><td>numeric</td></tr>
+<tr><td><code>SortingId</code></td><td>Sıralama 1</td><td>nvarchar</td></tr>
+<tr><td><code>SortingId2</code></td><td>Sıralama 2</td><td>nvarchar</td></tr>
+<tr><td><code>SortingId3</code></td><td>Sıralama 3</td><td>nvarchar</td></tr>
+<tr><td><code>Status</code></td><td>Durum</td><td>int</td></tr>
+<tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>DepreciationProfile</code></td><td>Amortisman profili</td><td>nvarchar</td></tr>
+<tr><td><code>DepreciationAltProfile</code></td><td>Alternatif amortisman profili</td><td>nvarchar</td></tr>
+<tr><td><code>DepreciationExtProfile</code></td><td>Olağanüstü amortisman profili</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AssetGroup</code></td><td><a href="AssetGroup.html"><code>AssetGroup</code></a></td><td>GroupId ile eşleşir</td></tr>
+<tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>AssetId ile eşleşir</td></tr>
+<tr><td><code>BookId</code></td><td><a href="AssetBookTable.html"><code>AssetBookTable</code></a></td><td>BookId ile eşleşir</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="AssetLedger.html"><code>AssetLedger</code></a></td><td>PostingProfile ile eşleşir</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>PurchId ile eşleşir</td></tr>
+<tr><td><code>VendAccount</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/08-duran-varlik.md#assetbook">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AssetBook.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

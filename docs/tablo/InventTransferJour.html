@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTransferJour tablosu: Transfer emrinin sevk ve kabul kayıtları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventTransferJour tablosu: Transfer emrinin sevk ve kabul kayıtları. 19 alanın Türkçe açıklaması ve tipi: DlvModeId, DlvTermId, FreightSlipType, FreightZoneId, FromAddressName, FromContactPerson.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJour.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJour.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferJour.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTransferJour", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJour.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventTransferJour</code> tablosu</h1>
+<p>Transfer emrinin sevk ve kabul kayıtları. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AutoReceiveQty</code>, <code>IntrastatDispatch</code>, <code>UpdatedByWorker</code>, <code>UpdateType</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DlvModeId</code></td><td>Teslim şekli kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTermId</code></td><td>Teslim koşulu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FreightSlipType</code></td><td>Navlun fişi türü</td><td>int</td></tr>
+<tr><td><code>FreightZoneId</code></td><td>Navlun bölgesi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FromAddressName</code></td><td>Gönderen adresindeki ad</td><td>nvarchar</td></tr>
+<tr><td><code>FromContactPerson</code></td><td>Gönderen ilgili kişi</td><td>bigint</td></tr>
+<tr><td><code>FromPostalAddress</code></td><td>Gönderen posta adresi</td><td>bigint</td></tr>
+<tr><td><code>InventLocationIdFrom</code></td><td>Çıkış deposu</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdTo</code></td><td>Giriş yapılan depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdTransit</code></td><td>Yoldaki mal deposu</td><td>nvarchar</td></tr>
+<tr><td><code>ToAddressName</code></td><td>Alıcı adresindeki ad</td><td>nvarchar</td></tr>
+<tr><td><code>ToContactPerson</code></td><td>Alıcı ilgili kişi</td><td>bigint</td></tr>
+<tr><td><code>ToPostalAddress</code></td><td>Alıcı posta adresi</td><td>bigint</td></tr>
+<tr><td><code>TrackingId</code></td><td>Kargo takip numarası</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>TransferId</code></td><td>Transfer emri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VoucherId</code></td><td>Fiş kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DlvModeId</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>DlvTermId</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>InventLocationIdFrom</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>InventLocationIdTo</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>InventLocationIdTransit</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>TransferId</code></td><td><a href="InventTransferTable.html"><code>InventTransferTable</code></a></td><td>TransferId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventtransferjour">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventTransferJour.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

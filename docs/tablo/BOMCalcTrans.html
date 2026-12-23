@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOMCalcTrans tablosu: Maliyet hesaplamasının satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 BOMCalcTrans tablosu: Maliyet hesaplamasının satırları. 30 alanın Türkçe açıklaması ve tipi: BOM, CalcGroupId, CalcType, ConsumpType, CostGroupId, CostMarkup.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOMCalcTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOMCalcTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BOMCalcTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BOMCalcTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOMCalcTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>BOMCalcTrans</code> tablosu</h1>
+<p>Maliyet hesaplamasının satırları. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ConsistOfPrice</code>, <code>ConsumptionConstant</code>, <code>ConsumptionInvent</code>, <code>ConsumptionVariable</code>, <code>CostMarkupQty</code>, <code>CostPriceFallBackVersion</code>, <code>CostPriceQty</code>, <code>CostPriceUnit</code>, <code>Infolog</code>, <code>NetWeightQty</code>, <code>NumOfSeries</code>, <code>ParentBOMCalcTrans</code>, <code>RouteLevel</code>, <code>SalesMarkupQty</code>, <code>SalesPriceFallBackVersion</code>, <code>SalesPriceQty</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BOM</code></td><td>Ürün ağacı</td><td>int</td></tr>
+<tr><td><code>CalcGroupId</code></td><td>Hesaplama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CalcType</code></td><td>Hesaplama türü</td><td>int</td></tr>
+<tr><td><code>ConsumpType</code></td><td>Tüketim türü</td><td>int</td></tr>
+<tr><td><code>CostGroupId</code></td><td>Maliyet grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CostMarkup</code></td><td>Maliyet masrafı</td><td>numeric</td></tr>
+<tr><td><code>CostPrice</code></td><td>Birim maliyet</td><td>numeric</td></tr>
+<tr><td><code>CostPriceModelUsed</code></td><td>Kullanılan maliyet fiyatı modeli</td><td>int</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimStr</code></td><td>Stok boyutlarının metni</td><td>nvarchar</td></tr>
+<tr><td><code>Level</code></td><td>Düzey</td><td>int</td></tr>
+<tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>OprId</code></td><td>Operasyon</td><td>nvarchar</td></tr>
+<tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>OprNumNext</code></td><td>Sonraki operasyon numarası</td><td>int</td></tr>
+<tr><td><code>OprPriority</code></td><td>Operasyon önceliği</td><td>int</td></tr>
+<tr><td><code>PriceCalcId</code></td><td>Fiyat hesaplama kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>PriceDiscQty</code></td><td>Fiyat iskonto miktarı</td><td>numeric</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>Resource</code></td><td>Kaynak kaydı</td><td>nvarchar</td></tr>
+<tr><td><code>SalesMarkup</code></td><td>Satış masrafı</td><td>numeric</td></tr>
+<tr><td><code>SalesPrice</code></td><td>Satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>SalesPriceModelUsed</code></td><td>Kullanılan satış fiyatı modeli</td><td>int</td></tr>
+<tr><td><code>SalesPriceUnit</code></td><td>Satış fiyatı birimi</td><td>numeric</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>UnitId</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VendId</code></td><td>Satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>CostCalculationMethod</code></td><td>Maliyet hesaplama yöntemi</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CostGroupId</code></td><td><a href="BOMCostGroup.html"><code>BOMCostGroup</code></a></td><td>CostGroupId ile eşleşir</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>OprId</code></td><td><a href="RouteOprTable.html"><code>RouteOprTable</code></a></td><td>OprId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#bomcalctrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BOMCalcTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

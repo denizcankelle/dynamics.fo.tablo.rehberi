@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerJournalTable table: Journal header (general, payment and invoice journals) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table LedgerJournalTable: Journal header (general, payment and invoice journals). Descriptions and types of its 60 fields: UserBlockId, Approver, BankAccountId, BankRemittanceType, CurrencyCode, CustVendNegInstProtestProcess.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LedgerJournalTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>LedgerJournalTable</code> table</h1>
+<p>Journal header (general, payment and invoice journals). Part of the General Ledger module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CurrentOperationsTax</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>UserBlockId</code></td><td>User block ID</td><td>nvarchar</td></tr>
+<tr><td><code>Approver</code></td><td>Approver</td><td>bigint</td></tr>
+<tr><td><code>BankAccountId</code></td><td>Bank account ID</td><td>nvarchar</td></tr>
+<tr><td><code>BankRemittanceType</code></td><td>Bank remittance type</td><td>int</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CustVendNegInstProtestProcess</code></td><td>Customer vendor negotiable instrument protest process</td><td>int</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DetailSummaryPosting</code></td><td>Detail summary posting</td><td>int</td></tr>
+<tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>EndBalance</code></td><td>End balance</td><td>numeric</td></tr>
+<tr><td><code>EUROTriangulation</code></td><td>EURO triangulation</td><td>int</td></tr>
+<tr><td><code>ExchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ExchrateSecondary</code></td><td>Exchange rate secondary</td><td>numeric</td></tr>
+<tr><td><code>FixedExchRate</code></td><td>Fixed exchange rate</td><td>int</td></tr>
+<tr><td><code>FixedOffsetAccount</code></td><td>Fixed offset account</td><td>int</td></tr>
+<tr><td><code>GroupBlockId</code></td><td>Group block ID</td><td>nvarchar</td></tr>
+<tr><td><code>InUseBy</code></td><td>In use by</td><td>nvarchar</td></tr>
+<tr><td><code>JournalBalance</code></td><td>Journal balance</td><td>numeric</td></tr>
+<tr><td><code>JournalName</code></td><td>Journal name</td><td>nvarchar</td></tr>
+<tr><td><code>JournalNum</code></td><td>Journal number</td><td>nvarchar</td></tr>
+<tr><td><code>JournalTotalCredit</code></td><td>Journal total credit</td><td>numeric</td></tr>
+<tr><td><code>JournalTotalDebit</code></td><td>Journal total debit</td><td>numeric</td></tr>
+<tr><td><code>journalTotalOffsetBalance</code></td><td>Journal total offset balance</td><td>numeric</td></tr>
+<tr><td><code>JournalType</code></td><td>Journal type (0 daily, 2 invoice register, 3 approval, 4 vendor disbursement, 7 customer payment, 10 vendor invoice recording, 13 fixed assets)</td><td>int</td></tr>
+<tr><td><code>LedgerJournalInclTax</code></td><td>Ledger journal incl tax</td><td>int</td></tr>
+<tr><td><code>LinesLimitBeforeDistribution</code></td><td>Lines limit before distribution</td><td>int</td></tr>
+<tr><td><code>Log</code></td><td>Log</td><td>nvarchar</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>NumberSequenceTable</code></td><td>Number sequence table</td><td>bigint</td></tr>
+<tr><td><code>NumOfLines</code></td><td>Number of lines</td><td>int</td></tr>
+<tr><td><code>OffsetAccountType</code></td><td>Offset account type</td><td>int</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
+<tr><td><code>OriginalCompany</code></td><td>Original company</td><td>nvarchar</td></tr>
+<tr><td><code>OriginalJournalNum</code></td><td>Original journal number</td><td>nvarchar</td></tr>
+<tr><td><code>Posted</code></td><td>Posted</td><td>int</td></tr>
+<tr><td><code>PostedDateTime</code></td><td>Posted date time</td><td>datetime</td></tr>
+<tr><td><code>ProtestSettledBill</code></td><td>Protest settled bill</td><td>int</td></tr>
+<tr><td><code>RejectedBy</code></td><td>Rejected by</td><td>nvarchar</td></tr>
+<tr><td><code>ReportedAsReadyBy</code></td><td>Reported as ready by</td><td>nvarchar</td></tr>
+<tr><td><code>RetailStatementId</code></td><td>Retail statement ID</td><td>nvarchar</td></tr>
+<tr><td><code>ReverseDate</code></td><td>Reverse date</td><td>datetime</td></tr>
+<tr><td><code>ReverseEntry</code></td><td>Reverse entry</td><td>int</td></tr>
+<tr><td><code>SessionId</code></td><td>Session ID</td><td>int</td></tr>
+<tr><td><code>SessionLoginDateTime</code></td><td>Session login date time</td><td>datetime</td></tr>
+<tr><td><code>SystemBlocked</code></td><td>System blocked</td><td>int</td></tr>
+<tr><td><code>TaxObligationCompany</code></td><td>Tax obligation company</td><td>int</td></tr>
+<tr><td><code>VoucherAllocatedAtPosting</code></td><td>Voucher allocated at posting</td><td>int</td></tr>
+<tr><td><code>WorkflowApprovalStatus</code></td><td>Workflow approval status</td><td>int</td></tr>
+<tr><td><code>IsLedgerDimensionNameUpdated</code></td><td>Is account name updated?</td><td>int</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Reporting currency exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Reporting currency exchange rate secondary</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Reporting currency fixed exchange rate</td><td>int</td></tr>
+<tr><td><code>JournalTotalCreditReportingCurrency</code></td><td>Journal total credit reporting currency</td><td>numeric</td></tr>
+<tr><td><code>JournalTotalDebitReportingCurrency</code></td><td>Journal total debit reporting currency</td><td>numeric</td></tr>
+<tr><td><code>IntegrationKey</code></td><td>Integration key</td><td>nvarchar</td></tr>
+<tr><td><code>DelayTaxCalculation</code></td><td>Delay tax calculation</td><td>int</td></tr>
+<tr><td><code>AssetLeaseProcessId</code></td><td>Asset lease process ID</td><td>uniqueidentifier</td></tr>
+<tr><td><code>RevRecReallocationId</code></td><td>Revenue recognition reallocation ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BankAccountId</code></td><td><a href="BankAccountTable.html"><code>BankAccountTable</code></a></td><td>matches AccountID</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>JournalName</code></td><td><a href="LedgerJournalName.html"><code>LedgerJournalName</code></a></td><td>matches JournalName</td></tr>
+<tr><td><code>NumberSequenceTable</code></td><td><a href="NumberSequenceTable.html"><code>NumberSequenceTable</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="VendTrans.html"><code>VendTrans</code></a>, <a href="TaxTrans.html"><code>TaxTrans</code></a>, <a href="TaxWithholdTrans.html"><code>TaxWithholdTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#ledgerjournaltable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LedgerJournalTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

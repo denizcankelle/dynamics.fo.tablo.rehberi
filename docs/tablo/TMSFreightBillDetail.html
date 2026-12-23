@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TMSFreightBillDetail tablosu: Navlun faturası ayrıntıları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 TMSFreightBillDetail tablosu: Navlun faturası ayrıntıları. 33 alanın Türkçe açıklaması ve tipi: BillingGroupId, BillOfLadingId, BookingNum, CarrierCode, CarrierServiceCode, CurrencyCode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TMSFreightBillDetail.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TMSFreightBillDetail.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TMSFreightBillDetail.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TMSFreightBillDetail", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TMSFreightBillDetail.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m14">Depo Yönetimi</a></nav>
+<h1><code>TMSFreightBillDetail</code> tablosu</h1>
+<p>Navlun faturası ayrıntıları. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>Dimension1</code>, <code>Dimension10</code>, <code>Dimension2</code>, <code>Dimension3</code>, <code>Dimension4</code>, <code>Dimension5</code>, <code>Dimension6</code>, <code>Dimension7</code>, <code>Dimension8</code>, <code>Dimension9</code>, <code>EquipmentCode</code>, <code>FBRate</code>, <code>FreightBillId</code>, <code>FreightBillMatchStatus</code>, <code>FreightBillTypeId</code>, <code>HubMasterCode</code>, <code>RateId</code>, <code>RateNote</code>, <code>RateUnit</code>, <code>RateUnitRate</code>, <code>RelatedAccountNum</code>, <code>RelatedOrderNum</code>, <code>STCCCode</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BillingGroupId</code></td><td>Fatura grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BillOfLadingId</code></td><td>Konşimento numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BookingNum</code></td><td>Rezervasyon numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CarrierCode</code></td><td>Taşıyıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CarrierServiceCode</code></td><td>Taşıyıcı hizmeti</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryUTCDateTime</code></td><td>Teslimat zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>DestinationPostalAddress</code></td><td>Varış posta adresi</td><td>bigint</td></tr>
+<tr><td><code>Direction</code></td><td>Yön</td><td>int</td></tr>
+<tr><td><code>ExternalCode</code></td><td>Dış kod</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>LineType</code></td><td>Satır türü</td><td>int</td></tr>
+<tr><td><code>LoadId</code></td><td>Yük numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ModeCode</code></td><td>Taşıma şekli kodu</td><td>nvarchar</td></tr>
+<tr><td><code>OriginPostalAddress</code></td><td>Çıkış posta adresi</td><td>bigint</td></tr>
+<tr><td><code>ProNum</code></td><td>Taşıyıcı takip numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>RateCur</code></td><td>İşlem para birimiyle birim ücret</td><td>numeric</td></tr>
+<tr><td><code>RouteCode</code></td><td>Rota kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Sequence</code></td><td>Sıra</td><td>int</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Sevkiyat numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ShipUTCDateTime</code></td><td>Sevk zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>TractorNumber</code></td><td>Çekici plakası</td><td>nvarchar</td></tr>
+<tr><td><code>TrailerNumber</code></td><td>Dorse plakası</td><td>nvarchar</td></tr>
+<tr><td><code>Value</code></td><td>Değer</td><td>nvarchar</td></tr>
+<tr><td><code>VendorCode</code></td><td>Satıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VendorInvoiceCode</code></td><td>Satıcı fatura kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VesselName</code></td><td>Gemi adı</td><td>nvarchar</td></tr>
+<tr><td><code>VoyageNum</code></td><td>Sefer numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CarrierCode</code></td><td><a href="TMSCarrier.html"><code>TMSCarrier</code></a></td><td>CarrierCode ile eşleşir</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>SiteId ile eşleşir</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>LoadId ile eşleşir</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>ShipmentId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/15-depo.md#tmsfreightbilldetail">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TMSFreightBillDetail.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

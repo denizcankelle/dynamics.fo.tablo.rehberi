@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendInvoiceInfoLine table: Pending vendor invoice lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table VendInvoiceInfoLine: Pending vendor invoice lines. Descriptions and types of its 62 fields: OrderAccount, AccountingDistributionTemplate, AdvanceApplicationId, AddressRefRecId, AddressRefTableId, changedManually.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceInfoLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceInfoLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceInfoLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VendInvoiceInfoLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceInfoLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m4">Accounts Payable</a></nav>
+<h1><code>VendInvoiceInfoLine</code> table</h1>
+<p>Pending vendor invoice lines. Part of the Accounts Payable module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>PayrollLedgerDimension</code>, <code>PDSCalculatedUnitPrice</code>, <code>PdsCWRemainAfter</code>, <code>PSAIsFinal</code>, <code>PSAReleasePercent</code>, <code>PSARetainageBalance</code>, <code>PSARetainagePercent</code>, <code>Tax1099Amount</code>, <code>Tax1099BoxDetail</code>, <code>Tax1099Fields</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>TaxWithholdItemGroupHeadingId</code>, <code>IntrastatCommodity</code>, <code>InvoiceLineNum</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>OrderAccount</code></td><td>Order account (the party that ordered)</td><td>nvarchar</td></tr>
+<tr><td><code>AccountingDistributionTemplate</code></td><td>Accounting distribution template</td><td>bigint</td></tr>
+<tr><td><code>AdvanceApplicationId</code></td><td>Advance application ID</td><td>bigint</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Address record reference</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
+<tr><td><code>changedManually</code></td><td>Changed manually</td><td>int</td></tr>
+<tr><td><code>closed</code></td><td>Closed (date or flag)</td><td>int</td></tr>
+<tr><td><code>CountyOrigDest</code></td><td>County original destination</td><td>nvarchar</td></tr>
+<tr><td><code>currencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Delivery name</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>DocumentOrigin</code></td><td>Document origin</td><td>int</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventNow</code></td><td>Inventory now</td><td>numeric</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LineAmount</code></td><td>Line amount</td><td>numeric</td></tr>
+<tr><td><code>LineDisc</code></td><td>Line discount</td><td>numeric</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>LinePercent</code></td><td>Line percent</td><td>numeric</td></tr>
+<tr><td><code>LineType</code></td><td>Line type</td><td>int</td></tr>
+<tr><td><code>MultiLnDisc</code></td><td>Multi line discount</td><td>numeric</td></tr>
+<tr><td><code>MultiLnPercent</code></td><td>Multi line percent</td><td>numeric</td></tr>
+<tr><td><code>Ordering</code></td><td>Ordering</td><td>int</td></tr>
+<tr><td><code>OrigPurchId</code></td><td>Original purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>ParmId</code></td><td>Parm ID</td><td>nvarchar</td></tr>
+<tr><td><code>PDSCalculationId</code></td><td>Calculation ID</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWReceiveNow</code></td><td>Catch weight receive now</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainBefore</code></td><td>Catch weight remaining before</td><td>numeric</td></tr>
+<tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
+<tr><td><code>PriceUnit</code></td><td>Price unit</td><td>numeric</td></tr>
+<tr><td><code>ProcurementCategory</code></td><td>Procurement category</td><td>bigint</td></tr>
+<tr><td><code>PSAReleaseAmount</code></td><td>Release amount</td><td>numeric</td></tr>
+<tr><td><code>PSARetainageAmount</code></td><td>Retainage amount</td><td>numeric</td></tr>
+<tr><td><code>PurchaseLineLineNumber</code></td><td>Purchase line line number</td><td>bigint</td></tr>
+<tr><td><code>PurchLineRecId</code></td><td>Purchase line record reference</td><td>bigint</td></tr>
+<tr><td><code>PurchMarkup</code></td><td>Purchase markup</td><td>numeric</td></tr>
+<tr><td><code>PurchPrice</code></td><td>Purchase price</td><td>numeric</td></tr>
+<tr><td><code>PurchUnit</code></td><td>Purchase unit</td><td>nvarchar</td></tr>
+<tr><td><code>ReasonTableRef</code></td><td>Reason table reference</td><td>bigint</td></tr>
+<tr><td><code>ReceiveNow</code></td><td>Receive now</td><td>numeric</td></tr>
+<tr><td><code>RemainAfter</code></td><td>Remaining after</td><td>numeric</td></tr>
+<tr><td><code>RemainAfterInvent</code></td><td>Remaining after inventory</td><td>numeric</td></tr>
+<tr><td><code>RemainBefore</code></td><td>Remaining before</td><td>numeric</td></tr>
+<tr><td><code>RemainBeforeInvent</code></td><td>Remaining before inventory</td><td>numeric</td></tr>
+<tr><td><code>RemainBeforeInventPhysical</code></td><td>Remaining before inventory physical</td><td>numeric</td></tr>
+<tr><td><code>RequestStatus</code></td><td>Request status</td><td>int</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
+<tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>TableRefId</code></td><td>Table reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdGroup</code></td><td>Tax withholding group</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>ReasonTableRef</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>matches CountryRegionId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/05-satici.md#vendinvoiceinfoline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VendInvoiceInfoLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

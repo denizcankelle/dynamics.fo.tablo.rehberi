@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdCalcTrans table: Estimated and realized cost of a production order | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProdCalcTrans: Estimated and realized cost of a production order. Descriptions and types of its 28 fields: BOM, CalcGroupId, CalcType, CollectRefLevel, CollectRefProdId, ConsumpType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdCalcTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdCalcTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m15">Production</a></nav>
+<h1><code>ProdCalcTrans</code> table</h1>
+<p>Estimated and realized cost of a production order. Part of the Production module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ConsumpConstant</code>, <code>ConsumpVariable</code>, <code>DerivedReference</code>, <code>DerivedRefNum</code>, <code>IdRefRecId</code>, <code>IdRefTableId</code>, <code>PmfCostAllocation</code>, <code>PmfCostAllocationPct</code>, <code>PmfOverheadAmt</code>, <code>PmfOverheadPct</code>, <code>Production</code>, <code>RealConsump</code>, <code>RealCostAdjustment</code>, <code>RealCostAmount</code>, <code>RealQty</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BOM</code></td><td>BOM</td><td>int</td></tr>
+<tr><td><code>CalcGroupId</code></td><td>Calculation group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CalcType</code></td><td>Calculation type</td><td>int</td></tr>
+<tr><td><code>CollectRefLevel</code></td><td>Collect reference level</td><td>int</td></tr>
+<tr><td><code>CollectRefProdId</code></td><td>Collect reference production ID</td><td>nvarchar</td></tr>
+<tr><td><code>ConsumpType</code></td><td>Consumption type</td><td>int</td></tr>
+<tr><td><code>CostAmount</code></td><td>Cost amount</td><td>numeric</td></tr>
+<tr><td><code>CostGroupId</code></td><td>Cost group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CostMarkup</code></td><td>Cost markup</td><td>numeric</td></tr>
+<tr><td><code>CostPriceModelUsed</code></td><td>Cost price model used</td><td>int</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimStr</code></td><td>Inventory dim str</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>OprId</code></td><td>Operation ID</td><td>nvarchar</td></tr>
+<tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
+<tr><td><code>PriceDiscQty</code></td><td>Price discount quantity</td><td>numeric</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>Resource</code></td><td>Resource</td><td>nvarchar</td></tr>
+<tr><td><code>SalesAmount</code></td><td>Sales amount</td><td>numeric</td></tr>
+<tr><td><code>SalesMarkup</code></td><td>Sales markup</td><td>numeric</td></tr>
+<tr><td><code>SalesPriceModelUsed</code></td><td>Sales price model used</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TransRefId</code></td><td>Transaction reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransRefType</code></td><td>Transaction reference type</td><td>int</td></tr>
+<tr><td><code>UnitId</code></td><td>Unit ID</td><td>nvarchar</td></tr>
+<tr><td><code>VendId</code></td><td>Vendor ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CollectRefProdId</code></td><td><a href="ProdTable.html"><code>ProdTable</code></a></td><td>matches ProdId</td></tr>
+<tr><td><code>CostGroupId</code></td><td><a href="BOMCostGroup.html"><code>BOMCostGroup</code></a></td><td>matches CostGroupId</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>OprId</code></td><td><a href="RouteOprTable.html"><code>RouteOprTable</code></a></td><td>matches OprId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/16-uretim.md#prodcalctrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProdCalcTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

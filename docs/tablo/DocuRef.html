@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DocuRef tablosu: Kayda eklenen belge ve notlar | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 DocuRef tablosu: Kayda eklenen belge ve notlar. 10 alanın Türkçe açıklaması ve tipi: InterCompanySkipUpdate, Name, Notes, Party, RefRecId, RefTableId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuRef.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuRef.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DocuRef.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DocuRef", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuRef.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m21">Kuruluş, Adres ve Para Birimi</a></nav>
+<h1><code>DocuRef</code> tablosu</h1>
+<p>Kayda eklenen belge ve notlar. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
+<p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>RefCompanyId</code>, <code>ActualCompanyId</code>, <code>Author</code>, <code>Restriction</code>, <code>ValueRecId</code>, <code>DocumentId</code>, <code>DefaultAttachment</code>, <code>IsJustification</code>, <code>smmEMailEntryID</code>, <code>smmEMailStoreID</code>, <code>smmTable</code>, <code>EncyclopediaItemId</code>, <code>EngChgEngineeringDocumentRecId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>InterCompanySkipUpdate</code></td><td>Şirketler arası güncellemeyi atla</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>Notes</code></td><td>Notlar</td><td>nvarchar</td></tr>
+<tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
+<tr><td><code>RefRecId</code></td><td>Referans kaydın RecId değeri</td><td>bigint</td></tr>
+<tr><td><code>RefTableId</code></td><td>Referans tablonun numarası</td><td>int</td></tr>
+<tr><td><code>TypeId</code></td><td>Tür kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>EngChgEngineeringReferenceId</code></td><td>Mühendislik referansı</td><td>nvarchar</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Party</code></td><td><a href="DirPartyTable.html"><code>DirPartyTable</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#docuref">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DocuRef.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

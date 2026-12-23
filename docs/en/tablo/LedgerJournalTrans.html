@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerJournalTrans table: Journal lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table LedgerJournalTrans: Journal lines. Descriptions and types of its 143 fields: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LedgerJournalTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>LedgerJournalTrans</code> table</h1>
+<p>Journal lines. Part of the General Ledger module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>BankReconcileAccountAtPost</code>, <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashDocRepresPersonId</code>, <code>RCashDocRepresType</code>, <code>RCashPayTransType</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>RevRecNewValuesFromReallocation</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PoolRecId</code></td><td>Pool record reference</td><td>bigint</td></tr>
+<tr><td><code>PaymentAccount</code></td><td>Payment account</td><td>nvarchar</td></tr>
+<tr><td><code>Company</code></td><td>Company</td><td>nvarchar</td></tr>
+<tr><td><code>AccountType</code></td><td>Account type (0 ledger, 1 customer, 2 vendor, 3 project, 5 fixed assets, 6 bank)</td><td>int</td></tr>
+<tr><td><code>AcknowledgementDate</code></td><td>Acknowledgement date</td><td>datetime</td></tr>
+<tr><td><code>AmountCurCredit</code></td><td>Amount (transaction currency) credit</td><td>numeric</td></tr>
+<tr><td><code>AmountCurDebit</code></td><td>Amount (transaction currency) debit</td><td>numeric</td></tr>
+<tr><td><code>Approved</code></td><td>Approved</td><td>int</td></tr>
+<tr><td><code>Approver</code></td><td>Approver</td><td>bigint</td></tr>
+<tr><td><code>BankAccountId</code></td><td>Bank account ID</td><td>nvarchar</td></tr>
+<tr><td><code>BankBillOfExchangeNum</code></td><td>Bank bill of exchange number</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
+<tr><td><code>BankChequeDepositTransRefRecID</code></td><td>Bank cheque deposit transaction record reference</td><td>bigint</td></tr>
+<tr><td><code>BankChequeNum</code></td><td>Bank cheque number</td><td>nvarchar</td></tr>
+<tr><td><code>BankCurrency</code></td><td>Bank currency</td><td>nvarchar</td></tr>
+<tr><td><code>BankCurrencyAmount</code></td><td>Bank currency amount</td><td>numeric</td></tr>
+<tr><td><code>BankDepositNum</code></td><td>Bank deposit number</td><td>nvarchar</td></tr>
+<tr><td><code>BankDepositVoucher</code></td><td>Bank deposit voucher</td><td>int</td></tr>
+<tr><td><code>BankNegInstRecipientName</code></td><td>Bank negotiable instrument recipient name</td><td>nvarchar</td></tr>
+<tr><td><code>BankPromissoryNoteNum</code></td><td>Bank promissory note number</td><td>nvarchar</td></tr>
+<tr><td><code>BankRemittanceFileId</code></td><td>Bank remittance file ID</td><td>nvarchar</td></tr>
+<tr><td><code>BankRemittanceType</code></td><td>Bank remittance type</td><td>int</td></tr>
+<tr><td><code>BankTransType</code></td><td>Bank transaction type</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetSourceLedgerEntryUnposted</code></td><td>Budget source ledger entry unposted</td><td>bigint</td></tr>
+<tr><td><code>Cancel</code></td><td>Cancel</td><td>int</td></tr>
+<tr><td><code>CashDiscAmount</code></td><td>Cash discount amount</td><td>numeric</td></tr>
+<tr><td><code>CashDiscBaseDate</code></td><td>Cash discount base date</td><td>datetime</td></tr>
+<tr><td><code>CashDiscBaseDays</code></td><td>Cash discount base days</td><td>int</td></tr>
+<tr><td><code>CashDiscCode</code></td><td>Cash discount code</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscPercent</code></td><td>Cash discount percent</td><td>numeric</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CustBankAccount</code></td><td>Customer bank account</td><td>bigint</td></tr>
+<tr><td><code>CustTransId</code></td><td>Customer transaction ID</td><td>bigint</td></tr>
+<tr><td><code>CustVendBankAccountId</code></td><td>Customer vendor bank account ID</td><td>nvarchar</td></tr>
+<tr><td><code>CustVendNegInstProtestReason</code></td><td>Customer vendor negotiable instrument protest reason</td><td>int</td></tr>
+<tr><td><code>DateCashDisc</code></td><td>Date cash discount</td><td>datetime</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DocumentDate</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>Due</code></td><td>Due</td><td>datetime</td></tr>
+<tr><td><code>EnterpriseNumber</code></td><td>Enterprise number</td><td>nvarchar</td></tr>
+<tr><td><code>ErrorCodePayment</code></td><td>Error code payment</td><td>nvarchar</td></tr>
+<tr><td><code>EUSalesList</code></td><td>EU sales list</td><td>nvarchar</td></tr>
+<tr><td><code>ExchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecond</code></td><td>Exchange rate second</td><td>numeric</td></tr>
+<tr><td><code>FileCreated</code></td><td>File created</td><td>datetime</td></tr>
+<tr><td><code>ForeignCompany</code></td><td>Foreign company</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignVoucher</code></td><td>Foreign voucher</td><td>nvarchar</td></tr>
+<tr><td><code>FreqCode</code></td><td>Freq code</td><td>int</td></tr>
+<tr><td><code>FreqValue</code></td><td>Freq value</td><td>int</td></tr>
+<tr><td><code>FurtherPostingRecId</code></td><td>Further posting record reference</td><td>bigint</td></tr>
+<tr><td><code>FurtherPostingType</code></td><td>Further posting type</td><td>int</td></tr>
+<tr><td><code>ImportDate</code></td><td>Import date</td><td>datetime</td></tr>
+<tr><td><code>Invisible</code></td><td>Invisible</td><td>int</td></tr>
+<tr><td><code>Invoice</code></td><td>Invoice</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceReleaseDate</code></td><td>Invoice release date</td><td>datetime</td></tr>
+<tr><td><code>JournalNum</code></td><td>Journal number</td><td>nvarchar</td></tr>
+<tr><td><code>LastTransferred</code></td><td>Last transferred</td><td>datetime</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>Listcode</code></td><td>EU sales list code</td><td>int</td></tr>
+<tr><td><code>LoadingDate</code></td><td>Loading date</td><td>datetime</td></tr>
+<tr><td><code>MainAccountType</code></td><td>Main account type</td><td>varbinary</td></tr>
+<tr><td><code>MarkedInvoice</code></td><td>Marked invoice</td><td>nvarchar</td></tr>
+<tr><td><code>MarkedInvoiceCompany</code></td><td>Marked invoice company</td><td>nvarchar</td></tr>
+<tr><td><code>MarkedInvoiceRecId</code></td><td>Marked invoice record reference</td><td>bigint</td></tr>
+<tr><td><code>MCRPaymOrderID</code></td><td>Payment order ID</td><td>nvarchar</td></tr>
+<tr><td><code>MCRPrintTxtOnCheck</code></td><td>Print text on check</td><td>int</td></tr>
+<tr><td><code>MCRRefPaymID</code></td><td>Reference payment ID</td><td>bigint</td></tr>
+<tr><td><code>NegInstId</code></td><td>Negotiable instrument ID</td><td>nvarchar</td></tr>
+<tr><td><code>NoEdit</code></td><td>No edit</td><td>int</td></tr>
+<tr><td><code>OffsetAccountType</code></td><td>Offset account type (0 ledger, 1 customer, 2 vendor, 3 project, 5 fixed assets, 6 bank)</td><td>int</td></tr>
+<tr><td><code>OffsetCompany</code></td><td>Offset company</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetDefaultDimension</code></td><td>Offset default dimension</td><td>bigint</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
+<tr><td><code>OffsetTxt</code></td><td>Offset text</td><td>nvarchar</td></tr>
+<tr><td><code>Payment</code></td><td>Terms of payment</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentNotes</code></td><td>Payment notes</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentSequenceNum</code></td><td>Payment sequence number</td><td>int</td></tr>
+<tr><td><code>PaymentStatus</code></td><td>Payment status</td><td>int</td></tr>
+<tr><td><code>PaymId</code></td><td>Payment ID</td><td>nvarchar</td></tr>
+<tr><td><code>PaymInstruction1</code></td><td>Payment instruction 1</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction2</code></td><td>Payment instruction 2</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction3</code></td><td>Payment instruction 3</td><td>bigint</td></tr>
+<tr><td><code>PaymInstruction4</code></td><td>Payment instruction 4</td><td>bigint</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PaymReference</code></td><td>Payment reference</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>Prepayment</code></td><td>Prepayment</td><td>int</td></tr>
+<tr><td><code>Price</code></td><td>Price</td><td>numeric</td></tr>
+<tr><td><code>PurchIdRange</code></td><td>Purchase ID range</td><td>nvarchar</td></tr>
+<tr><td><code>PurchLedgerPosting</code></td><td>Purchase ledger posting</td><td>int</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td>Reason record reference</td><td>bigint</td></tr>
+<tr><td><code>ReleaseDate</code></td><td>Release date</td><td>datetime</td></tr>
+<tr><td><code>ReleaseDateComment</code></td><td>Release date comment</td><td>nvarchar</td></tr>
+<tr><td><code>RemainAmount</code></td><td>Remaining amount</td><td>numeric</td></tr>
+<tr><td><code>RemittanceAddress</code></td><td>Remittance address</td><td>bigint</td></tr>
+<tr><td><code>RemittanceLocation</code></td><td>Remittance location</td><td>bigint</td></tr>
+<tr><td><code>RemitteeCurrency</code></td><td>Remittee currency</td><td>nvarchar</td></tr>
+<tr><td><code>ReverseDate</code></td><td>Reverse date</td><td>datetime</td></tr>
+<tr><td><code>ReverseEntry</code></td><td>Reverse entry</td><td>int</td></tr>
+<tr><td><code>RevRecId</code></td><td>Revenue recognition ID</td><td>bigint</td></tr>
+<tr><td><code>SettleVoucher</code></td><td>Settle voucher</td><td>int</td></tr>
+<tr><td><code>SkipBlockedForManualEntryCheck</code></td><td>Skip blocked for manual entry check</td><td>int</td></tr>
+<tr><td><code>TaxCode</code></td><td>Tax code</td><td>nvarchar</td></tr>
+<tr><td><code>TaxDirectionControl</code></td><td>Tax direction control</td><td>int</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdGroup</code></td><td>Tax withholding group</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionType</code></td><td>Transaction type</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>Transfer</code></td><td>Transfer</td><td>int</td></tr>
+<tr><td><code>Transferred</code></td><td>Transferred</td><td>int</td></tr>
+<tr><td><code>TransferredBy</code></td><td>Transferred by</td><td>nvarchar</td></tr>
+<tr><td><code>TransferredOn</code></td><td>Transferred on</td><td>datetime</td></tr>
+<tr><td><code>TransferredTo</code></td><td>Transferred to</td><td>nvarchar</td></tr>
+<tr><td><code>Triangulation</code></td><td>Triangulation</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>VATNumJournal</code></td><td>VAT number journal</td><td>nvarchar</td></tr>
+<tr><td><code>VendBankAccount</code></td><td>Vendor bank account</td><td>bigint</td></tr>
+<tr><td><code>VendTransId</code></td><td>Vendor transaction ID</td><td>bigint</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>DelayTaxCalculation</code></td><td>Delay tax calculation</td><td>int</td></tr>
+<tr><td><code>DirectDebitMandate</code></td><td>Direct debit mandate</td><td>bigint</td></tr>
+<tr><td><code>OldLineNum</code></td><td>Old line number</td><td>numeric</td></tr>
+<tr><td><code>LedgerDimensionName</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Reporting currency exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Reporting currency exchange rate secondary</td><td>numeric</td></tr>
+<tr><td><code>ElectronicPaymentNumber</code></td><td>Electronic payment number</td><td>nvarchar</td></tr>
+<tr><td><code>SalesOrderId</code></td><td>Sales order ID</td><td>nvarchar</td></tr>
+<tr><td><code>CreditCardAuthTransRefId</code></td><td>Credit card auth transaction reference ID</td><td>bigint</td></tr>
+<tr><td><code>AssetLeaseStatus</code></td><td>Asset lease status</td><td>int</td></tr>
+<tr><td><code>AssetLeasePostingTypes</code></td><td>Asset lease posting types</td><td>int</td></tr>
+<tr><td><code>RevRecDeferredLine</code></td><td>Revenue recognition deferred line</td><td>bigint</td></tr>
+<tr><td><code>RevRecDeferredRecognizedQty</code></td><td>Revenue recognition deferred recognized quantity</td><td>numeric</td></tr>
+<tr><td><code>RevRecDeferredType</code></td><td>Revenue recognition deferred type</td><td>int</td></tr>
+<tr><td><code>RevRecLedgerPostingType</code></td><td>Revenue recognition ledger posting type</td><td>int</td></tr>
+<tr><td><code>RevRecSalesId</code></td><td>Revenue recognition sales ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BankAccountId</code></td><td><a href="BankAccountTable.html"><code>BankAccountTable</code></a></td><td>matches AccountID</td></tr>
+<tr><td><code>CashDiscCode</code></td><td><a href="CashDisc.html"><code>CashDisc</code></a></td><td>matches CashDiscCode</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CustBankAccount</code></td><td><a href="CustBankAccount.html"><code>CustBankAccount</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>JournalNum</code></td><td><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a></td><td>matches JournalNum</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>Payment</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>matches PaymTermId</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="CustPaymModeTable.html"><code>CustPaymModeTable</code></a></td><td>matches PaymMode</td></tr>
+<tr><td><code>PostingProfile</code></td><td><a href="CustLedger.html"><code>CustLedger</code></a></td><td>matches PostingProfile</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TaxCode</code></td><td><a href="TaxTable.html"><code>TaxTable</code></a></td><td>matches TaxCode</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+<tr><td><code>VendBankAccount</code></td><td><a href="VendBankAccount.html"><code>VendBankAccount</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LedgerJournalTransTaxExtensionIN.html"><code>LedgerJournalTransTaxExtensionIN</code></a>, <a href="ProjCostTrans.html"><code>ProjCostTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#ledgerjournaltrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LedgerJournalTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

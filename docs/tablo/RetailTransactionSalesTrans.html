@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailTransactionSalesTrans tablosu: Mağaza satış işleminin ürün satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 RetailTransactionSalesTrans tablosu: Mağaza satış işleminin ürün satırları. 61 alanın Türkçe açıklaması ve tipi: taxGroup, TaxItemGroup, terminalId, transactionId, store, barcode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionSalesTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionSalesTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionSalesTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RetailTransactionSalesTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionSalesTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m20">Perakende ve Ticaret</a></nav>
+<h1><code>RetailTransactionSalesTrans</code> tablosu</h1>
+<p>Mağaza satış işleminin ürün satırları. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BlockQty</code>, <code>Catalog</code>, <code>custInvoiceDiscAmount</code>, <code>discAmountFromStdPrice</code>, <code>discGroupId</code>, <code>discOfferId</code>, <code>DiscountAmountForPrinting</code>, <code>ElectronicDeliveryEmail</code>, <code>ElectronicDeliveryEmailContent</code>, <code>giftcard</code>, <code>infocodeDiscAmount</code>, <code>inventStatusSales</code>, <code>itemCorrectedLine</code>, <code>itemIdScanned</code>, <code>itemPostingGroup</code>, <code>keyboardItemEntry</code>, <code>lineDscAmount</code>, <code>LineManualDiscountAmount</code>, <code>LineManualDiscountPercentage</code>, <code>lineWasDiscounted</code>, <code>linkedItemNotOriginal</code>, <code>ListingId</code>, <code>netAmountInclTax</code>, <code>originalOfLinkedItemList</code>, <code>originalPrice</code>, <code>OriginalTaxGroup</code>, <code>OriginalTaxItemGroup</code>, <code>periodicDiscAmount</code>, <code>periodicDiscGroup</code>, <code>periodicDiscType</code>, <code>PeriodicPercentageDiscount</code>, <code>prescriptionId</code>, <code>priceChange</code>, <code>priceInBarcode</code>, <code>pumpId</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>returnLineNum</code>, <code>returnNoSale</code>, <code>returnQty</code>, <code>returnStore</code>, <code>returnTerminalId</code>, <code>returnTransactionId</code>, <code>section</code>, <code>shelf</code>, <code>stdNetPrice</code>, <code>totalDiscInfoCodeLineNum</code>, <code>totalDiscPct</code>, <code>totalRoundedAmount</code>, <code>unitQty</code>, <code>weightItem</code>, <code>weightManuallyEntered</code>, <code>CustAccountAsync</code>, <code>FulfillmentStoreId</code>, <code>GiftCardNumber</code>, <code>ContinuityScheduleId</code>, <code>CustInvoiceTransRecId</code>, <code>InstallmentEligible</code>, <code>UpSellOrigin</code>, <code>UpSellOriginOfferId</code>, <code>ParentInventTransId</code>, <code>WarehouseLocation</code>, <code>LicensePlate</code>, <code>InventStatus</code>, <code>LinePercentageDiscount</code>, <code>ReturnInventDimId</code>, <code>PostingCalculatedWMSLocationId</code>, <code>TaxOverrideCode</code>, <code>IsTaxExemptByTaxOverride</code>, <code>GiftCardOperation</code>, <code>GiftCardType</code>, <code>TenderDiscountAmount</code>, <code>TenderDiscountPercentage</code>, <code>TaxRatePercent</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>taxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>terminalId</code></td><td>Kasa terminali kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transactionId</code></td><td>İşlem numarası</td><td>nvarchar</td></tr>
+<tr><td><code>store</code></td><td>Mağaza bilgisi</td><td>nvarchar</td></tr>
+<tr><td><code>barcode</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>businessDate</code></td><td>İş günü tarihi</td><td>datetime</td></tr>
+<tr><td><code>CategoryId</code></td><td>Kategori kodu</td><td>bigint</td></tr>
+<tr><td><code>Channel</code></td><td>Satış kanalı</td><td>bigint</td></tr>
+<tr><td><code>comment</code></td><td>Yorum</td><td>nvarchar</td></tr>
+<tr><td><code>costAmount</code></td><td>Maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>counter</code></td><td>Sayaç</td><td>int</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>custAccount</code></td><td>Müşteri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>custDiscAmount</code></td><td>Müşteriye verilen indirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>discAmount</code></td><td>İndirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>discAmountWithoutTax</code></td><td>Vergisiz indirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
+<tr><td><code>InventBatchId</code></td><td>Parti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>inventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventSerialId</code></td><td>Seri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>inventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>itemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>lineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>LogisticsPostalAddress</code></td><td>Posta adresi</td><td>bigint</td></tr>
+<tr><td><code>netAmount</code></td><td>Net tutar</td><td>numeric</td></tr>
+<tr><td><code>netPrice</code></td><td>Net fiyat</td><td>numeric</td></tr>
+<tr><td><code>Origin</code></td><td>Kaynak</td><td>nvarchar</td></tr>
+<tr><td><code>price</code></td><td>Fiyat</td><td>numeric</td></tr>
+<tr><td><code>purchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>ReceiptDateRequested</code></td><td>İstenen teslim alma tarihi</td><td>datetime</td></tr>
+<tr><td><code>receiptId</code></td><td>Fiş numarası (mağaza)</td><td>nvarchar</td></tr>
+<tr><td><code>scaleItem</code></td><td>Tartılan ürün</td><td>int</td></tr>
+<tr><td><code>shift</code></td><td>Vardiya</td><td>nvarchar</td></tr>
+<tr><td><code>shiftDate</code></td><td>Vardiya tarihi</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>İstenen sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>staffId</code></td><td>Mağaza personeli kodu</td><td>nvarchar</td></tr>
+<tr><td><code>statementCode</code></td><td>Hesap özeti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>statementId</code></td><td>Hesap özeti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>taxAmount</code></td><td>Vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>totalDiscAmount</code></td><td>Toplam indirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>transactionCode</code></td><td>İşlem kodu</td><td>int</td></tr>
+<tr><td><code>transactionStatus</code></td><td>İşlem durumu</td><td>int</td></tr>
+<tr><td><code>transDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>transTime</code></td><td>İşlem saati</td><td>int</td></tr>
+<tr><td><code>unit</code></td><td>Birim</td><td>nvarchar</td></tr>
+<tr><td><code>unitPrice</code></td><td>Birim fiyat</td><td>numeric</td></tr>
+<tr><td><code>variantId</code></td><td>Varyant numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SourceId</code></td><td>Kaynak kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>LineType</code></td><td>Satır türü</td><td>int</td></tr>
+<tr><td><code>SalesGroup</code></td><td>Komisyon satış grubu</td><td>nvarchar</td></tr>
+<tr><td><code>GiftCardBalance</code></td><td>Hediye kartı bakiyesi</td><td>numeric</td></tr>
+<tr><td><code>TaxRateType</code></td><td>Vergi oranı türü</td><td>nvarchar</td></tr>
+<tr><td><code>TaxExemptPriceInclusiveReductionAmount</code></td><td>Muafiyette düşülen vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>TaxExemptPriceInclusiveOriginalPrice</code></td><td>Muafiyette ilk vergi dahil fiyat</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>terminalId</code></td><td><a href="RetailTerminalTable.html"><code>RetailTerminalTable</code></a></td><td>terminalId ile eşleşir</td></tr>
+<tr><td><code>store</code></td><td><a href="RetailStoreTable.html"><code>RetailStoreTable</code></a></td><td>StoreNumber ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>InventBatchId</code></td><td><a href="InventBatch.html"><code>InventBatch</code></a></td><td>inventBatchId ile eşleşir</td></tr>
+<tr><td><code>inventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>InventSerialId</code></td><td><a href="InventSerial.html"><code>InventSerial</code></a></td><td>InventSerialId ile eşleşir</td></tr>
+<tr><td><code>LogisticsPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>SalesGroup</code></td><td><a href="CommissionSalesGroup.html"><code>CommissionSalesGroup</code></a></td><td>GroupId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/21-perakende.md#retailtransactionsalestrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RetailTransactionSalesTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JmgStampJournalTable tablosu: Giriş çıkış kayıt günlüğü | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 JmgStampJournalTable tablosu: Giriş çıkış kayıt günlüğü. 16 alanın Türkçe açıklaması ve tipi: Approved, ApproveGroupId, Calculated, CalculateGroupId, DefaultDimension, FlexProfile.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/JmgStampJournalTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/JmgStampJournalTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/JmgStampJournalTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "JmgStampJournalTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/JmgStampJournalTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m19">İnsan Kaynakları ve Masraf</a></nav>
+<h1><code>JmgStampJournalTable</code> tablosu</h1>
+<p>Giriş çıkış kayıt günlüğü. Dynamics 365 veritabanında, İnsan Kaynakları ve Masraf modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ApprovedByWorker</code>, <code>CalculatedByWorker</code>, <code>ContainsError</code>, <code>DropClockInCorrection</code>, <code>DropClockOutCorrection</code>, <code>nonPaidBreakSeconds</code>, <code>NormFlexSec</code>, <code>NormSec</code>, <code>paidBreakSeconds</code>, <code>PayAbsenceSeconds</code>, <code>PayEnd</code>, <code>PayEndDate</code>, <code>PayFlexAddSeconds</code>, <code>PayFlexBalanceSeconds</code>, <code>PayFlexCorrectionSeconds</code>, <code>PayFlexSubSeconds</code>, <code>PayIllegalAbsenceSeconds</code>, <code>PayLegalAbsenceSeconds</code>, <code>PayOverTimeSeconds</code>, <code>PaySeconds</code>, <code>PayStart</code>, <code>PayStartDate</code>, <code>ProfileEnd</code>, <code>ProfileEndDate</code>, <code>ProfileManual</code>, <code>ProfileSeconds</code>, <code>ProfileStart</code>, <code>ProfileStartDate</code>, <code>TransferredByWorker</code>, <code>WorkEnd</code>, <code>WorkEndDate</code>, <code>WorkSeconds</code>, <code>WorkSecondsNotAllocated</code>, <code>WorkStart</code>, <code>WorkStartDate</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Approved</code></td><td>Onaylandı</td><td>int</td></tr>
+<tr><td><code>ApproveGroupId</code></td><td>Onay grubu</td><td>nvarchar</td></tr>
+<tr><td><code>Calculated</code></td><td>Hesaplandı</td><td>int</td></tr>
+<tr><td><code>CalculateGroupId</code></td><td>Maliyet hesaplama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>FlexProfile</code></td><td>Esnek vergi profili</td><td>int</td></tr>
+<tr><td><code>Locked</code></td><td>Kilitli</td><td>int</td></tr>
+<tr><td><code>Log</code></td><td>Günlük kaydı</td><td>nvarchar</td></tr>
+<tr><td><code>PayAgreement</code></td><td>Ödeme anlaşması</td><td>nvarchar</td></tr>
+<tr><td><code>Profile</code></td><td>Profil</td><td>nvarchar</td></tr>
+<tr><td><code>ProfileDate</code></td><td>Profil tarihi</td><td>datetime</td></tr>
+<tr><td><code>Transferred</code></td><td>Aktarıldı</td><td>int</td></tr>
+<tr><td><code>Worker</code></td><td>Çalışan</td><td>bigint</td></tr>
+<tr><td><code>WorkflowStatus</code></td><td>İş akışının durumu</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/20-insan-kaynaklari.md#jmgstampjournaltable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/JmgStampJournalTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

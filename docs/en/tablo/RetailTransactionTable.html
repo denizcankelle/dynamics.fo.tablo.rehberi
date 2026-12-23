@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailTransactionTable table: Store transaction header | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table RetailTransactionTable: Store transaction header. Descriptions and types of its 54 fields: terminal, BatchID, businessDate, Channel, comment, costAmount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RetailTransactionTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m20">Retail and Commerce</a></nav>
+<h1><code>RetailTransactionTable</code> table</h1>
+<p>Store transaction header. Part of the Retail and Commerce module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>amountToAccount</code>, <code>BatchTerminalId</code>, <code>ChannelReferenceId</code>, <code>CreatedOffline</code>, <code>createdOnPosTerminal</code>, <code>entryStatus</code>, <code>FiscalDocumentId</code>, <code>FiscalSerialId</code>, <code>grossAmount</code>, <code>includedInStatistics</code>, <code>incomeExpenseAmount</code>, <code>infocodeDiscGroup</code>, <code>InvoiceComment</code>, <code>itemsPosted</code>, <code>numberOfInvoices</code>, <code>numberOfItemLines</code>, <code>numberOfItems</code>, <code>numberOfPaymentLines</code>, <code>paymentAmount</code>, <code>postAsShipment</code>, <code>receiptEmail</code>, <code>receiptEmailSent</code>, <code>refundReceiptId</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>retrievedFromReceiptId</code>, <code>roundedAmount</code>, <code>saleIsReturnSale</code>, <code>salesInvoiceAmount</code>, <code>salesOrderAmount</code>, <code>salesPaymentDifference</code>, <code>sellToContactId</code>, <code>SkipAggregation</code>, <code>timeWhenTotalPressed</code>, <code>timeWhenTransClosed</code>, <code>toAccount</code>, <code>TotalManualDiscountAmount</code>, <code>TotalManualDiscountPercentage</code>, <code>transCode</code>, <code>wrongShift</code>, <code>CustAccountAsync</code>, <code>FTCExempt</code>, <code>OutOfBalanceReleaseType</code>, <code>PaymOutOfBalanceType</code>, <code>InstallmentBillingPrompt</code>, <code>AllocationPriority</code>, <code>TaxCalculationType</code>, <code>ValidationStatus</code>, <code>ValidationDateTime</code>, <code>IsTaxIncludedInPrice</code>, <code>SuspendedTransactionId</code>, <code>GiftCardActiveFrom</code>, <code>GiftCardExpireDate</code>, <code>GiftCardIssueAmount</code>, <code>GiftCardHistoryDetails</code>, <code>GiftCardIdMasked</code>, <code>RetailTransactionAggregationFieldList</code>, <code>TransactionOrderType</code>, <code>BeginDateTime</code>, <code>DefaultDimensionStamped</code>, <code>IsTaxExemptedForPriceInclusive</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>terminal</code></td><td>Terminal</td><td>nvarchar</td></tr>
+<tr><td><code>BatchID</code></td><td>Batch ID</td><td>bigint</td></tr>
+<tr><td><code>businessDate</code></td><td>Business date</td><td>datetime</td></tr>
+<tr><td><code>Channel</code></td><td>Channel</td><td>bigint</td></tr>
+<tr><td><code>comment</code></td><td>Comment</td><td>nvarchar</td></tr>
+<tr><td><code>costAmount</code></td><td>Cost amount</td><td>numeric</td></tr>
+<tr><td><code>counter</code></td><td>Counter</td><td>int</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>nvarchar</td></tr>
+<tr><td><code>custAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>custDiscAmount</code></td><td>Customer discount amount</td><td>numeric</td></tr>
+<tr><td><code>CustPurchaseOrder</code></td><td>Customer purchase order</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>discAmount</code></td><td>Discount amount</td><td>numeric</td></tr>
+<tr><td><code>discAmountWithoutTax</code></td><td>Discount amount without tax</td><td>numeric</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>exchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>invoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
+<tr><td><code>LogisticsPostalAddress</code></td><td>Logistics postal address</td><td>bigint</td></tr>
+<tr><td><code>loyaltyCardId</code></td><td>Loyalty card ID</td><td>nvarchar</td></tr>
+<tr><td><code>netAmount</code></td><td>Net amount</td><td>numeric</td></tr>
+<tr><td><code>netPrice</code></td><td>Net price</td><td>numeric</td></tr>
+<tr><td><code>openDrawer</code></td><td>Open drawer</td><td>int</td></tr>
+<tr><td><code>Origin</code></td><td>Origin</td><td>nvarchar</td></tr>
+<tr><td><code>ReceiptDateRequested</code></td><td>Receipt date requested</td><td>datetime</td></tr>
+<tr><td><code>receiptId</code></td><td>Receipt ID</td><td>nvarchar</td></tr>
+<tr><td><code>salesOrderId</code></td><td>Sales order ID</td><td>nvarchar</td></tr>
+<tr><td><code>shift</code></td><td>Shift</td><td>nvarchar</td></tr>
+<tr><td><code>shiftDate</code></td><td>Shift date</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>Shipping date requested</td><td>datetime</td></tr>
+<tr><td><code>staff</code></td><td>Staff</td><td>nvarchar</td></tr>
+<tr><td><code>statementCode</code></td><td>Statement code</td><td>nvarchar</td></tr>
+<tr><td><code>statementId</code></td><td>Statement ID</td><td>nvarchar</td></tr>
+<tr><td><code>store</code></td><td>Store</td><td>nvarchar</td></tr>
+<tr><td><code>totalDiscAmount</code></td><td>Total discount amount</td><td>numeric</td></tr>
+<tr><td><code>transactionId</code></td><td>Transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>transDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>transTableId</code></td><td>Transaction table ID</td><td>int</td></tr>
+<tr><td><code>transTime</code></td><td>Transaction time</td><td>int</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>int</td></tr>
+<tr><td><code>SourceId</code></td><td>Source ID</td><td>nvarchar</td></tr>
+<tr><td><code>PriceOverride</code></td><td>Price override</td><td>int</td></tr>
+<tr><td><code>CatalogUpSellShown</code></td><td>Catalog up sell shown</td><td>int</td></tr>
+<tr><td><code>ContinuityOrder</code></td><td>Continuity order</td><td>int</td></tr>
+<tr><td><code>ContinuityChild</code></td><td>Continuity child</td><td>int</td></tr>
+<tr><td><code>ContinuityLineEval</code></td><td>Continuity line eval</td><td>int</td></tr>
+<tr><td><code>InstallmentOrderSubmitted</code></td><td>Installment order submitted</td><td>int</td></tr>
+<tr><td><code>SalesGroup</code></td><td>Sales group</td><td>nvarchar</td></tr>
+<tr><td><code>GiftCardBalance</code></td><td>Gift card balance</td><td>numeric</td></tr>
+<tr><td><code>InvoiceRecId</code></td><td>Invoice record reference</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>terminal</code></td><td><a href="RetailTerminalTable.html"><code>RetailTerminalTable</code></a></td><td>matches terminalId</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LogisticsPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>store</code></td><td><a href="RetailStoreTable.html"><code>RetailStoreTable</code></a></td><td>matches StoreNumber</td></tr>
+<tr><td><code>SalesGroup</code></td><td><a href="CommissionSalesGroup.html"><code>CommissionSalesGroup</code></a></td><td>matches GroupId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/21-perakende.md#retailtransactiontable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RetailTransactionTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

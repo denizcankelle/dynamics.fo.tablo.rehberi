@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailTransactionTenderDeclarationTrans tablosu: Kasa sayım beyanları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 RetailTransactionTenderDeclarationTrans tablosu: Kasa sayım beyanları. 26 alanın Türkçe açıklaması ve tipi: amountCur, amountMST, amountTendered, businessDate, Channel, currency.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTenderDeclarationTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTenderDeclarationTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTenderDeclarationTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RetailTransactionTenderDeclarationTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTenderDeclarationTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m20">Perakende ve Ticaret</a></nav>
+<h1><code>RetailTransactionTenderDeclarationTrans</code> tablosu</h1>
+<p>Kasa sayım beyanları. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>POSCurrency</code>, <code>cardId</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>amountCur</code></td><td>İşlem para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>amountMST</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>amountTendered</code></td><td>Alınan ödeme tutarı</td><td>numeric</td></tr>
+<tr><td><code>businessDate</code></td><td>İş günü tarihi</td><td>datetime</td></tr>
+<tr><td><code>Channel</code></td><td>Satış kanalı</td><td>bigint</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>exchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>exchRateMST</code></td><td>Şirket para birimi kuru</td><td>numeric</td></tr>
+<tr><td><code>lineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>Origin</code></td><td>Kaynak</td><td>nvarchar</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>receiptId</code></td><td>Fiş numarası (mağaza)</td><td>nvarchar</td></tr>
+<tr><td><code>shift</code></td><td>Vardiya</td><td>nvarchar</td></tr>
+<tr><td><code>shiftDate</code></td><td>Vardiya tarihi</td><td>datetime</td></tr>
+<tr><td><code>staff</code></td><td>Mağaza personeli</td><td>nvarchar</td></tr>
+<tr><td><code>statementCode</code></td><td>Hesap özeti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>statementId</code></td><td>Hesap özeti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>store</code></td><td>Mağaza bilgisi</td><td>nvarchar</td></tr>
+<tr><td><code>tenderType</code></td><td>Ödeme yöntemi türü</td><td>nvarchar</td></tr>
+<tr><td><code>terminal</code></td><td>Kasa terminali</td><td>nvarchar</td></tr>
+<tr><td><code>transactionId</code></td><td>İşlem numarası</td><td>nvarchar</td></tr>
+<tr><td><code>transactionStatus</code></td><td>İşlem durumu</td><td>int</td></tr>
+<tr><td><code>transDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>transTime</code></td><td>İşlem saati</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>store</code></td><td><a href="RetailStoreTable.html"><code>RetailStoreTable</code></a></td><td>StoreNumber ile eşleşir</td></tr>
+<tr><td><code>terminal</code></td><td><a href="RetailTerminalTable.html"><code>RetailTerminalTable</code></a></td><td>terminalId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/21-perakende.md#retailtransactiontenderdeclarationtrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RetailTransactionTenderDeclarationTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

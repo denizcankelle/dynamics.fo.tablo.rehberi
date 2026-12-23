@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PurchParameters table: Procurement parameters | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table PurchParameters: Procurement parameters. Descriptions and types of its 24 fields: AccesLevelInvoiced, AutomaticTotalDiscount, ChangeRequestAllowOverride, ChangeRequestEnabled, Delivery2Invoice, Disc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParameters.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchParameters.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParameters.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PurchParameters", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParameters.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m11">Procurement</a></nav>
+<h1><code>PurchParameters</code> table</h1>
+<p>Procurement parameters. Part of the Procurement module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CheckPackingSlip</code>, <code>Include3wayMatch</code>, <code>IntercompanyAgreementAutoSearch</code>, <code>MCRAutoDropShip</code>, <code>MCRMarginAlertsThreshold</code>, <code>OrderBatchTaskSize</code>, <code>PrintAmountOnPurchaseOrder</code>, <code>PSABlankItemId</code>, <code>PurchaseCycle</code>, <code>ReturnActionDefault</code>, <code>ProductReceiptCharges</code>, <code>DisallowLineRenumbering</code>, <code>PurchRegisteredQuantitySelectionRule</code>, <code>EnableBillToAddress</code>, <code>ERModelMappingVendInvoice</code>, <code>DoSetReleasedPOToDraft</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccesLevelInvoiced</code></td><td>Acces level invoiced</td><td>int</td></tr>
+<tr><td><code>AutomaticTotalDiscount</code></td><td>Automatic total discount</td><td>int</td></tr>
+<tr><td><code>ChangeRequestAllowOverride</code></td><td>Change request allow override</td><td>int</td></tr>
+<tr><td><code>ChangeRequestEnabled</code></td><td>Change request enabled</td><td>int</td></tr>
+<tr><td><code>Delivery2Invoice</code></td><td>Delivery 2 invoice</td><td>nvarchar</td></tr>
+<tr><td><code>Disc</code></td><td>Discount</td><td>int</td></tr>
+<tr><td><code>IsMatchingAgreementSearchEnabled</code></td><td>Is matching agreement search enabled?</td><td>int</td></tr>
+<tr><td><code>Key</code></td><td>Key</td><td>int</td></tr>
+<tr><td><code>MarkupHeading</code></td><td>Markup heading</td><td>int</td></tr>
+<tr><td><code>MarkupLine</code></td><td>Markup line</td><td>int</td></tr>
+<tr><td><code>MCREnableMarginAlert</code></td><td>Enable margin alert</td><td>int</td></tr>
+<tr><td><code>MCREnablePriceDetails</code></td><td>Enable price details</td><td>int</td></tr>
+<tr><td><code>OverDelivery</code></td><td>Over delivery</td><td>int</td></tr>
+<tr><td><code>PriceDateType</code></td><td>Price date type</td><td>int</td></tr>
+<tr><td><code>PromptQty</code></td><td>Prompt quantity</td><td>int</td></tr>
+<tr><td><code>PromptTransfer</code></td><td>Prompt transfer</td><td>int</td></tr>
+<tr><td><code>PurchaseType</code></td><td>Purchase type</td><td>int</td></tr>
+<tr><td><code>PurchPoolId</code></td><td>Purchase pool ID</td><td>nvarchar</td></tr>
+<tr><td><code>SubDelivery</code></td><td>Sub delivery</td><td>int</td></tr>
+<tr><td><code>SummaryErrorTolerance</code></td><td>Summary error tolerance</td><td>int</td></tr>
+<tr><td><code>SummaryUpdateBy</code></td><td>Summary update by</td><td>int</td></tr>
+<tr><td><code>DecimalPrecisionCheckQty</code></td><td>Decimal precision check quantity</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PurchPoolId</code></td><td><a href="PurchPool.html"><code>PurchPool</code></a></td><td>matches PurchPoolId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/12-satinalma.md#purchparameters">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PurchParameters.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BankChequeTable tablosu: Çekler | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 BankChequeTable tablosu: Çekler. 20 alanın Türkçe açıklaması ve tipi: AccountID, AmountCur, BankCurrency, BankCurrencyAmount, BankNegInstRecipientName, ChequeNum.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequeTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequeTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankChequeTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BankChequeTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequeTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m5">Kasa ve Banka</a></nav>
+<h1><code>BankChequeTable</code> tablosu</h1>
+<p>Çekler. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ChequeStatus</code>, <code>ProcessedByPositivePay</code>, <code>RecipientTransVoucher</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountID</code></td><td>Hesap kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>AmountCur</code></td><td>İşlem para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>BankCurrency</code></td><td>Banka hesabının para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>BankCurrencyAmount</code></td><td>Banka para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>BankNegInstRecipientName</code></td><td>Senedin alıcısı</td><td>nvarchar</td></tr>
+<tr><td><code>ChequeNum</code></td><td>Çekin numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td>Neden kaydı</td><td>bigint</td></tr>
+<tr><td><code>RecipientAccountNum</code></td><td>Alıcı hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>RecipientCompany</code></td><td>Alıcının şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>RecipientType</code></td><td>Alıcı türü</td><td>int</td></tr>
+<tr><td><code>RemittanceAddress</code></td><td>Ödeme gönderme adresi</td><td>bigint</td></tr>
+<tr><td><code>ReversalRecId</code></td><td>Ters kaydın kayıt numarası</td><td>bigint</td></tr>
+<tr><td><code>ReversalTableId</code></td><td>Ters kaydın tablosu</td><td>int</td></tr>
+<tr><td><code>SourceRecId</code></td><td>Kaynak kayıt</td><td>bigint</td></tr>
+<tr><td><code>SourceTableId</code></td><td>Kaynak tablo</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/06-banka.md#bankchequetable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BankChequeTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

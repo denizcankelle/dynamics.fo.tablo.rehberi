@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSWorkTable table: Warehouse work header | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table WHSWorkTable: Warehouse work header. Descriptions and types of its 43 fields: ActualTime, AutoExecute, CombinedWorkId, ContainerId, CycleCountPlanOverview, DispositionCode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSWorkTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m14">Warehouse Management</a></nav>
+<h1><code>WHSWorkTable</code> table</h1>
+<p>Warehouse work header. Part of the Warehouse Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>HasWorkLineLoadLineDetails</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActualTime</code></td><td>Actual time</td><td>numeric</td></tr>
+<tr><td><code>AutoExecute</code></td><td>Auto execute</td><td>int</td></tr>
+<tr><td><code>CombinedWorkId</code></td><td>Combined work ID</td><td>nvarchar</td></tr>
+<tr><td><code>ContainerId</code></td><td>Container ID</td><td>nvarchar</td></tr>
+<tr><td><code>CycleCountPlanOverview</code></td><td>Cycle count plan overview</td><td>bigint</td></tr>
+<tr><td><code>DispositionCode</code></td><td>Disposition code</td><td>nvarchar</td></tr>
+<tr><td><code>EstimatedTime</code></td><td>Estimated time</td><td>numeric</td></tr>
+<tr><td><code>Frozen</code></td><td>Frozen</td><td>int</td></tr>
+<tr><td><code>InventJournalId</code></td><td>Inventory journal ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
+<tr><td><code>LockedUser</code></td><td>Locked user</td><td>nvarchar</td></tr>
+<tr><td><code>OrderNum</code></td><td>Order number</td><td>nvarchar</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
+<tr><td><code>TargetLicensePlateId</code></td><td>Target license plate ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransTxt</code></td><td>Transaction text</td><td>nvarchar</td></tr>
+<tr><td><code>UserManuallyAssigned</code></td><td>User manually assigned</td><td>int</td></tr>
+<tr><td><code>UseWorkForWaveReplen</code></td><td>Use work for wave replen</td><td>int</td></tr>
+<tr><td><code>WaveId</code></td><td>Wave ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkBuildId</code></td><td>Work build ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCancelledByUser</code></td><td>Work cancelled by user</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCancelledUTCDateTime</code></td><td>Work cancelled date time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkClosedUTCDateTime</code></td><td>Work closed date time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkCountError</code></td><td>Work count error</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCreatedBy</code></td><td>Work created by</td><td>nvarchar</td></tr>
+<tr><td><code>WorkId</code></td><td>Work ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkInProcessUTCDateTime</code></td><td>Work in process date time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkIsMultiSKU</code></td><td>Work is multi SKU</td><td>int</td></tr>
+<tr><td><code>WorkManuallyCompletedBy</code></td><td>Work manually completed by</td><td>nvarchar</td></tr>
+<tr><td><code>WorkPoolId</code></td><td>Work pool ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkPriority</code></td><td>Work priority</td><td>int</td></tr>
+<tr><td><code>WorkStatus</code></td><td>Work status</td><td>int</td></tr>
+<tr><td><code>WorkTemplateCode</code></td><td>Work template code</td><td>nvarchar</td></tr>
+<tr><td><code>WorkTransType</code></td><td>Work transaction type</td><td>int</td></tr>
+<tr><td><code>CancelReplenWhenDemandCanceled</code></td><td>Cancel replen when demand canceled</td><td>int</td></tr>
+<tr><td><code>ReplenishmentDependentWorkBlockingPolicy</code></td><td>Replenishment dependent work blocking policy</td><td>int</td></tr>
+<tr><td><code>IsPartialCycleCountWork</code></td><td>Is partial cycle count work?</td><td>int</td></tr>
+<tr><td><code>ImmediateReplenishmentUnitId</code></td><td>Immediate replenishment unit ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventQualityOrderId</code></td><td>Inventory quality order ID</td><td>nvarchar</td></tr>
+<tr><td><code>ClusterProfileId</code></td><td>Cluster profile ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>matches SiteId</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>matches LoadId</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>matches ShipmentId</td></tr>
+<tr><td><code>WaveId</code></td><td><a href="WHSWaveTable.html"><code>WHSWaveTable</code></a></td><td>matches WaveId</td></tr>
+<tr><td><code>InventQualityOrderId</code></td><td><a href="InventQualityOrderTable.html"><code>InventQualityOrderTable</code></a></td><td>matches QualityOrderId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WHSWorkLine.html"><code>WHSWorkLine</code></a>, <a href="WHSWorkInventTrans.html"><code>WHSWorkInventTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/15-depo.md#whsworktable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WHSWorkTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

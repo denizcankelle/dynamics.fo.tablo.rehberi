@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailPosBatchTable tablosu: POS vardiyaları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 RetailPosBatchTable tablosu: POS vardiyaları. 13 alanın Türkçe açıklaması ve tipi: TerminalId, BatchID, Channel, Origin, Posted, StaffId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailPosBatchTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailPosBatchTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailPosBatchTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RetailPosBatchTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailPosBatchTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m20">Perakende ve Ticaret</a></nav>
+<h1><code>RetailPosBatchTable</code> tablosu</h1>
+<p>POS vardiyaları. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CancellationCharges</code>, <code>CloseDate</code>, <code>CloseDateTimeUtc</code>, <code>ClosedAtTerminal</code>, <code>CloseTime</code>, <code>CustomersCount</code>, <code>CustomerOrdersCanceled</code>, <code>CustomerOrdersEdited</code>, <code>CustomerOrdersPlaced</code>, <code>CustomerOrdersVoidedLines</code>, <code>DepositCollected</code>, <code>DepositRedeemed</code>, <code>DepositRefunded</code>, <code>DiscountTotal</code>, <code>LogonsCount</code>, <code>NoSaleCount</code>, <code>PaidToAccountTotal</code>, <code>ReplicationCounter</code>, <code>ReturnsTotal</code>, <code>RoundedAmountTotal</code>, <code>SalesCount</code>, <code>SalesTotal</code>, <code>StartDateTimeUtc</code>, <code>TaxTotal</code>, <code>TransactionsCount</code>, <code>VoidsCount</code>, <code>GoodsSoldQty</code>, <code>PriceOverrideTotal</code>, <code>ReceiptCopiesCount</code>, <code>ReceiptCopiesTotal</code>, <code>ReturnsCount</code>, <code>ReturnsGrandTotal</code>, <code>SalesGrandTotal</code>, <code>ServicesSoldQty</code>, <code>SuspendedCount</code>, <code>SuspendedTotal</code>, <code>TrainingCount</code>, <code>TrainingTotal</code>, <code>GiftCardsTotal</code>, <code>GiftCardCashOutTotal</code>, <code>ReceiptsCount</code>, <code>SalesTotalIncludingTax</code>, <code>SalesTotalExcludingTax</code>, <code>VoidedSalesTotal</code>, <code>ShiftReturnsTotal</code>, <code>ShiftSalesTotal</code>, <code>ChargeTotal</code>, <code>ZeroSalesCount</code>, <code>HasPendingOfflineTransactions</code>, <code>Error</code>, <code>ErrorCode</code>, <code>ErrorCodeDateTime</code>, <code>ErrorCodeEditUser</code>, <code>MarkForFinancialStatement</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TerminalId</code></td><td>Kasa terminali kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BatchID</code></td><td>Parti kimliği</td><td>bigint</td></tr>
+<tr><td><code>Channel</code></td><td>Satış kanalı</td><td>bigint</td></tr>
+<tr><td><code>Origin</code></td><td>Kaynak</td><td>nvarchar</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>int</td></tr>
+<tr><td><code>StaffId</code></td><td>Mağaza personeli kodu</td><td>nvarchar</td></tr>
+<tr><td><code>StartDate</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>StartTime</code></td><td>Başlama saati</td><td>int</td></tr>
+<tr><td><code>StatementId</code></td><td>Hesap özeti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Status</code></td><td>Durum</td><td>int</td></tr>
+<tr><td><code>StoreId</code></td><td>Mağaza kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TerminalId</code></td><td><a href="RetailTerminalTable.html"><code>RetailTerminalTable</code></a></td><td>terminalId ile eşleşir</td></tr>
+<tr><td><code>StoreId</code></td><td><a href="RetailStoreTable.html"><code>RetailStoreTable</code></a></td><td>StoreNumber ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/21-perakende.md#retailposbatchtable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RetailPosBatchTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

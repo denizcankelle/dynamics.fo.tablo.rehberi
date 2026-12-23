@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdRouteTrans tablosu: Üretim operasyon hareketleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProdRouteTrans tablosu: Üretim operasyon hareketleri. 49 alanın Türkçe açıklaması ve tipi: ActivityNumber, Amount, Calculated, Cancelled, CategoryId, DateCalc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdRouteTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>ProdRouteTrans</code> tablosu</h1>
+<p>Üretim operasyon hareketleri. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>DateWIP</code>, <code>PostingCalcIssue</code>, <code>PostingCalcIssueOffset</code>, <code>PostingWIPIssue</code>, <code>PostingWIPValuation</code>, <code>ServiceInventDimId</code>, <code>ServiceItemId</code>, <code>VoucherWIP</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>numeric</td></tr>
+<tr><td><code>Calculated</code></td><td>Hesaplandı</td><td>int</td></tr>
+<tr><td><code>Cancelled</code></td><td>İptal edilmiş</td><td>int</td></tr>
+<tr><td><code>CategoryId</code></td><td>Kategori kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DateCalc</code></td><td>Hesaplama günü</td><td>datetime</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>ErrorCause</code></td><td>Hata nedeni</td><td>int</td></tr>
+<tr><td><code>ExecutedPct</code></td><td>Tamamlanan yüzde</td><td>numeric</td></tr>
+<tr><td><code>FromTime</code></td><td>Başlangıç saati</td><td>int</td></tr>
+<tr><td><code>HourPrice</code></td><td>Saat fiyatı</td><td>numeric</td></tr>
+<tr><td><code>Hours</code></td><td>Saat</td><td>numeric</td></tr>
+<tr><td><code>IssueLedgerDimension</code></td><td>Çıkış (tüketim) hesabı</td><td>bigint</td></tr>
+<tr><td><code>IssueOffsetLedgerDimension</code></td><td>Çıkış karşı hesabı</td><td>bigint</td></tr>
+<tr><td><code>JobFinished</code></td><td>İş bitti</td><td>int</td></tr>
+<tr><td><code>JobId</code></td><td>İş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>JobType</code></td><td>İş türü</td><td>int</td></tr>
+<tr><td><code>OprFinished</code></td><td>Operasyon bitti</td><td>int</td></tr>
+<tr><td><code>OprId</code></td><td>Operasyon</td><td>nvarchar</td></tr>
+<tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>OprPriority</code></td><td>Operasyon önceliği</td><td>int</td></tr>
+<tr><td><code>PdsCWQtyError</code></td><td>Hatalı miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQtyGood</code></td><td>Sağlam miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PeriodDate</code></td><td>Dönem tarihi</td><td>datetime</td></tr>
+<tr><td><code>ProdUnitId</code></td><td>Üretim birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td>Proje satır özelliği</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesCurrencyId</code></td><td>Proje satış para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesPrice</code></td><td>Proje satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td>Proje vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td>Proje stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransDate</code></td><td>Proje hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>QtyError</code></td><td>Hatalı miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyGood</code></td><td>Sağlam miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyPrice</code></td><td>Fiyat miktarı</td><td>numeric</td></tr>
+<tr><td><code>ResourceGroup</code></td><td>Kaynak grubu</td><td>bigint</td></tr>
+<tr><td><code>ToTime</code></td><td>Bitiş saati</td><td>int</td></tr>
+<tr><td><code>TransRefId</code></td><td>Hareketin bağlı olduğu belge</td><td>nvarchar</td></tr>
+<tr><td><code>TransRefType</code></td><td>Hareketin bağlı olduğu belge türü</td><td>int</td></tr>
+<tr><td><code>TransType</code></td><td>Hareket türü</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Açıklama metni</td><td>nvarchar</td></tr>
+<tr><td><code>VoucherCalc</code></td><td>Hesaplama fişi</td><td>nvarchar</td></tr>
+<tr><td><code>WIPIssueLedgerDimension</code></td><td>Üretimdeki yarı mamul hesabı</td><td>bigint</td></tr>
+<tr><td><code>WIPValuationLedgerDimension</code></td><td>Yarı mamul değerleme hesabı</td><td>bigint</td></tr>
+<tr><td><code>Worker</code></td><td>Çalışan</td><td>bigint</td></tr>
+<tr><td><code>WrkCtrId</code></td><td>Kaynak (makine veya işçilik)</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>OprId</code></td><td><a href="RouteOprTable.html"><code>RouteOprTable</code></a></td><td>OprId ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>LinePropertyId ile eşleşir</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>WrkCtrId</code></td><td><a href="WrkCtrTable.html"><code>WrkCtrTable</code></a></td><td>WrkCtrId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#prodroutetrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProdRouteTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

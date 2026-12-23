@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DirPartyTable tablosu: Taraflar: kişi ve kuruluşların ortak kaydı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 DirPartyTable tablosu: Taraflar: kişi ve kuruluşların ortak kaydı. 17 alanın Türkçe açıklaması ve tipi: InstanceRelationType, KnownAs, LanguageId, Name, NameAlias, PartyNumber.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DirPartyTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m21">Kuruluş, Adres ve Para Birimi</a></nav>
+<h1><code>DirPartyTable</code> tablosu</h1>
+<p>Taraflar: kişi ve kuruluşların ortak kaydı. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
+<p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>LegacyInstanceRelationType</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>InstanceRelationType</code></td><td>Kaydın gerçek (alt) tablo numarası</td><td>bigint</td></tr>
+<tr><td><code>KnownAs</code></td><td>Bilinen adı</td><td>nvarchar</td></tr>
+<tr><td><code>LanguageId</code></td><td>Dil kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>NameAlias</code></td><td>Arama adı</td><td>nvarchar</td></tr>
+<tr><td><code>PartyNumber</code></td><td>Taraf numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PrimaryAddressLocation</code></td><td>Ana adres</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactEmail</code></td><td>Ana e-posta</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactFax</code></td><td>Ana faks</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactPhone</code></td><td>Ana telefon</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactTelex</code></td><td>Ana teleks</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactURL</code></td><td>Ana web adresi</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactFacebook</code></td><td>Facebook adresi</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactTwitter</code></td><td>Twitter adresi</td><td>bigint</td></tr>
+<tr><td><code>PrimaryContactLinkedIn</code></td><td>LinkedIn adresi</td><td>bigint</td></tr>
+<tr><td><code>AddressBookNames</code></td><td>Adres defterleri</td><td>nvarchar</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CustTable.html"><code>CustTable</code></a>, <a href="VendTable.html"><code>VendTable</code></a>, <a href="smmLeadTable.html"><code>smmLeadTable</code></a>, <a href="smmOpportunityTable.html"><code>smmOpportunityTable</code></a>, <a href="smmBusRelTable.html"><code>smmBusRelTable</code></a>, <a href="ContactPerson.html"><code>ContactPerson</code></a>, <a href="InventTransOrigin.html"><code>InventTransOrigin</code></a>, <a href="ProjFundingSource.html"><code>ProjFundingSource</code></a>, <a href="RetailLoyaltyCard.html"><code>RetailLoyaltyCard</code></a>, <a href="DirPartyLocation.html"><code>DirPartyLocation</code></a>, <a href="DocuRef.html"><code>DocuRef</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#dirpartytable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DirPartyTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

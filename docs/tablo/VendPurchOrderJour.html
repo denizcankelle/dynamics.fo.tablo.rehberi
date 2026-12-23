@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendPurchOrderJour tablosu: Satınalma siparişi onay belgeleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 VendPurchOrderJour tablosu: Satınalma siparişi onay belgeleri. 24 alanın Türkçe açıklaması ve tipi: Amount, ConfirmingPO, CountryRegionId, DeliveryName, DeliveryPostalAddress, EndDisc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendPurchOrderJour.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendPurchOrderJour.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendPurchOrderJour.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VendPurchOrderJour", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendPurchOrderJour.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m11">Satınalma</a></nav>
+<h1><code>VendPurchOrderJour</code> tablosu</h1>
+<p>Satınalma siparişi onay belgeleri. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AmountPrepay</code>, <code>AmountPurchaseOrder</code>, <code>IsPrepay</code>, <code>PurchaseOrderId</code>, <code>PurchaseOrderVoucher</code>, <code>PurchOrderDate</code>, <code>PurchOrderDocNum</code>, <code>PurchTableHistory</code>, <code>PurchTableVersion</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>numeric</td></tr>
+<tr><td><code>ConfirmingPO</code></td><td>Onaylanan satınalma siparişi</td><td>bigint</td></tr>
+<tr><td><code>CountryRegionId</code></td><td>Ülke veya bölge</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Teslimat adı</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Teslimat posta adresi</td><td>bigint</td></tr>
+<tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>numeric</td></tr>
+<tr><td><code>ExchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecondary</code></td><td>İkincil kur</td><td>numeric</td></tr>
+<tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
+<tr><td><code>OrderAccount</code></td><td>Siparişi veren cari</td><td>nvarchar</td></tr>
+<tr><td><code>ParmId</code></td><td>Kaydetme işlemi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>RoundOff</code></td><td>Yuvarlama</td><td>numeric</td></tr>
+<tr><td><code>SalesOrderbalance</code></td><td>Satış siparişi bakiyesi</td><td>numeric</td></tr>
+<tr><td><code>SumLineDisc</code></td><td>Satır indirimleri toplamı</td><td>numeric</td></tr>
+<tr><td><code>SumMarkup</code></td><td>Masraf toplamı</td><td>numeric</td></tr>
+<tr><td><code>SumTax</code></td><td>Vergi toplamı</td><td>numeric</td></tr>
+<tr><td><code>Triangulation</code></td><td>Üçgen işlem</td><td>int</td></tr>
+<tr><td><code>Volume</code></td><td>Hacim</td><td>numeric</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>
+<tr><td><code>TransportationDocument</code></td><td>Taşıma belgesi</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>CountryRegionId ile eşleşir</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>PurchId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/12-satinalma.md#vendpurchorderjour">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VendPurchOrderJour.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

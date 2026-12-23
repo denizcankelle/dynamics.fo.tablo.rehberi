@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AssetAddition tablosu: Varlık eklemeleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 AssetAddition tablosu: Varlık eklemeleri. 19 alanın Türkçe açıklaması ve tipi: AcquisitionDate, AssetId, BarCode, Date, Invoice, InvoiceDate.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetAddition.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetAddition.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetAddition.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AssetAddition", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetAddition.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m7">Duran Varlık</a></nav>
+<h1><code>AssetAddition</code> tablosu</h1>
+<p>Varlık eklemeleri. Dynamics 365 veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AdditionNumber</code>, <code>AdditionRecNumber</code>, <code>Comments</code>, <code>IncreaseServiceLife</code>, <code>PaymentId</code>, <code>PODate</code>, <code>Serial</code>, <code>TechnicalInfo</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AcquisitionDate</code></td><td>Edinme tarihi</td><td>datetime</td></tr>
+<tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BarCode</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>Date</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>Invoice</code></td><td>Fatura</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
+<tr><td><code>Make</code></td><td>Marka</td><td>nvarchar</td></tr>
+<tr><td><code>Model</code></td><td>Model</td><td>nvarchar</td></tr>
+<tr><td><code>ModelYear</code></td><td>Model yılı</td><td>nvarchar</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentDate</code></td><td>Ödeme tarihi</td><td>datetime</td></tr>
+<tr><td><code>PhysicalInventory</code></td><td>Fiziksel stok miktarı</td><td>datetime</td></tr>
+<tr><td><code>PurchaseOrder</code></td><td>Satınalma siparişi</td><td>nvarchar</td></tr>
+<tr><td><code>Quantity</code></td><td>Adet miktarı</td><td>numeric</td></tr>
+<tr><td><code>UnitCost</code></td><td>Birim maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>UOM</code></td><td>Ölçü birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>AssetId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/08-duran-varlik.md#assetaddition">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AssetAddition.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

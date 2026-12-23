@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdJournalTable tablosu: Üretim günlüğü başlığı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProdJournalTable tablosu: Üretim günlüğü başlığı. 31 alanın Türkçe açıklaması ve tipi: AutoReportFinished, BlockUserGroupId, BlockUserId, DeletePostedLines, Description, DetailSummary.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdJournalTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdJournalTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdJournalTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdJournalTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdJournalTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>ProdJournalTable</code> tablosu</h1>
+<p>Üretim günlüğü başlığı. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AcceptError</code>, <code>DrawNegative</code>, <code>EndJob</code>, <code>JournalNameIdPickList</code>, <code>JournalNameIdReportFinish</code>, <code>ReducePhysical</code>, <code>RefPurchId</code>, <code>WaitCreateLine</code>, <code>RFUserId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AutoReportFinished</code></td><td>Üretim bitişini otomatik kaydet</td><td>int</td></tr>
+<tr><td><code>BlockUserGroupId</code></td><td>Bloke eden kullanıcı grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BlockUserId</code></td><td>Bloke eden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>DeletePostedLines</code></td><td>Kaydedilen satırları sil</td><td>int</td></tr>
+<tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>DetailSummary</code></td><td>Ayrıntı veya özet</td><td>int</td></tr>
+<tr><td><code>InventControlProposal</code></td><td>Stok denetim önerisi</td><td>int</td></tr>
+<tr><td><code>JournalId</code></td><td>Günlük</td><td>nvarchar</td></tr>
+<tr><td><code>JournalIdOriginal</code></td><td>İlk günlük</td><td>nvarchar</td></tr>
+<tr><td><code>JournalNameId</code></td><td>Günlük adı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>JournalType</code></td><td>Günlük türü (0 malzeme tüketimi, 1 operasyon, 2 üretim bitişi)</td><td>int</td></tr>
+<tr><td><code>NumOfLines</code></td><td>Satır sayısı</td><td>int</td></tr>
+<tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>PdsCWBatchErr</code></td><td>Hatalı parti miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWBatchGood</code></td><td>Sağlam parti miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>int</td></tr>
+<tr><td><code>PostedDateTime</code></td><td>Kaydetme zamanı</td><td>datetime</td></tr>
+<tr><td><code>PostedUserId</code></td><td>Kaydeden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>ProdAutoPickList</code></td><td>Otomatik toplama listesi</td><td>int</td></tr>
+<tr><td><code>ProdId</code></td><td>Üretim emri</td><td>nvarchar</td></tr>
+<tr><td><code>qtyError</code></td><td>Hatalı miktar</td><td>numeric</td></tr>
+<tr><td><code>qtyGood</code></td><td>Sağlam miktar</td><td>numeric</td></tr>
+<tr><td><code>RouteAutoPickList</code></td><td>Rotayı otomatik kaydet</td><td>int</td></tr>
+<tr><td><code>SessionId</code></td><td>Oturum</td><td>int</td></tr>
+<tr><td><code>SessionLoginDateTime</code></td><td>Oturum açma zamanı</td><td>datetime</td></tr>
+<tr><td><code>SystemBlocked</code></td><td>Sistem engelledi</td><td>int</td></tr>
+<tr><td><code>VoucherChange</code></td><td>Fiş değişimi</td><td>int</td></tr>
+<tr><td><code>VoucherDraw</code></td><td>Senet düzenleme fişi</td><td>int</td></tr>
+<tr><td><code>VoucherSeqRecId</code></td><td>Fiş serisi kaydı</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ProdId</code></td><td><a href="ProdTable.html"><code>ProdTable</code></a></td><td>ProdId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#prodjournaltable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProdJournalTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

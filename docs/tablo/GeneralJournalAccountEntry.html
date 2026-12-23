@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeneralJournalAccountEntry tablosu: Muhasebe fişi satırları: hesap, tutar, borç veya alacak | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 GeneralJournalAccountEntry tablosu: Muhasebe fişi satırları: hesap, tutar, borç veya alacak. 23 alanın Türkçe açıklaması ve tipi: AccountingCurrencyAmount, AllocationLevel, GeneralJournalEntry, HistoricalExchangeRateDate, IsCorrection, IsCredit.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/GeneralJournalAccountEntry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/GeneralJournalAccountEntry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/GeneralJournalAccountEntry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GeneralJournalAccountEntry", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/GeneralJournalAccountEntry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>GeneralJournalAccountEntry</code> tablosu</h1>
+<p>Muhasebe fişi satırları: hesap, tutar, borç veya alacak. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountingCurrencyAmount</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>AllocationLevel</code></td><td>Dağıtım düzeyi</td><td>int</td></tr>
+<tr><td><code>GeneralJournalEntry</code></td><td>Muhasebe fişi</td><td>bigint</td></tr>
+<tr><td><code>HistoricalExchangeRateDate</code></td><td>Tarihsel kur tarihi</td><td>datetime</td></tr>
+<tr><td><code>IsCorrection</code></td><td>Düzeltme kaydı mı?</td><td>int</td></tr>
+<tr><td><code>IsCredit</code></td><td>Alacak kaydı mı?</td><td>int</td></tr>
+<tr><td><code>LedgerAccount</code></td><td>Muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>PostingType</code></td><td>Kayıt türü</td><td>int</td></tr>
+<tr><td><code>Quantity</code></td><td>Adet miktarı</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyAmount</code></td><td>Raporlama para birimi tutarı</td><td>numeric</td></tr>
+<tr><td><code>SkipCreditCalculation</code></td><td>Kredi hesaplamasını atla</td><td>int</td></tr>
+<tr><td><code>SubledgerJournalEntry</code></td><td>Alt defter fişi</td><td>bigint</td></tr>
+<tr><td><code>Text</code></td><td>Metin</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCurrencyAmount</code></td><td>İşlem para birimiyle tutarı</td><td>numeric</td></tr>
+<tr><td><code>TransactionCurrencyCode</code></td><td>İşlem para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>MainAccount</code></td><td>Ana hesap</td><td>bigint</td></tr>
+<tr><td><code>ProjTableDataAreaId</code></td><td>Proje tablosunun şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>ReasonRef</code></td><td>Nedenin referansı</td><td>bigint</td></tr>
+<tr><td><code>PaymentReference</code></td><td>Ödeme referansı</td><td>nvarchar</td></tr>
+<tr><td><code>AssetLeasePostingTypes</code></td><td>Varlık kiralama kayıt türleri</td><td>int</td></tr>
+<tr><td><code>AssetLeaseTransactionType</code></td><td>Varlık kiralama işlem türü</td><td>int</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>GeneralJournalEntry</code></td><td><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>TransactionCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>MainAccount</code></td><td><a href="MainAccount.html"><code>MainAccount</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="GeneralJournalAccountEntryDimension.html"><code>GeneralJournalAccountEntryDimension</code></a>, <a href="LedgerEntryJournalizing.html"><code>LedgerEntryJournalizing</code></a>, <a href="LedgerEntry.html"><code>LedgerEntry</code></a>, <a href="SubledgerJournalAccountEntry.html"><code>SubledgerJournalAccountEntry</code></a>, <a href="TaxTransGeneralJournalAccountEntry.html"><code>TaxTransGeneralJournalAccountEntry</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#generaljournalaccountentry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GeneralJournalAccountEntry.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

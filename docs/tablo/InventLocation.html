@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventLocation tablosu: Depolar | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventLocation tablosu: Depolar. 13 alanın Türkçe açıklaması ve tipi: DefaultStatusId, InventLocationId, InventLocationIdReqMain, InventLocationIdTransit, InventSiteId, Manual.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventLocation", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventLocation</code> tablosu</h1>
+<p>Depolar. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AllowLaborStandards</code>, <code>AllowMarkingReservationRemoval</code>, <code>BranchNumber</code>, <code>ConsolidateShipAtRTW</code>, <code>CycleCountAllowPalletMove</code>, <code>DecrementLoadLine</code>, <code>DefaultKanbanFinishedGoodsLocation</code>, <code>DefaultProductionFinishGoodsLocation</code>, <code>DefaultShipMaintenanceLoc</code>, <code>FSHStore</code>, <code>InventLocationIdQuarantine</code>, <code>InventLocationLevel</code>, <code>InventLocationType</code>, <code>PrintBOLBeforeShipConfirm</code>, <code>ProdReserveOnlyWhse</code>, <code>RBODefaultWMSLocationId</code>, <code>RemoveInventBlockingOnStatusChange</code>, <code>ReqCalendarId</code>, <code>ReqRefill</code>, <code>ReserveAtLoadPost</code>, <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code>, <code>UniqueCheckDigits</code>, <code>WHSEnabled</code>, <code>WHSRawMaterialPolicy</code>, <code>WMSAisleNameActive</code>, <code>WMSLevelFormat</code>, <code>WMSLevelNameActive</code>, <code>WMSlocationIdDefaultIssue</code>, <code>WMSPositionFormat</code>, <code>WMSPositionNameActive</code>, <code>WMSRackFormat</code>, <code>WMSRackNameActive</code>, <code>WarehouseAutoReleaseReservation</code>, <code>DefaultProductionInputLocation</code>, <code>DefaultReturnCreditOnlyLocation</code>, <code>ReleaseToWarehouseRule</code>, <code>AutoUpdateShipment</code>, <code>DefaultQualityMaintenanceLocation</code>, <code>EnableQualityManagement</code>, <code>RejectOrderFulfillment</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DefaultStatusId</code></td><td>Varsayılan durum</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdReqMain</code></td><td>Ana ikmal deposu</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdTransit</code></td><td>Yoldaki mal deposu</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>Manual</code></td><td>Elle</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>WMSLocationIdDefaultReceipt</code></td><td>Varsayılan kabul konumu</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultContainerTypeCode</code></td><td>Varsayılan koli türü</td><td>nvarchar</td></tr>
+<tr><td><code>WorkProcessingPolicyName</code></td><td>İş işleme ilkesi</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>SiteId ile eşleşir</td></tr>
+<tr><td><code>VendAccount</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CustInvoiceJour.html"><code>CustInvoiceJour</code></a>, <a href="VendInvoiceInfoTable.html"><code>VendInvoiceInfoTable</code></a>, <a href="MarkupAutoLine.html"><code>MarkupAutoLine</code></a>, <a href="SalesTable.html"><code>SalesTable</code></a>, <a href="SalesQuotationTable.html"><code>SalesQuotationTable</code></a>, <a href="CustPackingSlipJour.html"><code>CustPackingSlipJour</code></a>, <a href="SalesBasket.html"><code>SalesBasket</code></a>, <a href="PurchTable.html"><code>PurchTable</code></a>, <a href="PurchTableHistory.html"><code>PurchTableHistory</code></a>, <a href="PurchReqLine.html"><code>PurchReqLine</code></a>, <a href="PurchRFQCaseTable.html"><code>PurchRFQCaseTable</code></a>, <a href="PurchRFQTable.html"><code>PurchRFQTable</code></a>, <a href="InventDim.html"><code>InventDim</code></a>, <a href="InventJournalTable.html"><code>InventJournalTable</code></a>, <a href="InventTransferTable.html"><code>InventTransferTable</code></a>, <a href="InventTransferJour.html"><code>InventTransferJour</code></a>, <a href="WMSLocation.html"><code>WMSLocation</code></a>, <a href="WMSAisle.html"><code>WMSAisle</code></a>, <a href="WMSPickingRoute.html"><code>WMSPickingRoute</code></a>, <a href="WMSShipment.html"><code>WMSShipment</code></a>, <a href="WHSLoadTable.html"><code>WHSLoadTable</code></a>, <a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a>, <a href="WHSWaveTable.html"><code>WHSWaveTable</code></a>, <a href="WHSWaveTemplateTable.html"><code>WHSWaveTemplateTable</code></a>, <a href="WHSWorkTable.html"><code>WHSWorkTable</code></a>, <a href="WHSWorkTemplateTable.html"><code>WHSWorkTemplateTable</code></a>, <a href="WHSLocDirTable.html"><code>WHSLocDirTable</code></a>, <a href="TMSFreightBillDetail.html"><code>TMSFreightBillDetail</code></a>, <a href="TMSAppointment.html"><code>TMSAppointment</code></a>, <a href="WrkCtrResourceGroup.html"><code>WrkCtrResourceGroup</code></a>, <a href="WrkCtrResourceGroupResource.html"><code>WrkCtrResourceGroupResource</code></a>, <a href="KanbanJob.html"><code>KanbanJob</code></a>, <a href="ReqItemTable.html"><code>ReqItemTable</code></a>, <a href="RetailTransactionSalesTrans.html"><code>RetailTransactionSalesTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventlocation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventLocation.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

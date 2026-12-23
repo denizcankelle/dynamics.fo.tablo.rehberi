@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventJournalTable table: Inventory journal header (counting, movement, transfer) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table InventJournalTable: Inventory journal header (counting, movement, transfer). Descriptions and types of its 30 fields: BlockUserGroupId, BlockUserId, DeletePostedLines, Description, DetailSummary, InventDimFixed.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventJournalTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventJournalTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventJournalTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventJournalTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventJournalTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m13">Inventory Management</a></nav>
+<h1><code>InventJournalTable</code> table</h1>
+<p>Inventory journal header (counting, movement, transfer). Part of the Inventory Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>FSHReplenishmentRef</code>, <code>JournalIdOrignal</code>, <code>RetailReplenishmentType</code>, <code>IsRetailCommitted</code>, <code>JournalOriginType</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BlockUserGroupId</code></td><td>Block user group ID</td><td>nvarchar</td></tr>
+<tr><td><code>BlockUserId</code></td><td>Block user ID</td><td>nvarchar</td></tr>
+<tr><td><code>DeletePostedLines</code></td><td>Delete posted lines</td><td>int</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>DetailSummary</code></td><td>Detail summary</td><td>int</td></tr>
+<tr><td><code>InventDimFixed</code></td><td>Inventory dim fixed</td><td>int</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>JournalId</code></td><td>Journal ID</td><td>nvarchar</td></tr>
+<tr><td><code>JournalNameId</code></td><td>Journal name ID</td><td>nvarchar</td></tr>
+<tr><td><code>JournalType</code></td><td>Journal type</td><td>int</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>NumOfLines</code></td><td>Number of lines</td><td>int</td></tr>
+<tr><td><code>Posted</code></td><td>Posted</td><td>int</td></tr>
+<tr><td><code>PostedDateTime</code></td><td>Posted date time</td><td>datetime</td></tr>
+<tr><td><code>PostedUserId</code></td><td>Posted user ID</td><td>nvarchar</td></tr>
+<tr><td><code>Reservation</code></td><td>Reservation</td><td>int</td></tr>
+<tr><td><code>RetailRetailStatusType</code></td><td>Retail retail status type</td><td>int</td></tr>
+<tr><td><code>SessionId</code></td><td>Session ID</td><td>int</td></tr>
+<tr><td><code>SessionLoginDateTime</code></td><td>Session login date time</td><td>datetime</td></tr>
+<tr><td><code>Source</code></td><td>Source</td><td>nvarchar</td></tr>
+<tr><td><code>SystemBlocked</code></td><td>System blocked</td><td>int</td></tr>
+<tr><td><code>VoucherChange</code></td><td>Voucher change</td><td>int</td></tr>
+<tr><td><code>VoucherDraw</code></td><td>Voucher draw</td><td>int</td></tr>
+<tr><td><code>VoucherNumberSequenceTable</code></td><td>Voucher number sequence table</td><td>bigint</td></tr>
+<tr><td><code>Worker</code></td><td>Worker</td><td>bigint</td></tr>
+<tr><td><code>CountingStatusRegistrationPolicy</code></td><td>Counting status registration policy</td><td>int</td></tr>
+<tr><td><code>WorkflowApprovalStatus</code></td><td>Workflow approval status</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>matches SiteId</td></tr>
+<tr><td><code>JournalNameId</code></td><td><a href="InventJournalName.html"><code>InventJournalName</code></a></td><td>matches JournalNameId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="InventJournalTrans.html"><code>InventJournalTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/14-stok.md#inventjournaltable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/InventJournalTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

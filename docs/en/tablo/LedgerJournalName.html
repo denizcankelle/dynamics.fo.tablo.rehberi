@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LedgerJournalName table: Journal names and types | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table LedgerJournalName: Journal names and types. Descriptions and types of its 23 fields: ApproveActive, ApproveGroupId, BlockUserGroupId, Configuration, CurrencyCode, DefaultDimension.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalName.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalName.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalName.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LedgerJournalName", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalName.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>LedgerJournalName</code> table</h1>
+<p>Journal names and types. Part of the General Ledger module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CurrentOperationsTax</code>, <code>EndBalanceControl</code>, <code>LedgerJournalFeePosting</code>, <code>NewVoucher</code>, <code>TaxBookTypeJournal</code>, <code>TaxHideAmountFields</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ApproveActive</code></td><td>Approve active</td><td>int</td></tr>
+<tr><td><code>ApproveGroupId</code></td><td>Approve group ID</td><td>nvarchar</td></tr>
+<tr><td><code>BlockUserGroupId</code></td><td>Block user group ID</td><td>nvarchar</td></tr>
+<tr><td><code>Configuration</code></td><td>Configuration</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DetailSummary</code></td><td>Detail summary</td><td>int</td></tr>
+<tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>FixedExchRate</code></td><td>Fixed exchange rate</td><td>int</td></tr>
+<tr><td><code>FixedOffsetAccount</code></td><td>Fixed offset account</td><td>int</td></tr>
+<tr><td><code>JournalName</code></td><td>Journal name</td><td>nvarchar</td></tr>
+<tr><td><code>JournalType</code></td><td>Journal type (0 daily, 2 invoice register, 3 approval, 4 vendor disbursement, 7 customer payment, 10 vendor invoice recording, 13 fixed assets)</td><td>int</td></tr>
+<tr><td><code>LedgerJournalInclTax</code></td><td>Ledger journal incl tax</td><td>int</td></tr>
+<tr><td><code>LinesLimitBeforeDistribution</code></td><td>Lines limit before distribution</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>NumberSequenceTable</code></td><td>Number sequence table</td><td>bigint</td></tr>
+<tr><td><code>OffsetAccountType</code></td><td>Offset account type</td><td>int</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
+<tr><td><code>VoucherAllocatedAtPosting</code></td><td>Voucher allocated at posting</td><td>int</td></tr>
+<tr><td><code>WorkflowApproval</code></td><td>Workflow approval</td><td>int</td></tr>
+<tr><td><code>DelayTaxCalculation</code></td><td>Delay tax calculation</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>NumberSequenceTable</code></td><td><a href="NumberSequenceTable.html"><code>NumberSequenceTable</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a>, <a href="LedgerJournalControlHeader.html"><code>LedgerJournalControlHeader</code></a>, <a href="LedgerInterCompany.html"><code>LedgerInterCompany</code></a>, <a href="LedgerAllocationRule.html"><code>LedgerAllocationRule</code></a>, <a href="LedgerEliminationRule.html"><code>LedgerEliminationRule</code></a>, <a href="CustPaymModeTable.html"><code>CustPaymModeTable</code></a>, <a href="VendPaymModeTable.html"><code>VendPaymModeTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#ledgerjournalname">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LedgerJournalName.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PurchLine tablosu: Satınalma siparişi satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 PurchLine tablosu: Satınalma siparişi satırları. 149 alanın Türkçe açıklaması ve tipi: TaxItemGroup, TaxGroup, AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PurchLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m11">Satınalma</a></nav>
+<h1><code>PurchLine</code> tablosu</h1>
+<p>Satınalma siparişi satırları. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>IsPwp</code>, <code>RBOPackageLineNum</code>, <code>RetailLineNumEx1</code>, <code>RetailTempValueEx2</code>, <code>TAMItemVendRebateGroupId</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>IntrastatCommodity</code>, <code>PurchSupplierAuxId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>AccountingDistributionTemplate</code></td><td>Muhasebe dağılımı şablonu</td><td>bigint</td></tr>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Adresin kaynak kaydı</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Adresin kaynak tablosu</td><td>int</td></tr>
+<tr><td><code>AgreementSkipAutoLink</code></td><td>Sözleşmeye otomatik bağlama</td><td>int</td></tr>
+<tr><td><code>AssetBookId</code></td><td>Varlık defteri</td><td>nvarchar</td></tr>
+<tr><td><code>AssetGroup</code></td><td>Varlık grubu</td><td>nvarchar</td></tr>
+<tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
+<tr><td><code>AssetTransTypePurch</code></td><td>Satınalmadaki varlık hareket türü</td><td>int</td></tr>
+<tr><td><code>BarCode</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>BarCodeType</code></td><td>Barkod türü</td><td>nvarchar</td></tr>
+<tr><td><code>Blocked</code></td><td>Bloke durumu</td><td>int</td></tr>
+<tr><td><code>Complete</code></td><td>Tamamlandı</td><td>int</td></tr>
+<tr><td><code>ConfirmedDlv</code></td><td>Onaylanan teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>ConfirmedTaxAmount</code></td><td>Onaylanan vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>ConfirmedTaxWriteCode</code></td><td>Onaylanan vergi yazma kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CountyOrigDest</code></td><td>Çıkış veya varış ilçesi</td><td>nvarchar</td></tr>
+<tr><td><code>CovRef</code></td><td>Karşılama referansı</td><td>int</td></tr>
+<tr><td><code>CreateFixedAsset</code></td><td>Sabit kıymet oluştur</td><td>int</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerRef</code></td><td>Müşteri referansı</td><td>nvarchar</td></tr>
+<tr><td><code>CustPurchaseOrderFormNum</code></td><td>Müşterinin sipariş formu numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>DeliveryDate</code></td><td>Teslimat tarihi</td><td>datetime</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Teslimat adı</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Teslimat posta adresi</td><td>bigint</td></tr>
+<tr><td><code>DeliveryType</code></td><td>Teslimat türü</td><td>int</td></tr>
+<tr><td><code>DepreciationStartDate</code></td><td>Amortisman başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>DiscAmount</code></td><td>İndirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>DiscPercent</code></td><td>İndirim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>EditableInWorkflow</code></td><td>İş akışında düzenlenebilir</td><td>int</td></tr>
+<tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyInventTransId</code></td><td>Karşı şirketteki lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyOrigin</code></td><td>Şirketler arası siparişin kaynağı</td><td>int</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventInvoiceNow</code></td><td>Şimdi faturalanacak miktar (stok birimi)</td><td>numeric</td></tr>
+<tr><td><code>InventReceivedNow</code></td><td>Şimdi teslim alınan miktar (stok birimi)</td><td>numeric</td></tr>
+<tr><td><code>InventRefId</code></td><td>Referans belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefTransId</code></td><td>Referans lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>IsDeleted</code></td><td>Silindi mi?</td><td>int</td></tr>
+<tr><td><code>IsFinalized</code></td><td>Kesinleşti mi?</td><td>int</td></tr>
+<tr><td><code>IsInvoiceMatched</code></td><td>Fatura eşleşti mi?</td><td>int</td></tr>
+<tr><td><code>IsModified</code></td><td>Değiştirildi mi?</td><td>int</td></tr>
+<tr><td><code>ItemBOMId</code></td><td>Stokun ürün ağacı</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemRefType</code></td><td>Stok referans türü</td><td>int</td></tr>
+<tr><td><code>ItemRouteId</code></td><td>Stokun rotası</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
+<tr><td><code>LineDeliveryType</code></td><td>Satır teslimat türü</td><td>int</td></tr>
+<tr><td><code>LineDisc</code></td><td>Satır indirimi</td><td>numeric</td></tr>
+<tr><td><code>LineHeader</code></td><td>Satır başlığı</td><td>nvarchar</td></tr>
+<tr><td><code>LineNumber</code></td><td>Satır no</td><td>bigint</td></tr>
+<tr><td><code>LinePercent</code></td><td>Satır indirim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>ManualEntryChangepolicy</code></td><td>Elle giriş değiştirme ilkesi</td><td>bigint</td></tr>
+<tr><td><code>ManualModifiedField</code></td><td>Elle değiştirilen alan</td><td>int</td></tr>
+<tr><td><code>MatchingAgreementLine</code></td><td>Eşleşen sözleşme satırı</td><td>bigint</td></tr>
+<tr><td><code>MatchingPolicy</code></td><td>Eşleştirme ilkesi</td><td>int</td></tr>
+<tr><td><code>MCRDropShipComment</code></td><td>Doğrudan sevkiyat notu</td><td>nvarchar</td></tr>
+<tr><td><code>MCRDropShipment</code></td><td>Doğrudan sevkiyat</td><td>int</td></tr>
+<tr><td><code>MCRDropShipStatus</code></td><td>Doğrudan sevkiyat durumu</td><td>int</td></tr>
+<tr><td><code>MCROrderLine2PriceHistoryRef</code></td><td>Fiyat geçmişi bağlantısı</td><td>bigint</td></tr>
+<tr><td><code>MultiLnDisc</code></td><td>Çok satırlı indirim tutarı</td><td>numeric</td></tr>
+<tr><td><code>MultiLnPercent</code></td><td>Çok satırlı indirim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>OverDeliveryPct</code></td><td>Fazla teslimat yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>PackedWHSLine</code></td><td>Paketlenmiş depo satırı</td><td>varbinary</td></tr>
+<tr><td><code>PDSCalculationId</code></td><td>Hesaplama kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWInventReceivedNow</code></td><td>Şimdi teslim alınan stok (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQty</code></td><td>Miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainInventFinancial</code></td><td>Finansal kalan stok (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainInventPhysical</code></td><td>Fiziksel kalan stok (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PlanReference</code></td><td>Plan referansı</td><td>bigint</td></tr>
+<tr><td><code>Port</code></td><td>Liman</td><td>nvarchar</td></tr>
+<tr><td><code>PriceUnit</code></td><td>Fiyat birimi</td><td>numeric</td></tr>
+<tr><td><code>ProcurementCategory</code></td><td>Tedarik kategorisi</td><td>bigint</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td>Proje satır özelliği</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesCurrencyId</code></td><td>Proje satış para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesPrice</code></td><td>Proje satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>ProjSalesUnitId</code></td><td>Proje satış birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td>Proje vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td>Proje stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ProjWorker</code></td><td>Projedeki çalışan</td><td>bigint</td></tr>
+<tr><td><code>PSARetainScheduleId</code></td><td>Teminat kesinti planı</td><td>nvarchar</td></tr>
+<tr><td><code>PSATotalRetainAmount</code></td><td>Toplam teminat kesintisi</td><td>numeric</td></tr>
+<tr><td><code>PurchaseType</code></td><td>Satınalma türü</td><td>int</td></tr>
+<tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchMarkup</code></td><td>Satınalma masrafı</td><td>numeric</td></tr>
+<tr><td><code>PurchPrice</code></td><td>Satınalma fiyatı</td><td>numeric</td></tr>
+<tr><td><code>PurchQty</code></td><td>Satınalma miktarı</td><td>numeric</td></tr>
+<tr><td><code>PurchReceivedNow</code></td><td>Şimdi teslim alınan satınalma miktarı</td><td>numeric</td></tr>
+<tr><td><code>PurchReqId</code></td><td>Satınalma talebi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchReqLineRefId</code></td><td>Satınalma talebi satırı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>PurchStatus</code></td><td>Satınalma durumu (0 boş, 1 açık sipariş, 2 teslim alındı, 3 faturalandı, 4 iptal)</td><td>int</td></tr>
+<tr><td><code>PurchUnit</code></td><td>Satınalma birimi</td><td>nvarchar</td></tr>
+<tr><td><code>QtyOrdered</code></td><td>Sipariş miktarı</td><td>numeric</td></tr>
+<tr><td><code>Remainder</code></td><td>Artan</td><td>numeric</td></tr>
+<tr><td><code>RemainInventFinancial</code></td><td>Finansal kalan stok</td><td>numeric</td></tr>
+<tr><td><code>RemainInventPhysical</code></td><td>Fiziksel kalan stok</td><td>numeric</td></tr>
+<tr><td><code>RemainPurchFinancial</code></td><td>Satınalmada finansal kalan</td><td>numeric</td></tr>
+<tr><td><code>RemainPurchPhysical</code></td><td>Satınalmada fiziksel kalan</td><td>numeric</td></tr>
+<tr><td><code>ReqAttention</code></td><td>İlgilisine</td><td>nvarchar</td></tr>
+<tr><td><code>ReqPlanIdSched</code></td><td>Çizelgeleme planı</td><td>nvarchar</td></tr>
+<tr><td><code>ReqPOId</code></td><td>Planlı sipariş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Requester</code></td><td>Talep eden</td><td>bigint</td></tr>
+<tr><td><code>RetailPackageId</code></td><td>Ürün paketi</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnActionId</code></td><td>İade işlem kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnDispositionCodeId</code></td><td>İade değerlendirme kodu (satır)</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnStatus</code></td><td>İade durumu</td><td>int</td></tr>
+<tr><td><code>Scrap</code></td><td>Fire</td><td>int</td></tr>
+<tr><td><code>ServiceAddress</code></td><td>Hizmet adresi</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceDate</code></td><td>Hizmet tarihi</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateConfirmed</code></td><td>Onaylanan sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>İstenen sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>SkipUpdate</code></td><td>Güncellemeyi atla</td><td>int</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td>Kaynak belge satırı kaydı</td><td>bigint</td></tr>
+<tr><td><code>StatProcId</code></td><td>İstatistik işlem kodu</td><td>nvarchar</td></tr>
+<tr><td><code>StatTriangularDeal</code></td><td>Üçgen ticaret</td><td>int</td></tr>
+<tr><td><code>StockedProduct</code></td><td>Stoklu ürün</td><td>int</td></tr>
+<tr><td><code>SystemEntryChangePolicy</code></td><td>Sistem kaydını değiştirme ilkesi</td><td>bigint</td></tr>
+<tr><td><code>SystemEntrySource</code></td><td>Kaydı oluşturan sistem kaynağı</td><td>int</td></tr>
+<tr><td><code>TaxAutogenerated</code></td><td>Vergi otomatik oluştu</td><td>int</td></tr>
+<tr><td><code>TransactionCode</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
+<tr><td><code>UnderDeliveryPct</code></td><td>Eksik teslimat yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>VariantId</code></td><td>Varyant numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>VendGroup</code></td><td>Satıcı grubu</td><td>nvarchar</td></tr>
+<tr><td><code>WfDeliveryDueState</code></td><td>Teslimat son tarihi iş akışı durumu</td><td>int</td></tr>
+<tr><td><code>WfInvReceivedState</code></td><td>Fatura alındı iş akışı durumu</td><td>int</td></tr>
+<tr><td><code>WorkflowState</code></td><td>İş akışı durumu</td><td>int</td></tr>
+<tr><td><code>CreditedVendInvoiceTrans</code></td><td>Alacaklandırılan satıcı faturası satırı</td><td>bigint</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
+<tr><td><code>OrigStateId</code></td><td>Çıkış ili kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SkipCreateMarkup</code></td><td>Masraf oluşturmayı atla</td><td>int</td></tr>
+<tr><td><code>IntercompanyOSOSourcingInventSiteId</code></td><td>Şirketler arası tedarik sitesi</td><td>nvarchar</td></tr>
+<tr><td><code>IntercompanyOSOSourcingInventLocationId</code></td><td>Şirketler arası tedarik deposu</td><td>nvarchar</td></tr>
+<tr><td><code>PurchaseOrderLineCreationMethod</code></td><td>Sipariş satırının oluşma biçimi</td><td>int</td></tr>
+<tr><td><code>SyncIntercompanySalesLine</code></td><td>Karşı şirketteki satış satırını eşitle</td><td>int</td></tr>
+<tr><td><code>SkipDeliveryScheduleUpdate</code></td><td>Teslimat planı güncellemesini atla</td><td>int</td></tr>
+<tr><td><code>SkipPriceDiscCalc</code></td><td>Fiyat ve iskonto hesaplamasını atla</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>AssetBookId</code></td><td><a href="AssetBookTable.html"><code>AssetBookTable</code></a></td><td>BookId ile eşleşir</td></tr>
+<tr><td><code>AssetGroup</code></td><td><a href="AssetGroup.html"><code>AssetGroup</code></a></td><td>GroupId ile eşleşir</td></tr>
+<tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>AssetId ile eşleşir</td></tr>
+<tr><td><code>BarCodeType</code></td><td><a href="BarcodeSetup.html"><code>BarcodeSetup</code></a></td><td>barcodeSetupId ile eşleşir</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemBOMId</code></td><td><a href="BOMTable.html"><code>BOMTable</code></a></td><td>BOMId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>ItemRouteId</code></td><td><a href="RouteTable.html"><code>RouteTable</code></a></td><td>RouteId ile eşleşir</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td><a href="ProjCategory.html"><code>ProjCategory</code></a></td><td>CategoryId ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>LinePropertyId ile eşleşir</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>PurchId ile eşleşir</td></tr>
+<tr><td><code>ReturnDispositionCodeId</code></td><td><a href="ReturnDispositionCode.html"><code>ReturnDispositionCode</code></a></td><td>DispositionCodeId ile eşleşir</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>VendAccount</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+<tr><td><code>VendGroup</code></td><td><a href="VendGroup.html"><code>VendGroup</code></a></td><td>VendGroup ile eşleşir</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>CountryRegionId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/12-satinalma.md#purchline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PurchLine.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

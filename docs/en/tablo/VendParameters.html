@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendParameters table: Accounts payable parameters | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table VendParameters: Accounts payable parameters. Descriptions and types of its 41 fields: InvoicePeriod, PostingProfile, AccountDisc, AutoSettle, BudgetSettle, CashDisc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendParameters.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendParameters.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendParameters.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VendParameters", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendParameters.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m4">Accounts Payable</a></nav>
+<h1><code>VendParameters</code> table</h1>
+<p>Accounts payable parameters. Part of the Accounts Payable module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>MCRRoyaltyJournalName</code>, <code>AccountReceipt</code>, <code>AdvancePostingProfile</code>, <code>CheckInvoice</code>, <code>CheckTaxInvoice</code>, <code>ConfirmingInvoices</code>, <code>CreditNoteSettlementType</code>, <code>DefaultVend</code>, <code>DisplayExtendedPriceToleranceIcon</code>, <code>DisplayMiscChargeToleranceIcon</code>, <code>DisplayPriceMatchIcon</code>, <code>DisplayTotalPriceMatchIcon</code>, <code>KeepSalesTaxAdjustmentsForPO</code>, <code>MatchingPolicyAllowOverride</code>, <code>MCRBrokerDifferentialJournal</code>, <code>MCRBrokerExpenseJournal</code>, <code>MCRBrokerManualJourPost</code>, <code>MCRProcurementCategory</code>, <code>MCRRoyaltyLedgerDimension</code>, <code>MCRRoyaltyOffsetLedgerDimension</code>, <code>MCRStartingDayOfWeekPeriod</code>, <code>MiscChargeTolerancePercentage</code>, <code>NotesJournalsValidations</code>, <code>PolicyViolationAction</code>, <code>PostChargeAccount</code>, <code>PostingProfileInvoiceRemit</code>, <code>PostingProfileNotes</code>, <code>PostingProfileRemitNotes</code>, <code>PostInvoiceMatchDiscrepancies</code>, <code>RTax25ProfitTable</code>, <code>RTax25UnrealisedRevenueLedgerDimension</code>, <code>UseDocumentDate</code>, <code>UseExtendedPriceMatching</code>, <code>UseInvoiceMatching</code>, <code>UseMiscChargeMatching</code>, <code>UseTotalPriceMatching</code>, <code>VendDiscountOffsetMethod_psn</code>, <code>VendInvoiceDefaultGroupType</code>, <code>VendInvoiceDocDate</code>, <code>VendInvoiceGroupingEnable</code>, <code>VendInvoiceInternalDefaultGroup</code>, <code>VendInvoicePolicy</code>, <code>VendInvoiceWebServiceDefaultGroup</code>, <code>VendNameFromVATNum</code>, <code>VendPaymentGroupingEnable</code>, <code>VendTaxRegisterApproval</code>, <code>W9Validation</code>, <code>MCRBrokerProcurementCategory</code>, <code>AutomaticHeaderMatching</code>, <code>UseFiscalInvoiceAccount</code>, <code>PurchPrepayApplicationPolicy</code>, <code>CalculateInvoiceTotal</code>, <code>VendTableChangeProposalIsEnabled</code>, <code>ChangeProposalDataEntityBehavior</code>, <code>EnableElectronicPaymentNumber</code>, <code>DefaultFilterForVendorTransactions</code>, <code>PurchBookFormatMappingID</code>, <code>PurchBookAdditionalListFormatMappingID</code>, <code>VendInvoiceInUseRecoverEnable</code>, <code>MaxInvoicesPerBatch</code>, <code>MaxWaitTimeForInvoiceScheduledStatus_Hours</code>, <code>PollingInterval_Minutes</code>, <code>PreventDuplicateTaxId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>InvoicePeriod</code></td><td>Invoice period</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>AccountDisc</code></td><td>Account discount</td><td>int</td></tr>
+<tr><td><code>AutoSettle</code></td><td>Auto settle</td><td>int</td></tr>
+<tr><td><code>BudgetSettle</code></td><td>Budget settle</td><td>nvarchar</td></tr>
+<tr><td><code>CashDisc</code></td><td>Cash discount</td><td>int</td></tr>
+<tr><td><code>CashDiscForCreditNote</code></td><td>Cash discount for credit note</td><td>int</td></tr>
+<tr><td><code>CashDiscForPartialPaym</code></td><td>Cash discount for partial payment</td><td>int</td></tr>
+<tr><td><code>CashDiscVAT</code></td><td>Cash discount VAT</td><td>int</td></tr>
+<tr><td><code>ClearingLedgerDimension</code></td><td>Clearing account</td><td>bigint</td></tr>
+<tr><td><code>CreditError</code></td><td>Credit error</td><td>int</td></tr>
+<tr><td><code>CreditInvoicingReport</code></td><td>Credit invoicing report</td><td>int</td></tr>
+<tr><td><code>CreditMaxCheck</code></td><td>Credit max check</td><td>int</td></tr>
+<tr><td><code>DoPrintTransportationDocument</code></td><td>Do print transportation document</td><td>int</td></tr>
+<tr><td><code>Due2Payment</code></td><td>Due 2 payment</td><td>nvarchar</td></tr>
+<tr><td><code>DueToTransDate</code></td><td>Due to transaction date</td><td>int</td></tr>
+<tr><td><code>ExtendedPriceToleranceAmount</code></td><td>Extended price tolerance amount</td><td>numeric</td></tr>
+<tr><td><code>ExtendedPriceTolerancePercentage</code></td><td>Extended price tolerance percentage</td><td>numeric</td></tr>
+<tr><td><code>IntracomVAT</code></td><td>Intracom VAT</td><td>int</td></tr>
+<tr><td><code>Invoice2Due</code></td><td>Invoice 2 due</td><td>nvarchar</td></tr>
+<tr><td><code>Key</code></td><td>Key</td><td>int</td></tr>
+<tr><td><code>MandatoryInvoiceVATNum</code></td><td>Mandatory invoice VAT number</td><td>int</td></tr>
+<tr><td><code>MandatoryTaxGroup</code></td><td>Mandatory tax group</td><td>int</td></tr>
+<tr><td><code>MandatoryVATNum</code></td><td>Mandatory VAT number</td><td>int</td></tr>
+<tr><td><code>MatchedPackingSlipsInquiry</code></td><td>Matched packing slips inquiry</td><td>int</td></tr>
+<tr><td><code>MatchingPolicy</code></td><td>Matching policy</td><td>int</td></tr>
+<tr><td><code>MaxMSTDiff</code></td><td>Max (company currency) diff</td><td>numeric</td></tr>
+<tr><td><code>MaxMSTOverUnder</code></td><td>Max (company currency) over under</td><td>numeric</td></tr>
+<tr><td><code>MixedPayment</code></td><td>Mixed payment</td><td>int</td></tr>
+<tr><td><code>PostPackingSlip</code></td><td>Post packing slip</td><td>int</td></tr>
+<tr><td><code>PrepaymentPostingProfile</code></td><td>Prepayment posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>TaxOnPrepayment</code></td><td>Tax on prepayment</td><td>int</td></tr>
+<tr><td><code>TotalPriceTolerancePercentage</code></td><td>Total price tolerance percentage</td><td>numeric</td></tr>
+<tr><td><code>EditCashDiscountsWhenDueDateChanged</code></td><td>Edit cash discounts when due date changed</td><td>int</td></tr>
+<tr><td><code>SettlementWriteOffEnabled</code></td><td>Settlement write off enabled</td><td>int</td></tr>
+<tr><td><code>SettlementWriteOffLedgerDimension</code></td><td>Settlement write off account</td><td>bigint</td></tr>
+<tr><td><code>SettlementWriteOffReasonCode</code></td><td>Settlement write off reason code</td><td>nvarchar</td></tr>
+<tr><td><code>SettlementWriteOffJournalName</code></td><td>Settlement write off journal name</td><td>nvarchar</td></tr>
+<tr><td><code>BypassValidationOfAccountingDistributions</code></td><td>Bypass validation of accounting distributions</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PostingProfile</code></td><td><a href="VendLedger.html"><code>VendLedger</code></a></td><td>matches PostingProfile</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/05-satici.md#vendparameters">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VendParameters.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

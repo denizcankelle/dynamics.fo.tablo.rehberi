@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTrans tablosu: Stok hareketleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventTrans tablosu: Stok hareketleri. 49 alanın Türkçe açıklaması ve tipi: ActivityNumber, CostAmountAdjustment, CostAmountOperations, CostAmountPhysical, CostAmountPosted, CostAmountSettled.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventTrans</code> tablosu</h1>
+<p>Stok hareketleri. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CostAmountAdjustment</code></td><td>Maliyet düzeltme tutarı</td><td>numeric</td></tr>
+<tr><td><code>CostAmountOperations</code></td><td>Operasyon maliyeti düzeltmesi</td><td>numeric</td></tr>
+<tr><td><code>CostAmountPhysical</code></td><td>Fiziksel maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CostAmountPosted</code></td><td>Kaydedilen maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CostAmountSettled</code></td><td>Kapatılan maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CostAmountStd</code></td><td>Standart maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DateClosed</code></td><td>Kapatılma tarihi</td><td>datetime</td></tr>
+<tr><td><code>DateExpected</code></td><td>Beklenen tarih</td><td>datetime</td></tr>
+<tr><td><code>DateFinancial</code></td><td>Finansal güncelleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>DateInvent</code></td><td>Son sayım veya stok güncelleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>DatePhysical</code></td><td>Fiziksel güncelleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>DateStatus</code></td><td>Durum tarihi</td><td>datetime</td></tr>
+<tr><td><code>InterCompanyInventDimTransferred</code></td><td>Stok boyutları karşı şirkete aktarıldı</td><td>int</td></tr>
+<tr><td><code>inventDimFixed</code></td><td>Sabit stok boyutları</td><td>int</td></tr>
+<tr><td><code>inventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransOrigin</code></td><td>Stok hareketinin kaynağı</td><td>bigint</td></tr>
+<tr><td><code>InvoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceReturned</code></td><td>İade faturası</td><td>int</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>MarkingRefInventTransOrigin</code></td><td>İşaretlenen stok hareketi</td><td>bigint</td></tr>
+<tr><td><code>PackingSlipId</code></td><td>İrsaliye numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PackingSlipReturned</code></td><td>İade irsaliyesi</td><td>int</td></tr>
+<tr><td><code>PdsCWQty</code></td><td>Miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWSettled</code></td><td>Kapatılan miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PickingRouteID</code></td><td>Toplama rotası</td><td>nvarchar</td></tr>
+<tr><td><code>ProjAdjustRefId</code></td><td>Düzeltilen proje hareketi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>QtySettled</code></td><td>Kapatılan miktar</td><td>numeric</td></tr>
+<tr><td><code>ReturnInventTransOrigin</code></td><td>İade edilen stok hareketi</td><td>bigint</td></tr>
+<tr><td><code>RevenueAmountPhysical</code></td><td>Fiziksel gelir tutarı</td><td>numeric</td></tr>
+<tr><td><code>ShippingDateConfirmed</code></td><td>Onaylanan sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>İstenen sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>StatusIssue</code></td><td>Çıkış durumu (0 yok (giriş hareketi), 1 satıldı, 2 düşüldü, 3 toplandı, 4 fiziksel rezerve, 5 siparişten rezerve, 6 siparişte, 7 teklif) *</td><td>int</td></tr>
+<tr><td><code>StatusReceipt</code></td><td>Giriş durumu (0 yok (çıkış hareketi), 1 satın alındı, 2 teslim alındı, 3 tescil edildi, 4 vardı, 5 sipariş edildi, 6 teklif) *</td><td>int</td></tr>
+<tr><td><code>TaxAmountPhysical</code></td><td>Fiziksel vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>TimeExpected</code></td><td>Beklenen saat</td><td>int</td></tr>
+<tr><td><code>TransChildRefId</code></td><td>Alt hareket numarası</td><td>nvarchar</td></tr>
+<tr><td><code>TransChildType</code></td><td>Alt hareket türü</td><td>int</td></tr>
+<tr><td><code>ValueOpen</code></td><td>Açık veya kapalı değer durumu</td><td>int</td></tr>
+<tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VoucherPhysical</code></td><td>Fiziksel güncelleme fişi</td><td>nvarchar</td></tr>
+<tr><td><code>NonFinancialTransferInventClosing</code></td><td>Finansal olmayan transfer kapanışı</td><td>bigint</td></tr>
+<tr><td><code>LoadId</code></td><td>Yük numarası</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>inventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>InventTransOrigin</code></td><td><a href="InventTransOrigin.html"><code>InventTransOrigin</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td><a href="ProjCategory.html"><code>ProjCategory</code></a></td><td>CategoryId ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>LoadId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventtrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

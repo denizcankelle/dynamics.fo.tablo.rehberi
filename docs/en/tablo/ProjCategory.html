@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjCategory table: Project categories | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProjCategory: Project categories. Descriptions and types of its 9 fields: Active, CategoryGroupId, CategoryId, CategoryType, Name, TaxItemGroupId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjCategory.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjCategory.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjCategory.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjCategory", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjCategory.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m17">Project Management</a></nav>
+<h1><code>ProjCategory</code> table</h1>
+<p>Project categories. Part of the Project Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ProjCategoryEmplOption</code>, <code>PSACustPaymentRetention</code>, <code>PSAIndirectComponent</code>, <code>SetupEstimate</code>, <code>SetupSubscription</code>, <code>TsAbsence</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Active</code></td><td>Active</td><td>int</td></tr>
+<tr><td><code>CategoryGroupId</code></td><td>Category group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CategoryId</code></td><td>Category ID</td><td>nvarchar</td></tr>
+<tr><td><code>CategoryType</code></td><td>Category type</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupId</code></td><td>Tax item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>TaxRateType</code></td><td>Tax rate type</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationTrans.html"><code>CustQuotationTrans</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="PurchReqLine.html"><code>PurchReqLine</code></a>, <a href="PurchRFQCaseLine.html"><code>PurchRFQCaseLine</code></a>, <a href="PurchRFQLine.html"><code>PurchRFQLine</code></a>, <a href="InventTrans.html"><code>InventTrans</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="ProdTable.html"><code>ProdTable</code></a>, <a href="ProdBOM.html"><code>ProdBOM</code></a>, <a href="ProdJournalBOM.html"><code>ProdJournalBOM</code></a>, <a href="ForecastSales.html"><code>ForecastSales</code></a>, <a href="SMAAgreementLine.html"><code>SMAAgreementLine</code></a>, <a href="SMAServiceOrderLine.html"><code>SMAServiceOrderLine</code></a>, <a href="SMASubscriptionTable.html"><code>SMASubscriptionTable</code></a>, <a href="JmgEmployee.html"><code>JmgEmployee</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projcategory">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProjCategory.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

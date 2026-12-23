@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTransferTable table: Transfer order header | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table InventTransferTable: Transfer order header. Descriptions and types of its 29 fields: AutoReservation, DeliveryDateControlType, DlvModeId, DlvTermId, FreightSlipType, FreightZoneId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTransferTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m13">Inventory Management</a></nav>
+<h1><code>InventTransferTable</code> table</h1>
+<p>Transfer order header. Part of the Inventory Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>TransferStatus</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AutoReservation</code></td><td>Auto reservation</td><td>int</td></tr>
+<tr><td><code>DeliveryDateControlType</code></td><td>Delivery date control type</td><td>int</td></tr>
+<tr><td><code>DlvModeId</code></td><td>Mode of delivery ID</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTermId</code></td><td>Delivery terms ID</td><td>nvarchar</td></tr>
+<tr><td><code>FreightSlipType</code></td><td>Freight slip type</td><td>int</td></tr>
+<tr><td><code>FreightZoneId</code></td><td>Freight zone ID</td><td>nvarchar</td></tr>
+<tr><td><code>FromAddressName</code></td><td>From address name</td><td>nvarchar</td></tr>
+<tr><td><code>FromContactPerson</code></td><td>From contact person</td><td>bigint</td></tr>
+<tr><td><code>FromPostalAddress</code></td><td>From postal address</td><td>bigint</td></tr>
+<tr><td><code>InventLocationIdFrom</code></td><td>Warehouse ID from</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdTo</code></td><td>Warehouse ID to</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdTransit</code></td><td>Warehouse ID transit</td><td>nvarchar</td></tr>
+<tr><td><code>PdsOverrideFEFO</code></td><td>Override FEFO</td><td>int</td></tr>
+<tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
+<tr><td><code>ReceiveDate</code></td><td>Receive date</td><td>datetime</td></tr>
+<tr><td><code>RetailReplenishRefRecId</code></td><td>Retail replenish record reference</td><td>bigint</td></tr>
+<tr><td><code>RetailReplenishRefTableId</code></td><td>Retail replenish reference table ID</td><td>int</td></tr>
+<tr><td><code>RetailRetailStatusType</code></td><td>Retail retail status type</td><td>int</td></tr>
+<tr><td><code>ShipDate</code></td><td>Ship date</td><td>datetime</td></tr>
+<tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>ToAddressName</code></td><td>To address name</td><td>nvarchar</td></tr>
+<tr><td><code>ToContactPerson</code></td><td>To contact person</td><td>bigint</td></tr>
+<tr><td><code>ToPostalAddress</code></td><td>To postal address</td><td>bigint</td></tr>
+<tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>TransferId</code></td><td>Transfer ID</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>TransportationDocument</code></td><td>Transportation document</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DlvModeId</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTermId</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventLocationIdFrom</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventLocationIdTo</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventLocationIdTransit</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="InventTransferLine.html"><code>InventTransferLine</code></a>, <a href="InventTransferJour.html"><code>InventTransferJour</code></a>, <a href="InventTransferJourLine.html"><code>InventTransferJourLine</code></a>, <a href="ReqPO.html"><code>ReqPO</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/14-stok.md#inventtransfertable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/InventTransferTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DimensionAttributeValueCombination tablosu: Hesap ve boyut birleşimleri (LedgerDimension) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 DimensionAttributeValueCombination tablosu: Hesap ve boyut birleşimleri (LedgerDimension). 6 alanın Türkçe açıklaması ve tipi: AccountStructure, DisplayValue, ImpliedDataAreaId, MainAccount, MainAccountValue, RecId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValueCombination.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValueCombination.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueCombination.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DimensionAttributeValueCombination", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValueCombination.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m1">Finansal Boyutlar</a></nav>
+<h1><code>DimensionAttributeValueCombination</code> tablosu</h1>
+<p>Hesap ve boyut birleşimleri (LedgerDimension). Dynamics 365 veritabanında, Finansal Boyutlar modülünde yer alır.</p>
+<p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>Hash</code>, <code>LedgerDimensionType</code>, <code>DataAreaForCreation</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountStructure</code></td><td>Hesap yapısı</td><td>bigint</td></tr>
+<tr><td><code>DisplayValue</code></td><td>Görünen değer</td><td>nvarchar</td></tr>
+<tr><td><code>ImpliedDataAreaId</code></td><td>Bağlı şirket</td><td>nvarchar</td></tr>
+<tr><td><code>MainAccount</code></td><td>Ana hesap</td><td>bigint</td></tr>
+<tr><td><code>MainAccountValue</code></td><td>Ana hesap değeri</td><td>nvarchar</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>MainAccount</code></td><td><a href="MainAccount.html"><code>MainAccount</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MainAccount.html"><code>MainAccount</code></a>, <a href="GeneralJournalAccountEntry.html"><code>GeneralJournalAccountEntry</code></a>, <a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a>, <a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="LedgerJournalName.html"><code>LedgerJournalName</code></a>, <a href="LedgerSystemAccounts.html"><code>LedgerSystemAccounts</code></a>, <a href="LedgerClosingTrans.html"><code>LedgerClosingTrans</code></a>, <a href="LedgerAllocationRule.html"><code>LedgerAllocationRule</code></a>, <a href="LedgerEliminationRuleLine.html"><code>LedgerEliminationRuleLine</code></a>, <a href="SubledgerJournalAccountEntry.html"><code>SubledgerJournalAccountEntry</code></a>, <a href="AccountingDistribution.html"><code>AccountingDistribution</code></a>, <a href="DimensionAttributeValueGroupCombination.html"><code>DimensionAttributeValueGroupCombination</code></a>, <a href="DimensionAlias.html"><code>DimensionAlias</code></a>, <a href="BudgetTransactionLine.html"><code>BudgetTransactionLine</code></a>, <a href="BudgetPlanLine.html"><code>BudgetPlanLine</code></a>, <a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="CustCollectionLetterLine.html"><code>CustCollectionLetterLine</code></a>, <a href="VendTable.html"><code>VendTable</code></a>, <a href="VendInvoiceTrans.html"><code>VendInvoiceTrans</code></a>, <a href="BankAccountTable.html"><code>BankAccountTable</code></a>, <a href="BankAccountTrans.html"><code>BankAccountTrans</code></a>, <a href="BankTransType.html"><code>BankTransType</code></a>, <a href="TaxUncommitted.html"><code>TaxUncommitted</code></a>, <a href="TaxTransGeneralJournalAccountEntry.html"><code>TaxTransGeneralJournalAccountEntry</code></a>, <a href="TaxWithholdTable.html"><code>TaxWithholdTable</code></a>, <a href="TaxWithholdTrans.html"><code>TaxWithholdTrans</code></a>, <a href="AssetTrans.html"><code>AssetTrans</code></a>, <a href="AssetLedgerAccounts.html"><code>AssetLedgerAccounts</code></a>, <a href="AssetBudget.html"><code>AssetBudget</code></a>, <a href="AssetParameters.html"><code>AssetParameters</code></a>, <a href="AssetDisposalParameters.html"><code>AssetDisposalParameters</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationTrans.html"><code>CustQuotationTrans</code></a>, <a href="PdsRebateAgreement.html"><code>PdsRebateAgreement</code></a>, <a href="PdsRebateTable.html"><code>PdsRebateTable</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="InventTransPosting.html"><code>InventTransPosting</code></a>, <a href="InventPosting.html"><code>InventPosting</code></a>, <a href="InventJournalTable.html"><code>InventJournalTable</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="InventJournalName.html"><code>InventJournalName</code></a>, <a href="ProjItemTrans.html"><code>ProjItemTrans</code></a>, <a href="ProjTransPosting.html"><code>ProjTransPosting</code></a>, <a href="SMAServiceOrderLine.html"><code>SMAServiceOrderLine</code></a>, <a href="TrvCostType.html"><code>TrvCostType</code></a>, <a href="TrvPayMethod.html"><code>TrvPayMethod</code></a>, <a href="RetailStoreTenderTypeTable.html"><code>RetailStoreTenderTypeTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/02-boyut.md#dimensionattributevaluecombination">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DimensionAttributeValueCombination.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSShipmentTable table: Shipments | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table WHSShipmentTable: Shipments. Descriptions and types of its 27 fields: CarrierCode, AccountNum, Address, BillOfLadingId, BrokerCode, CarrierGroupCode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSShipmentTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSShipmentTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSShipmentTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSShipmentTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSShipmentTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m14">Warehouse Management</a></nav>
+<h1><code>WHSShipmentTable</code> table</h1>
+<p>Shipments. Part of the Warehouse Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CountryRegionISOCode</code>, <code>CustomerReq</code>, <code>DropOffUTCDateTime</code>, <code>FreightTermCode</code>, <code>SCAC</code>, <code>ShipConfirmUTCDateTime</code>, <code>ShipmentArrivalUTCDateTime</code>, <code>ShipmentStatus</code>, <code>StopNum</code>, <code>WayBill</code>, <code>ManifestedWeight</code>, <code>ManifestedWeightUOM</code>, <code>WaveLabelsPrintedDateTime</code>, <code>WaveLabelsPrintedBy</code>, <code>WaveLabelsPrinted</code>, <code>HMIMMultimodalDGId</code>, <code>HMIMCarrOfMerchByRoadId</code>, <code>HMIMAirWaybillNum</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CarrierCode</code></td><td>Carrier code</td><td>nvarchar</td></tr>
+<tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
+<tr><td><code>Address</code></td><td>Address</td><td>nvarchar</td></tr>
+<tr><td><code>BillOfLadingId</code></td><td>Bill of lading ID</td><td>nvarchar</td></tr>
+<tr><td><code>BrokerCode</code></td><td>Broker code</td><td>nvarchar</td></tr>
+<tr><td><code>CarrierGroupCode</code></td><td>Carrier group code</td><td>nvarchar</td></tr>
+<tr><td><code>CarrierServiceCode</code></td><td>Carrier service code</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerRef</code></td><td>Customer reference</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Delivery name</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
+<tr><td><code>DlvTermId</code></td><td>Delivery terms ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadDirection</code></td><td>Load direction</td><td>int</td></tr>
+<tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
+<tr><td><code>ModeCode</code></td><td>Mode code</td><td>nvarchar</td></tr>
+<tr><td><code>OrderNum</code></td><td>Order number</td><td>nvarchar</td></tr>
+<tr><td><code>ProNum</code></td><td>Pro number</td><td>nvarchar</td></tr>
+<tr><td><code>Reference</code></td><td>Reference</td><td>nvarchar</td></tr>
+<tr><td><code>RouteCode</code></td><td>Route code</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierAccount</code></td><td>Carrier account</td><td>nvarchar</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
+<tr><td><code>WaveId</code></td><td>Wave ID</td><td>nvarchar</td></tr>
+<tr><td><code>WorkTransType</code></td><td>Work transaction type</td><td>int</td></tr>
+<tr><td><code>ShipConsolidationPolicy</code></td><td>Ship consolidation policy</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CarrierCode</code></td><td><a href="TMSCarrier.html"><code>TMSCarrier</code></a></td><td>matches CarrierCode</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvTermId</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>matches InventLocationId</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>matches SiteId</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>matches LoadId</td></tr>
+<tr><td><code>WaveId</code></td><td><a href="WHSWaveTable.html"><code>WHSWaveTable</code></a></td><td>matches WaveId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WHSLoadLine.html"><code>WHSLoadLine</code></a>, <a href="WHSWaveLine.html"><code>WHSWaveLine</code></a>, <a href="WHSWorkTable.html"><code>WHSWorkTable</code></a>, <a href="WHSWorkLine.html"><code>WHSWorkLine</code></a>, <a href="WHSContainerTable.html"><code>WHSContainerTable</code></a>, <a href="WHSContainerLine.html"><code>WHSContainerLine</code></a>, <a href="WHSASNItem.html"><code>WHSASNItem</code></a>, <a href="TMSFreightBillDetail.html"><code>TMSFreightBillDetail</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/15-depo.md#whsshipmenttable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WHSShipmentTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

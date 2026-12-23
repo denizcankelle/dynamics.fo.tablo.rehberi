@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjInvoiceCost tablosu: Proje faturasındaki masraflar | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProjInvoiceCost tablosu: Proje faturasındaki masraflar. 23 alanın Türkçe açıklaması ve tipi: ActivityNumber, CategoryId, CurrencyId, DefaultDimension, InvoiceDate, LineAmount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceCost.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceCost.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceCost.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjInvoiceCost", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceCost.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m17">Proje Yönetimi</a></nav>
+<h1><code>ProjInvoiceCost</code> tablosu</h1>
+<p>Proje faturasındaki masraflar. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CategoryId</code></td><td>Kategori kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyId</code></td><td>Para birimi (kod)</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
+<tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ProjInvoiceId</code></td><td>Proje faturası numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>Resource</code></td><td>Kaynak kaydı</td><td>bigint</td></tr>
+<tr><td><code>ResourceCategory</code></td><td>Kaynak kategorisi</td><td>bigint</td></tr>
+<tr><td><code>TaxAmount</code></td><td>Vergi tutarı</td><td>numeric</td></tr>
+<tr><td><code>TaxGroupId</code></td><td>Vergi grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupId</code></td><td>Stok vergi grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWriteCode</code></td><td>Vergi yazma kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>TransId</code></td><td>Hareket kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>Txt</code></td><td>Açıklama metni</td><td>nvarchar</td></tr>
+<tr><td><code>Worker</code></td><td>Çalışan</td><td>bigint</td></tr>
+<tr><td><code>WorkerLegalEntity</code></td><td>Çalışanın şirketi</td><td>bigint</td></tr>
+<tr><td><code>BookableResourceName</code></td><td>Kaynak adı</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+<tr><td><code>TaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>TaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/18-proje.md#projinvoicecost">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProjInvoiceCost.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
