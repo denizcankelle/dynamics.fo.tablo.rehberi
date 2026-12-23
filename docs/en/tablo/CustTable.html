@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CustTable table: Customer master | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table CustTable: Customer master. Descriptions and types of its 116 fields: PaymTermId, LineDisc, PartyCountry, AccountNum, AccountStatement, BankAccount.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CustTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m3">Accounts Receivable</a></nav>
+<h1><code>CustTable</code> table</h1>
+<p>Customer master. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>AgencyLocationCode</code>, <code>BankCustPaymIdTable</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>EInvoice</code>, <code>EInvoiceAttachment</code>, <code>EinvoiceEANNum</code>, <code>FederalComments</code>, <code>FedNonFedIndicator</code>, <code>IRS1099CIndicator</code>, <code>LvPaymTransCodes</code>, <code>PackMaterialFeeLicenseNum</code>, <code>PdsRebateTMAGroup</code>, <code>BlockFloorLimitUseInChannel</code>, <code>CredManExclude</code>, <code>CredManBusinessStarted</code>, <code>CredManTitleHeld</code>, <code>CredManCustCreditMaxAlt</code>, <code>CredManCustomerSince</code>, <code>CredManWithAgency</code>, <code>CredManLastReviewDate</code>, <code>CredManNextSchedReviewDate</code>, <code>CredManCustUnlimitedCredit</code>, <code>RevRecDisableIntercompany</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
+<tr><td><code>LineDisc</code></td><td>Line discount</td><td>nvarchar</td></tr>
+<tr><td><code>PartyCountry</code></td><td>Party country</td><td>nvarchar</td></tr>
+<tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
+<tr><td><code>AccountStatement</code></td><td>Account statement</td><td>int</td></tr>
+<tr><td><code>BankAccount</code></td><td>Bank account</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
+<tr><td><code>Blocked</code></td><td>Blocked</td><td>int</td></tr>
+<tr><td><code>CashDisc</code></td><td>Cash discount</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscBaseDays</code></td><td>Cash discount base days</td><td>int</td></tr>
+<tr><td><code>ClearingPeriod</code></td><td>Clearing period</td><td>nvarchar</td></tr>
+<tr><td><code>CommissionGroup</code></td><td>Commission group</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyChainId</code></td><td>Company chain ID</td><td>nvarchar</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
+<tr><td><code>CreditCardAddressVerification</code></td><td>Credit card address verification</td><td>int</td></tr>
+<tr><td><code>CreditCardAddressVerificationLevel</code></td><td>Credit card address verification level</td><td>int</td></tr>
+<tr><td><code>CreditCardAddressVerificationVoid</code></td><td>Credit card address verification void</td><td>int</td></tr>
+<tr><td><code>CreditCardCVC</code></td><td>Credit card CVC</td><td>int</td></tr>
+<tr><td><code>CreditMax</code></td><td>Credit max</td><td>numeric</td></tr>
+<tr><td><code>CreditRating</code></td><td>Credit rating</td><td>nvarchar</td></tr>
+<tr><td><code>Currency</code></td><td>Currency</td><td>nvarchar</td></tr>
+<tr><td><code>CustClassificationId</code></td><td>Customer classification ID</td><td>nvarchar</td></tr>
+<tr><td><code>CustExcludeCollectionFee</code></td><td>Customer exclude collection fee</td><td>int</td></tr>
+<tr><td><code>CustExcludeInterestCharges</code></td><td>Customer exclude interest charges</td><td>int</td></tr>
+<tr><td><code>CustGroup</code></td><td>Customer group</td><td>nvarchar</td></tr>
+<tr><td><code>CustItemGroupId</code></td><td>Customer item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CustTradingPartnerCode</code></td><td>Customer trading partner code</td><td>bigint</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DefaultDirectDebitMandate</code></td><td>Default direct debit mandate</td><td>bigint</td></tr>
+<tr><td><code>DefaultInventStatusId</code></td><td>Default inventory status ID</td><td>nvarchar</td></tr>
+<tr><td><code>DestinationCodeId</code></td><td>Destination code ID</td><td>nvarchar</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>DlvReason</code></td><td>Delivery reason</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
+<tr><td><code>ExpressBillOfLading</code></td><td>Express bill of lading</td><td>int</td></tr>
+<tr><td><code>FactoringAccount</code></td><td>Factoring account</td><td>nvarchar</td></tr>
+<tr><td><code>FiscalCode</code></td><td>Fiscal code</td><td>nvarchar</td></tr>
+<tr><td><code>ForecastDMPInclude</code></td><td>Forecast DMP include</td><td>int</td></tr>
+<tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
+<tr><td><code>GiroType</code></td><td>Giro type</td><td>int</td></tr>
+<tr><td><code>GiroTypeAccountStatement</code></td><td>Giro type account statement</td><td>int</td></tr>
+<tr><td><code>GiroTypeCollectionletter</code></td><td>Giro type collection letter</td><td>int</td></tr>
+<tr><td><code>GiroTypeFreeTextInvoice</code></td><td>Giro type free text invoice</td><td>int</td></tr>
+<tr><td><code>GiroTypeInterestNote</code></td><td>Giro type interest note</td><td>int</td></tr>
+<tr><td><code>GiroTypeProjInvoice</code></td><td>Giro type project invoice</td><td>int</td></tr>
+<tr><td><code>IdentificationNumber</code></td><td>Identification number</td><td>nvarchar</td></tr>
+<tr><td><code>InclTax</code></td><td>Incl tax</td><td>int</td></tr>
+<tr><td><code>InterCompanyAllowIndirectCreation</code></td><td>Intercompany allow indirect creation</td><td>int</td></tr>
+<tr><td><code>InterCompanyAutoCreateOrders</code></td><td>Intercompany auto create orders</td><td>int</td></tr>
+<tr><td><code>InterCompanyDirectDelivery</code></td><td>Intercompany direct delivery</td><td>int</td></tr>
+<tr><td><code>InventLocation</code></td><td>Warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAddress</code></td><td>Invoice address</td><td>int</td></tr>
+<tr><td><code>LineOfBusinessId</code></td><td>Line of business ID</td><td>nvarchar</td></tr>
+<tr><td><code>MainContactWorker</code></td><td>Main contact worker</td><td>bigint</td></tr>
+<tr><td><code>MandatoryCreditLimit</code></td><td>Mandatory credit limit</td><td>int</td></tr>
+<tr><td><code>MarkupGroup</code></td><td>Markup group</td><td>nvarchar</td></tr>
+<tr><td><code>MCRMergedParent</code></td><td>Merged parent</td><td>nvarchar</td></tr>
+<tr><td><code>MCRMergedRoot</code></td><td>Merged root</td><td>nvarchar</td></tr>
+<tr><td><code>Memo</code></td><td>Memo</td><td>nvarchar</td></tr>
+<tr><td><code>MultiLineDisc</code></td><td>Multi line discount</td><td>nvarchar</td></tr>
+<tr><td><code>numberSequenceGroup</code></td><td>Number sequence group</td><td>nvarchar</td></tr>
+<tr><td><code>OneTimeCustomer</code></td><td>One time customer</td><td>int</td></tr>
+<tr><td><code>OrderEntryDeadlineGroupId</code></td><td>Order entry deadline group ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrgId</code></td><td>Org ID</td><td>nvarchar</td></tr>
+<tr><td><code>OurAccountNum</code></td><td>Our account number</td><td>nvarchar</td></tr>
+<tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
+<tr><td><code>PartyState</code></td><td>Party state</td><td>nvarchar</td></tr>
+<tr><td><code>PaymDayId</code></td><td>Payment day ID</td><td>nvarchar</td></tr>
+<tr><td><code>PaymIdType</code></td><td>Payment ID type</td><td>nvarchar</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSched</code></td><td>Payment scheduled</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCustRebateGroupId</code></td><td>Customer rebate group ID</td><td>nvarchar</td></tr>
+<tr><td><code>PdsFreightAccrued</code></td><td>Freight accrued</td><td>int</td></tr>
+<tr><td><code>PriceGroup</code></td><td>Price group</td><td>nvarchar</td></tr>
+<tr><td><code>SalesCalendarId</code></td><td>Sales calendar ID</td><td>nvarchar</td></tr>
+<tr><td><code>SalesDistrictId</code></td><td>Sales district ID</td><td>nvarchar</td></tr>
+<tr><td><code>SalesGroup</code></td><td>Sales group</td><td>nvarchar</td></tr>
+<tr><td><code>SalesPoolId</code></td><td>Sales pool ID</td><td>nvarchar</td></tr>
+<tr><td><code>SegmentId</code></td><td>Segment ID</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierAccount</code></td><td>Carrier account</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierAccountCode</code></td><td>Carrier account code</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierBlindShipment</code></td><td>Carrier blind shipment</td><td>int</td></tr>
+<tr><td><code>ShipCarrierFuelSurcharge</code></td><td>Carrier fuel surcharge</td><td>int</td></tr>
+<tr><td><code>ShipCarrierId</code></td><td>Carrier ID</td><td>nvarchar</td></tr>
+<tr><td><code>StatisticsGroup</code></td><td>Statistics group</td><td>nvarchar</td></tr>
+<tr><td><code>SubsegmentId</code></td><td>Subsegment ID</td><td>nvarchar</td></tr>
+<tr><td><code>SuppItemGroupId</code></td><td>Supp item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxLicenseNum</code></td><td>Tax license number</td><td>nvarchar</td></tr>
+<tr><td><code>UseCashDisc</code></td><td>Use cash discount</td><td>int</td></tr>
+<tr><td><code>usePurchRequest</code></td><td>Use purchase request</td><td>int</td></tr>
+<tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>VendAccount</code></td><td>Vendor account</td><td>nvarchar</td></tr>
+<tr><td><code>WebSalesOrderDisplay</code></td><td>Web sales order display</td><td>int</td></tr>
+<tr><td><code>CustWriteOffRefRecId</code></td><td>Customer write off record reference</td><td>bigint</td></tr>
+<tr><td><code>EnterpriseCode</code></td><td>Enterprise code</td><td>nvarchar</td></tr>
+<tr><td><code>IsExternallyMaintained</code></td><td>Is externally maintained?</td><td>int</td></tr>
+<tr><td><code>WorkflowState</code></td><td>Workflow state</td><td>int</td></tr>
+<tr><td><code>CollectionLetterCode</code></td><td>Collection letter code</td><td>int</td></tr>
+<tr><td><code>CredManEligibleCreditLimitDate</code></td><td>Credit management eligible credit limit date</td><td>datetime</td></tr>
+<tr><td><code>CredManGroupId</code></td><td>Credit management group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManNotes</code></td><td>Credit management notes</td><td>nvarchar</td></tr>
+<tr><td><code>CredManAccountStatusId</code></td><td>Credit management account status ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManEligibleCreditMax</code></td><td>Credit management eligible credit max</td><td>numeric</td></tr>
+<tr><td><code>CredManEligibleCreditLimitCurrency</code></td><td>Credit management eligible credit limit currency</td><td>nvarchar</td></tr>
+<tr><td><code>CredManStatusReasonId</code></td><td>Credit management status reason ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManCollectionGroupId</code></td><td>Credit management collection group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManCreditLimitExpiryDate</code></td><td>Credit management credit limit expiry date</td><td>datetime</td></tr>
+<tr><td><code>CredManCreditLimitDate</code></td><td>Credit management credit limit date</td><td>datetime</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PaymTermId</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>matches PaymTermId</td></tr>
+<tr><td><code>CashDisc</code></td><td><a href="CashDisc.html"><code>CashDisc</code></a></td><td>matches CashDiscCode</td></tr>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>matches ContactPersonId</td></tr>
+<tr><td><code>Currency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CustGroup</code></td><td><a href="CustGroup.html"><code>CustGroup</code></a></td><td>matches CustGroup</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>matches SiteId</td></tr>
+<tr><td><code>MarkupGroup</code></td><td><a href="MarkupGroup.html"><code>MarkupGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>Party</code></td><td><a href="DirPartyTable.html"><code>DirPartyTable</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="CustPaymModeTable.html"><code>CustPaymModeTable</code></a></td><td>matches PaymMode</td></tr>
+<tr><td><code>PaymSched</code></td><td><a href="PaymSched.html"><code>PaymSched</code></a></td><td>matches Name</td></tr>
+<tr><td><code>PriceGroup</code></td><td><a href="PriceDiscGroup.html"><code>PriceDiscGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>SalesCalendarId</code></td><td><a href="WorkCalendarTable.html"><code>WorkCalendarTable</code></a></td><td>matches CalendarId</td></tr>
+<tr><td><code>SalesGroup</code></td><td><a href="CommissionSalesGroup.html"><code>CommissionSalesGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>SalesPoolId</code></td><td><a href="SalesPool.html"><code>SalesPool</code></a></td><td>matches SalesPoolId</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>VendAccount</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>matches AccountNum</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CustTrans.html"><code>CustTrans</code></a>, <a href="CustTransOpen.html"><code>CustTransOpen</code></a>, <a href="CustInvoiceJour.html"><code>CustInvoiceJour</code></a>, <a href="CustBankAccount.html"><code>CustBankAccount</code></a>, <a href="CustBillOfExchangeJour.html"><code>CustBillOfExchangeJour</code></a>, <a href="CustBillOfExchangeTrans.html"><code>CustBillOfExchangeTrans</code></a>, <a href="CustDirectDebitMandate.html"><code>CustDirectDebitMandate</code></a>, <a href="CredManCustRiskScore.html"><code>CredManCustRiskScore</code></a>, <a href="CredManCreditLimitAdjTrans.html"><code>CredManCreditLimitAdjTrans</code></a>, <a href="BankDeposit.html"><code>BankDeposit</code></a>, <a href="TaxWithholdTrans.html"><code>TaxWithholdTrans</code></a>, <a href="AssetBook.html"><code>AssetBook</code></a>, <a href="SalesTable.html"><code>SalesTable</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationTable.html"><code>SalesQuotationTable</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="SalesParmTable.html"><code>SalesParmTable</code></a>, <a href="SalesParmLine.html"><code>SalesParmLine</code></a>, <a href="SalesAgreementHeader.html"><code>SalesAgreementHeader</code></a>, <a href="SalesBasket.html"><code>SalesBasket</code></a>, <a href="SalesTableDelete.html"><code>SalesTableDelete</code></a>, <a href="PdsRebateTable.html"><code>PdsRebateTable</code></a>, <a href="ContactPerson.html"><code>ContactPerson</code></a>, <a href="InventNonConformanceTable.html"><code>InventNonConformanceTable</code></a>, <a href="ReqTrans.html"><code>ReqTrans</code></a>, <a href="ReqDemPlanForecast.html"><code>ReqDemPlanForecast</code></a>, <a href="ForecastSales.html"><code>ForecastSales</code></a>, <a href="ProjTable.html"><code>ProjTable</code></a>, <a href="ProjFundingSource.html"><code>ProjFundingSource</code></a>, <a href="ProjHourCostPrice.html"><code>ProjHourCostPrice</code></a>, <a href="ProjHourSalesPrice.html"><code>ProjHourSalesPrice</code></a>, <a href="SMAServiceOrderTable.html"><code>SMAServiceOrderTable</code></a>, <a href="TrvExpTable.html"><code>TrvExpTable</code></a>, <a href="RetailTransactionLoyaltyRewardPointTrans.html"><code>RetailTransactionLoyaltyRewardPointTrans</code></a>, <a href="RetailLoyaltyCardRewardPointTrans.html"><code>RetailLoyaltyCardRewardPointTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/04-musteri.md#custtable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CustTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

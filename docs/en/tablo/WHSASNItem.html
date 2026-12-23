@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSASNItem table: Advance shipping notice (ASN) items | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table WHSASNItem: Advance shipping notice (ASN) items. Descriptions and types of its 16 fields: Description, InventDimId, InventTransId, ItemId, LicensePlateId, LoadId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSASNItem.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSASNItem.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSASNItem.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSASNItem", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSASNItem.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m14">Warehouse Management</a></nav>
+<h1><code>WHSASNItem</code> table</h1>
+<p>Advance shipping notice (ASN) items. Part of the Warehouse Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>BatchExpirationDate</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LicensePlateId</code></td><td>License plate ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadLineRefRecId</code></td><td>Load line record reference</td><td>bigint</td></tr>
+<tr><td><code>Module</code></td><td>Module</td><td>int</td></tr>
+<tr><td><code>PurchId</code></td><td>Purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
+<tr><td><code>UOM</code></td><td>UOM</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCreatedQty</code></td><td>Work created quantity</td><td>numeric</td></tr>
+<tr><td><code>CapturedWeight</code></td><td>Captured weight</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>matches LoadId</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>matches PurchId</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>matches ShipmentId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/15-depo.md#whsasnitem">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WHSASNItem.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

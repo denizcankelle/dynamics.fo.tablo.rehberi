@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTable tablosu: Şirkete açılmış stok kartı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventTable tablosu: Şirkete açılmış stok kartı. 99 alanın Türkçe açıklaması ve tipi: ItemId, ABCContributionMargin, ABCRevenue, ABCTieUp, ABCValue, AltConfigId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m12">Ürün Bilgisi</a></nav>
+<h1><code>InventTable</code> tablosu</h1>
+<p>Şirkete açılmış stok kartı. Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>FiscalLIFOAvoidCalc</code>, <code>FiscalLIFONormalValue</code>, <code>FiscalLIFONormalValueCalc</code>, <code>IntrastatCommodity</code>, <code>IntrastatExclude</code>, <code>MCRPackedExtensions</code>, <code>TaxPackagingQty</code>, <code>Intracode</code>, <code>IntrastatChargePerKg</code>, <code>HMIMIndicator</code>, <code>COODualUseProduct</code>, <code>COODualUseCode</code>, <code>PreventPhysicalDimensionSync</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ABCContributionMargin</code></td><td>ABC sınıfı (katkı payı)</td><td>int</td></tr>
+<tr><td><code>ABCRevenue</code></td><td>ABC sınıfı (ciro)</td><td>int</td></tr>
+<tr><td><code>ABCTieUp</code></td><td>ABC sınıfı (bağlı değer)</td><td>int</td></tr>
+<tr><td><code>ABCValue</code></td><td>ABC sınıfı (değer)</td><td>int</td></tr>
+<tr><td><code>AltConfigId</code></td><td>Alternatif yapılandırma</td><td>nvarchar</td></tr>
+<tr><td><code>AltInventColorId</code></td><td>Alternatif renk</td><td>nvarchar</td></tr>
+<tr><td><code>AltInventSizeId</code></td><td>Alternatif beden</td><td>nvarchar</td></tr>
+<tr><td><code>AltInventStyleId</code></td><td>Alternatif stil</td><td>nvarchar</td></tr>
+<tr><td><code>AltInventVersionId</code></td><td>Alternatif sürüm</td><td>nvarchar</td></tr>
+<tr><td><code>AltItemId</code></td><td>Alternatif stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>AutoReportFinished</code></td><td>Üretim bitişini otomatik kaydet</td><td>int</td></tr>
+<tr><td><code>BatchMergeDateCalculationMethod</code></td><td>Birleşen partide tarih hesaplama</td><td>int</td></tr>
+<tr><td><code>BatchNumGroupId</code></td><td>Parti numarası grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BOMCalcGroupId</code></td><td>Ürün ağacı hesaplama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BOMLevel</code></td><td>Ürün ağacı düzeyi</td><td>int</td></tr>
+<tr><td><code>BOMManualReceipt</code></td><td>Ürün ağacı elle girildi</td><td>int</td></tr>
+<tr><td><code>BOMUnitId</code></td><td>Ürün ağacı birimi</td><td>nvarchar</td></tr>
+<tr><td><code>CommissionGroupId</code></td><td>Komisyon grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CostGroupId</code></td><td>Maliyet grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CostModel</code></td><td>Maliyet modeli</td><td>int</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>Density</code></td><td>Yoğunluk</td><td>numeric</td></tr>
+<tr><td><code>Depth</code></td><td>Derinlik</td><td>numeric</td></tr>
+<tr><td><code>ForecastDMPInclude</code></td><td>Tahmine dahil et</td><td>int</td></tr>
+<tr><td><code>grossDepth</code></td><td>Brüt derinlik</td><td>numeric</td></tr>
+<tr><td><code>grossHeight</code></td><td>Brüt yükseklik</td><td>numeric</td></tr>
+<tr><td><code>grossWidth</code></td><td>Brüt genişlik</td><td>numeric</td></tr>
+<tr><td><code>Height</code></td><td>Yükseklik</td><td>numeric</td></tr>
+<tr><td><code>InventFiscalLIFOGroup</code></td><td>Mali LIFO grubu</td><td>bigint</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td>Alıcı grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemDimCostPrice</code></td><td>Boyuta göre birim maliyet</td><td>int</td></tr>
+<tr><td><code>ItemPriceToleranceGroupId</code></td><td>Stok fiyat tolerans grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemType</code></td><td>Stok türü</td><td>int</td></tr>
+<tr><td><code>MatchingPolicy</code></td><td>Eşleştirme ilkesi</td><td>int</td></tr>
+<tr><td><code>NameAlias</code></td><td>Arama adı</td><td>nvarchar</td></tr>
+<tr><td><code>NetWeight</code></td><td>Net ağırlık</td><td>numeric</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
+<tr><td><code>OrigCountyId</code></td><td>Çıkış ilçesi</td><td>nvarchar</td></tr>
+<tr><td><code>OrigStateId</code></td><td>Çıkış ili kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PackagingGroupId</code></td><td>Paketleme grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PDSBaseAttributeId</code></td><td>Temel nitelik</td><td>nvarchar</td></tr>
+<tr><td><code>PdsBestBefore</code></td><td>Tavsiye edilen tüketim süresi</td><td>int</td></tr>
+<tr><td><code>PdsFreightAllocationGroupId</code></td><td>Navlun dağıtım grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PdsItemRebateGroupId</code></td><td>Stok ciro primi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PDSPotencyAttribRecording</code></td><td>Etken madde niteliği kaydı</td><td>int</td></tr>
+<tr><td><code>PdsShelfAdvice</code></td><td>Raf uyarı süresi</td><td>int</td></tr>
+<tr><td><code>PdsShelfLife</code></td><td>Raf ömrü</td><td>int</td></tr>
+<tr><td><code>PDSTargetFactor</code></td><td>Hedef katsayı</td><td>numeric</td></tr>
+<tr><td><code>PdsVendorCheckItem</code></td><td>Onaylı satıcı denetimi</td><td>int</td></tr>
+<tr><td><code>Phantom</code></td><td>Hayalet ürün</td><td>int</td></tr>
+<tr><td><code>PmfPlanningItemId</code></td><td>Planlama stoku</td><td>nvarchar</td></tr>
+<tr><td><code>PmfProductType</code></td><td>Proses üretim türü</td><td>int</td></tr>
+<tr><td><code>PmfYieldPct</code></td><td>Verim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>PrimaryVendorId</code></td><td>Ana satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>ProdFlushingPrincip</code></td><td>Otomatik tüketim ilkesi</td><td>int</td></tr>
+<tr><td><code>ProdGroupId</code></td><td>Üretim grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProdPoolId</code></td><td>Üretim havuzu</td><td>nvarchar</td></tr>
+<tr><td><code>Product</code></td><td>Ürün</td><td>bigint</td></tr>
+<tr><td><code>projCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>PropertyId</code></td><td>Özellik</td><td>nvarchar</td></tr>
+<tr><td><code>PurchModel</code></td><td>Satınalma fiyat modeli</td><td>int</td></tr>
+<tr><td><code>ReqGroupId</code></td><td>Karşılama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>SalesContributionRatio</code></td><td>Satış katkı oranı</td><td>numeric</td></tr>
+<tr><td><code>SalesModel</code></td><td>Satış fiyat modeli</td><td>int</td></tr>
+<tr><td><code>SalesPercentMarkup</code></td><td>Satış kâr yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>SalesPriceModelBasic</code></td><td>Satış fiyatı temel modeli</td><td>int</td></tr>
+<tr><td><code>ScrapConst</code></td><td>Sabit fire</td><td>numeric</td></tr>
+<tr><td><code>ScrapVar</code></td><td>Değişken fire yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>SerialNumGroupId</code></td><td>Seri numarası grubu</td><td>nvarchar</td></tr>
+<tr><td><code>sortCode</code></td><td>Banka sıralama kodu</td><td>int</td></tr>
+<tr><td><code>StandardConfigId</code></td><td>Standart yapılandırma</td><td>nvarchar</td></tr>
+<tr><td><code>StandardInventColorId</code></td><td>Standart renk</td><td>nvarchar</td></tr>
+<tr><td><code>StandardInventSizeId</code></td><td>Standart beden</td><td>nvarchar</td></tr>
+<tr><td><code>StandardInventStyleId</code></td><td>Standart stil</td><td>nvarchar</td></tr>
+<tr><td><code>StandardInventVersionId</code></td><td>Standart sürüm</td><td>nvarchar</td></tr>
+<tr><td><code>StatisticsFactor</code></td><td>İstatistik katsayısı</td><td>numeric</td></tr>
+<tr><td><code>TaraWeight</code></td><td>Dara ağırlığı</td><td>numeric</td></tr>
+<tr><td><code>UnitVolume</code></td><td>Birim hacim</td><td>numeric</td></tr>
+<tr><td><code>UseAltItemId</code></td><td>Alternatif stoku kullan</td><td>int</td></tr>
+<tr><td><code>Width</code></td><td>Genişlik</td><td>numeric</td></tr>
+<tr><td><code>WMSArrivalHandlingTime</code></td><td>Varış işleme süresi</td><td>int</td></tr>
+<tr><td><code>ProductLifecycleStateId</code></td><td>Ürün yaşam döngüsü durumu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxRateType</code></td><td>Vergi oranı türü</td><td>bigint</td></tr>
+<tr><td><code>CostBOMLevel</code></td><td>Maliyetin ürün ağacı düzeyi</td><td>int</td></tr>
+<tr><td><code>EngChgStandardVersionId</code></td><td>Mühendislik standart sürümü</td><td>nvarchar</td></tr>
+<tr><td><code>EngChgAltVersionId</code></td><td>Mühendislik alternatif sürümü</td><td>nvarchar</td></tr>
+<tr><td><code>StandardInventFlavorId</code></td><td>Standart tat</td><td>nvarchar</td></tr>
+<tr><td><code>AltInventFlavorId</code></td><td>Alternatif tat</td><td>nvarchar</td></tr>
+<tr><td><code>RevRecDefaultRevenueRecognitionSchedule</code></td><td>Varsayılan gelir tanıma planı</td><td>nvarchar</td></tr>
+<tr><td><code>RevRecExcludeFromCarveOut</code></td><td>Gelir dağıtımından hariç</td><td>int</td></tr>
+<tr><td><code>RevRecMedianPrice</code></td><td>Medyan fiyat</td><td>int</td></tr>
+<tr><td><code>RevRecMedianPriceMaximumTolerance</code></td><td>Medyan fiyat üst toleransı</td><td>numeric</td></tr>
+<tr><td><code>RevRecMedianPriceMinimumTolerance</code></td><td>Medyan fiyat alt toleransı</td><td>numeric</td></tr>
+<tr><td><code>RevRecRevenueRecognitionEnabled</code></td><td>Gelir tanıma açık</td><td>int</td></tr>
+<tr><td><code>RevRecRevenueType</code></td><td>Gelir türü</td><td>int</td></tr>
+<tr><td><code>RevRecBundle</code></td><td>Gelir paketi</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CostGroupId</code></td><td><a href="BOMCostGroup.html"><code>BOMCostGroup</code></a></td><td>CostGroupId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>InventFiscalLIFOGroup</code></td><td><a href="InventFiscalLIFOGroup.html"><code>InventFiscalLIFOGroup</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td><a href="InventBuyerGroup.html"><code>InventBuyerGroup</code></a></td><td>Group ile eşleşir</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>CountryRegionId ile eşleşir</td></tr>
+<tr><td><code>PrimaryVendorId</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>AccountNum ile eşleşir</td></tr>
+<tr><td><code>Product</code></td><td><a href="EcoResProduct.html"><code>EcoResProduct</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="CustVendExternalItem.html"><code>CustVendExternalItem</code></a>, <a href="VendInvoiceTrans.html"><code>VendInvoiceTrans</code></a>, <a href="VendInvoiceInfoLine.html"><code>VendInvoiceInfoLine</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationTrans.html"><code>CustQuotationTrans</code></a>, <a href="CustConfirmTrans.html"><code>CustConfirmTrans</code></a>, <a href="CustPackingSlipTrans.html"><code>CustPackingSlipTrans</code></a>, <a href="SalesParmLine.html"><code>SalesParmLine</code></a>, <a href="CommissionTrans.html"><code>CommissionTrans</code></a>, <a href="AgreementLine.html"><code>AgreementLine</code></a>, <a href="PdsRebateTable.html"><code>PdsRebateTable</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="PurchReqLine.html"><code>PurchReqLine</code></a>, <a href="PurchRFQCaseLine.html"><code>PurchRFQCaseLine</code></a>, <a href="PurchRFQLine.html"><code>PurchRFQLine</code></a>, <a href="VendPackingSlipTrans.html"><code>VendPackingSlipTrans</code></a>, <a href="VendReceiptsListTrans.html"><code>VendReceiptsListTrans</code></a>, <a href="PurchParmLine.html"><code>PurchParmLine</code></a>, <a href="ConsignmentReplenishmentOrderLine.html"><code>ConsignmentReplenishmentOrderLine</code></a>, <a href="EcoResStorageDimensionGroupItem.html"><code>EcoResStorageDimensionGroupItem</code></a>, <a href="EcoResTrackingDimensionGroupItem.html"><code>EcoResTrackingDimensionGroupItem</code></a>, <a href="InventTableModule.html"><code>InventTableModule</code></a>, <a href="InventItemGroupItem.html"><code>InventItemGroupItem</code></a>, <a href="InventModelGroupItem.html"><code>InventModelGroupItem</code></a>, <a href="InventItemPrice.html"><code>InventItemPrice</code></a>, <a href="InventItemPriceSim.html"><code>InventItemPriceSim</code></a>, <a href="InventItemSalesSetup.html"><code>InventItemSalesSetup</code></a>, <a href="InventItemPurchSetup.html"><code>InventItemPurchSetup</code></a>, <a href="InventItemInventSetup.html"><code>InventItemInventSetup</code></a>, <a href="InventItemLocation.html"><code>InventItemLocation</code></a>, <a href="InventTrans.html"><code>InventTrans</code></a>, <a href="InventTransOrigin.html"><code>InventTransOrigin</code></a>, <a href="InventTransPosting.html"><code>InventTransPosting</code></a>, <a href="InventSum.html"><code>InventSum</code></a>, <a href="InventSerial.html"><code>InventSerial</code></a>, <a href="InventSettlement.html"><code>InventSettlement</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="InventTransferLine.html"><code>InventTransferLine</code></a>, <a href="InventTransferJourLine.html"><code>InventTransferJourLine</code></a>, <a href="InventBlocking.html"><code>InventBlocking</code></a>, <a href="InventQuarantineOrder.html"><code>InventQuarantineOrder</code></a>, <a href="InventDimCombination.html"><code>InventDimCombination</code></a>, <a href="PdsBatchAttributes.html"><code>PdsBatchAttributes</code></a>, <a href="InventNonConformanceTable.html"><code>InventNonConformanceTable</code></a>, <a href="InventQualityOrderTable.html"><code>InventQualityOrderTable</code></a>, <a href="WHSLoadLine.html"><code>WHSLoadLine</code></a>, <a href="WHSWorkLine.html"><code>WHSWorkLine</code></a>, <a href="WHSWorkInventTrans.html"><code>WHSWorkInventTrans</code></a>, <a href="WHSContainerLine.html"><code>WHSContainerLine</code></a>, <a href="WHSInventReserve.html"><code>WHSInventReserve</code></a>, <a href="WHSInventTable.html"><code>WHSInventTable</code></a>, <a href="WHSASNItem.html"><code>WHSASNItem</code></a>, <a href="ProdTable.html"><code>ProdTable</code></a>, <a href="ProdBOM.html"><code>ProdBOM</code></a>, <a href="ProdJournalBOM.html"><code>ProdJournalBOM</code></a>, <a href="ProdJournalProd.html"><code>ProdJournalProd</code></a>, <a href="ProdTableJour.html"><code>ProdTableJour</code></a>, <a href="BOM.html"><code>BOM</code></a>, <a href="BOMVersion.html"><code>BOMVersion</code></a>, <a href="BOMCalcTable.html"><code>BOMCalcTable</code></a>, <a href="RouteVersion.html"><code>RouteVersion</code></a>, <a href="PmfFormulaCoBy.html"><code>PmfFormulaCoBy</code></a>, <a href="PmfProdCoBy.html"><code>PmfProdCoBy</code></a>, <a href="Kanban.html"><code>Kanban</code></a>, <a href="ReqPO.html"><code>ReqPO</code></a>, <a href="ReqTrans.html"><code>ReqTrans</code></a>, <a href="ReqTransCov.html"><code>ReqTransCov</code></a>, <a href="ReqItemTable.html"><code>ReqItemTable</code></a>, <a href="ReqItemJournalTrans.html"><code>ReqItemJournalTrans</code></a>, <a href="ReqDemPlanForecast.html"><code>ReqDemPlanForecast</code></a>, <a href="ForecastSales.html"><code>ForecastSales</code></a>, <a href="ForecastPurch.html"><code>ForecastPurch</code></a>, <a href="ForecastInvent.html"><code>ForecastInvent</code></a>, <a href="ProjItemTrans.html"><code>ProjItemTrans</code></a>, <a href="ProjInvoiceItem.html"><code>ProjInvoiceItem</code></a>, <a href="SMAAgreementLine.html"><code>SMAAgreementLine</code></a>, <a href="SMAServiceOrderLine.html"><code>SMAServiceOrderLine</code></a>, <a href="SMAServiceObjectTable.html"><code>SMAServiceObjectTable</code></a>, <a href="SMAServiceBOMTable.html"><code>SMAServiceBOMTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/13-urun.md#inventtable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

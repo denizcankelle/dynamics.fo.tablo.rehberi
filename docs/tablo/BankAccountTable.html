@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BankAccountTable tablosu: Şirketin banka hesapları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 BankAccountTable tablosu: Şirketin banka hesapları. 57 alanın Türkçe açıklaması ve tipi: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BankAccountTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m5">Kasa ve Banka</a></nav>
+<h1><code>BankAccountTable</code> tablosu</h1>
+<p>Şirketin banka hesapları. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>BankReconAllowedPennyDifference</code>, <code>BankReconciliationEnabled</code>, <code>BankReconciliationMatchRuleSet</code>, <code>BankReconciliationStmtAsPaymConfirm</code>, <code>BankReconMatchAutoAfterImport</code>, <code>BankReconMatchRuleManualMatch</code>, <code>BankReconMatchRuleManualReversal</code>, <code>DivisionPaymId</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>isBankPrenote</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code>, <code>PrenoteResponseDays</code>, <code>SpecificSymbol</code>, <code>IsNACHAFileBlocked</code>, <code>CFMBankBalanceMinimum</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>NsfLedgerJournalName</code></td><td>Karşılıksız çek günlüğü</td><td>nvarchar</td></tr>
+<tr><td><code>AccountID</code></td><td>Hesap kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>AccountNum</code></td><td>Hesap numarası (cari veya hesap kodu)</td><td>nvarchar</td></tr>
+<tr><td><code>ActiveFrom</code></td><td>Etkinlik başlangıcı</td><td>datetime</td></tr>
+<tr><td><code>ActiveTo</code></td><td>Etkinlik bitişi</td><td>datetime</td></tr>
+<tr><td><code>BankAccountStatus</code></td><td>Banka hesabının durumu</td><td>int</td></tr>
+<tr><td><code>BankClearingCode</code></td><td>Banka takas kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BankCodeType</code></td><td>Banka kodu türü</td><td>int</td></tr>
+<tr><td><code>BankCompanyStatementName</code></td><td>Ekstrede görünen şirket adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankContractAccount</code></td><td>Banka sözleşme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>BankDestinationName</code></td><td>Hedef banka adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankGroupId</code></td><td>Banka grubu</td><td>nvarchar</td></tr>
+<tr><td><code>BankMultiCurrency</code></td><td>Çok para birimli</td><td>int</td></tr>
+<tr><td><code>BankPositivePayFormatName</code></td><td>Çek bildirim dosyası biçiminin adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankPositivePayStartDate</code></td><td>Çek bildiriminin başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>BankSortCode</code></td><td>Banka şube kodu</td><td>nvarchar</td></tr>
+<tr><td><code>BankStatementFormat</code></td><td>Banka ekstresi biçimi</td><td>bigint</td></tr>
+<tr><td><code>BankStatementName</code></td><td>Banka ekstresi adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankSuffix</code></td><td>Banka hesap son eki</td><td>nvarchar</td></tr>
+<tr><td><code>BankTransferCode</code></td><td>Banka transfer kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CellularPhone</code></td><td>Cep telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyPaymId</code></td><td>Şirketin ödeme kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>ContactPerson</code></td><td>İlgili kişi</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerPaymentFeeLedgerDimension</code></td><td>Müşteri ödeme masrafı hesabı</td><td>bigint</td></tr>
+<tr><td><code>CustPaymFeePost</code></td><td>Müşteri ödeme masrafı kaydedildi</td><td>int</td></tr>
+<tr><td><code>DebitDirectId</code></td><td>Doğrudan borçlandırma kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>DiscCreditMaxMST</code></td><td>En yüksek nakit indirimi (şirket para birimi)</td><td>numeric</td></tr>
+<tr><td><code>Email</code></td><td>E-posta</td><td>nvarchar</td></tr>
+<tr><td><code>FeeContractAccount</code></td><td>Masraf sözleşme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceRemitAmount</code></td><td>Gönderilen fatura tutarı</td><td>numeric</td></tr>
+<tr><td><code>InvoiceRemittanceLedgerDimension</code></td><td>Fatura gönderme hesabı</td><td>bigint</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LedgerJournalNameId</code></td><td>Günlük adının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Location</code></td><td>Konum</td><td>bigint</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>NsfFeeMarkupGroupId</code></td><td>Karşılıksız çek masraf grubu</td><td>nvarchar</td></tr>
+<tr><td><code>NsfFeeMarkupGroupModule</code></td><td>Karşılıksız çek masraf modülü</td><td>int</td></tr>
+<tr><td><code>OverDraftLimit</code></td><td>Eksi bakiye sınırı</td><td>numeric</td></tr>
+<tr><td><code>Pager</code></td><td>Çağrı cihazı</td><td>nvarchar</td></tr>
+<tr><td><code>Phone</code></td><td>Telefon</td><td>nvarchar</td></tr>
+<tr><td><code>PhoneLocal</code></td><td>Dahili telefon</td><td>nvarchar</td></tr>
+<tr><td><code>RegistrationNum</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
+<tr><td><code>RemitCollectionAmount</code></td><td>Tahsile verilen tutar</td><td>numeric</td></tr>
+<tr><td><code>RemitDiscountAmount</code></td><td>İskontoya verilen tutar</td><td>numeric</td></tr>
+<tr><td><code>RemittanceCollectionLedgerDimension</code></td><td>Tahsile verme hesabı</td><td>bigint</td></tr>
+<tr><td><code>RemittanceDiscountLedgerDimension</code></td><td>İskontoya verme hesabı</td><td>bigint</td></tr>
+<tr><td><code>SMS</code></td><td>SMS numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SWIFTNo</code></td><td>SWIFT kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TeleFax</code></td><td>Faks</td><td>nvarchar</td></tr>
+<tr><td><code>Telex</code></td><td>Teleks</td><td>nvarchar</td></tr>
+<tr><td><code>URL</code></td><td>Web adresi</td><td>nvarchar</td></tr>
+<tr><td><code>BankPositivePayFormat</code></td><td>Çek bildirim dosyası biçimi</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BankGroupId</code></td><td><a href="BankGroup.html"><code>BankGroup</code></a></td><td>BankGroupId ile eşleşir</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a>, <a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="CustTrans.html"><code>CustTrans</code></a>, <a href="VendTrans.html"><code>VendTrans</code></a>, <a href="BankAccountTrans.html"><code>BankAccountTrans</code></a>, <a href="BankAccountStatement.html"><code>BankAccountStatement</code></a>, <a href="BankChequePaymTrans.html"><code>BankChequePaymTrans</code></a>, <a href="BankDeposit.html"><code>BankDeposit</code></a>, <a href="BankReconciliationHeader.html"><code>BankReconciliationHeader</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/06-banka.md#bankaccounttable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BankAccountTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

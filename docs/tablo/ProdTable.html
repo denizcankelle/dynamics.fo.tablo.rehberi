@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdTable tablosu: Üretim emirleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProdTable tablosu: Üretim emirleri. 86 alanın Türkçe açıklaması ve tipi: ActivityNumber, BackorderStatus, BOMDate, BOMId, CalcDate, CheckRoute.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>ProdTable</code> tablosu</h1>
+<p>Üretim emirleri. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BackorderStatus</code></td><td>Bekleyen sipariş durumu</td><td>int</td></tr>
+<tr><td><code>BOMDate</code></td><td>Ürün ağacı tarihi</td><td>datetime</td></tr>
+<tr><td><code>BOMId</code></td><td>Ürün ağacı numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CalcDate</code></td><td>Hesaplama tarihi</td><td>datetime</td></tr>
+<tr><td><code>CheckRoute</code></td><td>Rotayı denetle</td><td>int</td></tr>
+<tr><td><code>CollectRefLevel</code></td><td>Bağlı üretimin düzeyi</td><td>int</td></tr>
+<tr><td><code>CollectRefProdId</code></td><td>Ana üretim emri</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>Density</code></td><td>Yoğunluk</td><td>numeric</td></tr>
+<tr><td><code>Depth</code></td><td>Derinlik</td><td>numeric</td></tr>
+<tr><td><code>DlvDate</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>DlvTime</code></td><td>Teslim saati</td><td>int</td></tr>
+<tr><td><code>FinishedDate</code></td><td>Bitiş günü</td><td>datetime</td></tr>
+<tr><td><code>GanttColorId</code></td><td>Gantt rengi</td><td>int</td></tr>
+<tr><td><code>Height</code></td><td>Yükseklik</td><td>numeric</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefId</code></td><td>Referans belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefTransId</code></td><td>Referans lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefType</code></td><td>Referans türü</td><td>int</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LatestSchedDate</code></td><td>En geç planlanan tarih</td><td>datetime</td></tr>
+<tr><td><code>LatestSchedDirection</code></td><td>En geç planlama yönü</td><td>int</td></tr>
+<tr><td><code>LatestSchedTime</code></td><td>En geç planlanan saat</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWBatchEst</code></td><td>Tahmini parti miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWBatchSched</code></td><td>Planlanan parti miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWBatchSize</code></td><td>Parti büyüklüğü (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWBatchStup</code></td><td>Başlatılan parti miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainInventPhysical</code></td><td>Fiziksel kalan stok (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PmfBulkOrd</code></td><td>Dökme emir</td><td>int</td></tr>
+<tr><td><code>PmfCoByVarAllow</code></td><td>Ortak ürün değişimine izin ver</td><td>int</td></tr>
+<tr><td><code>PmfConsOrdId</code></td><td>Birleşik emir</td><td>nvarchar</td></tr>
+<tr><td><code>PmfReworkBatch</code></td><td>Yeniden işlenen parti</td><td>int</td></tr>
+<tr><td><code>PmfTotalCostAllocation</code></td><td>Toplam maliyet dağıtımı</td><td>int</td></tr>
+<tr><td><code>PmfYieldPct</code></td><td>Verim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>ProdGroupId</code></td><td>Üretim grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProdId</code></td><td>Üretim emri</td><td>nvarchar</td></tr>
+<tr><td><code>ProdLocked</code></td><td>Üretim emri kilitli</td><td>int</td></tr>
+<tr><td><code>ProdOrigId</code></td><td>İlk üretim emri</td><td>nvarchar</td></tr>
+<tr><td><code>ProdPoolId</code></td><td>Üretim havuzu</td><td>nvarchar</td></tr>
+<tr><td><code>ProdPostingType</code></td><td>Üretim kayıt türü</td><td>int</td></tr>
+<tr><td><code>ProdPrio</code></td><td>Üretim önceliği</td><td>int</td></tr>
+<tr><td><code>ProdStatus</code></td><td>Üretim durumu (0 oluşturuldu, 1 tahmin edildi, 2 planlandı, 3 serbest, 4 başladı, 5 bitti olarak bildirildi, 7 sona erdi)</td><td>int</td></tr>
+<tr><td><code>ProdType</code></td><td>Üretim emri türü</td><td>int</td></tr>
+<tr><td><code>ProfitSet</code></td><td>Kâr ayarı</td><td>int</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjCostAmount</code></td><td>Proje maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>ProjCostPrice</code></td><td>Proje birim maliyeti</td><td>numeric</td></tr>
+<tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td>Proje satır özelliği</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinkedToOrder</code></td><td>Siparişe bağlı proje</td><td>int</td></tr>
+<tr><td><code>ProjPostingType</code></td><td>Proje kayıt türü</td><td>int</td></tr>
+<tr><td><code>ProjSalesCurrencyId</code></td><td>Proje satış para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesPrice</code></td><td>Proje satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>ProjSalesUnitId</code></td><td>Proje satış birimi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td>Proje vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td>Proje stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PropertyId</code></td><td>Özellik</td><td>nvarchar</td></tr>
+<tr><td><code>QtyCalc</code></td><td>Hesaplanan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtySched</code></td><td>Planlanan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyStUp</code></td><td>Başlatılan miktar</td><td>numeric</td></tr>
+<tr><td><code>RealDate</code></td><td>Gerçekleşme tarihi</td><td>datetime</td></tr>
+<tr><td><code>RefLookUp</code></td><td>Referans arama</td><td>int</td></tr>
+<tr><td><code>ReleasedDate</code></td><td>Serbest bırakılan tarih</td><td>datetime</td></tr>
+<tr><td><code>RemainInventPhysical</code></td><td>Fiziksel kalan stok</td><td>numeric</td></tr>
+<tr><td><code>ReqPlanIdSched</code></td><td>Çizelgeleme planı</td><td>nvarchar</td></tr>
+<tr><td><code>ReqPOId</code></td><td>Planlı sipariş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Reservation</code></td><td>Rezervasyon yöntemi</td><td>int</td></tr>
+<tr><td><code>RouteId</code></td><td>Rota</td><td>nvarchar</td></tr>
+<tr><td><code>RouteJobs</code></td><td>Rota işleri</td><td>int</td></tr>
+<tr><td><code>SchedDate</code></td><td>Plan tarihi</td><td>datetime</td></tr>
+<tr><td><code>SchedEnd</code></td><td>Planlanan bitiş</td><td>datetime</td></tr>
+<tr><td><code>SchedFromTime</code></td><td>Planlanan başlangıç saati</td><td>int</td></tr>
+<tr><td><code>SchedStart</code></td><td>Planlanan başlangıç</td><td>datetime</td></tr>
+<tr><td><code>SchedStatus</code></td><td>Planlama durumu</td><td>int</td></tr>
+<tr><td><code>SchedToTime</code></td><td>Planlanan bitiş saati</td><td>int</td></tr>
+<tr><td><code>StUpDate</code></td><td>Başlatma tarihi</td><td>datetime</td></tr>
+<tr><td><code>Width</code></td><td>Genişlik</td><td>numeric</td></tr>
+<tr><td><code>ProdWHSReleasePolicy</code></td><td>Depoya serbest bırakma ilkesi</td><td>int</td></tr>
+<tr><td><code>SkipCreateBOMLines</code></td><td>Ürün ağacı satırı oluşturmayı atla</td><td>int</td></tr>
+<tr><td><code>SkipCreateRouteOperations</code></td><td>Rota operasyonu oluşturmayı atla</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BOMId</code></td><td><a href="BOMTable.html"><code>BOMTable</code></a></td><td>BOMId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td><a href="ProjCategory.html"><code>ProjCategory</code></a></td><td>CategoryId ile eşleşir</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>LinePropertyId ile eşleşir</td></tr>
+<tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
+<tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
+<tr><td><code>RouteId</code></td><td><a href="RouteTable.html"><code>RouteTable</code></a></td><td>RouteId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ProdBOM.html"><code>ProdBOM</code></a>, <a href="ProdRoute.html"><code>ProdRoute</code></a>, <a href="ProdRouteJob.html"><code>ProdRouteJob</code></a>, <a href="ProdJournalTable.html"><code>ProdJournalTable</code></a>, <a href="ProdJournalBOM.html"><code>ProdJournalBOM</code></a>, <a href="ProdJournalRoute.html"><code>ProdJournalRoute</code></a>, <a href="ProdJournalProd.html"><code>ProdJournalProd</code></a>, <a href="ProdCalcTrans.html"><code>ProdCalcTrans</code></a>, <a href="ProdTableJour.html"><code>ProdTableJour</code></a>, <a href="PmfProdCoBy.html"><code>PmfProdCoBy</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#prodtable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProdTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

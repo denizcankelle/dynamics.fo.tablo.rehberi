@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdIndirectTrans tablosu: Üretimin dolaylı maliyet hareketleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProdIndirectTrans tablosu: Üretimin dolaylı maliyet hareketleri. 19 alanın Türkçe açıklaması ve tipi: Amount, Calculated, Canceled, Code, CostGroupId, DateCalc.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdIndirectTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdIndirectTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdIndirectTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdIndirectTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdIndirectTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>ProdIndirectTrans</code> tablosu</h1>
+<p>Üretimin dolaylı maliyet hareketleri. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>Basis</code>, <code>DateEstimation</code>, <code>PostingEstimatedIndirectAbsorption</code>, <code>PostingEstimatedIndirectAbsorptionOffset</code>, <code>PostingIndirectAbsorption</code>, <code>PostingIndirectAbsorptionOffset</code>, <code>RateSubtype</code>, <code>SurchargeSubtype</code>, <code>UnitBasedSubtype</code>, <code>VoucherEstimation</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Amount</code></td><td>Tutar</td><td>numeric</td></tr>
+<tr><td><code>Calculated</code></td><td>Hesaplandı</td><td>int</td></tr>
+<tr><td><code>Canceled</code></td><td>İptal edildi</td><td>int</td></tr>
+<tr><td><code>Code</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>CostGroupId</code></td><td>Maliyet grubu</td><td>nvarchar</td></tr>
+<tr><td><code>DateCalc</code></td><td>Hesaplama günü</td><td>datetime</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>EstimatedIndirectAbsorpLedgerDimension</code></td><td>Tahmini dolaylı maliyet hesabı</td><td>bigint</td></tr>
+<tr><td><code>EstimIndirectAbsorpOffsetLedgerDimension</code></td><td>Tahmini dolaylı maliyet karşı hesabı</td><td>bigint</td></tr>
+<tr><td><code>IndirectAbsorptionLedgerDimension</code></td><td>Dolaylı maliyet hesabı</td><td>bigint</td></tr>
+<tr><td><code>IndirectAbsorptionOffsetLedgerDimension</code></td><td>Dolaylı maliyet karşı hesabı</td><td>bigint</td></tr>
+<tr><td><code>openProdOrder</code></td><td>Açık üretim emri</td><td>int</td></tr>
+<tr><td><code>Posted</code></td><td>Kaydedildi</td><td>int</td></tr>
+<tr><td><code>TransRefId</code></td><td>Hareketin bağlı olduğu belge</td><td>nvarchar</td></tr>
+<tr><td><code>TransRefType</code></td><td>Hareketin bağlı olduğu belge türü</td><td>int</td></tr>
+<tr><td><code>Type</code></td><td>Tür</td><td>int</td></tr>
+<tr><td><code>VoucherCalc</code></td><td>Hesaplama fişi</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CostGroupId</code></td><td><a href="BOMCostGroup.html"><code>BOMCostGroup</code></a></td><td>CostGroupId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#prodindirecttrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProdIndirectTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

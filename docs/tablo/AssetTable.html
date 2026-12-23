@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AssetTable tablosu: Duran varlık kartı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 AssetTable tablosu: Duran varlık kartı. 61 alanın Türkçe açıklaması ve tipi: AssetActivityCode, AssetGroup, AssetId, AssetPropertyGroup, AssetReplaceCost, AssetType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AssetTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m7">Duran Varlık</a></nav>
+<h1><code>AssetTable</code> tablosu</h1>
+<p>Duran varlık kartı. Dynamics 365 veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AcquisitionValueNO</code>, <code>AssessmentNO</code>, <code>AssessmentTaxNO</code>, <code>GISReferenceNumber</code>, <code>ReturnOnInvestmentsNO</code>, <code>SubventionNO</code>, <code>SubventionTaxFreeNO</code>, <code>TaxCountyNO</code>, <code>ValueAt19840101NO</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AssetActivityCode</code></td><td>Varlık aktivite kodu</td><td>bigint</td></tr>
+<tr><td><code>AssetGroup</code></td><td>Varlık grubu</td><td>nvarchar</td></tr>
+<tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
+<tr><td><code>AssetPropertyGroup</code></td><td>Varlık mülkiyet grubu</td><td>bigint</td></tr>
+<tr><td><code>AssetReplaceCost</code></td><td>Varlığın yenileme maliyeti</td><td>numeric</td></tr>
+<tr><td><code>AssetType</code></td><td>Varlık türü</td><td>int</td></tr>
+<tr><td><code>Barcode</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>Condition</code></td><td>Koşul</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>Department</code></td><td>Departman</td><td>bigint</td></tr>
+<tr><td><code>DisposalRestriction</code></td><td>Elden çıkarma kısıtı</td><td>nvarchar</td></tr>
+<tr><td><code>Documents</code></td><td>Belgeler</td><td>nvarchar</td></tr>
+<tr><td><code>GuaranteeDate</code></td><td>Teminat tarihi</td><td>datetime</td></tr>
+<tr><td><code>InsuranceAgent</code></td><td>Sigorta acentesi</td><td>nvarchar</td></tr>
+<tr><td><code>InsuranceDate1</code></td><td>Sigorta tarihi 1</td><td>datetime</td></tr>
+<tr><td><code>InsuranceDate2</code></td><td>Sigorta tarihi 2</td><td>datetime</td></tr>
+<tr><td><code>InsurancePolicyNum</code></td><td>Sigorta poliçe numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InsuranceVendor</code></td><td>Sigorta şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>InsuredAtMarketValue</code></td><td>Rayiç değerle sigortalı</td><td>int</td></tr>
+<tr><td><code>InsuredValue</code></td><td>Sigorta değeri</td><td>numeric</td></tr>
+<tr><td><code>IsMissing</code></td><td>Eksik mi?</td><td>int</td></tr>
+<tr><td><code>LastFactorUpdateDate</code></td><td>Son katsayı güncelleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>LastMaintenance</code></td><td>Son bakım</td><td>datetime</td></tr>
+<tr><td><code>Lease</code></td><td>Kiralama</td><td>nvarchar</td></tr>
+<tr><td><code>Location</code></td><td>Konum</td><td>nvarchar</td></tr>
+<tr><td><code>LocationMemo</code></td><td>Konum notu</td><td>nvarchar</td></tr>
+<tr><td><code>MainAssetId</code></td><td>Ana varlık</td><td>nvarchar</td></tr>
+<tr><td><code>MaintenanceInfo1</code></td><td>Bakım bilgisi 1</td><td>nvarchar</td></tr>
+<tr><td><code>MaintenanceInfo2</code></td><td>Bakım bilgisi 2</td><td>nvarchar</td></tr>
+<tr><td><code>MaintenanceInfo3</code></td><td>Bakım bilgisi 3</td><td>nvarchar</td></tr>
+<tr><td><code>MajorType</code></td><td>Ana tür</td><td>nvarchar</td></tr>
+<tr><td><code>Make</code></td><td>Marka</td><td>nvarchar</td></tr>
+<tr><td><code>Model</code></td><td>Model</td><td>nvarchar</td></tr>
+<tr><td><code>ModelYear</code></td><td>Model yılı</td><td>nvarchar</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>NameAlias</code></td><td>Arama adı</td><td>nvarchar</td></tr>
+<tr><td><code>NextMaintenance</code></td><td>Sonraki bakım</td><td>datetime</td></tr>
+<tr><td><code>Notes</code></td><td>Notlar</td><td>nvarchar</td></tr>
+<tr><td><code>ParcelId</code></td><td>Koli takip numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PhysicalInventory</code></td><td>Fiziksel stok miktarı</td><td>datetime</td></tr>
+<tr><td><code>PolicyAmount</code></td><td>Poliçe tutarı</td><td>numeric</td></tr>
+<tr><td><code>PolicyExpiration</code></td><td>Poliçe bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>PropertyType</code></td><td>Özellik türü</td><td>int</td></tr>
+<tr><td><code>PurchLineRecId</code></td><td>Satınalma satırının kaydı</td><td>bigint</td></tr>
+<tr><td><code>Quantity</code></td><td>Adet miktarı</td><td>numeric</td></tr>
+<tr><td><code>Reference</code></td><td>Referans</td><td>nvarchar</td></tr>
+<tr><td><code>RoomNumber</code></td><td>Oda numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SerialNum</code></td><td>Seri no</td><td>nvarchar</td></tr>
+<tr><td><code>SortingId</code></td><td>Sıralama 1</td><td>nvarchar</td></tr>
+<tr><td><code>SortingId2</code></td><td>Sıralama 2</td><td>nvarchar</td></tr>
+<tr><td><code>SortingId3</code></td><td>Sıralama 3</td><td>nvarchar</td></tr>
+<tr><td><code>TechInfo1</code></td><td>Teknik bilgi 1</td><td>nvarchar</td></tr>
+<tr><td><code>TechInfo2</code></td><td>Teknik bilgi 2</td><td>nvarchar</td></tr>
+<tr><td><code>TechInfo3</code></td><td>Teknik bilgi 3</td><td>nvarchar</td></tr>
+<tr><td><code>TitleHolder</code></td><td>Unvan sahibi</td><td>nvarchar</td></tr>
+<tr><td><code>UnitCost</code></td><td>Birim maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>UnitOfMeasure</code></td><td>Ölçü birimi</td><td>nvarchar</td></tr>
+<tr><td><code>WorkerContactName</code></td><td>İlgili çalışanın adı</td><td>bigint</td></tr>
+<tr><td><code>WorkerResponsible</code></td><td>Sorumlu çalışan</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AssetGroup</code></td><td><a href="AssetGroup.html"><code>AssetGroup</code></a></td><td>GroupId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LedgerJournalTrans_Asset.html"><code>LedgerJournalTrans_Asset</code></a>, <a href="BudgetPlanLine.html"><code>BudgetPlanLine</code></a>, <a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="AssetBook.html"><code>AssetBook</code></a>, <a href="AssetTrans.html"><code>AssetTrans</code></a>, <a href="AssetLending.html"><code>AssetLending</code></a>, <a href="AssetAddition.html"><code>AssetAddition</code></a>, <a href="AssetTransferHistory.html"><code>AssetTransferHistory</code></a>, <a href="AssetBudget.html"><code>AssetBudget</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="PurchRFQCaseLine.html"><code>PurchRFQCaseLine</code></a>, <a href="PurchRFQLine.html"><code>PurchRFQLine</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="ProjTable.html"><code>ProjTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/08-duran-varlik.md#assettable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AssetTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

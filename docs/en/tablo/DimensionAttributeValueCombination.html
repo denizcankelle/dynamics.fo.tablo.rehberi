@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DimensionAttributeValueCombination table: Account and dimension combinations (LedgerDimension) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table DimensionAttributeValueCombination: Account and dimension combinations (LedgerDimension). Descriptions and types of its 6 fields: AccountStructure, DisplayValue, ImpliedDataAreaId, MainAccount, MainAccountValue, RecId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueCombination.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValueCombination.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueCombination.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DimensionAttributeValueCombination", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueCombination.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m1">Financial Dimensions</a></nav>
+<h1><code>DimensionAttributeValueCombination</code> table</h1>
+<p>Account and dimension combinations (LedgerDimension). Part of the Financial Dimensions module in the Dynamics 365 database.</p>
+<p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
+<p class="not">Fields without a description: <code>Hash</code>, <code>LedgerDimensionType</code>, <code>DataAreaForCreation</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccountStructure</code></td><td>Account structure</td><td>bigint</td></tr>
+<tr><td><code>DisplayValue</code></td><td>Display value</td><td>nvarchar</td></tr>
+<tr><td><code>ImpliedDataAreaId</code></td><td>Implied data area ID</td><td>nvarchar</td></tr>
+<tr><td><code>MainAccount</code></td><td>Main account</td><td>bigint</td></tr>
+<tr><td><code>MainAccountValue</code></td><td>Main account value</td><td>nvarchar</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MainAccount</code></td><td><a href="MainAccount.html"><code>MainAccount</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MainAccount.html"><code>MainAccount</code></a>, <a href="GeneralJournalAccountEntry.html"><code>GeneralJournalAccountEntry</code></a>, <a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a>, <a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="LedgerJournalName.html"><code>LedgerJournalName</code></a>, <a href="LedgerSystemAccounts.html"><code>LedgerSystemAccounts</code></a>, <a href="LedgerClosingTrans.html"><code>LedgerClosingTrans</code></a>, <a href="LedgerAllocationRule.html"><code>LedgerAllocationRule</code></a>, <a href="LedgerEliminationRuleLine.html"><code>LedgerEliminationRuleLine</code></a>, <a href="SubledgerJournalAccountEntry.html"><code>SubledgerJournalAccountEntry</code></a>, <a href="AccountingDistribution.html"><code>AccountingDistribution</code></a>, <a href="DimensionAttributeValueGroupCombination.html"><code>DimensionAttributeValueGroupCombination</code></a>, <a href="DimensionAlias.html"><code>DimensionAlias</code></a>, <a href="BudgetTransactionLine.html"><code>BudgetTransactionLine</code></a>, <a href="BudgetPlanLine.html"><code>BudgetPlanLine</code></a>, <a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="CustCollectionLetterLine.html"><code>CustCollectionLetterLine</code></a>, <a href="VendTable.html"><code>VendTable</code></a>, <a href="VendInvoiceTrans.html"><code>VendInvoiceTrans</code></a>, <a href="BankAccountTable.html"><code>BankAccountTable</code></a>, <a href="BankAccountTrans.html"><code>BankAccountTrans</code></a>, <a href="BankTransType.html"><code>BankTransType</code></a>, <a href="TaxUncommitted.html"><code>TaxUncommitted</code></a>, <a href="TaxTransGeneralJournalAccountEntry.html"><code>TaxTransGeneralJournalAccountEntry</code></a>, <a href="TaxWithholdTable.html"><code>TaxWithholdTable</code></a>, <a href="TaxWithholdTrans.html"><code>TaxWithholdTrans</code></a>, <a href="AssetTrans.html"><code>AssetTrans</code></a>, <a href="AssetLedgerAccounts.html"><code>AssetLedgerAccounts</code></a>, <a href="AssetBudget.html"><code>AssetBudget</code></a>, <a href="AssetParameters.html"><code>AssetParameters</code></a>, <a href="AssetDisposalParameters.html"><code>AssetDisposalParameters</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationTrans.html"><code>CustQuotationTrans</code></a>, <a href="PdsRebateAgreement.html"><code>PdsRebateAgreement</code></a>, <a href="PdsRebateTable.html"><code>PdsRebateTable</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="InventTransPosting.html"><code>InventTransPosting</code></a>, <a href="InventPosting.html"><code>InventPosting</code></a>, <a href="InventJournalTable.html"><code>InventJournalTable</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="InventJournalName.html"><code>InventJournalName</code></a>, <a href="ProjItemTrans.html"><code>ProjItemTrans</code></a>, <a href="ProjTransPosting.html"><code>ProjTransPosting</code></a>, <a href="SMAServiceOrderLine.html"><code>SMAServiceOrderLine</code></a>, <a href="TrvCostType.html"><code>TrvCostType</code></a>, <a href="TrvPayMethod.html"><code>TrvPayMethod</code></a>, <a href="RetailStoreTenderTypeTable.html"><code>RetailStoreTenderTypeTable</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/02-boyut.md#dimensionattributevaluecombination">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DimensionAttributeValueCombination.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

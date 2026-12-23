@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BudgetSourceTracking table: Budget consumption tracking | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table BudgetSourceTracking: Budget consumption tracking. Descriptions and types of its 8 fields: BudgetModelDataAreaId, BudgetModelId, BudgetModelType, Category, IsDeletePending, SequenceNumber.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetSourceTracking.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetSourceTracking.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetSourceTracking.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BudgetSourceTracking", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetSourceTracking.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m2">Budgeting</a></nav>
+<h1><code>BudgetSourceTracking</code> table</h1>
+<p>Budget consumption tracking. Part of the Budgeting module in the Dynamics 365 database.</p>
+<p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
+<p class="not">Fields without a description: <code>BudgetModelSubModelId</code>, <code>BudgetSource</code>, <code>IsDefaultBudgetModel</code>, <code>IsSimulation</code>, <code>TrackingDate</code>, <code>TrackingNumber</code>, <code>TrackingUser</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BudgetModelDataAreaId</code></td><td>Budget model data area ID</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetModelId</code></td><td>Budget model ID</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetModelType</code></td><td>Budget model type</td><td>int</td></tr>
+<tr><td><code>Category</code></td><td>Category</td><td>int</td></tr>
+<tr><td><code>IsDeletePending</code></td><td>Is delete pending?</td><td>int</td></tr>
+<tr><td><code>SequenceNumber</code></td><td>Sequence number</td><td>bigint</td></tr>
+<tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BudgetModelId</code></td><td><a href="BudgetModel.html"><code>BudgetModel</code></a></td><td>matches ModelId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/03-butce.md#budgetsourcetracking">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BudgetSourceTracking.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

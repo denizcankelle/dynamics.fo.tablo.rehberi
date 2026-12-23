@@ -1,0 +1,732 @@
+# Tax
+
+[← Home](../README.md) · [Türkçe](../../moduller/07-vergi.md) · 24 tables
+
+| Table | Description |
+|---|---|
+| [`TaxTable`](#taxtable) | Sales tax codes |
+| [`TaxData`](#taxdata) | Sales tax rates |
+| [`TaxTrans`](#taxtrans) | Posted sales tax transactions |
+| [`TaxUncommitted`](#taxuncommitted) | Taxes of unposted documents |
+| [`TaxGroupHeading`](#taxgroupheading) | Sales tax groups |
+| [`TaxGroupData`](#taxgroupdata) | Tax codes in a sales tax group |
+| [`TaxItemGroupHeading`](#taxitemgroupheading) | Item sales tax groups |
+| [`TaxOnItem`](#taxonitem) | Tax codes in an item sales tax group |
+| [`TaxLedgerAccountGroup`](#taxledgeraccountgroup) | Ledger posting groups for tax |
+| [`TaxPeriodHead`](#taxperiodhead) | Sales tax settlement periods |
+| [`TaxReportPeriod`](#taxreportperiod) | Tax reporting periods |
+| [`TaxReportVoucher`](#taxreportvoucher) | Tax settlement vouchers |
+| [`TaxAuthorityAddress`](#taxauthorityaddress) | Sales tax authorities |
+| [`TaxExemptCodeTable`](#taxexemptcodetable) | Tax exempt codes |
+| [`TaxVATNumTable`](#taxvatnumtable) | Tax exempt (VAT) numbers |
+| [`TaxReportCollection`](#taxreportcollection) | Sales tax reporting codes |
+| [`TaxCollectLimit`](#taxcollectlimit) | Lower and upper limits of tax amounts |
+| [`TaxParameters`](#taxparameters) | Tax parameters |
+| [`TaxTransGeneralJournalAccountEntry`](#taxtransgeneraljournalaccountentry) | Link between a tax transaction and a ledger line |
+| [`TaxWithholdTable`](#taxwithholdtable) | Withholding tax codes |
+| [`TaxWithholdData`](#taxwithholddata) | Withholding tax rates |
+| [`TaxWithholdGroupHeading`](#taxwithholdgroupheading) | Withholding tax groups |
+| [`TaxWithholdGroupData`](#taxwithholdgroupdata) | Codes in a withholding tax group |
+| [`TaxWithholdTrans`](#taxwithholdtrans) | Withholding tax transactions |
+
+## TaxTable
+
+Sales tax codes
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `ExcludeFromInvoice`, `NotEUSalesList`, `PaymentTaxCode`, `RepFieldBaseIncoming`, `RepFieldBaseIncomingCreditNote`, `RepFieldBaseOutgoing`, `RepFieldBaseOutgoingCreditNote`, `RepFieldBaseUseTax`, `RepFieldBaseUseTaxCreditNote`, `RepFieldBaseUseTaxOffset`, `RepFieldBaseUseTaxOffsetCreditNote`, `RepFieldTaxFreeBuy`, `RepFieldTaxFreeBuyCreditNote`, `RepFieldTaxFreeSales`, `RepFieldTaxFreeSalesCreditNote`, `RepFieldTaxIncoming`, `RepFieldTaxIncomingCreditNote`, `RepFieldTaxOutgoing`, `RepFieldTaxOutgoingCreditNote`, `RepFieldUseTax`, `RepFieldUseTaxCreditNote`, `RepFieldUseTaxOffset`, `RepFieldUseTaxOffsetCreditNote`, `TaxBase`, `TaxCalcMethod`, `TaxCountryRegionType`, `TaxCurrencyCode`, `TaxIncludeInTax`, `TaxLimitBase`, `TaxName`, `TaxOnTax`, `TaxPackagingSort`, `TaxPackagingTax`, `TaxPurchaseTax`, `TaxRoundOffType`, `TaxUnit`, `TaxWriteSelection`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxCode` | nvarchar |  | Tax code |
+| `NegativeTax` | int |  | Negative tax |
+| `PrintCode` | nvarchar |  | Print code |
+| `TaxAccountGroup` | nvarchar |  | Tax account group |
+| `TaxJurisdictionCode` | nvarchar |  | Tax jurisdiction code |
+| `TaxPeriod` | nvarchar |  | Tax period |
+| `TaxRoundOff` | numeric |  | Tax round off |
+| `UnrealizedTax` | int |  | Unrealized tax |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxData
+
+Sales tax rates
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxLimitMax`, `TaxLimitMin`, `TaxSubstitutionMarkupValue`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `PrintCode` | nvarchar |  | Print code |
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxFromDate` | datetime |  | Tax from date |
+| `TaxToDate` | datetime |  | Tax to date |
+| `TaxValue` | numeric |  | Tax value |
+| `VATExemptPct` | numeric |  | VAT exempt percent |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+
+## TaxTrans
+
+Posted sales tax transactions
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `UnrealizedTaxExt`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CurrencyCode` | nvarchar |  | Currency code |
+| `EUROTriangulation` | int |  | EURO triangulation |
+| `ExemptCode` | nvarchar |  | Exempt code |
+| `ExemptTax` | int |  | Exempt tax |
+| `HeadingTableId` | int |  | Heading table ID |
+| `IntracomVAT` | int |  | Intracom VAT |
+| `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
+| `InvoiceId` | nvarchar |  | Invoice ID |
+| `JournalNum` | nvarchar |  | Journal number |
+| `PostponeVAT` | int |  | Postpone VAT |
+| `PrintCode` | nvarchar |  | Print code |
+| `RealizedDate` | datetime |  | Realized date |
+| `Source` | int |  | Source |
+| `SourceBaseAmountCur` | numeric |  | Source base amount (transaction currency) |
+| `SourceBaseAmountCurRegulated` | numeric |  | Source base amount (transaction currency) regulated |
+| `SourceCurrencyCode` | nvarchar |  | Source currency code |
+| `SourceDocumentLine` | bigint |  | Source document line |
+| `SourceRecId` | bigint |  | Source record reference |
+| `SourceRegulateAmountCur` | numeric |  | Source regulate amount (transaction currency) |
+| `SourceTableId` | int |  | Source table ID |
+| `SourceTaxAmountCur` | numeric |  | Source tax amount (transaction currency) |
+| `statementId` | nvarchar |  | Statement ID |
+| `TaxAmount` | numeric |  | Tax amount |
+| `TaxAmountCur` | numeric |  | Tax amount (transaction currency) |
+| `TaxAmountRep` | numeric |  | Tax amount reporting currency |
+| `TaxAutogenerated` | int |  | Tax generated automatically |
+| `TaxBaseAmount` | numeric |  | Tax base amount |
+| `TaxBaseAmountCur` | numeric |  | Source base amount (transaction currency) |
+| `TaxBaseAmountRep` | numeric |  | Tax base amount reporting currency |
+| `TaxBaseQty` | numeric |  | Tax base quantity |
+| `TaxBook` | bigint |  | Tax book |
+| `TaxBookSection` | bigint |  | Tax book section |
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxDirection` | int |  | Tax direction |
+| `TaxGroup` | nvarchar |  | Tax group |
+| `TaxInCostPrice` | numeric |  | Tax in cost price |
+| `TaxInCostPriceCur` | numeric |  | Tax in cost price (transaction currency) |
+| `TaxInCostPriceRep` | numeric |  | Tax in cost price reporting currency |
+| `TaxInCostPriceMST` | numeric |  | Tax in cost price (company currency) |
+| `TaxInCostPriceRegulated` | numeric |  | Tax in cost price regulated |
+| `TaxItemGroup` | nvarchar |  | Tax item group |
+| `TaxJurisdictionCode` | nvarchar |  | Tax jurisdiction code |
+| `TaxObligationCompany` | int |  | Tax obligation company |
+| `TaxOrigin` | int |  | Tax origin |
+| `TaxPeriod` | nvarchar |  | Tax period |
+| `TaxPrintDetail` | int |  | Tax print detail |
+| `TaxRepCounter` | int |  | Tax reporting currency counter |
+| `TaxTransRefRecId` | bigint |  | Tax transaction record reference |
+| `TaxValue` | numeric |  | Tax value |
+| `TransDate` | datetime |  | Transaction date |
+| `UnrealizedTax` | int |  | Unrealized tax |
+| `Voucher` | nvarchar |  | Voucher number |
+| `TaxAccountType` | int |  | Tax account type |
+| `TaxID` | bigint |  | Tax ID |
+| `VATExemptPct` | numeric |  | VAT exempt percent |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `JournalNum` | [`LedgerJournalTable`](01-genel-muhasebe.md#ledgerjournaltable) | matches JournalNum |
+| `SourceCurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `SourceDocumentLine` | [`SourceDocumentLine`](01-genel-muhasebe.md#sourcedocumentline) | matches RecId |
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+| `TaxGroup` | [`TaxGroupHeading`](#taxgroupheading) | matches TaxGroup |
+| `TaxItemGroup` | [`TaxItemGroupHeading`](#taxitemgroupheading) | matches TaxItemGroup |
+
+## TaxUncommitted
+
+Taxes of unposted documents
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `CalculationDate`, `ExchangeRateSourceBaseAmountRegulated`, `ExchangeRateSourceRegulateAmount`, `ExchangeRateTaxAmount`, `ExchangeRateTaxBaseAmount`, `HeadingRecId`, `IsOffset`, `ManualInsertedTax`, `OperationLedgerDimension`, `OperationPostingType`, `SourceBaseAmountCurCalculated`, `SourceBaseAmountCurRaw`, `SourceTaxAmountCurReal`, `TaxBaseAmountOrig`, `TaxBaseAmountRaw`, `TaxCodeCombinationId`, `TaxLimitReached`, `TaxReports`, `Warning`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `SourceCurrencyCode` | nvarchar |  | Source currency code |
+| `Company` | nvarchar |  | Company |
+| `CurrencyCode` | nvarchar |  | Currency code |
+| `EUROTriangulation` | int |  | EURO triangulation |
+| `ExchRate` | numeric |  | Exchange rate |
+| `ExchRateSecond` | numeric |  | Exchange rate second |
+| `ExemptTax` | int |  | Exempt tax |
+| `HeadingTableId` | int |  | Heading table ID |
+| `IntracomVAT` | int |  | Intracom VAT |
+| `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
+| `InvoiceId` | nvarchar |  | Invoice ID |
+| `InvoiceRecId` | bigint |  | Invoice record reference |
+| `IsDeleted` | int |  | Is deleted? |
+| `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `NegativeTax` | int |  | Negative tax |
+| `Posted` | int |  | Posted |
+| `PostponeVAT` | int |  | Postpone VAT |
+| `Prepayment` | int |  | Prepayment |
+| `Source` | int |  | Source |
+| `SourceBaseAmountCur` | numeric |  | Source base amount (transaction currency) |
+| `SourceBaseAmountCurRegulated` | numeric |  | Source base amount (transaction currency) regulated |
+| `SourceDocumentLine` | bigint |  | Source document line |
+| `SourceRecId` | bigint |  | Source record reference |
+| `SourceRegulateAmountCur` | numeric |  | Source regulate amount (transaction currency) |
+| `SourceTableId` | int |  | Source table ID |
+| `SourceTaxAmountCur` | numeric |  | Source tax amount (transaction currency) |
+| `TaxAmount` | numeric |  | Tax amount |
+| `TaxAmountCur` | numeric |  | Tax amount (transaction currency) |
+| `TaxAmountRep` | numeric |  | Tax amount reporting currency |
+| `TaxAutogenerated` | int |  | Tax generated automatically |
+| `TaxBaseAmount` | numeric |  | Tax base amount |
+| `TaxBaseAmountCur` | numeric |  | Source base amount (transaction currency) |
+| `TaxBaseAmountRep` | numeric |  | Tax base amount reporting currency |
+| `TaxBaseQty` | numeric |  | Tax base quantity |
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxDirection` | int |  | Tax direction |
+| `TaxGroup` | nvarchar |  | Tax group |
+| `TaxInCostPrice` | numeric |  | Tax in cost price |
+| `TaxInCostPriceCur` | numeric |  | Tax in cost price (transaction currency) |
+| `TaxInCostPriceRep` | numeric |  | Tax in cost price reporting currency |
+| `TaxInCostPriceMST` | numeric |  | Tax in cost price (company currency) |
+| `TaxInCostPriceRegulated` | numeric |  | Tax in cost price regulated |
+| `TaxItemGroup` | nvarchar |  | Tax item group |
+| `TaxOffsetUseTaxLedgerDimension` | bigint |  | Tax offset use tax account |
+| `TaxOrigin` | int |  | Tax origin |
+| `TransDate` | datetime |  | Transaction date |
+| `Txt` | nvarchar |  | Description text |
+| `UnrealizedTax` | int |  | Unrealized tax |
+| `Voucher` | nvarchar |  | Voucher number |
+| `ReportingCurrencyExchRateSecondary` | numeric |  | Reporting currency exchange rate secondary |
+| `ReportingCurrencyExchRate` | numeric |  | Reporting currency exchange rate |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SourceCurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `CurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |
+| `SourceDocumentLine` | [`SourceDocumentLine`](01-genel-muhasebe.md#sourcedocumentline) | matches RecId |
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+| `TaxGroup` | [`TaxGroupHeading`](#taxgroupheading) | matches TaxGroup |
+| `TaxItemGroup` | [`TaxItemGroupHeading`](#taxitemgroupheading) | matches TaxItemGroup |
+
+## TaxGroupHeading
+
+Sales tax groups
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `MCRCity`, `MCRCountry`, `MCRCounty`, `MCRState`, `MCRZipCode`, `SearchField1`, `SearchField2`, `TaxGroupName`, `TaxGroupRounding`, `TaxGroupSetup`, `TaxReverseOnCashDisc`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxGroup` | nvarchar |  | Tax group |
+| `TaxPrintDetail` | int |  | Tax print detail |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxGroupData
+
+Tax codes in a sales tax group
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `UseTax`, `ReverseCharge`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ExemptTax` | int |  | Exempt tax |
+| `IntracomVAT` | int |  | Intracom VAT |
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxExemptCode` | nvarchar |  | Tax exempt code |
+| `TaxGroup` | nvarchar |  | Tax group |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+| `TaxGroup` | [`TaxGroupHeading`](#taxgroupheading) | matches TaxGroup |
+
+## TaxItemGroupHeading
+
+Item sales tax groups
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `EUSalesListType`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Name` | nvarchar |  | Name |
+| `TaxItemGroup` | nvarchar |  | Tax item group |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxOnItem
+
+Tax codes in an item sales tax group
+
+> Company-specific: filter on `DataAreaId`.
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxExemptCode` | nvarchar |  | Tax exempt code |
+| `TaxItemGroup` | nvarchar |  | Tax item group |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+| `TaxItemGroup` | [`TaxItemGroupHeading`](#taxitemgroupheading) | matches TaxItemGroup |
+
+## TaxLedgerAccountGroup
+
+Ledger posting groups for tax
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `CashDiscountIncomingLedgerDimension`, `CashDiscountOutgoingLedgerDimension`, `PennyDifferenceCustomerLedgerDimension`, `PennyDifferenceVendorLedgerDimension`, `TaxFreePercentLedgerDimension`, `TaxIncomingDifferenceLedgerDimension`, `TaxIncomingDiffOffsetLedgerDimension`, `TaxIncomingLedgerDimension`, `TaxOutgoingDifferenceLedgerDimension`, `TaxOutgoingDiffOffsetLedgerDimension`, `TaxOutgoingLedgerDimension`, `TaxUnrealizedPayablesLedgerDimension`, `TaxUnrealizedReceivablesLedgerDimension`, `TaxUseTaxLedgerDimension`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Name` | nvarchar |  | Name |
+| `TaxAccountGroup` | nvarchar |  | Tax account group |
+| `TaxOffsetUseTaxLedgerDimension` | bigint |  | Tax offset use tax account |
+| `TaxReportLedgerDimension` | bigint |  | Tax report account |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxPeriodHead
+
+Sales tax settlement periods
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `PaymentCode`, `UseBatch`, `NotGenerateOffsetTaxTrans`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Name` | nvarchar |  | Name |
+| `PeriodUnit` | int |  | Period unit |
+| `QtyUnit` | int |  | Quantity unit |
+| `TaxAuthority` | nvarchar |  | Tax authority |
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxPeriod` | nvarchar |  | Tax period |
+| `TaxID` | bigint |  | Tax ID |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxReportPeriod
+
+Tax reporting periods
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `LastPageNumPurch`, `LastPageNumSales`, `LastPeriod`, `VersionNum`, `SettlementPeriodInProcessBy`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Closed` | int |  | Closed (date or flag) |
+| `FromDate` | datetime |  | From date |
+| `TaxPeriod` | nvarchar |  | Tax period |
+| `ToDate` | datetime |  | To date |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxReportVoucher
+
+Tax settlement vouchers
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `Corrections`, `TaxRepVersion`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FromDate` | datetime |  | From date |
+| `Reversed` | int |  | Reversed |
+| `TaxPeriod` | nvarchar |  | Tax period |
+| `TaxRepCounter` | int |  | Tax reporting currency counter |
+| `ToDate` | datetime |  | To date |
+| `TraceNum` | nvarchar |  | Trace number |
+| `TransDate` | datetime |  | Transaction date |
+| `Voucher` | nvarchar |  | Voucher number |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxAuthorityAddress
+
+Sales tax authorities
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `PrintBlankPage`, `RoundOffGainLedgerDimension`, `RoundOffLossLedgerDimension`, `RoundOffType`, `SeparateTaxSummary`, `TaxAuthorityId`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
+| `CellularPhone` | nvarchar |  | Cellular phone |
+| `Email` | nvarchar |  | Email |
+| `Location` | bigint |  | Location |
+| `Name` | nvarchar |  | Name |
+| `Pager` | nvarchar |  | Pager |
+| `Phone` | nvarchar |  | Phone |
+| `PhoneLocal` | nvarchar |  | Phone local |
+| `RoundOff` | numeric |  | Round off |
+| `SMS` | nvarchar |  | SMS |
+| `TaxAuthority` | nvarchar |  | Tax authority |
+| `TaxReportLayout` | int |  | Tax report layout |
+| `TeleFax` | nvarchar |  | Fax |
+| `Telex` | nvarchar |  | Telex |
+| `URL` | nvarchar |  | URL |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxExemptCodeTable
+
+Tax exempt codes
+
+> Company-specific: filter on `DataAreaId`.
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Description` | nvarchar |  | Description |
+| `ExemptCode` | nvarchar |  | Exempt code |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxVATNumTable
+
+Tax exempt (VAT) numbers
+
+> Company-specific: filter on `DataAreaId`.
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CountryRegionId` | nvarchar |  | Country/region ID |
+| `Name` | nvarchar |  | Name |
+| `VATNum` | nvarchar |  | VAT number |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CountryRegionId` | [`LogisticsAddressCountryRegion`](22-kurulus-adres.md#logisticsaddresscountryregion) | matches CountryRegionId |
+
+## TaxReportCollection
+
+Sales tax reporting codes
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxCorrections`, `TaxReportField`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Description` | nvarchar |  | Description |
+| `Name` | nvarchar |  | Name |
+| `TaxReportLayout` | int |  | Tax report layout |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxCollectLimit
+
+Lower and upper limits of tax amounts
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxMax`, `TaxMin`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxCode` | nvarchar |  | Tax code |
+| `TaxFromDate` | datetime |  | Tax from date |
+| `TaxToDate` | datetime |  | Tax to date |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TaxCode` | [`TaxTable`](#taxtable) | matches TaxCode |
+
+## TaxParameters
+
+Tax parameters
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `AllowDuplicates`, `CalculatePrinciple`, `CashDiscOnInvoice`, `CheckIntersection`, `ConditionalTax`, `JournalInclTax`, `MandatoryTaxDirection`, `MCRAutoTaxSearch`, `PurchTaxOnOperations`, `ReportAdjustment`, `ReverseOnCashDisc`, `SalesTaxPayableExchangeRateType`, `SalesTaxReceivableExchangeRateType`, `TaxBranchEnabled`, `TaxCalculationDateType`, `TaxLessCashDisc`, `TaxOnOverpayment`, `TaxSpecifyLine`, `FactureJournalFormatMappingID`, `TaxCurConvPath`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Key` | int |  | Key |
+| `TaxGroup` | nvarchar |  | Tax group |
+| `TaxItemGroup` | nvarchar |  | Tax item group |
+| `TaxObligationCompany` | int |  | Tax obligation company |
+| `ValidateTaxCode` | int |  | Validate tax code |
+| `DelayTaxCalculation` | int |  | Delay tax calculation |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `TaxGroup` | [`TaxGroupHeading`](#taxgroupheading) | matches TaxGroup |
+| `TaxItemGroup` | [`TaxItemGroupHeading`](#taxitemgroupheading) | matches TaxItemGroup |
+
+## TaxTransGeneralJournalAccountEntry
+
+Link between a tax transaction and a ledger line
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxTrans`, `TaxTransRelationship`, `TaxUncommitted`, `MonetaryAmountType`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `GeneralJournalAccountEntry` | bigint |  | General journal account entry |
+| `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `AccountingCurrencyAmount` | numeric |  | Amount in company currency |
+| `SubledgerJournalAccountEntry` | bigint |  | Subledger journal account entry |
+| `TransactionCurrency` | nvarchar |  | Transaction currency |
+| `TransactionCurrencyAmount` | numeric |  | Transaction currency amount |
+| `AllocationFactor` | numeric |  | Allocation factor |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `GeneralJournalAccountEntry` | [`GeneralJournalAccountEntry`](01-genel-muhasebe.md#generaljournalaccountentry) | matches RecId |
+| `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |
+| `SubledgerJournalAccountEntry` | [`SubledgerJournalAccountEntry`](01-genel-muhasebe.md#subledgerjournalaccountentry) | matches RecId |
+| `TransactionCurrency` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+
+## TaxWithholdTable
+
+Withholding tax codes
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxWithhold770Form`, `TaxWithholdBaseType`, `TaxWithholdName`, `TaxWithholdReasonCode`, `TaxWithholdRecipient`, `TaxWithholdRoundOff`, `TaxWithholdRoundOffType`, `TaxWithholdServiceType`, `TaxWithholdSource`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CurrencyCode` | nvarchar |  | Currency code |
+| `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `TaxReportLedgerDimension` | bigint |  | Tax report account |
+| `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |
+
+## TaxWithholdData
+
+Withholding tax rates
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxWithholdExclude`, `TaxWithholdFromDate`, `TaxWithholdLimitMax`, `TaxWithholdLimitMin`, `TaxWithholdToDate`, `TaxWithholdValue`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxWithholdGroupHeading
+
+Withholding tax groups
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `TaxWithholdGroupName`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxWithholdGroupData
+
+Codes in a withholding tax group
+
+> Company-specific: filter on `DataAreaId`.
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+## TaxWithholdTrans
+
+Withholding tax transactions
+
+> Company-specific: filter on `DataAreaId`.
+
+> Fields without a description: `CompetenceDate`, `CustTransInvoiceId`, `CustTransPaymId`, `ExemptedAmount`, `InvoiceBaseAmount`, `InvoiceCurrency`, `InvoiceExemptedAmount`, `InvoiceNotTaxableByTreaty`, `InvoiceNotTaxableExpenses`, `InvoiceTaxAmount`, `InvoiceTaxWithholdAmount`, `InvoiceWithholdBaseAmount`, `NotTaxableByTreaty`, `NotTaxableExpenses`, `PaymCompany`, `PaymCurrency`, `PaymExemptedAmount`, `PaymNotTaxableByTreaty`, `PaymNotTaxableExpenses`, `PaymTaxWithholdAmount`, `PaymVendor`, `PaymWithholdBaseAmount`, `Settled`, `SpecTransId`, `TaxExemptedAmount`, `TaxNotTaxableByTreaty`, `TaxNotTaxableExpenses`, `TaxTaxWithholdAmount`, `TaxWithholdAmount`, `TaxWithholdBaseAmount`, `TaxWithholdCurrency`, `VendTransInvoiceId`, `VendTransPaymId`, `VoucherInvoice`, `WithholdBaseAmount`, `TaxWithholdAccumulatedBaseAmount`
+
+**Primary key:** `RecId`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `VendAccount` | nvarchar |  | Vendor account |
+| `CustAccount` | nvarchar |  | Customer account |
+| `Invoice` | nvarchar |  | Invoice |
+| `InvoiceAmount` | numeric |  | Invoice amount |
+| `JournalNum` | nvarchar |  | Journal number |
+| `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `Posted` | int |  | Posted |
+| `SettlementVoucher` | nvarchar |  | Settlement voucher |
+| `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
+| `TransDate` | datetime |  | Transaction date |
+| `Voucher` | nvarchar |  | Voucher number |
+| `DataAreaId` | nvarchar | 4 | Company code |
+| `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VendAccount` | [`VendTable`](05-satici.md#vendtable) | matches AccountNum |
+| `CustAccount` | [`CustTable`](04-musteri.md#custtable) | matches AccountNum |
+| `JournalNum` | [`LedgerJournalTable`](01-genel-muhasebe.md#ledgerjournaltable) | matches JournalNum |
+| `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |

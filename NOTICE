@@ -1,0 +1,19 @@
+Dynamics 365 Finance & Operations Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma Microsoft'un resmî dokümanı değildir. Microsoft Corporation ile bir bağlantısı
+yoktur ve Microsoft tarafından onaylanmamıştır.
+
+Tablo ve alan adları, tipler ve ilişkili tablolar aşağıdaki kaynaktan alındı ve bu rehberin
+biçimine dönüştürüldü (seçildi, ülkelere özel alanlar çıkarıldı, açıklamalar eklendi):
+
+- Common Data Model (microsoft/CDM), schemaDocuments/core/operationsCommon,
+  dd21d715e05ebf740a11356c80b5c3b4c38a89c2
+  Copyright (c) Microsoft Corporation
+  Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+Açıklamalar ve sorgular bu rehber için yazıldı. Kod sayıları Microsoft Learn'deki AX 2012
+başvuru sayfalarından alındı.
+
+Microsoft, Dynamics 365, Dynamics AX, Azure ve SQL Server, Microsoft Corporation'ın
+markalarıdır.

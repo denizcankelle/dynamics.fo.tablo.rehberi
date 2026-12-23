@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMAServiceOrderLine table: Service order lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table SMAServiceOrderLine: Service order lines. Descriptions and types of its 33 fields: ActivityId, ActivityNumber, AgreementId, AgreementLineNum, CurrencyIdCost, DefaultDimension.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SMAServiceOrderLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m18">Service and Asset Management</a></nav>
+<h1><code>SMAServiceOrderLine</code> table</h1>
+<p>Service order lines. Part of the Service and Asset Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ProjCurrencyCode</code>, <code>DateCalculated</code>, <code>DateExecution</code>, <code>DateRangeFrom</code>, <code>DateRangeTo</code>, <code>IsSalesPriceModified</code>, <code>OffsetAccountTypeExpense</code>, <code>ProjTaxGroup</code>, <code>ProjTaxItemGroup</code>, <code>ServiceOrderLineNum</code>, <code>ServiceOrderStatus</code>, <code>TaxGroupExpense</code>, <code>TaxItemGroupExpense</code>, <code>TimeSheetEndTime</code>, <code>TimeSheetStartTime</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityId</code></td><td>Activity ID</td><td>nvarchar</td></tr>
+<tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>AgreementId</code></td><td>Agreement ID</td><td>nvarchar</td></tr>
+<tr><td><code>AgreementLineNum</code></td><td>Agreement line number</td><td>int</td></tr>
+<tr><td><code>CurrencyIdCost</code></td><td>Currency ID cost</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>DescriptionService</code></td><td>Description service</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>Origin</code></td><td>Origin</td><td>int</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td>Project category ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjCostPrice</code></td><td>Project cost price</td><td>numeric</td></tr>
+<tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td>Project line property ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjSalesPrice</code></td><td>Project sales price</td><td>numeric</td></tr>
+<tr><td><code>ProjTransId</code></td><td>Project transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransTxt</code></td><td>Project transaction text</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>ServiceObjectId</code></td><td>Service object ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceObjectRelationId</code></td><td>Service object relation ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceOrderId</code></td><td>Service order ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceTaskId</code></td><td>Service task ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceTimeEndBefore</code></td><td>Service time end before</td><td>int</td></tr>
+<tr><td><code>ServiceTimeStartAfter</code></td><td>Service time start after</td><td>int</td></tr>
+<tr><td><code>SignOff</code></td><td>Sign off</td><td>int</td></tr>
+<tr><td><code>TransactionType</code></td><td>Transaction type</td><td>int</td></tr>
+<tr><td><code>Unit</code></td><td>Unit</td><td>nvarchar</td></tr>
+<tr><td><code>Worker</code></td><td>Worker</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AgreementId</code></td><td><a href="SMAAgreementTable.html"><code>SMAAgreementTable</code></a></td><td>matches AgreementId</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td><a href="ProjCategory.html"><code>ProjCategory</code></a></td><td>matches CategoryId</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
+<tr><td><code>ProjLinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>matches LinePropertyId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/19-servis.md#smaserviceorderline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SMAServiceOrderLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

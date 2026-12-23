@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendTrans table: Vendor transactions | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table VendTrans: Vendor transactions. Descriptions and types of its 81 fields: PostingProfile, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VendTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m4">Accounts Payable</a></nav>
+<h1><code>VendTrans</code> table</h1>
+<p>Vendor transactions. Part of the Accounts Payable module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>RBOVendTrans</code>, <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>Tax1099Amount</code>, <code>Tax1099Date</code>, <code>Tax1099Fields</code>, <code>Tax1099Num</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>TaxInvoicePurchId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
+<tr><td><code>AccountingEvent</code></td><td>Accounting event</td><td>bigint</td></tr>
+<tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
+<tr><td><code>AmountCur</code></td><td>Amount in transaction currency</td><td>numeric</td></tr>
+<tr><td><code>AmountMST</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>Approved</code></td><td>Approved</td><td>int</td></tr>
+<tr><td><code>ApprovedDate</code></td><td>Approved date</td><td>datetime</td></tr>
+<tr><td><code>Approver</code></td><td>Approver</td><td>bigint</td></tr>
+<tr><td><code>Arrival</code></td><td>Arrival</td><td>int</td></tr>
+<tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
+<tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
+<tr><td><code>BankLCImportLine</code></td><td>Bank LC import line</td><td>bigint</td></tr>
+<tr><td><code>BankRemittanceFileId</code></td><td>Bank remittance file ID</td><td>nvarchar</td></tr>
+<tr><td><code>Cancel</code></td><td>Cancel</td><td>int</td></tr>
+<tr><td><code>CashDiscBaseDate</code></td><td>Cash discount base date</td><td>datetime</td></tr>
+<tr><td><code>CashDiscCode</code></td><td>Cash discount code</td><td>nvarchar</td></tr>
+<tr><td><code>Closed</code></td><td>Closed (date or flag)</td><td>datetime</td></tr>
+<tr><td><code>CompanyBankAccountId</code></td><td>Company bank account ID</td><td>nvarchar</td></tr>
+<tr><td><code>Correct</code></td><td>Correct</td><td>int</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DocumentDate</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>DueDate</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>EUROTriangulation</code></td><td>EURO triangulation</td><td>int</td></tr>
+<tr><td><code>ExchAdjustment</code></td><td>Exchange adjustment</td><td>numeric</td></tr>
+<tr><td><code>ExchAdjustmentReporting</code></td><td>Exchange adjustment reporting</td><td>numeric</td></tr>
+<tr><td><code>ExchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecond</code></td><td>Exchange rate second</td><td>numeric</td></tr>
+<tr><td><code>FixedExchRate</code></td><td>Fixed exchange rate</td><td>int</td></tr>
+<tr><td><code>Invoice</code></td><td>Invoice</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceProject</code></td><td>Invoice project</td><td>int</td></tr>
+<tr><td><code>InvoiceReleaseDate</code></td><td>Invoice release date</td><td>datetime</td></tr>
+<tr><td><code>JournalNum</code></td><td>Journal number</td><td>nvarchar</td></tr>
+<tr><td><code>LastExchAdj</code></td><td>Last exchange adjustment</td><td>datetime</td></tr>
+<tr><td><code>LastExchAdjRate</code></td><td>Last exchange adjustment rate</td><td>numeric</td></tr>
+<tr><td><code>LastExchAdjRateReporting</code></td><td>Last exchange adjustment rate reporting</td><td>numeric</td></tr>
+<tr><td><code>LastExchAdjVoucher</code></td><td>Last exchange adjustment voucher</td><td>nvarchar</td></tr>
+<tr><td><code>LastSettleAccountNum</code></td><td>Last settle account number</td><td>nvarchar</td></tr>
+<tr><td><code>LastSettleCompany</code></td><td>Last settle company</td><td>nvarchar</td></tr>
+<tr><td><code>LastSettleDate</code></td><td>Last settle date</td><td>datetime</td></tr>
+<tr><td><code>LastSettleVoucher</code></td><td>Last settle voucher</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetRecid</code></td><td>Offset recid</td><td>bigint</td></tr>
+<tr><td><code>PaymId</code></td><td>Payment ID</td><td>nvarchar</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PaymReference</code></td><td>Payment reference</td><td>nvarchar</td></tr>
+<tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
+<tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
+<tr><td><code>PostingChangeVoucher</code></td><td>Posting change voucher</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfileApprove</code></td><td>Posting profile approve</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfileCancel</code></td><td>Posting profile cancel</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfileClose</code></td><td>Posting profile close</td><td>nvarchar</td></tr>
+<tr><td><code>PostingProfileReOpen</code></td><td>Posting profile re open</td><td>nvarchar</td></tr>
+<tr><td><code>Prepayment</code></td><td>Prepayment</td><td>int</td></tr>
+<tr><td><code>PromissoryNoteID</code></td><td>Promissory note ID</td><td>nvarchar</td></tr>
+<tr><td><code>PromissoryNoteSeqNum</code></td><td>Promissory note sequence number</td><td>int</td></tr>
+<tr><td><code>PromissoryNoteStatus</code></td><td>Promissory note status</td><td>int</td></tr>
+<tr><td><code>ReasonRefRecId</code></td><td>Reason record reference</td><td>bigint</td></tr>
+<tr><td><code>ReleaseDateComment</code></td><td>Release date comment</td><td>nvarchar</td></tr>
+<tr><td><code>RemittanceAddress</code></td><td>Remittance address</td><td>bigint</td></tr>
+<tr><td><code>RemittanceLocation</code></td><td>Remittance location</td><td>bigint</td></tr>
+<tr><td><code>ReportingCurrencyAmount</code></td><td>Reporting currency amount</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyCrossRate</code></td><td>Reporting currency cross rate</td><td>numeric</td></tr>
+<tr><td><code>ReportingExchAdjustmentRealized</code></td><td>Reporting exchange adjustment realized</td><td>numeric</td></tr>
+<tr><td><code>ReportingExchAdjustmentUnrealized</code></td><td>Reporting exchange adjustment unrealized</td><td>numeric</td></tr>
+<tr><td><code>SettleAmountCur</code></td><td>Settle amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>SettleAmountMST</code></td><td>Settle amount (company currency)</td><td>numeric</td></tr>
+<tr><td><code>SettleAmountReporting</code></td><td>Settle amount reporting</td><td>numeric</td></tr>
+<tr><td><code>Settlement</code></td><td>Settlement</td><td>int</td></tr>
+<tr><td><code>ThirdPartyBankAccountId</code></td><td>Third party bank account ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TransType</code></td><td>Transaction type (1 transfer, 2 sales order, 3 purchase order, 4 inventory, 5 production, 6 project, 7 interest, 8 customer, 9 currency revaluation, 12 fixed assets, 13 collection letter, 14 vendor, 15 payment, 16 sales tax, 17 bank)</td><td>int</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>VendExchAdjustmentRealized</code></td><td>Vendor exchange adjustment realized</td><td>numeric</td></tr>
+<tr><td><code>VendExchAdjustmentUnrealized</code></td><td>Vendor exchange adjustment unrealized</td><td>numeric</td></tr>
+<tr><td><code>VendPaymentGroup</code></td><td>Vendor payment group</td><td>nvarchar</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Reporting currency exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Reporting currency exchange rate secondary</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PostingProfile</code></td><td><a href="VendLedger.html"><code>VendLedger</code></a></td><td>matches PostingProfile</td></tr>
+<tr><td><code>AccountingEvent</code></td><td><a href="AccountingEvent.html"><code>AccountingEvent</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>AccountNum</code></td><td><a href="VendTable.html"><code>VendTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>CashDiscCode</code></td><td><a href="CashDisc.html"><code>CashDisc</code></a></td><td>matches CashDiscCode</td></tr>
+<tr><td><code>CompanyBankAccountId</code></td><td><a href="BankAccountTable.html"><code>BankAccountTable</code></a></td><td>matches AccountID</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>JournalNum</code></td><td><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a></td><td>matches JournalNum</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="VendPaymModeTable.html"><code>VendPaymModeTable</code></a></td><td>matches PaymMode</td></tr>
+<tr><td><code>PaymTermId</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>matches PaymTermId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="VendTransOpen.html"><code>VendTransOpen</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/05-satici.md#vendtrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VendTrans.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

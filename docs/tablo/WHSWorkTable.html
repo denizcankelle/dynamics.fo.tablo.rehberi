@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSWorkTable tablosu: Depo işi başlığı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 WHSWorkTable tablosu: Depo işi başlığı. 43 alanın Türkçe açıklaması ve tipi: ActualTime, AutoExecute, CombinedWorkId, ContainerId, CycleCountPlanOverview, DispositionCode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSWorkTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m14">Depo Yönetimi</a></nav>
+<h1><code>WHSWorkTable</code> tablosu</h1>
+<p>Depo işi başlığı. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>HasWorkLineLoadLineDetails</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActualTime</code></td><td>Gerçekleşen süre</td><td>numeric</td></tr>
+<tr><td><code>AutoExecute</code></td><td>Otomatik çalıştır</td><td>int</td></tr>
+<tr><td><code>CombinedWorkId</code></td><td>Birleşik iş</td><td>nvarchar</td></tr>
+<tr><td><code>ContainerId</code></td><td>Koli veya konteyner numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CycleCountPlanOverview</code></td><td>Döngüsel sayım planı</td><td>bigint</td></tr>
+<tr><td><code>DispositionCode</code></td><td>İade değerlendirme kodu</td><td>nvarchar</td></tr>
+<tr><td><code>EstimatedTime</code></td><td>Tahmini süre</td><td>numeric</td></tr>
+<tr><td><code>Frozen</code></td><td>Dondurulmuş</td><td>int</td></tr>
+<tr><td><code>InventJournalId</code></td><td>Stok günlüğü numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>LoadId</code></td><td>Yük numarası</td><td>nvarchar</td></tr>
+<tr><td><code>LockedUser</code></td><td>Kilitleyen kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>OrderNum</code></td><td>Sipariş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Sevkiyat numarası</td><td>nvarchar</td></tr>
+<tr><td><code>TargetLicensePlateId</code></td><td>Hedef palet plakası</td><td>nvarchar</td></tr>
+<tr><td><code>TransTxt</code></td><td>Hareket metni</td><td>nvarchar</td></tr>
+<tr><td><code>UserManuallyAssigned</code></td><td>Elle atandı</td><td>int</td></tr>
+<tr><td><code>UseWorkForWaveReplen</code></td><td>Dalga ikmalinde iş kullan</td><td>int</td></tr>
+<tr><td><code>WaveId</code></td><td>Dalga numarası</td><td>nvarchar</td></tr>
+<tr><td><code>WorkBuildId</code></td><td>İş oluşturma kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCancelledByUser</code></td><td>İşi iptal eden kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCancelledUTCDateTime</code></td><td>İşin iptal zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkClosedUTCDateTime</code></td><td>İşin kapanış zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkCountError</code></td><td>Sayım işi hatası</td><td>nvarchar</td></tr>
+<tr><td><code>WorkCreatedBy</code></td><td>İşi oluşturan</td><td>nvarchar</td></tr>
+<tr><td><code>WorkId</code></td><td>İş numarası (depo)</td><td>nvarchar</td></tr>
+<tr><td><code>WorkInProcessUTCDateTime</code></td><td>İşin başlama zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkIsMultiSKU</code></td><td>İşte birden çok stok var</td><td>int</td></tr>
+<tr><td><code>WorkManuallyCompletedBy</code></td><td>İşi elle tamamlayan</td><td>nvarchar</td></tr>
+<tr><td><code>WorkPoolId</code></td><td>İş havuzu</td><td>nvarchar</td></tr>
+<tr><td><code>WorkPriority</code></td><td>İş önceliği</td><td>int</td></tr>
+<tr><td><code>WorkStatus</code></td><td>İşin durumu</td><td>int</td></tr>
+<tr><td><code>WorkTemplateCode</code></td><td>İş şablonu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>WorkTransType</code></td><td>İşin hareket türü</td><td>int</td></tr>
+<tr><td><code>CancelReplenWhenDemandCanceled</code></td><td>Talep iptal olunca ikmali iptal et</td><td>int</td></tr>
+<tr><td><code>ReplenishmentDependentWorkBlockingPolicy</code></td><td>İkmale bağlı işi engelleme ilkesi</td><td>int</td></tr>
+<tr><td><code>IsPartialCycleCountWork</code></td><td>Kısmi sayım işi mi?</td><td>int</td></tr>
+<tr><td><code>ImmediateReplenishmentUnitId</code></td><td>Anında ikmal birimi</td><td>nvarchar</td></tr>
+<tr><td><code>InventQualityOrderId</code></td><td>Kalite emri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ClusterProfileId</code></td><td>Küme profili</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>InventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>SiteId ile eşleşir</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>LoadId ile eşleşir</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>ShipmentId ile eşleşir</td></tr>
+<tr><td><code>WaveId</code></td><td><a href="WHSWaveTable.html"><code>WHSWaveTable</code></a></td><td>WaveId ile eşleşir</td></tr>
+<tr><td><code>InventQualityOrderId</code></td><td><a href="InventQualityOrderTable.html"><code>InventQualityOrderTable</code></a></td><td>QualityOrderId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WHSWorkLine.html"><code>WHSWorkLine</code></a>, <a href="WHSWorkInventTrans.html"><code>WHSWorkInventTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/15-depo.md#whsworktable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WHSWorkTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

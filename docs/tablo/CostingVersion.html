@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CostingVersion tablosu: Maliyetlendirme sürümleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 CostingVersion tablosu: Maliyetlendirme sürümleri. 8 alanın Türkçe açıklaması ve tipi: Blocked, CostingType, InventSiteId, Name, PriceAllocateMarkup, VersionId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CostingVersion.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CostingVersion.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CostingVersion.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CostingVersion", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CostingVersion.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>CostingVersion</code> tablosu</h1>
+<p>Maliyetlendirme sürümleri. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AllowCost</code>, <code>AllowPurch</code>, <code>AllowSales</code>, <code>BlockActivation</code>, <code>BOMCalcExplosionMode</code>, <code>BOMCalcFallBack</code>, <code>BOMCalcRestrict</code>, <code>BOMCalcRun</code>, <code>BOMCostPriceModel</code>, <code>BOMCostProfitSet</code>, <code>BOMFallBackVersion</code>, <code>DefaultDate</code>, <code>LastActivation</code>, <code>LastUpdate</code>, <code>PurchCalcRun</code>, <code>PurchPriceModel</code>, <code>RecordRestrict</code>, <code>RoundOffCalculation</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Blocked</code></td><td>Bloke durumu</td><td>int</td></tr>
+<tr><td><code>CostingType</code></td><td>Maliyetlendirme türü</td><td>int</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PriceAllocateMarkup</code></td><td>Fiyata masraf dağıt</td><td>int</td></tr>
+<tr><td><code>VersionId</code></td><td>Sürüm kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>InventSiteId</code></td><td><a href="InventSite.html"><code>InventSite</code></a></td><td>SiteId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#costingversion">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CostingVersion.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

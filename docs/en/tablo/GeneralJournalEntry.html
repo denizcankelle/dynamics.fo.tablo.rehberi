@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeneralJournalEntry table: General journal entry header (posted) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table GeneralJournalEntry: General journal entry header (posted). Descriptions and types of its 19 fields: AccountingDate, AcknowledgementDate, DocumentDate, DocumentNumber, FiscalCalendarPeriod, FiscalCalendarYear.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/GeneralJournalEntry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/GeneralJournalEntry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/GeneralJournalEntry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GeneralJournalEntry", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/GeneralJournalEntry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>GeneralJournalEntry</code> table</h1>
+<p>General journal entry header (posted). Part of the General Ledger module in the Dynamics 365 database.</p>
+<p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccountingDate</code></td><td>Accounting date</td><td>datetime</td></tr>
+<tr><td><code>AcknowledgementDate</code></td><td>Acknowledgement date</td><td>datetime</td></tr>
+<tr><td><code>DocumentDate</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>DocumentNumber</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>FiscalCalendarPeriod</code></td><td>Fiscal calendar period</td><td>bigint</td></tr>
+<tr><td><code>FiscalCalendarYear</code></td><td>Fiscal calendar year</td><td>bigint</td></tr>
+<tr><td><code>JournalCategory</code></td><td>Journal category</td><td>int</td></tr>
+<tr><td><code>JournalNumber</code></td><td>Journal number</td><td>nvarchar</td></tr>
+<tr><td><code>Ledger</code></td><td>Ledger</td><td>bigint</td></tr>
+<tr><td><code>PostingLayer</code></td><td>Posting layer (0 current, 1 operations, 2 tax) *</td><td>int</td></tr>
+<tr><td><code>SubledgerJournalEntry</code></td><td>Subledger journal entry</td><td>bigint</td></tr>
+<tr><td><code>TransferId</code></td><td>Transfer ID</td><td>bigint</td></tr>
+<tr><td><code>SubledgerVoucher</code></td><td>Subledger voucher</td><td>nvarchar</td></tr>
+<tr><td><code>SubledgerVoucherDataAreaId</code></td><td>Subledger voucher data area ID</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerEntryJournal</code></td><td>Ledger entry journal</td><td>bigint</td></tr>
+<tr><td><code>LedgerPostingJournal</code></td><td>Ledger posting journal</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerPostingJournalDataAreaId</code></td><td>Ledger posting journal data area ID</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetSourceLedgerEntryPosted</code></td><td>Budget source ledger entry posted</td><td>bigint</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FiscalCalendarPeriod</code></td><td><a href="FiscalCalendarPeriod.html"><code>FiscalCalendarPeriod</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>FiscalCalendarYear</code></td><td><a href="FiscalCalendarYear.html"><code>FiscalCalendarYear</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>Ledger</code></td><td><a href="Ledger.html"><code>Ledger</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LedgerEntryJournal</code></td><td><a href="LedgerEntryJournal.html"><code>LedgerEntryJournal</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GeneralJournalAccountEntry.html"><code>GeneralJournalAccountEntry</code></a>, <a href="SubledgerVoucherGeneralJournalEntry.html"><code>SubledgerVoucherGeneralJournalEntry</code></a>, <a href="BudgetTransactionLine.html"><code>BudgetTransactionLine</code></a>, <a href="CustInterestTrans.html"><code>CustInterestTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#generaljournalentry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GeneralJournalEntry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

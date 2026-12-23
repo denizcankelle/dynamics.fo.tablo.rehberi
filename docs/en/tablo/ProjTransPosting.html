@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjTransPosting table: Ledger postings of project transactions | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProjTransPosting: Ledger postings of project transactions. Descriptions and types of its 26 fields: ActivityNumber, AmountMst, CategoryId, DefaultDimension, InventTransId, LedgerDimension.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjTransPosting.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjTransPosting.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjTransPosting.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjTransPosting", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjTransPosting.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m17">Project Management</a></nav>
+<h1><code>ProjTransPosting</code> table</h1>
+<p>Ledger postings of project transactions. Part of the Project Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>costSales</code>, <code>EmplItemId</code>, <code>LedgerOrigin</code>, <code>ProjType</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>AmountMst</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>CategoryId</code></td><td>Category ID</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LedgerTransDate</code></td><td>Ledger transaction date</td><td>datetime</td></tr>
+<tr><td><code>PaymentDate</code></td><td>Payment date</td><td>datetime</td></tr>
+<tr><td><code>PaymentStatus</code></td><td>Payment status</td><td>int</td></tr>
+<tr><td><code>PostingType</code></td><td>Posting type</td><td>int</td></tr>
+<tr><td><code>ProjAdjustRefId</code></td><td>Project adjust reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjFundingSource</code></td><td>Project funding source</td><td>bigint</td></tr>
+<tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransDate</code></td><td>Project transaction date</td><td>datetime</td></tr>
+<tr><td><code>ProjTransType</code></td><td>Project transaction type</td><td>int</td></tr>
+<tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>Resource</code></td><td>Resource</td><td>bigint</td></tr>
+<tr><td><code>ResourceCategory</code></td><td>Resource category</td><td>bigint</td></tr>
+<tr><td><code>SubscriptionId</code></td><td>Subscription ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionOrigin</code></td><td>Transaction origin</td><td>int</td></tr>
+<tr><td><code>TransId</code></td><td>Transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>Worker</code></td><td>Worker</td><td>bigint</td></tr>
+<tr><td><code>WorkerLegalEntity</code></td><td>Worker legal entity</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ProjFundingSource</code></td><td><a href="ProjFundingSource.html"><code>ProjFundingSource</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projtransposting">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProjTransPosting.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

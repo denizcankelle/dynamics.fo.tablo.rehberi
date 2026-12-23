@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailParameters table: Commerce parameters | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table RetailParameters: Commerce parameters. Descriptions and types of its 23 fields: PrePaymentLedgerJournalName, autoSettle, detailSummary, ExpirationDate, GiftCardCompany, GiftcardItem.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailParameters.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailParameters.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailParameters.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RetailParameters", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailParameters.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m20">Retail and Commerce</a></nav>
+<h1><code>RetailParameters</code> table</h1>
+<p>Commerce parameters. Part of the Retail and Commerce module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>mixAndMatchActivityType</code>, <code>AccountExportProfile</code>, <code>aggregateBeforePosting</code>, <code>ApplyDiscountsToPriceKeyedIn</code>, <code>ApplyDiscountsToPriceOverrides</code>, <code>BuyersPushRespectAssortments</code>, <code>CancellationCharge</code>, <code>CancellationChargeCode</code>, <code>CrossDockingRespectAssortments</code>, <code>defaultCustomerPosting</code>, <code>defaultInventJournalName</code>, <code>DefaultJournalName4CategoryPrice</code>, <code>DefaultOrdertype</code>, <code>DefaultRCashJournalName</code>, <code>DiscountAccountLedgerDimension</code>, <code>DiscountAlgorithmMode</code>, <code>discountOfferActivityType</code>, <code>EANLicenseNo</code>, <code>ElectronicDeliveryModeCode</code>, <code>EventNotificationProfileId</code>, <code>GiftCardLedgerJournalName</code>, <code>InventLocationIdForInventory</code>, <code>InventLocationIdForPurchaseOrder</code>, <code>InventLocationIdForSalesOrder</code>, <code>ItemLabelLastAction</code>, <code>ItemLabelsForNegativeStock</code>, <code>itemSalesStatisticsOn</code>, <code>JournalNameForKitPricing</code>, <code>ledgerAccountType</code>, <code>MaxBestDealStepCount</code>, <code>maxSalesOrdersPerTask</code>, <code>MCRGiftCardVoidJournalName</code>, <code>MinimumDepositForSalesOrder</code>, <code>MinimumPasswordLength</code>, <code>multibuyActivityType</code>, <code>NumberOfPasswordsRemembered</code>, <code>OverRideSystemLookup</code>, <code>parallelSOPosting</code>, <code>paymentStatistics</code>, <code>PickUpDeliveryModeCode</code>, <code>postBankedSum</code>, <code>postCustDisc</code>, <code>postInfocodeDisc</code>, <code>postLineDisc</code>, <code>postPeriodicDisc</code>, <code>PostSafeSum</code>, <code>postSalesOrderWhenPaid</code>, <code>postTotalDisc</code>, <code>receiptEmailFilename</code>, <code>receiptEmailSubject</code>, <code>receiptEmailText</code>, <code>receiptOption</code>, <code>ReplenishmentAssortmentsCoverageDays</code>, <code>RequireNumericChar</code>, <code>RequireSpecialChar</code>, <code>RequireUppercase</code>, <code>ShelfLabelLastAction</code>, <code>ShippingChargeCode</code>, <code>staffStatistics</code>, <code>systemInUse</code>, <code>terminalStatistics</code>, <code>TotalDiscountLedgerDimension</code>, <code>UseDefaultLedgerAccount</code>, <code>WishListInvitationEmailId</code>, <code>GiftCardClosingLedgerDimension</code>, <code>ItemLabelSetupMissingAction</code>, <code>UseGiftCardPolicies</code>, <code>LockoutThreshold</code>, <code>LockoutDuration</code>, <code>LoginCounterResetDuration</code>, <code>PasswordExpiryInterval</code>, <code>PasswordExpiryNotificationThreshold</code>, <code>RefundShippingAmtWithoutAppr</code>, <code>RefundShippingCharges</code>, <code>RecommendationsModelId</code>, <code>RecommendationsModelName</code>, <code>EnableProductRecommendations</code>, <code>RecommendationsActiveBuildType</code>, <code>RecommendationsActiveBuildCreatedDate</code>, <code>FbtModelId</code>, <code>FbtModelName</code>, <code>FbtActiveBuildType</code>, <code>FbtActiveBuildCreatedDate</code>, <code>HoldTogetherForDiscountRounding</code>, <code>CarryOutDeliveryModeCode</code>, <code>CustomerAttributeGroup</code>, <code>ClientBookAttributeGroup</code>, <code>CouponBarcodeSetupId</code>, <code>SAFTERFileFormatMappingId</code>, <code>DisableCountingRequired</code>, <code>GrandTotalJournalArchiveERFileFormatMappingId</code>, <code>MaxNumberOfStatementsPostInParallel</code>, <code>MaxNumberOfThreadsCustomerOrder</code>, <code>AggregatedTransactionsBundleSize</code>, <code>AllowExchangeOnReturnOrders</code>, <code>AllowConcludeGiftCardTransactionsWhenOffline</code>, <code>TaxCalculationBehavior</code>, <code>UseAdvancedAutoCharges</code>, <code>GiftCardInquiryPrintHistoryCount</code>, <code>DisableTransactionConsistencyChecker</code>, <code>EnableReturnsForMultipleOrderInvoices</code>, <code>MaxNumberOfThreadsConsistencyChecker</code>, <code>ChargeOverrideReasonCode</code>, <code>PostPeriodicDiscountForOrders</code>, <code>UseRTSForOnlineOrderCreation</code>, <code>UseFinancialDimensionFromReturnStore</code>, <code>UseSessionDateForCalculatingPricesAndDiscounts</code>, <code>DefaultBatchIdOnSaleForCustomerOrder</code>, <code>UseDefaultBatchIdOnSaleForCustomerOrder</code>, <code>UseDefaultBatchIdOnSaleForCashAndCarrySales</code>, <code>DefaultBatchIdOnSaleForCashAndCarrySales</code>, <code>DisablePostRoundingDifference</code>, <code>ShowOnlyCarrierOptionsForShipOrders</code>, <code>AsyncOrdersEditHoldCode</code>, <code>TenderLedgerDimension</code>, <code>EnableChannelReturnPolicies</code>, <code>StmtAutoSettleCustomerDeposit</code>, <code>CustomerOrderTaxCalculationBehavior</code>, <code>AllowConcludeCreditMemoTransactionsWhenOffline</code>, <code>StmtUseChannelCashManagementReconciliation</code>, <code>InventoryAvailabilityQuantityReturnType</code>, <code>UseSalesStoreDimensions</code>, <code>InventoryEnableAutomaticValidation</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PrePaymentLedgerJournalName</code></td><td>Pre payment ledger journal name</td><td>nvarchar</td></tr>
+<tr><td><code>autoSettle</code></td><td>Auto settle</td><td>int</td></tr>
+<tr><td><code>detailSummary</code></td><td>Detail summary</td><td>int</td></tr>
+<tr><td><code>ExpirationDate</code></td><td>Expiration date</td><td>int</td></tr>
+<tr><td><code>GiftCardCompany</code></td><td>Gift card company</td><td>nvarchar</td></tr>
+<tr><td><code>GiftcardItem</code></td><td>Giftcard item</td><td>nvarchar</td></tr>
+<tr><td><code>key</code></td><td>Key</td><td>int</td></tr>
+<tr><td><code>MixMatchLedgerDimension</code></td><td>Mix match account</td><td>bigint</td></tr>
+<tr><td><code>MultiBuyLedgerDimension</code></td><td>Multi buy account</td><td>bigint</td></tr>
+<tr><td><code>OfferLedgerDimension</code></td><td>Offer account</td><td>bigint</td></tr>
+<tr><td><code>Payment</code></td><td>Terms of payment</td><td>nvarchar</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PrepaymentLedgerDimension</code></td><td>Prepayment account</td><td>bigint</td></tr>
+<tr><td><code>ReturnDispositionCodeId</code></td><td>Return disposition code ID</td><td>nvarchar</td></tr>
+<tr><td><code>ThresholdLedgerDimension</code></td><td>Threshold account</td><td>bigint</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>bigint</td></tr>
+<tr><td><code>ReserveInventoryDuringStatementCalculation</code></td><td>Reserve inventory during statement calculation</td><td>int</td></tr>
+<tr><td><code>TaxOnGiftCards</code></td><td>Tax on gift cards</td><td>int</td></tr>
+<tr><td><code>RecalculateDimensionsOnPostingError</code></td><td>Recalculate dimensions on posting error</td><td>int</td></tr>
+<tr><td><code>SkipAggregationForReturns</code></td><td>Skip aggregation for returns</td><td>int</td></tr>
+<tr><td><code>IgnoreReturnLink</code></td><td>Ignore return link</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Payment</code></td><td><a href="PaymTerm.html"><code>PaymTerm</code></a></td><td>matches PaymTermId</td></tr>
+<tr><td><code>PaymMode</code></td><td><a href="CustPaymModeTable.html"><code>CustPaymModeTable</code></a></td><td>matches PaymMode</td></tr>
+<tr><td><code>ReturnDispositionCodeId</code></td><td><a href="ReturnDispositionCode.html"><code>ReturnDispositionCode</code></a></td><td>matches DispositionCodeId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/21-perakende.md#retailparameters">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RetailParameters.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

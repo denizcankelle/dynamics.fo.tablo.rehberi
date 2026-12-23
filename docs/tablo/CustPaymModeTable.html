@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CustPaymModeTable tablosu: Müşteri ödeme yöntemleri | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 CustPaymModeTable tablosu: Müşteri ödeme yöntemleri. 28 alanın Türkçe açıklaması ve tipi: AccountType, BankTransType, ClassId, ClassIdFileAnalyze, ClassIdRemittance, ClassIdReturn.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPaymModeTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPaymModeTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPaymModeTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CustPaymModeTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPaymModeTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m3">Müşteri ve Alacaklar</a></nav>
+<h1><code>CustPaymModeTable</code> tablosu</h1>
+<p>Müşteri ödeme yöntemleri. Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankCustPaymIdTable</code>, <code>ClassIdIn</code>, <code>IsSEPA</code>, <code>PDCClearingPosting</code>, <code>ERFormatMappingID</code>, <code>UseGERConfiguration</code>, <code>ERModelMappingTable</code>, <code>UseGERImport</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountType</code></td><td>Hesap türü</td><td>int</td></tr>
+<tr><td><code>BankTransType</code></td><td>Banka hareket türü</td><td>nvarchar</td></tr>
+<tr><td><code>ClassId</code></td><td>Sınıf kimliği</td><td>int</td></tr>
+<tr><td><code>ClassIdFileAnalyze</code></td><td>Dosya çözümleme sınıfı</td><td>int</td></tr>
+<tr><td><code>ClassIdRemittance</code></td><td>Gönderi dosyası sınıfı</td><td>int</td></tr>
+<tr><td><code>ClassIdReturn</code></td><td>Dönüş dosyası sınıfı</td><td>int</td></tr>
+<tr><td><code>DimCtrl</code></td><td>Boyut denetimi</td><td>int</td></tr>
+<tr><td><code>DimensionAttributeSet</code></td><td>Finansal boyut kümesi</td><td>bigint</td></tr>
+<tr><td><code>DimUse</code></td><td>Boyutun kullanımı</td><td>int</td></tr>
+<tr><td><code>DiscGraceDays</code></td><td>İndirim için ek gün</td><td>int</td></tr>
+<tr><td><code>ExportOnInvoice</code></td><td>Faturada ihracat nedeni göster</td><td>int</td></tr>
+<tr><td><code>FurtherPosting</code></td><td>İleri kayıt</td><td>int</td></tr>
+<tr><td><code>InterCompanyLedgerDimension</code></td><td>Şirketler arası hesap</td><td>bigint</td></tr>
+<tr><td><code>LastSequenceNumber</code></td><td>Son sıra numarası</td><td>int</td></tr>
+<tr><td><code>LastSequenceNumDate</code></td><td>Son sıra numarası tarihi</td><td>datetime</td></tr>
+<tr><td><code>LastSequenceNumToday</code></td><td>Bugünkü son sıra numarası</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentLedgerDimension</code></td><td>Ödeme hesabı ve boyutları</td><td>bigint</td></tr>
+<tr><td><code>PaymentType</code></td><td>Ödeme türü</td><td>int</td></tr>
+<tr><td><code>PaymJournalNameId</code></td><td>Ödeme günlüğü adı</td><td>nvarchar</td></tr>
+<tr><td><code>PaymMode</code></td><td>Ödeme yöntemi</td><td>nvarchar</td></tr>
+<tr><td><code>PaymOnInvoice</code></td><td>Faturada ödeme bilgisi</td><td>int</td></tr>
+<tr><td><code>PaymStatus</code></td><td>Ödemenin durumu</td><td>int</td></tr>
+<tr><td><code>PaymSumBy</code></td><td>Ödemeleri toplama ölçütü</td><td>int</td></tr>
+<tr><td><code>TypeOfDraft</code></td><td>Senet türü</td><td>int</td></tr>
+<tr><td><code>DirectDebit</code></td><td>Doğrudan borçlandırma</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DimensionAttributeSet</code></td><td><a href="DimensionAttributeSet.html"><code>DimensionAttributeSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>PaymJournalNameId</code></td><td><a href="LedgerJournalName.html"><code>LedgerJournalName</code></a></td><td>JournalName ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="CustTable.html"><code>CustTable</code></a>, <a href="CustTrans.html"><code>CustTrans</code></a>, <a href="CustInvoiceTable.html"><code>CustInvoiceTable</code></a>, <a href="CustInvoiceTemplate.html"><code>CustInvoiceTemplate</code></a>, <a href="SalesTable.html"><code>SalesTable</code></a>, <a href="SalesQuotationTable.html"><code>SalesQuotationTable</code></a>, <a href="RetailChannelTable.html"><code>RetailChannelTable</code></a>, <a href="RetailParameters.html"><code>RetailParameters</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/04-musteri.md#custpaymmodetable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CustPaymModeTable.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTransOrigin tablosu: Stok hareketinin kaynağı (belge ve lot kimliği) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventTransOrigin tablosu: Stok hareketinin kaynağı (belge ve lot kimliği). 6 alanın Türkçe açıklaması ve tipi: InventTransId, ItemId, Party, IsExcludedFromInventoryValue, DataAreaId, RecId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransOrigin.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransOrigin.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransOrigin.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTransOrigin", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransOrigin.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventTransOrigin</code> tablosu</h1>
+<p>Stok hareketinin kaynağı (belge ve lot kimliği). Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ItemInventDimId</code>, <code>ReferenceCategory</code>, <code>ReferenceId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
+<tr><td><code>IsExcludedFromInventoryValue</code></td><td>Stok değerine dahil değil mi?</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>Party</code></td><td><a href="DirPartyTable.html"><code>DirPartyTable</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="InventTrans.html"><code>InventTrans</code></a>, <a href="InventTransPosting.html"><code>InventTransPosting</code></a>, <a href="ReqTrans.html"><code>ReqTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventtransorigin">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventTransOrigin.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

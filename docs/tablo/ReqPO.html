@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReqPO tablosu: Planlı siparişler | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ReqPO tablosu: Planlı siparişler. 43 alanın Türkçe açıklaması ve tipi: BOMRouteCreated, CalendarDays, CostAmount, CovInventDimId, IntvMth, IntvQr.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqPO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqPO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqPO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ReqPO", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqPO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m16">Ana Planlama</a></nav>
+<h1><code>ReqPO</code> tablosu</h1>
+<p>Planlı siparişler. Dynamics 365 veritabanında, Ana Planlama modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BOMRouteCreated</code></td><td>Ürün ağacı ve rota oluşturuldu</td><td>int</td></tr>
+<tr><td><code>CalendarDays</code></td><td>Takvim günü olarak süre</td><td>int</td></tr>
+<tr><td><code>CostAmount</code></td><td>Maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CovInventDimId</code></td><td>Karşılama stok boyutu</td><td>nvarchar</td></tr>
+<tr><td><code>IntvMth</code></td><td>Aralık (ay)</td><td>int</td></tr>
+<tr><td><code>IntvQr</code></td><td>Aralık (üç ay)</td><td>int</td></tr>
+<tr><td><code>IntvWk</code></td><td>Aralık (hafta)</td><td>int</td></tr>
+<tr><td><code>IsDerivedDirectly</code></td><td>Doğrudan türetildi mi?</td><td>int</td></tr>
+<tr><td><code>IsForecastPurch</code></td><td>Satınalma tahmini mi?</td><td>int</td></tr>
+<tr><td><code>ItemBomId</code></td><td>Stokun ürün ağacı</td><td>nvarchar</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td>Alıcı grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemGroupId</code></td><td>Stok grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemRouteId</code></td><td>Stokun rotası</td><td>nvarchar</td></tr>
+<tr><td><code>LeadTime</code></td><td>Tedarik süresi</td><td>int</td></tr>
+<tr><td><code>PdsCWReqQty</code></td><td>İhtiyaç miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PlanVersion</code></td><td>Plan sürümü</td><td>bigint</td></tr>
+<tr><td><code>PmfBulkOrd</code></td><td>Dökme emir</td><td>int</td></tr>
+<tr><td><code>PmfPlanningItemId</code></td><td>Planlama stoku</td><td>nvarchar</td></tr>
+<tr><td><code>PMFSequenced</code></td><td>Sıralandı</td><td>int</td></tr>
+<tr><td><code>PmfYieldPct</code></td><td>Verim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>Product</code></td><td>Ürün</td><td>bigint</td></tr>
+<tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchQty</code></td><td>Satınalma miktarı</td><td>numeric</td></tr>
+<tr><td><code>PurchUnit</code></td><td>Satınalma birimi</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>RefId</code></td><td>Referans numarası</td><td>nvarchar</td></tr>
+<tr><td><code>RefType</code></td><td>Referans türü bilgisi</td><td>int</td></tr>
+<tr><td><code>ReqDate</code></td><td>İhtiyaç tarihi</td><td>datetime</td></tr>
+<tr><td><code>ReqDateDlv</code></td><td>İstenen teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>ReqDateOrder</code></td><td>İstenen sipariş tarihi</td><td>datetime</td></tr>
+<tr><td><code>ReqPOStatus</code></td><td>Planlı sipariş durumu</td><td>int</td></tr>
+<tr><td><code>ReqTime</code></td><td>İhtiyaç saati</td><td>int</td></tr>
+<tr><td><code>ReqTimeOrder</code></td><td>Sipariş saati</td><td>int</td></tr>
+<tr><td><code>RouteJobsUpdated</code></td><td>Rota işleri güncellendi</td><td>int</td></tr>
+<tr><td><code>SchedFromDate</code></td><td>Plan başlangıcı</td><td>datetime</td></tr>
+<tr><td><code>SchedMethod</code></td><td>Planlama yöntemi</td><td>int</td></tr>
+<tr><td><code>SchedToDate</code></td><td>Plan bitişi</td><td>datetime</td></tr>
+<tr><td><code>TransferId</code></td><td>Transfer emri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VendGroupId</code></td><td>Satıcı grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VendId</code></td><td>Satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CovInventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemBuyerGroupId</code></td><td><a href="InventBuyerGroup.html"><code>InventBuyerGroup</code></a></td><td>Group ile eşleşir</td></tr>
+<tr><td><code>ItemGroupId</code></td><td><a href="InventItemGroup.html"><code>InventItemGroup</code></a></td><td>ItemGroupId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>ItemRouteId</code></td><td><a href="RouteTable.html"><code>RouteTable</code></a></td><td>RouteId ile eşleşir</td></tr>
+<tr><td><code>PmfPlanningItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>Product</code></td><td><a href="EcoResProduct.html"><code>EcoResProduct</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>PurchId ile eşleşir</td></tr>
+<tr><td><code>TransferId</code></td><td><a href="InventTransferTable.html"><code>InventTransferTable</code></a></td><td>TransferId ile eşleşir</td></tr>
+<tr><td><code>VendGroupId</code></td><td><a href="VendGroup.html"><code>VendGroup</code></a></td><td>VendGroup ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/17-planlama.md#reqpo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ReqPO.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

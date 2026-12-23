@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SalesParmLine table: Line data of order posting | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table SalesParmLine: Line data of order posting. Descriptions and types of its 36 fields: changedManually, closed, Complete, CustAccount, DeliveryName, DeliveryPostalAddress.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesParmLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesParmLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesParmLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SalesParmLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesParmLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m8">Sales</a></nav>
+<h1><code>SalesParmLine</code> table</h1>
+<p>Line data of order posting. Part of the Sales module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>DeliverNow</code>, <code>PdsCWPreviousDeliverNow</code>, <code>PreviousDeliverNow</code>, <code>SalesLineRecId</code>, <code>BillSchFromBillingSchedules</code>, <code>BillSchFromBillingSchedulesNotProcessed</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>changedManually</code></td><td>Changed manually</td><td>int</td></tr>
+<tr><td><code>closed</code></td><td>Closed (date or flag)</td><td>int</td></tr>
+<tr><td><code>Complete</code></td><td>Complete</td><td>int</td></tr>
+<tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Delivery name</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventNow</code></td><td>Inventory now</td><td>numeric</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LineAmount</code></td><td>Line amount</td><td>numeric</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>OrigSalesId</code></td><td>Original sales ID</td><td>nvarchar</td></tr>
+<tr><td><code>PackingUnit</code></td><td>Packing unit</td><td>nvarchar</td></tr>
+<tr><td><code>PackingUnitQty</code></td><td>Packing unit quantity</td><td>numeric</td></tr>
+<tr><td><code>ParmId</code></td><td>Parm ID</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWDeliverNow</code></td><td>Catch weight deliver now</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainAfterInvent</code></td><td>Catch weight remaining after inventory</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainBefore</code></td><td>Catch weight remaining before</td><td>numeric</td></tr>
+<tr><td><code>PreviousInventNow</code></td><td>Previous inventory now</td><td>numeric</td></tr>
+<tr><td><code>RemainAfter</code></td><td>Remaining after</td><td>numeric</td></tr>
+<tr><td><code>RemainAfterInvent</code></td><td>Remaining after inventory</td><td>numeric</td></tr>
+<tr><td><code>RemainBefore</code></td><td>Remaining before</td><td>numeric</td></tr>
+<tr><td><code>RemainBeforeInvent</code></td><td>Remaining before inventory</td><td>numeric</td></tr>
+<tr><td><code>RemainBeforeInventPhysical</code></td><td>Remaining before inventory physical</td><td>numeric</td></tr>
+<tr><td><code>SalesCategory</code></td><td>Sales category</td><td>bigint</td></tr>
+<tr><td><code>Scrap</code></td><td>Scrap</td><td>int</td></tr>
+<tr><td><code>ShipCarrierAccount</code></td><td>Carrier account</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierId</code></td><td>Carrier ID</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierPostalAddress</code></td><td>Carrier postal address</td><td>bigint</td></tr>
+<tr><td><code>TableRefId</code></td><td>Table reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/09-satis.md#salesparmline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SalesParmLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

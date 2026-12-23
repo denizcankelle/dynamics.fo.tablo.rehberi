@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SalesQuotationLine table: Sales quotation lines | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table SalesQuotationLine: Sales quotation lines. Descriptions and types of its 98 fields: OffsetCompany, AccountType, AddressRefRecId, AddressRefTableId, BarCode, BarCodeType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SalesQuotationLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m8">Sales</a></nav>
+<h1><code>SalesQuotationLine</code> table</h1>
+<p>Sales quotation lines. Part of the Sales module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>NewSalesPrice</code>, <code>NewTotalContributionRatio</code>, <code>OrigCostPrice</code>, <code>ProjActivity</code>, <code>Transferred2Forecast</code>, <code>Transferred2ItemReq</code>, <code>Transferred2Journal</code>, <code>IntrastatCommodity</code>, <code>SkipDefaultingCostPrice</code>, <code>SkipDefaultingSalesPrice</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>OffsetCompany</code></td><td>Offset company</td><td>nvarchar</td></tr>
+<tr><td><code>AccountType</code></td><td>Account type</td><td>int</td></tr>
+<tr><td><code>AddressRefRecId</code></td><td>Address record reference</td><td>bigint</td></tr>
+<tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
+<tr><td><code>BarCode</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>BarCodeType</code></td><td>Barcode type</td><td>nvarchar</td></tr>
+<tr><td><code>Company</code></td><td>Company</td><td>nvarchar</td></tr>
+<tr><td><code>ConfirmedDlv</code></td><td>Confirmed delivery</td><td>datetime</td></tr>
+<tr><td><code>CostPrice</code></td><td>Cost price</td><td>numeric</td></tr>
+<tr><td><code>CountyOrigDest</code></td><td>County original destination</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerRef</code></td><td>Customer reference</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DeliveryDateControlType</code></td><td>Delivery date control type</td><td>int</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Delivery name</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
+<tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>EndDate</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>ExternalItemId</code></td><td>External item ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventDeliverNow</code></td><td>Inventory deliver now</td><td>numeric</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefId</code></td><td>Inventory reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefTransId</code></td><td>Reference lot ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventRefType</code></td><td>Inventory reference type</td><td>int</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemBOMId</code></td><td>Item BOM ID</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>ItemRouteId</code></td><td>Item route ID</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LineAmount</code></td><td>Line amount</td><td>numeric</td></tr>
+<tr><td><code>LineDeliveryType</code></td><td>Line delivery type</td><td>int</td></tr>
+<tr><td><code>LineDisc</code></td><td>Line discount</td><td>numeric</td></tr>
+<tr><td><code>LineHeader</code></td><td>Line header</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>LinePercent</code></td><td>Line percent</td><td>numeric</td></tr>
+<tr><td><code>LinePropertyId</code></td><td>Line property ID</td><td>nvarchar</td></tr>
+<tr><td><code>ManualEntryChangepolicy</code></td><td>Manual entry change policy</td><td>bigint</td></tr>
+<tr><td><code>MCROrderLine2PriceHistoryRef</code></td><td>Order line 2 price history reference</td><td>bigint</td></tr>
+<tr><td><code>MultiLnDisc</code></td><td>Multi line discount</td><td>numeric</td></tr>
+<tr><td><code>MultiLnPercent</code></td><td>Multi line percent</td><td>numeric</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetAccountType</code></td><td>Offset account type</td><td>int</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
+<tr><td><code>OffsetTxt</code></td><td>Offset text</td><td>nvarchar</td></tr>
+<tr><td><code>OverDeliveryPct</code></td><td>Over delivery percent</td><td>numeric</td></tr>
+<tr><td><code>PackingUnit</code></td><td>Packing unit</td><td>nvarchar</td></tr>
+<tr><td><code>PackingUnitQty</code></td><td>Packing unit quantity</td><td>numeric</td></tr>
+<tr><td><code>PdsCWDeliverNow</code></td><td>Catch weight deliver now</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQty</code></td><td>Catch weight quantity</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRemainInventPhysical</code></td><td>Catch weight remaining inventory physical</td><td>numeric</td></tr>
+<tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
+<tr><td><code>PriceCalcId</code></td><td>Price calculation ID</td><td>nvarchar</td></tr>
+<tr><td><code>PriceUnit</code></td><td>Price unit</td><td>numeric</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td>Project category ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjDescription</code></td><td>Project description</td><td>nvarchar</td></tr>
+<tr><td><code>ProjectResource</code></td><td>Project resource</td><td>bigint</td></tr>
+<tr><td><code>ProjTransType</code></td><td>Project transaction type</td><td>int</td></tr>
+<tr><td><code>PSARefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
+<tr><td><code>QtyOrdered</code></td><td>Quantity ordered</td><td>numeric</td></tr>
+<tr><td><code>QuotationId</code></td><td>Quotation ID</td><td>nvarchar</td></tr>
+<tr><td><code>QuotationStatus</code></td><td>Quotation status</td><td>int</td></tr>
+<tr><td><code>QuotationType</code></td><td>Quotation type</td><td>int</td></tr>
+<tr><td><code>ReceiptDateRequested</code></td><td>Receipt date requested</td><td>datetime</td></tr>
+<tr><td><code>RemainInventPhysical</code></td><td>Physical remaining quantity (inventory unit)</td><td>numeric</td></tr>
+<tr><td><code>RemainSalesFinancial</code></td><td>Remaining sales financial</td><td>numeric</td></tr>
+<tr><td><code>RemainSalesPhysical</code></td><td>Remaining sales physical</td><td>numeric</td></tr>
+<tr><td><code>RetailVariantId</code></td><td>Retail variant ID</td><td>nvarchar</td></tr>
+<tr><td><code>SalesCategory</code></td><td>Sales category</td><td>bigint</td></tr>
+<tr><td><code>SalesDeliverNow</code></td><td>Sales deliver now</td><td>numeric</td></tr>
+<tr><td><code>SalesGroup</code></td><td>Sales group</td><td>nvarchar</td></tr>
+<tr><td><code>SalesMarkup</code></td><td>Sales markup</td><td>numeric</td></tr>
+<tr><td><code>SalesPrice</code></td><td>Sales price</td><td>numeric</td></tr>
+<tr><td><code>SalesQty</code></td><td>Sales quantity</td><td>numeric</td></tr>
+<tr><td><code>SalesUnit</code></td><td>Sales unit</td><td>nvarchar</td></tr>
+<tr><td><code>ShippingDateRequested</code></td><td>Shipping date requested</td><td>datetime</td></tr>
+<tr><td><code>StartDate</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>StatTriangularDeal</code></td><td>Statistics triangular deal</td><td>int</td></tr>
+<tr><td><code>StockedProduct</code></td><td>Stocked product</td><td>int</td></tr>
+<tr><td><code>SystemEntryChangePolicy</code></td><td>System entry change policy</td><td>bigint</td></tr>
+<tr><td><code>SystemEntrySource</code></td><td>System entry source</td><td>int</td></tr>
+<tr><td><code>TaxAutoGenerated</code></td><td>Tax generated automatically</td><td>int</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>UnderDeliveryPct</code></td><td>Under delivery percent</td><td>numeric</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
+<tr><td><code>LineCreationSequenceNumber</code></td><td>Line creation sequence number</td><td>int</td></tr>
+<tr><td><code>SkipDeliveryScheduleUpdate</code></td><td>Skip delivery schedule update</td><td>int</td></tr>
+<tr><td><code>SkipAssignInventTransId</code></td><td>Skip assign lot ID</td><td>int</td></tr>
+<tr><td><code>QuantityErrorCorrectionMethods</code></td><td>Quantity error correction methods</td><td>varbinary</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BarCodeType</code></td><td><a href="BarcodeSetup.html"><code>BarcodeSetup</code></a></td><td>matches barcodeSetupId</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>matches Code</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>matches Code</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemBOMId</code></td><td><a href="BOMTable.html"><code>BOMTable</code></a></td><td>matches BOMId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>ItemRouteId</code></td><td><a href="RouteTable.html"><code>RouteTable</code></a></td><td>matches RouteId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LinePropertyId</code></td><td><a href="ProjLineProperty.html"><code>ProjLineProperty</code></a></td><td>matches LinePropertyId</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ProjCategoryId</code></td><td><a href="ProjCategory.html"><code>ProjCategory</code></a></td><td>matches CategoryId</td></tr>
+<tr><td><code>SalesGroup</code></td><td><a href="CommissionSalesGroup.html"><code>CommissionSalesGroup</code></a></td><td>matches GroupId</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>matches CountryRegionId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/09-satis.md#salesquotationline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SalesQuotationLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

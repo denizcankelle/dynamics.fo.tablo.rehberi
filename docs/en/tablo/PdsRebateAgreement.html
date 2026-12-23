@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PdsRebateAgreement table: Customer rebate agreements | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table PdsRebateAgreement: Customer rebate agreements. Descriptions and types of its 10 fields: InventDimId, LedgerDimension, Note, OffsetLedgerDimension, PdsPaymtType, PdsRebateType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PdsRebateAgreement.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PdsRebateAgreement.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PdsRebateAgreement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PdsRebateAgreement", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PdsRebateAgreement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m9">Prices and Discounts</a></nav>
+<h1><code>PdsRebateAgreement</code> table</h1>
+<p>Customer rebate agreements. Part of the Prices and Discounts module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>IsTaxable</code>, <code>PdsApprovalRequired</code>, <code>PdsCumulateSalesBy</code>, <code>PdsCustRebateCode</code>, <code>PdsCustRebateRelation</code>, <code>pdsFindNext</code>, <code>PdsItemRebateCode</code>, <code>PdsItemRebateRelation</code>, <code>PdsRebateLineBreakType</code>, <code>PdsRebateMinAmt</code>, <code>PdsRebateMinQty</code>, <code>PdsRebateProgramType</code>, <code>PdsRebateTakenFrom</code>, <code>PdsRebateUnit</code>, <code>PdsUnitType</code>, <code>RebateCalcDateType</code>, <code>RebateCurrency</code>, <code>RebateCustomizedPeriodType</code>, <code>RebateGenericCurrency</code>, <code>RebateUOMOption</code>, <code>TAMCustRebateApprovalStatus</code>, <code>TAMMerchandisingEventID</code>, <code>TAMPaymentType</code>, <code>TAMVendPayTo</code>, <code>Validated</code>, <code>Verifier</code>, <code>RebateAgreementId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>Note</code></td><td>Note</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
+<tr><td><code>PdsPaymtType</code></td><td>Paymt type</td><td>int</td></tr>
+<tr><td><code>PdsRebateType</code></td><td>Rebate type</td><td>nvarchar</td></tr>
+<tr><td><code>ValidFrom</code></td><td>Valid from</td><td>datetime</td></tr>
+<tr><td><code>ValidTo</code></td><td>Valid to</td><td>datetime</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/10-fiyat.md#pdsrebateagreement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PdsRebateAgreement.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

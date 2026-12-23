@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventSum tablosu: Eldeki stok (stok ve boyut bazında) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventSum tablosu: Eldeki stok (stok ve boyut bazında). 53 alanın Türkçe açıklaması ve tipi: Arrived, AvailOrdered, AvailPhysical, Closed, ClosedQty, Deducted.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventSum.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventSum.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventSum.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventSum", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventSum.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventSum</code> tablosu</h1>
+<p>Eldeki stok (stok ve boyut bazında). Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>InventDimension1</code>, <code>InventDimension2</code>, <code>InventDimension3</code>, <code>InventDimension4</code>, <code>InventDimension5</code>, <code>InventDimension6</code>, <code>InventDimension7</code>, <code>InventDimension8</code>, <code>InventDimension9</code>, <code>InventDimension10</code>, <code>InventDimension11</code>, <code>InventDimension12</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Arrived</code></td><td>Vardı</td><td>numeric</td></tr>
+<tr><td><code>AvailOrdered</code></td><td>Siparişten karşılanabilir miktar</td><td>numeric</td></tr>
+<tr><td><code>AvailPhysical</code></td><td>Kullanılabilir fiziksel miktar</td><td>numeric</td></tr>
+<tr><td><code>Closed</code></td><td>Kapalı</td><td>int</td></tr>
+<tr><td><code>ClosedQty</code></td><td>Kapanan miktar</td><td>int</td></tr>
+<tr><td><code>Deducted</code></td><td>Düşülen miktar</td><td>numeric</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LastUpdDateExpected</code></td><td>Beklenen maliyetin son güncellenmesi</td><td>datetime</td></tr>
+<tr><td><code>LastUpdDatePhysical</code></td><td>Fiziksel miktarın son güncellenmesi</td><td>datetime</td></tr>
+<tr><td><code>OnOrder</code></td><td>Siparişteki miktar</td><td>numeric</td></tr>
+<tr><td><code>Ordered</code></td><td>Sipariş edilen miktar</td><td>numeric</td></tr>
+<tr><td><code>PdsCWArrived</code></td><td>Varan miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWAvailOrdered</code></td><td>Siparişten karşılanabilir miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWAvailPhysical</code></td><td>Kullanılabilir fiziksel miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWDeducted</code></td><td>Düşülen miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWOnOrder</code></td><td>Siparişteki miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWOrdered</code></td><td>Sipariş edilen miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWPhysicalInvent</code></td><td>Fiziksel stok (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWPicked</code></td><td>Toplanan miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWPostedQty</code></td><td>Kaydedilen miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQuotationIssue</code></td><td>Teklif çıkış miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQuotationReceipt</code></td><td>Teklif giriş miktarı (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWReceived</code></td><td>Alınan miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWRegistered</code></td><td>Tescil edilen miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWReservOrdered</code></td><td>Siparişten rezerve miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PdsCWReservPhysical</code></td><td>Fiziksel rezerve miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PhysicalInvent</code></td><td>Fiziksel stok</td><td>numeric</td></tr>
+<tr><td><code>PhysicalValue</code></td><td>Fiziksel değer</td><td>numeric</td></tr>
+<tr><td><code>Picked</code></td><td>Toplanan miktar</td><td>numeric</td></tr>
+<tr><td><code>PostedQty</code></td><td>Kaydedilen miktar</td><td>numeric</td></tr>
+<tr><td><code>PostedValue</code></td><td>Kaydedilen değer</td><td>numeric</td></tr>
+<tr><td><code>QuotationIssue</code></td><td>Teklif çıkış miktarı</td><td>numeric</td></tr>
+<tr><td><code>QuotationReceipt</code></td><td>Teklif giriş miktarı</td><td>numeric</td></tr>
+<tr><td><code>Received</code></td><td>Teslim alındı</td><td>numeric</td></tr>
+<tr><td><code>Registered</code></td><td>Tescil edilen miktar</td><td>numeric</td></tr>
+<tr><td><code>ReservOrdered</code></td><td>Siparişten rezerve miktar</td><td>numeric</td></tr>
+<tr><td><code>ReservPhysical</code></td><td>Fiziksel rezerve miktar</td><td>numeric</td></tr>
+<tr><td><code>IsExcludedFromInventoryValue</code></td><td>Stok değerine dahil değil mi?</td><td>int</td></tr>
+<tr><td><code>configId</code></td><td>Yapılandırma kodu</td><td>nvarchar</td></tr>
+<tr><td><code>InventBatchId</code></td><td>Parti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventColorId</code></td><td>Renk</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventSerialId</code></td><td>Seri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>InventSizeId</code></td><td>Beden</td><td>nvarchar</td></tr>
+<tr><td><code>InventStatusId</code></td><td>Stok durumu</td><td>nvarchar</td></tr>
+<tr><td><code>InventStyleId</code></td><td>Stil</td><td>nvarchar</td></tr>
+<tr><td><code>InventVersionId</code></td><td>Ürün sürümü</td><td>nvarchar</td></tr>
+<tr><td><code>LicensePlateId</code></td><td>Palet plakası</td><td>nvarchar</td></tr>
+<tr><td><code>wMSLocationId</code></td><td>Depo konumu</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventsum">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventSum.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

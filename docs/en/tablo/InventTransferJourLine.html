@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventTransferJourLine table: Lines of a transfer shipment or receipt | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table InventTransferJourLine: Lines of a transfer shipment or receipt. Descriptions and types of its 26 fields: AmountValue, InventDimId, InventTransId, ItemId, LineNum, OrigCountryRegionId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferJourLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJourLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferJourLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventTransferJourLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferJourLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m13">Inventory Management</a></nav>
+<h1><code>InventTransferJourLine</code> table</h1>
+<p>Lines of a transfer shipment or receipt. Part of the Inventory Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>IntrastatCommodity</code>, <code>IntrastatDispatch</code>, <code>InventTransIdTransit</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AmountValue</code></td><td>Amount value</td><td>numeric</td></tr>
+<tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrigCountyId</code></td><td>Original county ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWQtyReceived</code></td><td>Catch weight quantity received</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQtyScrapped</code></td><td>Catch weight quantity scrapped</td><td>numeric</td></tr>
+<tr><td><code>PdsCWQtyShipped</code></td><td>Catch weight quantity shipped</td><td>numeric</td></tr>
+<tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
+<tr><td><code>QtyReceived</code></td><td>Quantity received</td><td>numeric</td></tr>
+<tr><td><code>QtyScrapped</code></td><td>Quantity scrapped</td><td>numeric</td></tr>
+<tr><td><code>QtyShipped</code></td><td>Quantity shipped</td><td>numeric</td></tr>
+<tr><td><code>StatisticalValue</code></td><td>Statistical value</td><td>numeric</td></tr>
+<tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TransferId</code></td><td>Transfer ID</td><td>nvarchar</td></tr>
+<tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>UnitId</code></td><td>Unit ID</td><td>nvarchar</td></tr>
+<tr><td><code>VoucherId</code></td><td>Voucher ID</td><td>nvarchar</td></tr>
+<tr><td><code>ParmId</code></td><td>Parm ID</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>matches inventDimId</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>matches ItemId</td></tr>
+<tr><td><code>OrigCountryRegionId</code></td><td><a href="LogisticsAddressCountryRegion.html"><code>LogisticsAddressCountryRegion</code></a></td><td>matches CountryRegionId</td></tr>
+<tr><td><code>TransferId</code></td><td><a href="InventTransferTable.html"><code>InventTransferTable</code></a></td><td>matches TransferId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/14-stok.md#inventtransferjourline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/InventTransferJourLine.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

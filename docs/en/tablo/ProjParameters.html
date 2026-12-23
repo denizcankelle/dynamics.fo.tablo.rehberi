@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProjParameters table: Project parameters | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table ProjParameters: Project parameters. Descriptions and types of its 27 fields: ApproveActive, ApproveGroupId, CreditLineError, DoPrintTransportationDocument, Key, MinTimeIncrement.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjParameters.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjParameters.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjParameters.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProjParameters", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjParameters.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m17">Project Management</a></nav>
+<h1><code>ProjParameters</code> table</h1>
+<p>Project parameters. Part of the Project Management module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>ItemLumpSumAllocationKey</code>, <code>ForecastPaymHour</code>, <code>AddActualPeriodEndToCTC</code>, <code>AddCommittedPeriodEndToCTC</code>, <code>AddCommittedToCTC</code>, <code>AdjustAutoFieldUpdate</code>, <code>AllowBudgetOutSideHierarchy</code>, <code>AllowDateCorrection</code>, <code>AllowEliminationWithoutEstimate</code>, <code>AlwaysRegulationTrans</code>, <code>Amount1000000Decimals</code>, <code>Amount1000Decimals</code>, <code>AutomaticItemConsumption</code>, <code>BegBalJournalNameId</code>, <code>CommittedEliminationTolerance</code>, <code>ContractLineFeeJournalNameId</code>, <code>CostCategory</code>, <code>CostTemplate</code>, <code>CreateItemReqForPO</code>, <code>DefaultCostPriceAsSalesPrice</code>, <code>DefaultForecastItemAllocation</code>, <code>DefaultICProcurCategory</code>, <code>DisplayFormat</code>, <code>DisplayPriceAmount</code>, <code>DisplayProjectType</code>, <code>EliminatedStatus</code>, <code>EmplCategory</code>, <code>EmplJournalNameId</code>, <code>EnableBudgetCheckOnLineSave</code>, <code>EnableIntercompanyTimesheet</code>, <code>EnableInvoiceProposalWorkflow</code>, <code>EstimatedStatus</code>, <code>ExpenseDeleteZero</code>, <code>ExpenseJournalNameId</code>, <code>ExpenseLumpSumAllocationKey</code>, <code>ExpenseReduceCostPriority1</code>, <code>ExpenseReduceCostPriority2</code>, <code>ExpenseReduceCostPriority3</code>, <code>ExpenseReduceCostPriority4</code>, <code>ExpenseReduceCostPriority5</code>, <code>ExpenseReduceMinimumRequirement</code>, <code>ForecastBufferDays</code>, <code>ForecastPaymExpenses</code>, <code>ForecastPaymItem</code>, <code>FundingAllocationSettingsLocked</code>, <code>FundingPriorityPosition</code>, <code>GrossMarginDecimals</code>, <code>GrossMarginDisplay</code>, <code>HideTimesheetActivity</code>, <code>HideTimesheetCategory</code>, <code>HideTimesheetExtComments</code>, <code>HideTimesheetLineProperty</code>, <code>HourDeleteZero</code>, <code>HourQtyDecimals</code>, <code>HourReduceCostPriority1</code>, <code>HourReduceCostPriority2</code>, <code>HourReduceCostPriority3</code>, <code>HourReduceCostPriority4</code>, <code>HourReduceCostPriority5</code>, <code>HourReduceMinimumRequirement</code>, <code>inventJournalNameId</code>, <code>InvoicedStatus</code>, <code>InvoiceProposalStatus</code>, <code>ItemCategory</code>, <code>ItemDeleteZero</code>, <code>ItemNeverLedgerConsum</code>, <code>ItemNeverLedgerPL</code>, <code>ItemReduceCostPriority1</code>, <code>ItemReduceCostPriority2</code>, <code>ItemReduceCostPriority3</code>, <code>ItemReduceCostPriority4</code>, <code>ItemReduceCostPriority5</code>, <code>ItemReduceMinimumRequirement</code>, <code>LineTotalAccrueRevenue</code>, <code>LineTotalAdjustment</code>, <code>LineTotalEstimate</code>, <code>LineTotalInvoice</code>, <code>LineTotalPostCost</code>, <code>LineTotalSubscription</code>, <code>ManualAutomatic</code>, <code>MaxTimesheets</code>, <code>MCRPaymMode</code>, <code>MissingTimesheetsEmailId</code>, <code>MSPClientIntegrationSyncPath</code>, <code>MSPIntegrationType</code>, <code>NegativeTransCorrection</code>, <code>OnAccountPaymentCriteria</code>, <code>OneTimeCustOnInvoice</code>, <code>OriginalForecastModel</code>, <code>PostDetailSummary</code>, <code>PostedStatus</code>, <code>ProjCostControlMethod</code>, <code>ProjectLedgerCorrection</code>, <code>PromptTransferCustOnProject</code>, <code>RemainingForecastModel</code>, <code>RequireStartStopTime</code>, <code>RevenueCategory</code>, <code>RevenueJournalNameId</code>, <code>ShowClosedProjectsInLookup</code>, <code>ShowInactiveCategories</code>, <code>ShowInactiveEmployees</code>, <code>SplitServiceCodeInvoice</code>, <code>StatementConsumpHourCost</code>, <code>StatementConsumpHourQty</code>, <code>StatementPLHourCost</code>, <code>StatementPLHourQty</code>, <code>TaxCalcDateType</code>, <code>TaxGroupMethod</code>, <code>TaxItemGroupMethod</code>, <code>TaxItemGroupOnAcc</code>, <code>TimeJournalNameId</code>, <code>TimeOverlap</code>, <code>TimeRegistration</code>, <code>TimesheetAbsenceProjId</code>, <code>TimesheetAuditTrail</code>, <code>TimesheetBlockFutureEntries</code>, <code>TimesheetChangeReason</code>, <code>TimesheetChangeReasonMandatory</code>, <code>TimesheetValidateAbsence</code>, <code>TotalEstimatePostingTolerance</code>, <code>TotalForecastModel</code>, <code>TrackCommittedCostAdvancedJournal</code>, <code>TrackCommittedCostExpenseManagement</code>, <code>TrackCommittedCostHourJournal</code>, <code>TrackCommittedCostItemJournal</code>, <code>TrackCommittedCostItemRequirement</code>, <code>TrackCommittedCostProduction</code>, <code>TrackCommittedCostPurchaseOrder</code>, <code>TrackCommittedCostPurchaseRequisition</code>, <code>TrackCommittedCostSalesOrder</code>, <code>TrackCommittedCostTimesheets</code>, <code>TrackCommittedCostTravelRequisition</code>, <code>TrackCommittedCostVendInvoice</code>, <code>TransAfterEliminationTolerance</code>, <code>TransBeforeEliminationTolerance</code>, <code>UseAdjustmentDate</code>, <code>UseFavorites</code>, <code>UtilRateDecimals</code>, <code>ValidationEmplCategory</code>, <code>ValidationEmplProj</code>, <code>ValidationProjCategory</code>, <code>ValueAddedDecimals</code>, <code>ValueAddedDisplay</code>, <code>WeekStart</code>, <code>IsAccountingDateUpdateAllowed</code>, <code>BlockParentActivitySelection</code>, <code>DefaultInvoiceLayout</code>, <code>HideTimesheetIntComments</code>, <code>TimesheetDelegateUpdatedToUser</code>, <code>PostPrepaymentCostToProject</code>, <code>MaxBundlesForInvoiceProposalCreation</code>, <code>AllowClosedActivitiesInAdjustments</code>, <code>TimesheetServiceEnableService</code>, <code>TimesheetServiceVisibilityCustomer</code>, <code>TimesheetServiceVisibilityCategory</code>, <code>TimesheetServiceVisibilityActivity</code>, <code>TimesheetServiceVisibilityLineProperty</code>, <code>TimesheetServiceVisibilityInternalComment</code>, <code>TimesheetServiceVisibilityExternalComment</code>, <code>TimesheetServiceVisibilitySalesTaxGroup</code>, <code>TimesheetServiceVisibilityItemSalesTaxGroup</code>, <code>TimesheetServiceEnableDefaultLineProperty</code>, <code>AllowWBSBatchPublishing</code>, <code>PreventProjectClosure</code>, <code>AllowSalesOrdersForMultipleFundingSources</code>, <code>DisplayWorkflowInstructions</code>, <code>PostIndirectAmountToParentProjectCategory</code>, <code>AllowUpdateOfChargeableCategoriesWithUninvoicedTransactions</code>, <code>AdvancedResourceValidation</code>, <code>EnableUniversalResourceScheduling</code>, <code>DisableExpenseCategoryResourceCheckProcurement</code>, <code>DefaultSalesOrderCustomerAccount</code>, <code>SkipPOAndItemReqSync</code>, <code>MultipleContractLinesFeatureStatus</code>, <code>ProjectOperationsIntegrationFeatureStatus</code>, <code>ProjectOperationsForecastModelId</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ApproveActive</code></td><td>Approve active</td><td>int</td></tr>
+<tr><td><code>ApproveGroupId</code></td><td>Approve group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CreditLineError</code></td><td>Credit line error</td><td>int</td></tr>
+<tr><td><code>DoPrintTransportationDocument</code></td><td>Do print transportation document</td><td>int</td></tr>
+<tr><td><code>Key</code></td><td>Key</td><td>int</td></tr>
+<tr><td><code>MinTimeIncrement</code></td><td>Min time increment</td><td>numeric</td></tr>
+<tr><td><code>ModelId</code></td><td>Model ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProdPostingType</code></td><td>Production posting type</td><td>int</td></tr>
+<tr><td><code>ProjBudgetaryControlOn</code></td><td>Project budgetary control on</td><td>int</td></tr>
+<tr><td><code>ProjBudgetInterval</code></td><td>Project budget interval</td><td>int</td></tr>
+<tr><td><code>ProjBudgetManagement</code></td><td>Project budget management</td><td>int</td></tr>
+<tr><td><code>ProjBudgetOverrunOption</code></td><td>Project budget overrun option</td><td>int</td></tr>
+<tr><td><code>ProjCarryForwardNegativeBudget</code></td><td>Project carry forward negative budget</td><td>int</td></tr>
+<tr><td><code>ProjCarryForwardRemainingBudget</code></td><td>Project carry forward remaining budget</td><td>int</td></tr>
+<tr><td><code>ProjSetSubProdToConsumed</code></td><td>Project set sub production to consumed</td><td>int</td></tr>
+<tr><td><code>PromptTransfer</code></td><td>Prompt transfer</td><td>int</td></tr>
+<tr><td><code>RequireActivityExpenseForecast</code></td><td>Require activity expense forecast</td><td>int</td></tr>
+<tr><td><code>RequireActivityExpenseTrx</code></td><td>Require activity expense trx</td><td>int</td></tr>
+<tr><td><code>RequireActivityHourForecast</code></td><td>Require activity hour forecast</td><td>int</td></tr>
+<tr><td><code>RequireActivityHourTrx</code></td><td>Require activity hour trx</td><td>int</td></tr>
+<tr><td><code>RequireActivityItemForecast</code></td><td>Require activity item forecast</td><td>int</td></tr>
+<tr><td><code>RequireActivityItemTrx</code></td><td>Require activity item trx</td><td>int</td></tr>
+<tr><td><code>UseBudgeting</code></td><td>Use budgeting</td><td>int</td></tr>
+<tr><td><code>VoucherDateChange</code></td><td>Voucher date change</td><td>int</td></tr>
+<tr><td><code>EnableCancelPostingProfiles</code></td><td>Enable cancel posting profiles</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ModelId</code></td><td><a href="ForecastModel.html"><code>ForecastModel</code></a></td><td>matches ModelId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projparameters">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ProjParameters.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

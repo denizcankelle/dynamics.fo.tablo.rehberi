@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaxUncommitted table: Taxes of unposted documents | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table TaxUncommitted: Taxes of unposted documents. Descriptions and types of its 53 fields: SourceCurrencyCode, Company, CurrencyCode, EUROTriangulation, ExchRate, ExchRateSecond.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxUncommitted.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxUncommitted.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxUncommitted.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TaxUncommitted", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxUncommitted.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m6">Tax</a></nav>
+<h1><code>TaxUncommitted</code> table</h1>
+<p>Taxes of unposted documents. Part of the Tax module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>CalculationDate</code>, <code>ExchangeRateSourceBaseAmountRegulated</code>, <code>ExchangeRateSourceRegulateAmount</code>, <code>ExchangeRateTaxAmount</code>, <code>ExchangeRateTaxBaseAmount</code>, <code>HeadingRecId</code>, <code>IsOffset</code>, <code>ManualInsertedTax</code>, <code>OperationLedgerDimension</code>, <code>OperationPostingType</code>, <code>SourceBaseAmountCurCalculated</code>, <code>SourceBaseAmountCurRaw</code>, <code>SourceTaxAmountCurReal</code>, <code>TaxBaseAmountOrig</code>, <code>TaxBaseAmountRaw</code>, <code>TaxCodeCombinationId</code>, <code>TaxLimitReached</code>, <code>TaxReports</code>, <code>Warning</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SourceCurrencyCode</code></td><td>Source currency code</td><td>nvarchar</td></tr>
+<tr><td><code>Company</code></td><td>Company</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>EUROTriangulation</code></td><td>EURO triangulation</td><td>int</td></tr>
+<tr><td><code>ExchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ExchRateSecond</code></td><td>Exchange rate second</td><td>numeric</td></tr>
+<tr><td><code>ExemptTax</code></td><td>Exempt tax</td><td>int</td></tr>
+<tr><td><code>HeadingTableId</code></td><td>Heading table ID</td><td>int</td></tr>
+<tr><td><code>IntracomVAT</code></td><td>Intracom VAT</td><td>int</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceRecId</code></td><td>Invoice record reference</td><td>bigint</td></tr>
+<tr><td><code>IsDeleted</code></td><td>Is deleted?</td><td>int</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>NegativeTax</code></td><td>Negative tax</td><td>int</td></tr>
+<tr><td><code>Posted</code></td><td>Posted</td><td>int</td></tr>
+<tr><td><code>PostponeVAT</code></td><td>Postpone VAT</td><td>int</td></tr>
+<tr><td><code>Prepayment</code></td><td>Prepayment</td><td>int</td></tr>
+<tr><td><code>Source</code></td><td>Source</td><td>int</td></tr>
+<tr><td><code>SourceBaseAmountCur</code></td><td>Source base amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>SourceBaseAmountCurRegulated</code></td><td>Source base amount (transaction currency) regulated</td><td>numeric</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
+<tr><td><code>SourceRecId</code></td><td>Source record reference</td><td>bigint</td></tr>
+<tr><td><code>SourceRegulateAmountCur</code></td><td>Source regulate amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>SourceTableId</code></td><td>Source table ID</td><td>int</td></tr>
+<tr><td><code>SourceTaxAmountCur</code></td><td>Source tax amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>TaxAmount</code></td><td>Tax amount</td><td>numeric</td></tr>
+<tr><td><code>TaxAmountCur</code></td><td>Tax amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>TaxAmountRep</code></td><td>Tax amount reporting currency</td><td>numeric</td></tr>
+<tr><td><code>TaxAutogenerated</code></td><td>Tax generated automatically</td><td>int</td></tr>
+<tr><td><code>TaxBaseAmount</code></td><td>Tax base amount</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseAmountCur</code></td><td>Source base amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseAmountRep</code></td><td>Tax base amount reporting currency</td><td>numeric</td></tr>
+<tr><td><code>TaxBaseQty</code></td><td>Tax base quantity</td><td>numeric</td></tr>
+<tr><td><code>TaxCode</code></td><td>Tax code</td><td>nvarchar</td></tr>
+<tr><td><code>TaxDirection</code></td><td>Tax direction</td><td>int</td></tr>
+<tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxInCostPrice</code></td><td>Tax in cost price</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceCur</code></td><td>Tax in cost price (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceRep</code></td><td>Tax in cost price reporting currency</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceMST</code></td><td>Tax in cost price (company currency)</td><td>numeric</td></tr>
+<tr><td><code>TaxInCostPriceRegulated</code></td><td>Tax in cost price regulated</td><td>numeric</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxOffsetUseTaxLedgerDimension</code></td><td>Tax offset use tax account</td><td>bigint</td></tr>
+<tr><td><code>TaxOrigin</code></td><td>Tax origin</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>UnrealizedTax</code></td><td>Unrealized tax</td><td>int</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchRateSecondary</code></td><td>Reporting currency exchange rate secondary</td><td>numeric</td></tr>
+<tr><td><code>ReportingCurrencyExchRate</code></td><td>Reporting currency exchange rate</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SourceCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>TaxCode</code></td><td><a href="TaxTable.html"><code>TaxTable</code></a></td><td>matches TaxCode</td></tr>
+<tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/07-vergi.md#taxuncommitted">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TaxUncommitted.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

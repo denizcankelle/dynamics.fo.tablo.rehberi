@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CustPackingSlipJour tablosu: Satış irsaliyesi başlığı | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 CustPackingSlipJour tablosu: Satış irsaliyesi başlığı. 52 alanın Türkçe açıklaması ve tipi: OrderAccount, BillOfLadingId, BOLCarrierName, BOLFreightedBy, ContactPersonId, CustomerRef.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipJour.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipJour.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPackingSlipJour.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CustPackingSlipJour", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipJour.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m8">Satış</a></nav>
+<h1><code>CustPackingSlipJour</code> tablosu</h1>
+<p>Satış irsaliyesi başlığı. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BOLAddress</code>, <code>BOLPackageAppearance</code>, <code>Compiler</code>, <code>InternalPackingSlipId</code>, <code>IntrastatDispatch</code>, <code>ShipCarrierEmail</code>, <code>ShipCarrierPhone</code>, <code>TransportationDeliveryContractor</code>, <code>TransportationDeliveryLoader</code>, <code>TransportationDeliveryOwner</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>OrderAccount</code></td><td>Siparişi veren cari</td><td>nvarchar</td></tr>
+<tr><td><code>BillOfLadingId</code></td><td>Konşimento numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BOLCarrierName</code></td><td>Konşimentodaki taşıyıcı</td><td>nvarchar</td></tr>
+<tr><td><code>BOLFreightedBy</code></td><td>Navlunu ödeyen</td><td>int</td></tr>
+<tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerRef</code></td><td>Müşteri referansı</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>DeliveryDate</code></td><td>Teslimat tarihi</td><td>datetime</td></tr>
+<tr><td><code>DeliveryName</code></td><td>Teslimat adı</td><td>nvarchar</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td>Teslimat posta adresi</td><td>bigint</td></tr>
+<tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
+<tr><td><code>DlvReason</code></td><td>Teslim nedeni</td><td>nvarchar</td></tr>
+<tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
+<tr><td><code>DocumentDate</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>ExportReason</code></td><td>İhracat nedeni</td><td>nvarchar</td></tr>
+<tr><td><code>FreightSlipNum</code></td><td>Navlun fişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>FreightSlipType</code></td><td>Navlun fişi türü</td><td>int</td></tr>
+<tr><td><code>InterCompanyCompanyId</code></td><td>Karşı şirketin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
+<tr><td><code>InterCompanyPurchId</code></td><td>Karşı şirketteki satınalma siparişi</td><td>nvarchar</td></tr>
+<tr><td><code>inventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
+<tr><td><code>InvoicePostalAddress</code></td><td>Fatura posta adresi</td><td>bigint</td></tr>
+<tr><td><code>InvoicingName</code></td><td>Faturadaki ad</td><td>nvarchar</td></tr>
+<tr><td><code>LanguageId</code></td><td>Dil kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerVoucher</code></td><td>Muhasebe fişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ListCode</code></td><td>AB satış listesi kodu</td><td>int</td></tr>
+<tr><td><code>NumberSequenceGroup</code></td><td>Numara serisi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PackingSlipId</code></td><td>İrsaliye numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ParmId</code></td><td>Kaydetme işlemi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWQty</code></td><td>Miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>Printed</code></td><td>Yazdırıldı</td><td>int</td></tr>
+<tr><td><code>PrintMgmtSiteId</code></td><td>Baskı yönetimi sitesi</td><td>nvarchar</td></tr>
+<tr><td><code>PurchaseOrder</code></td><td>Satınalma siparişi</td><td>nvarchar</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>RefNum</code></td><td>Referans no</td><td>int</td></tr>
+<tr><td><code>ReturnItemNum</code></td><td>İade numarası (RMA)</td><td>nvarchar</td></tr>
+<tr><td><code>ReturnPackingSlipId</code></td><td>İade irsaliyesi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SalesId</code></td><td>Satış siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SalesType</code></td><td>Satış türü (0 günlük, 2 abonelik, 3 satış siparişi, 4 iade, 6 proje stok ihtiyacı)</td><td>int</td></tr>
+<tr><td><code>ShipCarrierAccount</code></td><td>Taşıyıcıdaki hesap</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierBlindShipment</code></td><td>Göndereni gizli sevkiyat</td><td>int</td></tr>
+<tr><td><code>ShipCarrierDeliveryContact</code></td><td>Taşıyıcı teslimat ilgilisi</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierId</code></td><td>Taşıyıcı</td><td>nvarchar</td></tr>
+<tr><td><code>SourceDocumentHeader</code></td><td>Kaynak belge</td><td>bigint</td></tr>
+<tr><td><code>TransportationDocument</code></td><td>Taşıma belgesi</td><td>bigint</td></tr>
+<tr><td><code>Volume</code></td><td>Hacim</td><td>numeric</td></tr>
+<tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>
+<tr><td><code>WorkerSalesTaker</code></td><td>Siparişi alan çalışan</td><td>bigint</td></tr>
+<tr><td><code>BankLCExportLine</code></td><td>İhracat akreditifi satırı</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ContactPersonId</code></td><td><a href="ContactPerson.html"><code>ContactPerson</code></a></td><td>ContactPersonId ile eşleşir</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>DeliveryPostalAddress</code></td><td><a href="LogisticsPostalAddress.html"><code>LogisticsPostalAddress</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>DlvMode</code></td><td><a href="DlvMode.html"><code>DlvMode</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>DlvTerm</code></td><td><a href="DlvTerm.html"><code>DlvTerm</code></a></td><td>Code ile eşleşir</td></tr>
+<tr><td><code>inventLocationId</code></td><td><a href="InventLocation.html"><code>InventLocation</code></a></td><td>InventLocationId ile eşleşir</td></tr>
+<tr><td><code>SalesId</code></td><td><a href="SalesTable.html"><code>SalesTable</code></a></td><td>SalesId ile eşleşir</td></tr>
+<tr><td><code>SourceDocumentHeader</code></td><td><a href="SourceDocumentHeader.html"><code>SourceDocumentHeader</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/09-satis.md#custpackingslipjour">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CustPackingSlipJour.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

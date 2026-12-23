@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BankDeposit table: Bank deposit slips | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table BankDeposit: Bank deposit slips. Descriptions and types of its 28 fields: CurrencyCode, AccountId, AmountCur, AmountMST, BankTransAmountCur, BankTransCurrencyCode.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankDeposit.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankDeposit.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankDeposit.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BankDeposit", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankDeposit.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m5">Cash and Bank</a></nav>
+<h1><code>BankDeposit</code> table</h1>
+<p>Bank deposit slips. Part of the Cash and Bank module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>BankDepositDocument</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>AccountId</code></td><td>Account ID</td><td>nvarchar</td></tr>
+<tr><td><code>AmountCur</code></td><td>Amount in transaction currency</td><td>numeric</td></tr>
+<tr><td><code>AmountMST</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>BankTransAmountCur</code></td><td>Bank transaction amount (transaction currency)</td><td>numeric</td></tr>
+<tr><td><code>BankTransCurrencyCode</code></td><td>Bank transaction currency code</td><td>nvarchar</td></tr>
+<tr><td><code>BankTransType</code></td><td>Bank transaction type</td><td>nvarchar</td></tr>
+<tr><td><code>Canceled</code></td><td>Canceled</td><td>int</td></tr>
+<tr><td><code>CancelPending</code></td><td>Cancel pending</td><td>int</td></tr>
+<tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DepositNum</code></td><td>Deposit number</td><td>nvarchar</td></tr>
+<tr><td><code>LedgerTransType</code></td><td>Ledger transaction type</td><td>int</td></tr>
+<tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
+<tr><td><code>PaymReference</code></td><td>Payment reference</td><td>nvarchar</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td>Reason record reference</td><td>bigint</td></tr>
+<tr><td><code>RefCompany</code></td><td>Reference company</td><td>nvarchar</td></tr>
+<tr><td><code>RefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
+<tr><td><code>ReversalRecId</code></td><td>Reversal record reference</td><td>bigint</td></tr>
+<tr><td><code>ReversalTableId</code></td><td>Reversal table ID</td><td>int</td></tr>
+<tr><td><code>SourceRecId</code></td><td>Source record reference</td><td>bigint</td></tr>
+<tr><td><code>SourceTableId</code></td><td>Source table ID</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
+<tr><td><code>AmountReportingCurrency</code></td><td>Amount reporting currency</td><td>numeric</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>AccountId</code></td><td><a href="BankAccountTable.html"><code>BankAccountTable</code></a></td><td>matches AccountID</td></tr>
+<tr><td><code>BankTransCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>CustAccount</code></td><td><a href="CustTable.html"><code>CustTable</code></a></td><td>matches AccountNum</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ReasonRefRecID</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/06-banka.md#bankdeposit">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BankDeposit.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VendSettlement tablosu: Satıcı hareketlerinin kapatılması | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 VendSettlement tablosu: Satıcı hareketlerinin kapatılması. 31 alanın Türkçe açıklaması ve tipi: AccountNum, CanBeReversed, CashDiscountLedgerDimension, DefaultDimension, DueDate, EUSalesList.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendSettlement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VendSettlement", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m4">Satıcı ve Borçlar</a></nav>
+<h1><code>VendSettlement</code> tablosu</h1>
+<p>Satıcı hareketlerinin kapatılması. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>StatusVoucher</code>, <code>VendCashDiscDate</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountNum</code></td><td>Hesap numarası (cari veya hesap kodu)</td><td>nvarchar</td></tr>
+<tr><td><code>CanBeReversed</code></td><td>Ters kaydı yapılabilir</td><td>int</td></tr>
+<tr><td><code>CashDiscountLedgerDimension</code></td><td>Nakit indirimi hesabı</td><td>bigint</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>DueDate</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>EUSalesList</code></td><td>AB satış listesinde</td><td>nvarchar</td></tr>
+<tr><td><code>ExchAdjustment</code></td><td>Kur farkı</td><td>numeric</td></tr>
+<tr><td><code>ExchAdjustmentReporting</code></td><td>Kur farkı (raporlama para birimi)</td><td>numeric</td></tr>
+<tr><td><code>LastInterestDateDummy</code></td><td>Son faiz tarihi (yardımcı)</td><td>datetime</td></tr>
+<tr><td><code>OffsetAccountNum</code></td><td>Karşı hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetCompany</code></td><td>Karşı hesabın şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetRecid</code></td><td>Karşı hareketin kaydı</td><td>bigint</td></tr>
+<tr><td><code>OffsetTransVoucher</code></td><td>Karşı hareketin fişi</td><td>nvarchar</td></tr>
+<tr><td><code>PennyDiff</code></td><td>Kuruş farkı</td><td>numeric</td></tr>
+<tr><td><code>RemittanceAddress</code></td><td>Ödeme gönderme adresi</td><td>bigint</td></tr>
+<tr><td><code>SettleAmountCur</code></td><td>Kapatılan tutar (işlem para birimi)</td><td>numeric</td></tr>
+<tr><td><code>SettleAmountMST</code></td><td>Kapatılan tutar (şirket para birimi)</td><td>numeric</td></tr>
+<tr><td><code>SettleAmountReporting</code></td><td>Kapatılan tutar (raporlama)</td><td>numeric</td></tr>
+<tr><td><code>SettlementGroup</code></td><td>Kapatma grubu</td><td>bigint</td></tr>
+<tr><td><code>SettlementVoucher</code></td><td>Kapatma fişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ThirdPartyBankAccountId</code></td><td>Üçüncü taraf banka hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>TransCompany</code></td><td>Hareketin şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>TransRecId</code></td><td>Hareketin kaydı</td><td>bigint</td></tr>
+<tr><td><code>UtilizedCashDisc</code></td><td>Kullanılan nakit indirimi</td><td>numeric</td></tr>
+<tr><td><code>VendPaymentGroup</code></td><td>Satıcı ödeme grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ClosedDate</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>TransOpen</code></td><td>Açık hareket</td><td>bigint</td></tr>
+<tr><td><code>TransType</code></td><td>Hareket türü</td><td>int</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/05-satici.md#vendsettlement">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/VendSettlement.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

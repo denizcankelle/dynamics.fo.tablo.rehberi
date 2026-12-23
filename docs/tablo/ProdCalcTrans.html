@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProdCalcTrans tablosu: Üretim emrinin tahmini ve gerçekleşen maliyeti | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 ProdCalcTrans tablosu: Üretim emrinin tahmini ve gerçekleşen maliyeti. 28 alanın Türkçe açıklaması ve tipi: BOM, CalcGroupId, CalcType, CollectRefLevel, CollectRefProdId, ConsumpType.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdCalcTrans.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdCalcTrans.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ProdCalcTrans", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdCalcTrans.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>ProdCalcTrans</code> tablosu</h1>
+<p>Üretim emrinin tahmini ve gerçekleşen maliyeti. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ConsumpConstant</code>, <code>ConsumpVariable</code>, <code>DerivedReference</code>, <code>DerivedRefNum</code>, <code>IdRefRecId</code>, <code>IdRefTableId</code>, <code>PmfCostAllocation</code>, <code>PmfCostAllocationPct</code>, <code>PmfOverheadAmt</code>, <code>PmfOverheadPct</code>, <code>Production</code>, <code>RealConsump</code>, <code>RealCostAdjustment</code>, <code>RealCostAmount</code>, <code>RealQty</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BOM</code></td><td>Ürün ağacı</td><td>int</td></tr>
+<tr><td><code>CalcGroupId</code></td><td>Hesaplama grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CalcType</code></td><td>Hesaplama türü</td><td>int</td></tr>
+<tr><td><code>CollectRefLevel</code></td><td>Bağlı üretimin düzeyi</td><td>int</td></tr>
+<tr><td><code>CollectRefProdId</code></td><td>Ana üretim emri</td><td>nvarchar</td></tr>
+<tr><td><code>ConsumpType</code></td><td>Tüketim türü</td><td>int</td></tr>
+<tr><td><code>CostAmount</code></td><td>Maliyet tutarı</td><td>numeric</td></tr>
+<tr><td><code>CostGroupId</code></td><td>Maliyet grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CostMarkup</code></td><td>Maliyet masrafı</td><td>numeric</td></tr>
+<tr><td><code>CostPriceModelUsed</code></td><td>Kullanılan maliyet fiyatı modeli</td><td>int</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimStr</code></td><td>Stok boyutlarının metni</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>OprId</code></td><td>Operasyon</td><td>nvarchar</td></tr>
+<tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>PriceDiscQty</code></td><td>Fiyat iskonto miktarı</td><td>numeric</td></tr>
+<tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>Resource</code></td><td>Kaynak kaydı</td><td>nvarchar</td></tr>
+<tr><td><code>SalesAmount</code></td><td>Satış tutarı</td><td>numeric</td></tr>
+<tr><td><code>SalesMarkup</code></td><td>Satış masrafı</td><td>numeric</td></tr>
+<tr><td><code>SalesPriceModelUsed</code></td><td>Kullanılan satış fiyatı modeli</td><td>int</td></tr>
+<tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>TransRefId</code></td><td>Hareketin bağlı olduğu belge</td><td>nvarchar</td></tr>
+<tr><td><code>TransRefType</code></td><td>Hareketin bağlı olduğu belge türü</td><td>int</td></tr>
+<tr><td><code>UnitId</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VendId</code></td><td>Satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CollectRefProdId</code></td><td><a href="ProdTable.html"><code>ProdTable</code></a></td><td>ProdId ile eşleşir</td></tr>
+<tr><td><code>CostGroupId</code></td><td><a href="BOMCostGroup.html"><code>BOMCostGroup</code></a></td><td>CostGroupId ile eşleşir</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>OprId</code></td><td><a href="RouteOprTable.html"><code>RouteOprTable</code></a></td><td>OprId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#prodcalctrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ProdCalcTrans.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

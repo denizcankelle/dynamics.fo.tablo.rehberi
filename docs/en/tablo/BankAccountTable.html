@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BankAccountTable table: Company bank accounts | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table BankAccountTable: Company bank accounts. Descriptions and types of its 57 fields: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BankAccountTable", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m5">Cash and Bank</a></nav>
+<h1><code>BankAccountTable</code> table</h1>
+<p>Company bank accounts. Part of the Cash and Bank module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>BankReconAllowedPennyDifference</code>, <code>BankReconciliationEnabled</code>, <code>BankReconciliationMatchRuleSet</code>, <code>BankReconciliationStmtAsPaymConfirm</code>, <code>BankReconMatchAutoAfterImport</code>, <code>BankReconMatchRuleManualMatch</code>, <code>BankReconMatchRuleManualReversal</code>, <code>DivisionPaymId</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>isBankPrenote</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code>, <code>PrenoteResponseDays</code>, <code>SpecificSymbol</code>, <code>IsNACHAFileBlocked</code>, <code>CFMBankBalanceMinimum</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>NsfLedgerJournalName</code></td><td>Nsf ledger journal name</td><td>nvarchar</td></tr>
+<tr><td><code>AccountID</code></td><td>Account ID</td><td>nvarchar</td></tr>
+<tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
+<tr><td><code>ActiveFrom</code></td><td>Active from</td><td>datetime</td></tr>
+<tr><td><code>ActiveTo</code></td><td>Active to</td><td>datetime</td></tr>
+<tr><td><code>BankAccountStatus</code></td><td>Bank account status</td><td>int</td></tr>
+<tr><td><code>BankClearingCode</code></td><td>Bank clearing code</td><td>nvarchar</td></tr>
+<tr><td><code>BankCodeType</code></td><td>Bank code type</td><td>int</td></tr>
+<tr><td><code>BankCompanyStatementName</code></td><td>Bank company statement name</td><td>nvarchar</td></tr>
+<tr><td><code>BankContractAccount</code></td><td>Bank contract account</td><td>nvarchar</td></tr>
+<tr><td><code>BankDestinationName</code></td><td>Bank destination name</td><td>nvarchar</td></tr>
+<tr><td><code>BankGroupId</code></td><td>Bank group ID</td><td>nvarchar</td></tr>
+<tr><td><code>BankMultiCurrency</code></td><td>Bank multi currency</td><td>int</td></tr>
+<tr><td><code>BankPositivePayFormatName</code></td><td>Bank positive pay format name</td><td>nvarchar</td></tr>
+<tr><td><code>BankPositivePayStartDate</code></td><td>Bank positive pay start date</td><td>datetime</td></tr>
+<tr><td><code>BankSortCode</code></td><td>Bank sort code</td><td>nvarchar</td></tr>
+<tr><td><code>BankStatementFormat</code></td><td>Bank statement format</td><td>bigint</td></tr>
+<tr><td><code>BankStatementName</code></td><td>Bank statement name</td><td>nvarchar</td></tr>
+<tr><td><code>BankSuffix</code></td><td>Bank suffix</td><td>nvarchar</td></tr>
+<tr><td><code>BankTransferCode</code></td><td>Bank transfer code</td><td>nvarchar</td></tr>
+<tr><td><code>CellularPhone</code></td><td>Cellular phone</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyPaymId</code></td><td>Company payment ID</td><td>nvarchar</td></tr>
+<tr><td><code>ContactPerson</code></td><td>Contact person</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CustomerPaymentFeeLedgerDimension</code></td><td>Customer payment fee account</td><td>bigint</td></tr>
+<tr><td><code>CustPaymFeePost</code></td><td>Customer payment fee post</td><td>int</td></tr>
+<tr><td><code>DebitDirectId</code></td><td>Debit direct ID</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>DiscCreditMaxMST</code></td><td>Discount credit max (company currency)</td><td>numeric</td></tr>
+<tr><td><code>Email</code></td><td>Email</td><td>nvarchar</td></tr>
+<tr><td><code>FeeContractAccount</code></td><td>Fee contract account</td><td>nvarchar</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceRemitAmount</code></td><td>Invoice remit amount</td><td>numeric</td></tr>
+<tr><td><code>InvoiceRemittanceLedgerDimension</code></td><td>Invoice remittance account</td><td>bigint</td></tr>
+<tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
+<tr><td><code>LedgerJournalNameId</code></td><td>Ledger journal name ID</td><td>nvarchar</td></tr>
+<tr><td><code>Location</code></td><td>Location</td><td>bigint</td></tr>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>NsfFeeMarkupGroupId</code></td><td>Nsf fee markup group ID</td><td>nvarchar</td></tr>
+<tr><td><code>NsfFeeMarkupGroupModule</code></td><td>Nsf fee markup group module</td><td>int</td></tr>
+<tr><td><code>OverDraftLimit</code></td><td>Over draft limit</td><td>numeric</td></tr>
+<tr><td><code>Pager</code></td><td>Pager</td><td>nvarchar</td></tr>
+<tr><td><code>Phone</code></td><td>Phone</td><td>nvarchar</td></tr>
+<tr><td><code>PhoneLocal</code></td><td>Phone local</td><td>nvarchar</td></tr>
+<tr><td><code>RegistrationNum</code></td><td>Registration number</td><td>nvarchar</td></tr>
+<tr><td><code>RemitCollectionAmount</code></td><td>Remit collection amount</td><td>numeric</td></tr>
+<tr><td><code>RemitDiscountAmount</code></td><td>Remit discount amount</td><td>numeric</td></tr>
+<tr><td><code>RemittanceCollectionLedgerDimension</code></td><td>Remittance collection account</td><td>bigint</td></tr>
+<tr><td><code>RemittanceDiscountLedgerDimension</code></td><td>Remittance discount account</td><td>bigint</td></tr>
+<tr><td><code>SMS</code></td><td>SMS</td><td>nvarchar</td></tr>
+<tr><td><code>SWIFTNo</code></td><td>SWIFT no</td><td>nvarchar</td></tr>
+<tr><td><code>TeleFax</code></td><td>Fax</td><td>nvarchar</td></tr>
+<tr><td><code>Telex</code></td><td>Telex</td><td>nvarchar</td></tr>
+<tr><td><code>URL</code></td><td>URL</td><td>nvarchar</td></tr>
+<tr><td><code>BankPositivePayFormat</code></td><td>Bank positive pay format</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BankGroupId</code></td><td><a href="BankGroup.html"><code>BankGroup</code></a></td><td>matches BankGroupId</td></tr>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>DefaultDimension</code></td><td><a href="DimensionAttributeValueSet.html"><code>DimensionAttributeValueSet</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LedgerJournalTable.html"><code>LedgerJournalTable</code></a>, <a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="CustTrans.html"><code>CustTrans</code></a>, <a href="VendTrans.html"><code>VendTrans</code></a>, <a href="BankAccountTrans.html"><code>BankAccountTrans</code></a>, <a href="BankAccountStatement.html"><code>BankAccountStatement</code></a>, <a href="BankChequePaymTrans.html"><code>BankChequePaymTrans</code></a>, <a href="BankDeposit.html"><code>BankDeposit</code></a>, <a href="BankReconciliationHeader.html"><code>BankReconciliationHeader</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/06-banka.md#bankaccounttable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BankAccountTable.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

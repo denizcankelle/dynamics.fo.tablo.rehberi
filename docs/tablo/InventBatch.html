@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InventBatch tablosu: Partiler | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 InventBatch tablosu: Partiler. 23 alanın Türkçe açıklaması ve tipi: description, expDate, inventBatchId, itemId, PdsBestBeforeDate, PdsCountryOfOrigin1.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventBatch.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventBatch.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventBatch.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "InventBatch", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventBatch.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Yönetimi</a></nav>
+<h1><code>InventBatch</code> tablosu</h1>
+<p>Partiler. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>expDate</code></td><td>Son geçerlilik günü</td><td>datetime</td></tr>
+<tr><td><code>inventBatchId</code></td><td>Parti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>itemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PdsBestBeforeDate</code></td><td>Tavsiye edilen tüketim tarihi</td><td>datetime</td></tr>
+<tr><td><code>PdsCountryOfOrigin1</code></td><td>Menşe ülkesi 1</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCountryOfOrigin2</code></td><td>Menşe ülkesi 2</td><td>nvarchar</td></tr>
+<tr><td><code>PdsDispositionCode</code></td><td>Parti kullanım durumu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PdsFinishedGoodsDateTested</code></td><td>Mamul test tarihi</td><td>datetime</td></tr>
+<tr><td><code>PDSInheritBatchAttrib</code></td><td>Parti niteliğini devral</td><td>int</td></tr>
+<tr><td><code>PDSInheritedShelfLife</code></td><td>Raf ömrü devralındı</td><td>int</td></tr>
+<tr><td><code>PdsSameLot</code></td><td>Aynı partiden karşıla</td><td>int</td></tr>
+<tr><td><code>PdsShelfAdviceDate</code></td><td>Raf uyarı tarihi</td><td>datetime</td></tr>
+<tr><td><code>PdsUseVendBatchDate</code></td><td>Satıcının parti tarihini kullan</td><td>int</td></tr>
+<tr><td><code>PdsUseVendBatchExp</code></td><td>Satıcının son kullanma tarihini kullan</td><td>int</td></tr>
+<tr><td><code>PdsVendBatchDate</code></td><td>Satıcının parti tarihi</td><td>datetime</td></tr>
+<tr><td><code>PdsVendBatchId</code></td><td>Satıcının parti numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PdsVendExpiryDate</code></td><td>Satıcının son kullanma tarihi</td><td>datetime</td></tr>
+<tr><td><code>prodDate</code></td><td>Üretim tarihi</td><td>datetime</td></tr>
+<tr><td><code>ManufacturerId</code></td><td>Üretici</td><td>bigint</td></tr>
+<tr><td><code>OriginManufacturerId</code></td><td>Üreticinin kimliği</td><td>bigint</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="InventDim.html"><code>InventDim</code></a>, <a href="PdsBatchAttributes.html"><code>PdsBatchAttributes</code></a>, <a href="RetailTransactionSalesTrans.html"><code>RetailTransactionSalesTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/14-stok.md#inventbatch">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/InventBatch.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

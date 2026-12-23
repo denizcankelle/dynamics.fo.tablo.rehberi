@@ -1,0 +1,14 @@
+{
+  "tur": "sap",
+  "program": "Dynamics 365",
+  "ad": "Dynamics 365 Finance & Operations Tablo Rehberi",
+  "ad_en": "Dynamics 365 Finance & Operations Table Guide",
+  "site": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/dynamics.fo.tablo.rehberi",
+  "renk": [
+    "#0f6b5c",
+    "#74d3c1"
+  ],
+  "uyari": "Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.",
+  "uyari_en": "Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft."
+}

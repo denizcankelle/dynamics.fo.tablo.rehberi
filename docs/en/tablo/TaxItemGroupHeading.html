@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaxItemGroupHeading table: Item sales tax groups | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 table TaxItemGroupHeading: Item sales tax groups. Descriptions and types of its 4 fields: Name, TaxItemGroup, DataAreaId, RecId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxItemGroupHeading.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxItemGroupHeading.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxItemGroupHeading.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Table Guide", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TaxItemGroupHeading", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxItemGroupHeading.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m6">Tax</a></nav>
+<h1><code>TaxItemGroupHeading</code> table</h1>
+<p>Item sales tax groups. Part of the Tax module in the Dynamics 365 database.</p>
+<p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
+<p class="not">Fields without a description: <code>EUSalesListType</code></p>
+<p>Primary key: <code>RecId</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="CustInvoiceJour.html"><code>CustInvoiceJour</code></a>, <a href="CustInvoiceTrans.html"><code>CustInvoiceTrans</code></a>, <a href="CustInvoiceTable.html"><code>CustInvoiceTable</code></a>, <a href="CustInvoiceLine.html"><code>CustInvoiceLine</code></a>, <a href="CustInvoiceTemplate.html"><code>CustInvoiceTemplate</code></a>, <a href="CustCollectionLetterLine.html"><code>CustCollectionLetterLine</code></a>, <a href="CustCollectionLetterJour.html"><code>CustCollectionLetterJour</code></a>, <a href="CustInterestJour.html"><code>CustInterestJour</code></a>, <a href="VendInvoiceTrans.html"><code>VendInvoiceTrans</code></a>, <a href="VendInvoiceInfoLine.html"><code>VendInvoiceInfoLine</code></a>, <a href="MarkupTable.html"><code>MarkupTable</code></a>, <a href="MarkupTrans.html"><code>MarkupTrans</code></a>, <a href="MarkupAutoLine.html"><code>MarkupAutoLine</code></a>, <a href="BankAccountTrans.html"><code>BankAccountTrans</code></a>, <a href="TaxTrans.html"><code>TaxTrans</code></a>, <a href="TaxUncommitted.html"><code>TaxUncommitted</code></a>, <a href="TaxOnItem.html"><code>TaxOnItem</code></a>, <a href="TaxParameters.html"><code>TaxParameters</code></a>, <a href="SalesLine.html"><code>SalesLine</code></a>, <a href="SalesQuotationLine.html"><code>SalesQuotationLine</code></a>, <a href="CustQuotationTrans.html"><code>CustQuotationTrans</code></a>, <a href="CustConfirmTrans.html"><code>CustConfirmTrans</code></a>, <a href="PdsRebateTable.html"><code>PdsRebateTable</code></a>, <a href="PurchLine.html"><code>PurchLine</code></a>, <a href="PurchLineHistory.html"><code>PurchLineHistory</code></a>, <a href="PurchReqLine.html"><code>PurchReqLine</code></a>, <a href="PurchRFQCaseLine.html"><code>PurchRFQCaseLine</code></a>, <a href="PurchRFQLine.html"><code>PurchRFQLine</code></a>, <a href="PurchParmLine.html"><code>PurchParmLine</code></a>, <a href="InventTableModule.html"><code>InventTableModule</code></a>, <a href="InventJournalTrans.html"><code>InventJournalTrans</code></a>, <a href="ProdTable.html"><code>ProdTable</code></a>, <a href="ProdBOM.html"><code>ProdBOM</code></a>, <a href="ProdJournalBOM.html"><code>ProdJournalBOM</code></a>, <a href="ProdRouteTrans.html"><code>ProdRouteTrans</code></a>, <a href="ForecastSales.html"><code>ForecastSales</code></a>, <a href="ForecastPurch.html"><code>ForecastPurch</code></a>, <a href="ProjCategory.html"><code>ProjCategory</code></a>, <a href="ProjJournalTrans.html"><code>ProjJournalTrans</code></a>, <a href="ProjEmplTrans.html"><code>ProjEmplTrans</code></a>, <a href="ProjCostTrans.html"><code>ProjCostTrans</code></a>, <a href="ProjItemTrans.html"><code>ProjItemTrans</code></a>, <a href="ProjRevenueTrans.html"><code>ProjRevenueTrans</code></a>, <a href="ProjOnAccTrans.html"><code>ProjOnAccTrans</code></a>, <a href="ProjInvoiceEmpl.html"><code>ProjInvoiceEmpl</code></a>, <a href="ProjInvoiceCost.html"><code>ProjInvoiceCost</code></a>, <a href="ProjInvoiceItem.html"><code>ProjInvoiceItem</code></a>, <a href="ProjInvoiceRevenue.html"><code>ProjInvoiceRevenue</code></a>, <a href="ProjInvoiceOnAcc.html"><code>ProjInvoiceOnAcc</code></a>, <a href="TSTimesheetLine.html"><code>TSTimesheetLine</code></a>, <a href="SMAAgreementLine.html"><code>SMAAgreementLine</code></a>, <a href="TrvExpTrans.html"><code>TrvExpTrans</code></a>, <a href="TrvCostType.html"><code>TrvCostType</code></a>, <a href="RetailTransactionSalesTrans.html"><code>RetailTransactionSalesTrans</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/07-vergi.md#taxitemgroupheading">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TaxItemGroupHeading.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

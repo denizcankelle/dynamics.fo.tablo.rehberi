@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MainAccount tablosu: Ana hesaplar (hesap planı) | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 MainAccount tablosu: Ana hesaplar (hesap planı). 31 alanın Türkçe açıklaması ve tipi: AccountCategoryRef, CloseType, Closing, ConsolidationMainAccount, CurrencyCode, DebitCreditBalanceDemand.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MainAccount.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MainAccount.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MainAccount.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MainAccount", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MainAccount.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>MainAccount</code> tablosu</h1>
+<p>Ana hesaplar (hesap planı). Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>SRUCode</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountCategoryRef</code></td><td>Hesap kategorisi</td><td>int</td></tr>
+<tr><td><code>CloseType</code></td><td>Kapanış türü</td><td>int</td></tr>
+<tr><td><code>Closing</code></td><td>Kapanış</td><td>int</td></tr>
+<tr><td><code>ConsolidationMainAccount</code></td><td>Konsolidasyon ana hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DebitCreditBalanceDemand</code></td><td>Bakiye yönü denetimi</td><td>int</td></tr>
+<tr><td><code>DebitCreditCheck</code></td><td>Borç alacak denetimi</td><td>int</td></tr>
+<tr><td><code>DebitCreditProposal</code></td><td>Önerilen borç veya alacak</td><td>int</td></tr>
+<tr><td><code>ExchangeAdjusted</code></td><td>Kur değerlemesi yapılan</td><td>int</td></tr>
+<tr><td><code>ExchangeAdjustmentRateType</code></td><td>Kur değerleme türü</td><td>bigint</td></tr>
+<tr><td><code>FinancialReportingExchangeRateType</code></td><td>Finansal raporlama kur türü</td><td>bigint</td></tr>
+<tr><td><code>FinancialReportingTranslationType</code></td><td>Finansal raporlama çeviri türü</td><td>int</td></tr>
+<tr><td><code>LedgerChartOfAccounts</code></td><td>Hesap planı</td><td>bigint</td></tr>
+<tr><td><code>MainAccountId</code></td><td>Ana hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>MainAccountTemplate</code></td><td>Ana hesap şablonu</td><td>bigint</td></tr>
+<tr><td><code>MandatoryPaymentReference</code></td><td>Ödeme referansı zorunlu</td><td>int</td></tr>
+<tr><td><code>Monetary</code></td><td>Parasal</td><td>int</td></tr>
+<tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td>Karşı hesap ve boyut birleşimi</td><td>bigint</td></tr>
+<tr><td><code>OpeningAccount</code></td><td>Açılış hesabı</td><td>bigint</td></tr>
+<tr><td><code>ParentMainAccount</code></td><td>Üst ana hesap</td><td>bigint</td></tr>
+<tr><td><code>PostingType</code></td><td>Kayıt türü</td><td>int</td></tr>
+<tr><td><code>ReportingAccountType</code></td><td>Raporlama hesap türü</td><td>int</td></tr>
+<tr><td><code>Type</code></td><td>Tür</td><td>int</td></tr>
+<tr><td><code>UnitOfMeasure</code></td><td>Ölçü birimi</td><td>bigint</td></tr>
+<tr><td><code>UserInfoId</code></td><td>Kullanıcı bilgi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ValidateCurrency</code></td><td>Para birimini denetle</td><td>int</td></tr>
+<tr><td><code>ValidatePosting</code></td><td>Kaydı denetle</td><td>int</td></tr>
+<tr><td><code>ValidateUser</code></td><td>Kullanıcıyı denetle</td><td>int</td></tr>
+<tr><td><code>ReportingExchangeAdjustmentRateType</code></td><td>Raporlama kur değerleme türü</td><td>bigint</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>LedgerChartOfAccounts</code></td><td><a href="LedgerChartOfAccounts.html"><code>LedgerChartOfAccounts</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>OffsetLedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MainAccountTranslation.html"><code>MainAccountTranslation</code></a>, <a href="MainAccountLegalEntity.html"><code>MainAccountLegalEntity</code></a>, <a href="GeneralJournalAccountEntry.html"><code>GeneralJournalAccountEntry</code></a>, <a href="GeneralJournalAccountEntryDimension.html"><code>GeneralJournalAccountEntryDimension</code></a>, <a href="LedgerClosingTable.html"><code>LedgerClosingTable</code></a>, <a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a>, <a href="LedgerCov.html"><code>LedgerCov</code></a>, <a href="LedgerLiquidity.html"><code>LedgerLiquidity</code></a></p>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#mainaccount">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MainAccount.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHSWorkLine tablosu: Depo işinin satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 WHSWorkLine tablosu: Depo işinin satırları. 43 alanın Türkçe açıklaması ve tipi: ActualTime, AskForNewLicensePlate, AvailPhysical, ContainerId, EstimatedTime, FEFOBatchId.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkLine.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkLine.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkLine.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WHSWorkLine", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkLine.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m14">Depo Yönetimi</a></nav>
+<h1><code>WHSWorkLine</code> tablosu</h1>
+<p>Depo işinin satırları. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ExtraInventHandlingQty</code>, <code>WMHEWorkLinePairId</code></p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActualTime</code></td><td>Gerçekleşen süre</td><td>numeric</td></tr>
+<tr><td><code>AskForNewLicensePlate</code></td><td>Yeni palet plakası sor</td><td>int</td></tr>
+<tr><td><code>AvailPhysical</code></td><td>Kullanılabilir fiziksel miktar</td><td>numeric</td></tr>
+<tr><td><code>ContainerId</code></td><td>Koli veya konteyner numarası</td><td>nvarchar</td></tr>
+<tr><td><code>EstimatedTime</code></td><td>Tahmini süre</td><td>numeric</td></tr>
+<tr><td><code>FEFOBatchId</code></td><td>İlk bitecek partinin kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventQtyRemain</code></td><td>Kalan stok miktarı</td><td>numeric</td></tr>
+<tr><td><code>InventQtyWork</code></td><td>İşteki stok miktarı</td><td>numeric</td></tr>
+<tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>IsAnchored</code></td><td>Sabitlendi mi?</td><td>int</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>LoadId</code></td><td>Yük numarası</td><td>nvarchar</td></tr>
+<tr><td><code>LoadLineRefRecId</code></td><td>Yük satırının kaydı</td><td>bigint</td></tr>
+<tr><td><code>LocatedLPId</code></td><td>Yerleştirilen palet plakası</td><td>nvarchar</td></tr>
+<tr><td><code>Mandatory</code></td><td>Zorunlu</td><td>int</td></tr>
+<tr><td><code>OrderNum</code></td><td>Sipariş numarası</td><td>nvarchar</td></tr>
+<tr><td><code>QtyRemain</code></td><td>Kalan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyWork</code></td><td>İş miktarı</td><td>numeric</td></tr>
+<tr><td><code>ReplenDemand</code></td><td>İkmal talebi</td><td>int</td></tr>
+<tr><td><code>ShipmentId</code></td><td>Sevkiyat numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Skipped</code></td><td>Atlandı</td><td>int</td></tr>
+<tr><td><code>sortCode</code></td><td>Banka sıralama kodu</td><td>int</td></tr>
+<tr><td><code>UnitId</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>UserId</code></td><td>Kullanıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>WMSLocationId</code></td><td>Depo konumu</td><td>nvarchar</td></tr>
+<tr><td><code>WorkClassId</code></td><td>İş sınıfı</td><td>nvarchar</td></tr>
+<tr><td><code>WorkClosedUTCDateTime</code></td><td>İşin kapanış zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkId</code></td><td>İş numarası (depo)</td><td>nvarchar</td></tr>
+<tr><td><code>WorkInProcessUTCDateTime</code></td><td>İşin başlama zamanı (UTC)</td><td>datetime</td></tr>
+<tr><td><code>WorkStatus</code></td><td>İşin durumu</td><td>int</td></tr>
+<tr><td><code>WorkStop</code></td><td>İş durdurma noktası</td><td>int</td></tr>
+<tr><td><code>WorkTemplateLineRecId</code></td><td>İş şablonu satırının kaydı</td><td>bigint</td></tr>
+<tr><td><code>WorkType</code></td><td>İş adımı türü</td><td>int</td></tr>
+<tr><td><code>WorkTypeCustomCode</code></td><td>Özel iş türü kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ZoneId</code></td><td>Depo bölgesi</td><td>nvarchar</td></tr>
+<tr><td><code>CapturedWeight</code></td><td>Tartılan ağırlık</td><td>numeric</td></tr>
+<tr><td><code>OutboundSortPosition</code></td><td>Çıkış sıralama konumu</td><td>bigint</td></tr>
+<tr><td><code>InventTransOriginIdSupply</code></td><td>Karşılayan stok hareketi</td><td>bigint</td></tr>
+<tr><td><code>OrderCommittedInventDimId</code></td><td>Siparişe ayrılan stok boyutu</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>LoadId</code></td><td><a href="WHSLoadTable.html"><code>WHSLoadTable</code></a></td><td>LoadId ile eşleşir</td></tr>
+<tr><td><code>ShipmentId</code></td><td><a href="WHSShipmentTable.html"><code>WHSShipmentTable</code></a></td><td>ShipmentId ile eşleşir</td></tr>
+<tr><td><code>WMSLocationId</code></td><td><a href="WMSLocation.html"><code>WMSLocation</code></a></td><td>wMSLocationId ile eşleşir</td></tr>
+<tr><td><code>WorkId</code></td><td><a href="WHSWorkTable.html"><code>WHSWorkTable</code></a></td><td>WorkId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/15-depo.md#whsworkline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WHSWorkLine.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

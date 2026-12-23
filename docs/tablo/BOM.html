@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOM tablosu: Ürün ağacı satırları | Dynamics 365</title>
+<meta name="description" content="Dynamics 365 BOM tablosu: Ürün ağacı satırları. 49 alanın Türkçe açıklaması ve tipi: BOMConsump, BOMId, BOMQty, BOMQtySerie, BOMType, Calculation.">
+<link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dynamics 365 Finance & Operations Tablo Rehberi", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BOM", "item": "https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim</a></nav>
+<h1><code>BOM</code> tablosu</h1>
+<p>Ürün ağacı satırları. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>RecId</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BOMConsump</code></td><td>Malzeme tüketim türü</td><td>int</td></tr>
+<tr><td><code>BOMId</code></td><td>Ürün ağacı numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BOMQty</code></td><td>Ürün ağacındaki miktar</td><td>numeric</td></tr>
+<tr><td><code>BOMQtySerie</code></td><td>Miktarın geçerli olduğu seri</td><td>numeric</td></tr>
+<tr><td><code>BOMType</code></td><td>Ürün ağacı satır türü</td><td>int</td></tr>
+<tr><td><code>Calculation</code></td><td>Hesaplama</td><td>int</td></tr>
+<tr><td><code>ConfigGroupId</code></td><td>Yapılandırma grubu</td><td>nvarchar</td></tr>
+<tr><td><code>Constant</code></td><td>Sabit miktar</td><td>numeric</td></tr>
+<tr><td><code>Density</code></td><td>Yoğunluk</td><td>numeric</td></tr>
+<tr><td><code>Depth</code></td><td>Derinlik</td><td>numeric</td></tr>
+<tr><td><code>EndSchedConsump</code></td><td>Planlanan tüketim bitişi</td><td>int</td></tr>
+<tr><td><code>Formula</code></td><td>Formül</td><td>int</td></tr>
+<tr><td><code>FromDate</code></td><td>Başlangıç günü</td><td>datetime</td></tr>
+<tr><td><code>Height</code></td><td>Yükseklik</td><td>numeric</td></tr>
+<tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>ItemBOMId</code></td><td>Stokun ürün ağacı</td><td>nvarchar</td></tr>
+<tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemRouteId</code></td><td>Stokun rotası</td><td>nvarchar</td></tr>
+<tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
+<tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>PDSBaseValue</code></td><td>Temel nitelik değeri</td><td>nvarchar</td></tr>
+<tr><td><code>PdsCWQty</code></td><td>Miktar (değişken ağırlık)</td><td>numeric</td></tr>
+<tr><td><code>PDSIngredientType</code></td><td>İçerik türü</td><td>int</td></tr>
+<tr><td><code>PDSInheritCoProductBatchAttrib</code></td><td>Ortak üründe parti niteliğini devral</td><td>int</td></tr>
+<tr><td><code>PDSInheritCoProductShelfLife</code></td><td>Ortak üründe raf ömrünü devral</td><td>int</td></tr>
+<tr><td><code>PDSInheritEndItemBatchAttrib</code></td><td>Mamulde parti niteliğini devral</td><td>int</td></tr>
+<tr><td><code>PDSInheritEndItemShelfLife</code></td><td>Mamulde raf ömrünü devral</td><td>int</td></tr>
+<tr><td><code>PmfFormulaPct</code></td><td>Formül yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>PmfPctEnable</code></td><td>Yüzde kullanımı açık</td><td>int</td></tr>
+<tr><td><code>PmfPlanGroupId</code></td><td>Plan grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PmfPlanGroupPriority</code></td><td>Plan grubu önceliği</td><td>int</td></tr>
+<tr><td><code>PmfScalable</code></td><td>Ölçeklenebilir</td><td>int</td></tr>
+<tr><td><code>Position</code></td><td>Pozisyon</td><td>nvarchar</td></tr>
+<tr><td><code>ProdFlushingPrincip</code></td><td>Otomatik tüketim ilkesi</td><td>int</td></tr>
+<tr><td><code>ProjSetSubProdToConsumed</code></td><td>Alt üretimi tüketildi say</td><td>int</td></tr>
+<tr><td><code>RoundUp</code></td><td>Yukarı yuvarla</td><td>int</td></tr>
+<tr><td><code>RoundUpQty</code></td><td>Yuvarlama katı</td><td>numeric</td></tr>
+<tr><td><code>ScrapConst</code></td><td>Sabit fire</td><td>numeric</td></tr>
+<tr><td><code>ScrapVar</code></td><td>Değişken fire yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>ToDate</code></td><td>Bitiş günü</td><td>datetime</td></tr>
+<tr><td><code>UnitId</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>VendId</code></td><td>Satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>Width</code></td><td>Genişlik</td><td>numeric</td></tr>
+<tr><td><code>WrkCtrConsumption</code></td><td>Kaynak tüketim katsayısı</td><td>int</td></tr>
+<tr><td><code>LineCreationSequenceNumber</code></td><td>Satır oluşturma sırası</td><td>int</td></tr>
+<tr><td><code>EngChgEngineeringBOMRecId</code></td><td>Mühendislik ürün ağacı kaydı</td><td>bigint</td></tr>
+<tr><td><code>EngChgEngineeringBomReference</code></td><td>Mühendislik ürün ağacı referansı</td><td>nvarchar</td></tr>
+<tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
+<tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BOMId</code></td><td><a href="BOMTable.html"><code>BOMTable</code></a></td><td>BOMId ile eşleşir</td></tr>
+<tr><td><code>InventDimId</code></td><td><a href="InventDim.html"><code>InventDim</code></a></td><td>inventDimId ile eşleşir</td></tr>
+<tr><td><code>ItemBOMId</code></td><td><a href="BOMTable.html"><code>BOMTable</code></a></td><td>BOMId ile eşleşir</td></tr>
+<tr><td><code>ItemId</code></td><td><a href="InventTable.html"><code>InventTable</code></a></td><td>ItemId ile eşleşir</td></tr>
+<tr><td><code>ItemRouteId</code></td><td><a href="RouteTable.html"><code>RouteTable</code></a></td><td>RouteId ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/16-uretim.md#bom">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BOM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
