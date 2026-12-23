@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionAttributeValue table: Financial dimension values | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DimensionAttributeValue: Financial dimension values. Descriptions and types of its 12 fields: ActiveFrom, ActiveTo, CachedDisplayValue, DimensionAttribute, EntityInstance, IsDeleted.">
+<meta name="description" content="Dynamics 365 table DimensionAttributeValue: Financial dimension values. Descriptions and types of its 13 fields: ActiveFrom, ActiveTo, CachedDisplayValue, DimensionAttribute, EntityInstance, HashKey.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValue.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValue.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValue.html">
@@ -18,7 +18,7 @@
 <h1><code>DimensionAttributeValue</code> table</h1>
 <p>Financial dimension values. Part of the Financial Dimensions module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>GroupDimension</code>, <code>HashKey</code>, <code>IsBlockedForManualEntry</code>, <code>CachedInvariantName</code>, <code>CachedName</code></p>
+<p class="not">Fields without a description: <code>GroupDimension</code>, <code>IsBlockedForManualEntry</code>, <code>CachedInvariantName</code>, <code>CachedName</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +27,7 @@
 <tr><td><code>CachedDisplayValue</code></td><td>Dimension value (display)</td><td>nvarchar</td></tr>
 <tr><td><code>DimensionAttribute</code></td><td>Dimension attribute</td><td>bigint</td></tr>
 <tr><td><code>EntityInstance</code></td><td>Record behind the dimension value</td><td>bigint</td></tr>
+<tr><td><code>HashKey</code></td><td>Hash key</td><td>uniqueidentifier</td></tr>
 <tr><td><code>IsDeleted</code></td><td>Is deleted?</td><td>int</td></tr>
 <tr><td><code>IsSuspended</code></td><td>Is it suspended?</td><td>int</td></tr>
 <tr><td><code>IsTotal</code></td><td>Is it a total?</td><td>int</td></tr>

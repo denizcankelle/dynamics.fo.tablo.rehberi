@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerJournalName table: Journal names and types | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LedgerJournalName: Journal names and types. Descriptions and types of its 23 fields: ApproveActive, ApproveGroupId, BlockUserGroupId, Configuration, CurrencyCode, DefaultDimension.">
+<meta name="description" content="Dynamics 365 table LedgerJournalName: Journal names and types. Descriptions and types of its 24 fields: ApproveActive, ApproveGroupId, BlockUserGroupId, Configuration, CurrencyCode, CurrentOperationsTax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalName.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalName.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalName.html">
@@ -18,7 +18,7 @@
 <h1><code>LedgerJournalName</code> table</h1>
 <p>Journal names and types. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CurrentOperationsTax</code>, <code>EndBalanceControl</code>, <code>LedgerJournalFeePosting</code>, <code>NewVoucher</code>, <code>TaxBookTypeJournal</code>, <code>TaxHideAmountFields</code></p>
+<p class="not">Fields without a description: <code>EndBalanceControl</code>, <code>LedgerJournalFeePosting</code>, <code>NewVoucher</code>, <code>TaxBookTypeJournal</code>, <code>TaxHideAmountFields</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +27,7 @@
 <tr><td><code>BlockUserGroupId</code></td><td>Block user group ID</td><td>nvarchar</td></tr>
 <tr><td><code>Configuration</code></td><td>Configuration</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>CurrentOperationsTax</code></td><td>Posting layer of the journal (current, operations, tax)</td><td>int</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>DetailSummary</code></td><td>Detail summary</td><td>int</td></tr>
 <tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesTable table: Sales order header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SalesTable: Sales order header. Descriptions and types of its 144 fields: LineDisc, SalesId, AddressRefRecId, AddressRefTableId, AutoSummaryModuleType, BankCentralBankPurposeCode.">
+<meta name="description" content="Dynamics 365 table SalesTable: Sales order header. Descriptions and types of its 159 fields: LineDisc, SalesId, AddressRefRecId, AddressRefTableId, AutoSummaryModuleType, BankCentralBankPurposeCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesTable</code> table</h1>
 <p>Sales order header. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>PdsRebateProgramTMAGroup</code>, <code>ASOHOrderClass</code>, <code>CredManExcludeSalesOrder</code>, <code>CredManReleasedFromCreditControl</code>, <code>CredManRejected</code>, <code>CredManInCreditControl</code>, <code>DOMIterations</code>, <code>DOMProcessed</code>, <code>DOMProcessedDateTime</code>, <code>DOMIgnore</code>, <code>DOMExceptionType</code>, <code>RevRecFollowOriginalPricingMethod</code>, <code>RevRecLatestReverseJournal</code>, <code>RevRecMultipleSOReallocation</code></p>
+<p class="not">Fields without a description: <code>EInvoiceLineSpec</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -60,6 +60,7 @@
 <tr><td><code>DlvReason</code></td><td>Delivery reason</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
 <tr><td><code>DocumentStatus</code></td><td>Document status</td><td>int</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>E-invoice account code</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>Email</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Enterprise number</td><td>nvarchar</td></tr>
@@ -100,6 +101,7 @@
 <tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
 <tr><td><code>PdsBatchAttribAutoRes</code></td><td>Batch attribute automatic reservation</td><td>int</td></tr>
 <tr><td><code>PdsCustRebateGroupId</code></td><td>Customer rebate group ID</td><td>nvarchar</td></tr>
+<tr><td><code>PdsRebateProgramTMAGroup</code></td><td>Rebate program group</td><td>nvarchar</td></tr>
 <tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
 <tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroupId</code></td><td>Price group ID</td><td>nvarchar</td></tr>
@@ -160,9 +162,22 @@
 <tr><td><code>AccountingDistributionTemplate</code></td><td>Accounting distribution template</td><td>bigint</td></tr>
 <tr><td><code>FundingSource</code></td><td>Funding source</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Reporting currency fixed exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ASOHOrderClass</code></td><td>Order class</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExcludeSalesOrder</code></td><td>Exclude the sales order from credit control</td><td>int</td></tr>
+<tr><td><code>CredManReleasedFromCreditControl</code></td><td>Released from credit control</td><td>int</td></tr>
+<tr><td><code>CredManRejected</code></td><td>Rejected by credit control</td><td>int</td></tr>
 <tr><td><code>CredManId</code></td><td>Credit management ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManInCreditControl</code></td><td>Held in credit control</td><td>int</td></tr>
+<tr><td><code>DOMIterations</code></td><td>Distributed order management: number of runs</td><td>int</td></tr>
+<tr><td><code>DOMProcessed</code></td><td>Distributed order management: processed</td><td>int</td></tr>
+<tr><td><code>DOMProcessedDateTime</code></td><td>Distributed order management: time processed</td><td>datetime</td></tr>
+<tr><td><code>DOMIgnore</code></td><td>Ignored by distributed order management</td><td>int</td></tr>
+<tr><td><code>DOMExceptionType</code></td><td>Distributed order management: exception type</td><td>int</td></tr>
+<tr><td><code>RevRecFollowOriginalPricingMethod</code></td><td>Follow the original pricing method in revenue allocation</td><td>int</td></tr>
 <tr><td><code>RevRecContractEndDate</code></td><td>Revenue recognition contract end date</td><td>datetime</td></tr>
 <tr><td><code>RevRecContractStartDate</code></td><td>Revenue recognition contract start date</td><td>datetime</td></tr>
+<tr><td><code>RevRecLatestReverseJournal</code></td><td>Latest revenue reversal journal</td><td>bigint</td></tr>
+<tr><td><code>RevRecMultipleSOReallocation</code></td><td>Revenue reallocation across several orders</td><td>int</td></tr>
 <tr><td><code>RevRecReallocationId</code></td><td>Revenue recognition reallocation ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

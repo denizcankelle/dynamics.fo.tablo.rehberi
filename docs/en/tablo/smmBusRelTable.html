@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>smmBusRelTable table: Prospects | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table smmBusRelTable: Prospects. Descriptions and types of its 29 fields: Blocked, BusRelAccount, BusRelTypeId, CreditMax, CreditRating, Currency.">
+<meta name="description" content="Dynamics 365 table smmBusRelTable: Prospects. Descriptions and types of its 32 fields: Blocked, BusRelAccount, BusRelTypeId, CompanyIdSiret, CompanyNAFCode, CreditMax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmBusRelTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmBusRelTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmBusRelTable.html">
@@ -18,13 +18,15 @@
 <h1><code>smmBusRelTable</code> table</h1>
 <p>Prospects. Part of the Sales and Marketing (CRM) module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CompanyChain</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>MCRPackedExtensions</code>, <code>OneTimeRelation</code>, <code>SalesDistrict</code>, <code>Segment</code>, <code>Subsegment</code></p>
+<p class="not">Fields without a description: <code>CompanyChain</code>, <code>OneTimeRelation</code>, <code>SalesDistrict</code>, <code>Segment</code>, <code>Subsegment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>Blocked</code></td><td>Blocked</td><td>int</td></tr>
 <tr><td><code>BusRelAccount</code></td><td>Bus rel account</td><td>nvarchar</td></tr>
 <tr><td><code>BusRelTypeId</code></td><td>Bus rel type ID</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyIdSiret</code></td><td>SIRET establishment number (France)</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Company NAF activity code (France)</td><td>bigint</td></tr>
 <tr><td><code>CreditMax</code></td><td>Credit max</td><td>numeric</td></tr>
 <tr><td><code>CreditRating</code></td><td>Credit rating</td><td>nvarchar</td></tr>
 <tr><td><code>Currency</code></td><td>Currency</td><td>nvarchar</td></tr>
@@ -41,6 +43,7 @@
 <tr><td><code>LineOfBusinessId</code></td><td>Line of business ID</td><td>nvarchar</td></tr>
 <tr><td><code>MainContactWorker</code></td><td>Main contact worker</td><td>bigint</td></tr>
 <tr><td><code>MandatoryCreditLimit</code></td><td>Mandatory credit limit</td><td>int</td></tr>
+<tr><td><code>MCRPackedExtensions</code></td><td>Call center extension data (packed)</td><td>varbinary</td></tr>
 <tr><td><code>Memo</code></td><td>Memo</td><td>nvarchar</td></tr>
 <tr><td><code>OpenFromTime</code></td><td>Open from time</td><td>int</td></tr>
 <tr><td><code>OpenToTime</code></td><td>Open to time</td><td>int</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqTable tablosu: Satınalma talebi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchReqTable tablosu: Satınalma talebi başlığı. 18 alanın Türkçe açıklaması ve tipi: BusinessJustification, IsModified, IsWorkflowToBeResubmitted, OnHold, Originator, ProjId.">
+<meta name="description" content="Dynamics 365 PurchReqTable tablosu: Satınalma talebi başlığı. 20 alanın Türkçe açıklaması ve tipi: BusinessJustification, CompanyInfoDefault, HoldExplanation, IsModified, IsWorkflowToBeResubmitted, OnHold.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqTable.html">
@@ -18,11 +18,12 @@
 <h1><code>PurchReqTable</code> tablosu</h1>
 <p>Satınalma talebi başlığı. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CompanyInfoDefault</code>, <code>HoldExplanation</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BusinessJustification</code></td><td>İş gerekçesi</td><td>bigint</td></tr>
+<tr><td><code>CompanyInfoDefault</code></td><td>Varsayılan alıcı şirket</td><td>bigint</td></tr>
+<tr><td><code>HoldExplanation</code></td><td>Bekletme açıklaması</td><td>nvarchar</td></tr>
 <tr><td><code>IsModified</code></td><td>Değiştirildi mi?</td><td>int</td></tr>
 <tr><td><code>IsWorkflowToBeResubmitted</code></td><td>İş akışına yeniden gönderilecek mi?</td><td>int</td></tr>
 <tr><td><code>OnHold</code></td><td>Beklemede mi?</td><td>int</td></tr>

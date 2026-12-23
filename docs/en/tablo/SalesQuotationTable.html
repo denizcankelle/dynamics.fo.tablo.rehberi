@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationTable table: Sales quotation header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SalesQuotationTable: Sales quotation header. Descriptions and types of its 88 fields: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
+<meta name="description" content="Dynamics 365 table SalesQuotationTable: Sales quotation header. Descriptions and types of its 98 fields: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesQuotationTable</code> table</h1>
 <p>Sales quotation header. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationFollowupActivity</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
+<p class="not">Fields without a description: <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>ServiceId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +28,7 @@
 <tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
 <tr><td><code>BankDocumentType</code></td><td>Bank document type</td><td>int</td></tr>
 <tr><td><code>BusRelAccount</code></td><td>Bus rel account</td><td>nvarchar</td></tr>
+<tr><td><code>CallListID</code></td><td>Call list</td><td>nvarchar</td></tr>
 <tr><td><code>CampaignId</code></td><td>Campaign ID</td><td>nvarchar</td></tr>
 <tr><td><code>CashDisc</code></td><td>Cash discount</td><td>nvarchar</td></tr>
 <tr><td><code>CashDiscPercent</code></td><td>Cash discount percent</td><td>numeric</td></tr>
@@ -48,6 +49,9 @@
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
 <tr><td><code>DlvReason</code></td><td>Delivery reason</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>DocuConclusion</code></td><td>Document conclusion</td><td>nvarchar</td></tr>
+<tr><td><code>DocuIntro</code></td><td>Document introduction</td><td>nvarchar</td></tr>
+<tr><td><code>DocuTitle</code></td><td>Document title</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>Email</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Enterprise number</td><td>nvarchar</td></tr>
@@ -70,6 +74,7 @@
 <tr><td><code>MultiLineDisc</code></td><td>Multi line discount</td><td>nvarchar</td></tr>
 <tr><td><code>NumberSequenceGroup</code></td><td>Number sequence group</td><td>nvarchar</td></tr>
 <tr><td><code>OpportunityId</code></td><td>Opportunity ID</td><td>nvarchar</td></tr>
+<tr><td><code>OrigQuotationId</code></td><td>Original quotation ID</td><td>nvarchar</td></tr>
 <tr><td><code>Payment</code></td><td>Terms of payment</td><td>nvarchar</td></tr>
 <tr><td><code>PaymMode</code></td><td>Payment mode</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
@@ -80,7 +85,9 @@
 <tr><td><code>ProjInvoiceProjId</code></td><td>Project invoice project ID</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedCalendarId</code></td><td>Scheduled calendar ID</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedIgnoreCalendar</code></td><td>Scheduled ignore calendar</td><td>int</td></tr>
+<tr><td><code>QuotationCategory</code></td><td>Quotation category</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationExpiryDate</code></td><td>Quotation expiry date</td><td>datetime</td></tr>
+<tr><td><code>QuotationFollowupActivity</code></td><td>Quotation follow-up activity</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationFollowUpDate</code></td><td>Quotation follow up date</td><td>datetime</td></tr>
 <tr><td><code>QuotationName</code></td><td>Quotation name</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationStatus</code></td><td>Quotation status</td><td>int</td></tr>
@@ -99,10 +106,13 @@
 <tr><td><code>SystemEntryChangePolicy</code></td><td>System entry change policy</td><td>bigint</td></tr>
 <tr><td><code>SystemEntrySource</code></td><td>System entry source</td><td>int</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TemplateActive</code></td><td>Template active</td><td>int</td></tr>
 <tr><td><code>TemplateGroupId</code></td><td>Template group ID</td><td>nvarchar</td></tr>
 <tr><td><code>TemplateName</code></td><td>Template name</td><td>nvarchar</td></tr>
 <tr><td><code>Touched</code></td><td>Touched</td><td>int</td></tr>
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>TransferredToForecast</code></td><td>Transferred to the forecast</td><td>int</td></tr>
+<tr><td><code>TransferredToItemReq</code></td><td>Transferred to item requirements</td><td>int</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
 <tr><td><code>URL</code></td><td>URL</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>

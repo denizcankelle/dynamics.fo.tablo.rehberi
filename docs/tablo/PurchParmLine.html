@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchParmLine tablosu: Satınalma kaydetme işleminin satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchParmLine tablosu: Satınalma kaydetme işleminin satırları. 50 alanın Türkçe açıklaması ve tipi: OrderAccount, changedManually, closed, currencyCode, DeliveryName, DeliveryPostalAddress.">
+<meta name="description" content="Dynamics 365 PurchParmLine tablosu: Satınalma kaydetme işleminin satırları. 54 alanın Türkçe açıklaması ve tipi: OrderAccount, changedManually, closed, currencyCode, DeliveryName, DeliveryPostalAddress.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchParmLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchParmLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParmLine.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchParmLine</code> tablosu</h1>
 <p>Satınalma kaydetme işleminin satırları. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>PdsCWPreviousReceiveNow</code>, <code>PdsCWRemainBeforeInvent</code>, <code>PreviousDeviationQty</code>, <code>PreviousReceiveNow</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>PdsCWPreviousReceiveNow</code>, <code>PdsCWRemainBeforeInvent</code>, <code>PreviousDeviationQty</code>, <code>PreviousReceiveNow</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -68,6 +68,10 @@
 <tr><td><code>RemainBeforeInvent</code></td><td>Önceki kalan stok</td><td>numeric</td></tr>
 <tr><td><code>RemainBeforeInventPhysical</code></td><td>Önceki fiziksel kalan stok</td><td>numeric</td></tr>
 <tr><td><code>TableRefId</code></td><td>Referans tablo kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>1099 formunda bildirilecek tutar (ABD)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>1099 formundaki kutu (ABD)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 eyaleti (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 eyalet tutarı (ABD)</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

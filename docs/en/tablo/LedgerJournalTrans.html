@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerJournalTrans table: Journal lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LedgerJournalTrans: Journal lines. Descriptions and types of its 143 fields: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
+<meta name="description" content="Dynamics 365 table LedgerJournalTrans: Journal lines. Descriptions and types of its 152 fields: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>LedgerJournalTrans</code> table</h1>
 <p>Journal lines. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankReconcileAccountAtPost</code>, <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashDocRepresPersonId</code>, <code>RCashDocRepresType</code>, <code>RCashPayTransType</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>RevRecNewValuesFromReallocation</code></p>
+<p class="not">Fields without a description: <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashPayTransType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -43,6 +43,7 @@
 <tr><td><code>BankDepositVoucher</code></td><td>Bank deposit voucher</td><td>int</td></tr>
 <tr><td><code>BankNegInstRecipientName</code></td><td>Bank negotiable instrument recipient name</td><td>nvarchar</td></tr>
 <tr><td><code>BankPromissoryNoteNum</code></td><td>Bank promissory note number</td><td>nvarchar</td></tr>
+<tr><td><code>BankReconcileAccountAtPost</code></td><td>Reconcile the bank account when posting</td><td>int</td></tr>
 <tr><td><code>BankRemittanceFileId</code></td><td>Bank remittance file ID</td><td>nvarchar</td></tr>
 <tr><td><code>BankRemittanceType</code></td><td>Bank remittance type</td><td>int</td></tr>
 <tr><td><code>BankTransType</code></td><td>Bank transaction type</td><td>nvarchar</td></tr>
@@ -117,6 +118,8 @@
 <tr><td><code>PurchIdRange</code></td><td>Purchase ID range</td><td>nvarchar</td></tr>
 <tr><td><code>PurchLedgerPosting</code></td><td>Purchase ledger posting</td><td>int</td></tr>
 <tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>RCashDocRepresPersonId</code></td><td>Representative on the cash document</td><td>nvarchar</td></tr>
+<tr><td><code>RCashDocRepresType</code></td><td>Type of the representative on the cash document</td><td>int</td></tr>
 <tr><td><code>ReasonRefRecID</code></td><td>Reason record reference</td><td>bigint</td></tr>
 <tr><td><code>ReleaseDate</code></td><td>Release date</td><td>datetime</td></tr>
 <tr><td><code>ReleaseDateComment</code></td><td>Release date comment</td><td>nvarchar</td></tr>
@@ -129,6 +132,11 @@
 <tr><td><code>RevRecId</code></td><td>Revenue recognition ID</td><td>bigint</td></tr>
 <tr><td><code>SettleVoucher</code></td><td>Settle voucher</td><td>int</td></tr>
 <tr><td><code>SkipBlockedForManualEntryCheck</code></td><td>Skip blocked for manual entry check</td><td>int</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>Amount to report on the 1099 form (US)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>Box on the 1099 form (US)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099RecId</code></td><td>1099 box definition record (US)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 state (US)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 state amount (US)</td><td>numeric</td></tr>
 <tr><td><code>TaxCode</code></td><td>Tax code</td><td>nvarchar</td></tr>
 <tr><td><code>TaxDirectionControl</code></td><td>Tax direction control</td><td>int</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
@@ -162,6 +170,7 @@
 <tr><td><code>RevRecDeferredRecognizedQty</code></td><td>Revenue recognition deferred recognized quantity</td><td>numeric</td></tr>
 <tr><td><code>RevRecDeferredType</code></td><td>Revenue recognition deferred type</td><td>int</td></tr>
 <tr><td><code>RevRecLedgerPostingType</code></td><td>Revenue recognition ledger posting type</td><td>int</td></tr>
+<tr><td><code>RevRecNewValuesFromReallocation</code></td><td>Values come from revenue reallocation</td><td>int</td></tr>
 <tr><td><code>RevRecSalesId</code></td><td>Revenue recognition sales ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

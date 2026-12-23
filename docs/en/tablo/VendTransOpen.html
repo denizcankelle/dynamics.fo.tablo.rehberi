@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendTransOpen table: Open vendor items and due dates | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table VendTransOpen: Open vendor items and due dates. Descriptions and types of its 20 fields: AccountNum, AmountCur, AmountMST, BankLCImportLine, CashDiscDate, CashDiscountLedgerDimension.">
+<meta name="description" content="Dynamics 365 table VendTransOpen: Open vendor items and due dates. Descriptions and types of its 22 fields: AccountNum, AmountCur, AmountMST, BankLCImportLine, CashDiscDate, CashDiscountLedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTransOpen.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTransOpen.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTransOpen.html">
@@ -18,7 +18,7 @@
 <h1><code>VendTransOpen</code> table</h1>
 <p>Open vendor items and due dates. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankDiscNoticeDeadline</code>, <code>Tax1099Amount</code>, <code>Tax1099StateAmount</code></p>
+<p class="not">Fields without a description: <code>BankDiscNoticeDeadline</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +35,8 @@
 <tr><td><code>PossibleCashDisc</code></td><td>Possible cash discount</td><td>numeric</td></tr>
 <tr><td><code>RefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyAmount</code></td><td>Reporting currency amount</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>Amount to report on the 1099 form (US)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 state amount (US)</td><td>numeric</td></tr>
 <tr><td><code>ThirdPartyBankAccountId</code></td><td>Third party bank account ID</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
 <tr><td><code>UseCashDisc</code></td><td>Use cash discount</td><td>int</td></tr>

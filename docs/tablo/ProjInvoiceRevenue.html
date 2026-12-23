@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjInvoiceRevenue tablosu: Proje faturasındaki ücretler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProjInvoiceRevenue tablosu: Proje faturasındaki ücretler. 28 alanın Türkçe açıklaması ve tipi: CategoryId, CurrencyId, DefaultDimension, InvoiceDate, IsReleased, IsRetained.">
+<meta name="description" content="Dynamics 365 ProjInvoiceRevenue tablosu: Proje faturasındaki ücretler. 30 alanın Türkçe açıklaması ve tipi: CategoryId, CurrencyId, DefaultDimension, EInvoiceAccountCode, InvoiceDate, IsReleased.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceRevenue.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceRevenue.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceRevenue.html">
@@ -18,19 +18,20 @@
 <h1><code>ProjInvoiceRevenue</code> tablosu</h1>
 <p>Proje faturasındaki ücretler. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>CategoryId</code></td><td>Kategori kodu</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyId</code></td><td>Para birimi (kod)</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
 <tr><td><code>IsReleased</code></td><td>Serbest bırakıldı mı?</td><td>int</td></tr>
 <tr><td><code>IsRetained</code></td><td>Alıkonuldu mu?</td><td>int</td></tr>
 <tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjInvoiceId</code></td><td>Proje faturası numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Proje sözleşmesi satır numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
 <tr><td><code>Resource</code></td><td>Kaynak kaydı</td><td>bigint</td></tr>
 <tr><td><code>ResourceCategory</code></td><td>Kaynak kategorisi</td><td>bigint</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchTable table: Purchase order header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchTable: Purchase order header. Descriptions and types of its 121 fields: OrderAccount, LineDisc, AccountingDate, AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId.">
+<meta name="description" content="Dynamics 365 table PurchTable: Purchase order header. Descriptions and types of its 124 fields: OrderAccount, LineDisc, AccountingDate, AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTable.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchTable</code> table</h1>
 <p>Purchase order header. Part of the Procurement module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>FSHAutoCreated</code>, <code>RetailDriverDetails</code>, <code>TAMVendRebateGroupId</code>, <code>CXMLOrderEnable</code></p>
+<p class="not">Fields without a description: <code>RetailDriverDetails</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -63,6 +63,7 @@
 <tr><td><code>FixedExchRate</code></td><td>Fixed exchange rate</td><td>numeric</td></tr>
 <tr><td><code>FreightSlipType</code></td><td>Freight slip type</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
+<tr><td><code>FSHAutoCreated</code></td><td>Created automatically</td><td>int</td></tr>
 <tr><td><code>InclTax</code></td><td>Incl tax</td><td>int</td></tr>
 <tr><td><code>InterCompanyAllowIndirectCreation</code></td><td>Intercompany allow indirect creation</td><td>int</td></tr>
 <tr><td><code>InterCompanyCompanyId</code></td><td>Intercompany company ID</td><td>nvarchar</td></tr>
@@ -125,6 +126,7 @@
 <tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
 <tr><td><code>SystemEntryChangePolicy</code></td><td>System entry change policy</td><td>bigint</td></tr>
 <tr><td><code>SystemEntrySource</code></td><td>System entry source</td><td>int</td></tr>
+<tr><td><code>TAMVendRebateGroupId</code></td><td>Vendor rebate group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
@@ -140,6 +142,7 @@
 <tr><td><code>PurchOrderFormNum</code></td><td>Purchase order form number</td><td>nvarchar</td></tr>
 <tr><td><code>BillToAddress</code></td><td>Bill to address</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Reporting currency fixed exchange rate</td><td>numeric</td></tr>
+<tr><td><code>CXMLOrderEnable</code></td><td>Send orders by cXML</td><td>int</td></tr>
 <tr><td><code>ExtensionQuantity</code></td><td>Extension quantity</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

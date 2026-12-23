@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendPackingSlipTrans tablosu: Mal kabul satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendPackingSlipTrans tablosu: Mal kabul satırları. 51 alanın Türkçe açıklaması ve tipi: DestCountryRegionId, AccountingDate, CostLedgerVoucher, DefaultDimension, DeliveryDate, DestCounty.">
+<meta name="description" content="Dynamics 365 VendPackingSlipTrans tablosu: Mal kabul satırları. 55 alanın Türkçe açıklaması ve tipi: DestCountryRegionId, AccountingDate, CostLedgerVoucher, DefaultDimension, DeliveryDate, DestCounty.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendPackingSlipTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendPackingSlipTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendPackingSlipTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>VendPackingSlipTrans</code> tablosu</h1>
 <p>Mal kabul satırları. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>IntrastatDispatchId</code>, <code>IntrastatCommodity</code>, <code>PurchaseLineExpectedDeliveryDate</code>, <code>WorkerPurchaser</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,6 +31,7 @@
 <tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>FullyMatched</code></td><td>Tamamen eşleşti</td><td>int</td></tr>
 <tr><td><code>InterCompanyInventTransId</code></td><td>Karşı şirketteki lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InventDate</code></td><td>Stok tarihi</td><td>datetime</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventQty</code></td><td>Stok miktarı</td><td>numeric</td></tr>
@@ -40,6 +40,7 @@
 <tr><td><code>InventRefType</code></td><td>Referans türü</td><td>int</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceTransRefRecId</code></td><td>Fatura satırının kaydı</td><td>bigint</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
@@ -55,6 +56,7 @@
 <tr><td><code>Port</code></td><td>Liman</td><td>nvarchar</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Fiyat birimi</td><td>numeric</td></tr>
 <tr><td><code>ProcurementCategory</code></td><td>Tedarik kategorisi</td><td>bigint</td></tr>
+<tr><td><code>PurchaseLineExpectedDeliveryDate</code></td><td>Satınalma satırının beklenen teslim tarihi</td><td>datetime</td></tr>
 <tr><td><code>PurchaseLineLineNumber</code></td><td>Satınalma satır numarası</td><td>bigint</td></tr>
 <tr><td><code>PurchUnit</code></td><td>Satınalma birimi</td><td>nvarchar</td></tr>
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
@@ -70,6 +72,7 @@
 <tr><td><code>ValueMST</code></td><td>Değer (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>VendPackingSlipJour</code></td><td>Mal kabul belgesi</td><td>bigint</td></tr>
 <tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>
+<tr><td><code>WorkerPurchaser</code></td><td>Satınalmacı</td><td>bigint</td></tr>
 <tr><td><code>ItemCodeId</code></td><td>Stok kapsamı kodu</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

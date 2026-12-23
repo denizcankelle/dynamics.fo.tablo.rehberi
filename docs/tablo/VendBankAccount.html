@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendBankAccount tablosu: Satıcının banka hesapları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendBankAccount tablosu: Satıcının banka hesapları. 30 alanın Türkçe açıklaması ve tipi: AccountID, AccountNum, BankAccountType, BankCodeType, BankContractAccount, BankGroupID.">
+<meta name="description" content="Dynamics 365 VendBankAccount tablosu: Satıcının banka hesapları. 32 alanın Türkçe açıklaması ve tipi: AccountID, AccountNum, BankAccountType, BankCodeType, BankConstantSymbol, BankContractAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendBankAccount.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendBankAccount.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendBankAccount.html">
@@ -18,7 +18,7 @@
 <h1><code>VendBankAccount</code> tablosu</h1>
 <p>Satıcının banka hesapları. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ActiveDate</code>, <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>DirDunsNumber</code>, <code>IntermBankAccountId</code>, <code>LvDefaultBank</code>, <code>SpecificSymbol</code>, <code>VendDuns4Number</code>, <code>VendPaymentTextCode</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ActiveDate</code>, <code>BankCIN</code>, <code>DirDunsNumber</code>, <code>IntermBankAccountId</code>, <code>LvDefaultBank</code>, <code>VendDuns4Number</code>, <code>VendPaymentTextCode</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +26,7 @@
 <tr><td><code>AccountNum</code></td><td>Hesap numarası (cari veya hesap kodu)</td><td>nvarchar</td></tr>
 <tr><td><code>BankAccountType</code></td><td>Banka hesabı türü</td><td>int</td></tr>
 <tr><td><code>BankCodeType</code></td><td>Banka kodu türü</td><td>int</td></tr>
+<tr><td><code>BankConstantSymbol</code></td><td>Sabit sembol (Çekya)</td><td>bigint</td></tr>
 <tr><td><code>BankContractAccount</code></td><td>Banka sözleşme hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>BankGroupID</code></td><td>Banka grubu</td><td>nvarchar</td></tr>
 <tr><td><code>BankIBAN</code></td><td>IBAN</td><td>nvarchar</td></tr>
@@ -45,6 +46,7 @@
 <tr><td><code>PhoneLocal</code></td><td>Dahili telefon</td><td>nvarchar</td></tr>
 <tr><td><code>RegistrationNum</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
 <tr><td><code>SMS</code></td><td>SMS numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SpecificSymbol</code></td><td>Özel sembol (Çekya)</td><td>nvarchar</td></tr>
 <tr><td><code>SWIFTNo</code></td><td>SWIFT kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TeleFax</code></td><td>Faks</td><td>nvarchar</td></tr>
 <tr><td><code>Telex</code></td><td>Teleks</td><td>nvarchar</td></tr>

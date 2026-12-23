@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPartyTable table: Parties: shared record of people and organizations | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DirPartyTable: Parties: shared record of people and organizations. Descriptions and types of its 17 fields: InstanceRelationType, KnownAs, LanguageId, Name, NameAlias, PartyNumber.">
+<meta name="description" content="Dynamics 365 table DirPartyTable: Parties: shared record of people and organizations. Descriptions and types of its 18 fields: InstanceRelationType, KnownAs, LanguageId, Name, NameAlias, PartyNumber.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyTable.html">
@@ -18,7 +18,6 @@
 <h1><code>DirPartyTable</code> table</h1>
 <p>Parties: shared record of people and organizations. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>LegacyInstanceRelationType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,6 +37,7 @@
 <tr><td><code>PrimaryContactTwitter</code></td><td>Primary contact twitter</td><td>bigint</td></tr>
 <tr><td><code>PrimaryContactLinkedIn</code></td><td>Primary contact linked in</td><td>bigint</td></tr>
 <tr><td><code>AddressBookNames</code></td><td>Address book names</td><td>nvarchar</td></tr>
+<tr><td><code>LegacyInstanceRelationType</code></td><td>Record type kept from an earlier version</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>

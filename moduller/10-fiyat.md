@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`PriceDiscTable`](#pricedisctable) | Geçerli ticari anlaşmalar (fiyat ve iskonto) | 29 |
+| [`PriceDiscTable`](#pricedisctable) | Geçerli ticari anlaşmalar (fiyat ve iskonto) | 30 |
 | [`PriceDiscGroup`](#pricediscgroup) | Fiyat ve iskonto grupları | 7 |
 | [`PriceDiscAdmTable`](#pricediscadmtable) | Ticari anlaşma günlüğü başlığı | 8 |
 | [`PriceDiscAdmTrans`](#pricediscadmtrans) | Ticari anlaşma günlüğü satırları | 31 |
@@ -24,7 +24,7 @@ Geçerli ticari anlaşmalar (fiyat ve iskonto)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MCRFixedAmountCur`, `MCRMerchandisingEventID`, `OriginalPriceDiscAdmTransRecId`
+> Açıklaması yazılmayan alanlar: `MCRFixedAmountCur`, `MCRMerchandisingEventID`
 
 **Birincil anahtar:** `RecId`
 
@@ -49,6 +49,7 @@ Geçerli ticari anlaşmalar (fiyat ve iskonto)
 | `Markup` | numeric |  | Masraf |
 | `MCRPriceDiscGroupType` | int |  | Fiyat iskonto grubu türü |
 | `Module` | int |  | Modül |
+| `OriginalPriceDiscAdmTransRecId` | bigint |  | Kaynak ticari anlaşma günlüğü satırı |
 | `PDSCalculationId` | nvarchar |  | Hesaplama kimliği |
 | `Percent1` | numeric |  | Yüzde 1 |
 | `Percent2` | numeric |  | Yüzde 2 |

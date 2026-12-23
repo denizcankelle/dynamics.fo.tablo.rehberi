@@ -7,22 +7,22 @@
 | [`InventTrans`](#inventtrans) | Stok hareketleri | 49 |
 | [`InventTransOrigin`](#inventtransorigin) | Stok hareketinin kaynağı (belge ve lot kimliği) | 9 |
 | [`InventTransPosting`](#inventtransposting) | Stok hareketlerinin muhasebe kayıtları | 12 |
-| [`InventDim`](#inventdim) | Stok boyutları (site, depo, konum, parti, seri) | 15 |
-| [`InventSum`](#inventsum) | Eldeki stok (stok ve boyut bazında) | 53 |
+| [`InventDim`](#inventdim) | Stok boyutları (site, depo, konum, parti, seri) | 28 |
+| [`InventSum`](#inventsum) | Eldeki stok (stok ve boyut bazında) | 65 |
 | [`InventSite`](#inventsite) | Siteler (tesisler) | 8 |
-| [`InventLocation`](#inventlocation) | Depolar | 17 |
+| [`InventLocation`](#inventlocation) | Depolar | 52 |
 | [`InventBatch`](#inventbatch) | Partiler | 23 |
 | [`InventSerial`](#inventserial) | Seri numaraları | 6 |
 | [`InventSettlement`](#inventsettlement) | Stok kapanışı ve değer düzeltmeleri | 18 |
 | [`InventClosing`](#inventclosing) | Stok kapanış ve yeniden hesaplama işlemleri | 10 |
-| [`InventPosting`](#inventposting) | Stok muhasebe hesapları tanımı | 7 |
+| [`InventPosting`](#inventposting) | Stok muhasebe hesapları tanımı | 8 |
 | [`InventJournalTable`](#inventjournaltable) | Stok günlüğü başlığı (sayım, hareket, transfer) | 30 |
 | [`InventJournalTrans`](#inventjournaltrans) | Stok günlüğü satırları | 44 |
 | [`InventJournalName`](#inventjournalname) | Stok günlüğü adları | 16 |
-| [`InventTransferTable`](#inventtransfertable) | Transfer emri başlığı | 30 |
-| [`InventTransferLine`](#inventtransferline) | Transfer emri satırları | 43 |
-| [`InventTransferJour`](#inventtransferjour) | Transfer emrinin sevk ve kabul kayıtları | 19 |
-| [`InventTransferJourLine`](#inventtransferjourline) | Sevk ve kabul kaydının satırları | 26 |
+| [`InventTransferTable`](#inventtransfertable) | Transfer emri başlığı | 36 |
+| [`InventTransferLine`](#inventtransferline) | Transfer emri satırları | 51 |
+| [`InventTransferJour`](#inventtransferjour) | Transfer emrinin sevk ve kabul kayıtları | 20 |
+| [`InventTransferJourLine`](#inventtransferjourline) | Sevk ve kabul kaydının satırları | 28 |
 | [`InventCountGroup`](#inventcountgroup) | Sayım grupları | 4 |
 | [`InventBlocking`](#inventblocking) | Stok bloke kayıtları | 7 |
 | [`InventQuarantineOrder`](#inventquarantineorder) | Karantina emirleri | 14 |
@@ -191,8 +191,6 @@ Stok boyutları (site, depo, konum, parti, seri)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `SHA1HashHex`, `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -212,6 +210,19 @@ Stok boyutları (site, depo, konum, parti, seri)
 | `InventVersionId` | nvarchar |  | Ürün sürümü |
 | `LicensePlateId` | nvarchar |  | Palet plakası |
 | `wMSLocationId` | nvarchar |  | Depo konumu |
+| `SHA1HashHex` | nvarchar |  | Boyut birleşiminin SHA-1 özeti |
+| `InventDimension1` | nvarchar |  | Serbest stok boyutu 1 |
+| `InventDimension2` | nvarchar |  | Serbest stok boyutu 2 |
+| `InventDimension3` | nvarchar |  | Serbest stok boyutu 3 |
+| `InventDimension4` | nvarchar |  | Serbest stok boyutu 4 |
+| `InventDimension5` | nvarchar |  | Serbest stok boyutu 5 |
+| `InventDimension6` | nvarchar |  | Serbest stok boyutu 6 |
+| `InventDimension7` | nvarchar |  | Serbest stok boyutu 7 |
+| `InventDimension8` | nvarchar |  | Serbest stok boyutu 8 |
+| `InventDimension9` | datetime |  | Serbest stok boyutu 9 (tarih ve saat) |
+| `InventDimension10` | numeric |  | Serbest stok boyutu 10 (sayı) |
+| `InventDimension11` | nvarchar |  | Serbest stok boyutu 11 |
+| `InventDimension12` | nvarchar |  | Serbest stok boyutu 12 |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -231,8 +242,6 @@ Stok boyutları (site, depo, konum, parti, seri)
 Eldeki stok (stok ve boyut bazında)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
 
 **Birincil anahtar:** `RecId`
 
@@ -291,6 +300,18 @@ Eldeki stok (stok ve boyut bazında)
 | `InventVersionId` | nvarchar |  | Ürün sürümü |
 | `LicensePlateId` | nvarchar |  | Palet plakası |
 | `wMSLocationId` | nvarchar |  | Depo konumu |
+| `InventDimension1` | nvarchar |  | Serbest stok boyutu 1 |
+| `InventDimension2` | nvarchar |  | Serbest stok boyutu 2 |
+| `InventDimension3` | nvarchar |  | Serbest stok boyutu 3 |
+| `InventDimension4` | nvarchar |  | Serbest stok boyutu 4 |
+| `InventDimension5` | nvarchar |  | Serbest stok boyutu 5 |
+| `InventDimension6` | nvarchar |  | Serbest stok boyutu 6 |
+| `InventDimension7` | nvarchar |  | Serbest stok boyutu 7 |
+| `InventDimension8` | nvarchar |  | Serbest stok boyutu 8 |
+| `InventDimension9` | datetime |  | Serbest stok boyutu 9 (tarih ve saat) |
+| `InventDimension10` | numeric |  | Serbest stok boyutu 10 (sayı) |
+| `InventDimension11` | nvarchar |  | Serbest stok boyutu 11 |
+| `InventDimension12` | nvarchar |  | Serbest stok boyutu 12 |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -336,7 +357,7 @@ Depolar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AllowLaborStandards`, `AllowMarkingReservationRemoval`, `ConsolidateShipAtRTW`, `CycleCountAllowPalletMove`, `DecrementLoadLine`, `DefaultKanbanFinishedGoodsLocation`, `DefaultProductionFinishGoodsLocation`, `DefaultShipMaintenanceLoc`, `FSHStore`, `InventLocationLevel`, `PrintBOLBeforeShipConfirm`, `ProdReserveOnlyWhse`, `RBODefaultWMSLocationId`, `RemoveInventBlockingOnStatusChange`, `ReqCalendarId`, `ReqRefill`, `ReserveAtLoadPost`, `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`, `UniqueCheckDigits`, `WHSRawMaterialPolicy`, `WMSAisleNameActive`, `WMSLevelFormat`, `WMSLevelNameActive`, `WMSlocationIdDefaultIssue`, `WMSPositionFormat`, `WMSPositionNameActive`, `WMSRackFormat`, `WMSRackNameActive`, `WarehouseAutoReleaseReservation`, `DefaultProductionInputLocation`, `DefaultReturnCreditOnlyLocation`, `ReleaseToWarehouseRule`, `AutoUpdateShipment`, `DefaultQualityMaintenanceLocation`, `EnableQualityManagement`, `RejectOrderFulfillment`
+> Açıklaması yazılmayan alanlar: `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`
 
 **Birincil anahtar:** `RecId`
 
@@ -344,21 +365,56 @@ Depolar
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AllowLaborStandards` | int |  | İşçilik standartları kullanılsın mı? |
+| `AllowMarkingReservationRemoval` | int |  | İşaretleme rezervasyonu kaldırılabilir mi? |
 | `BranchNumber` | nvarchar |  | Şube numarası |
+| `ConsolidateShipAtRTW` | int |  | Depoya aktarımda sevkiyatlar birleştirilsin mi? |
+| `CycleCountAllowPalletMove` | int |  | Sayım sırasında palet taşınabilir mi? |
+| `DecrementLoadLine` | int |  | Toplanamayan miktar yük satırından düşülsün mü? |
+| `DefaultKanbanFinishedGoodsLocation` | nvarchar |  | Kanban mamulleri için varsayılan yer |
+| `DefaultProductionFinishGoodsLocation` | nvarchar |  | Üretimden giriş için varsayılan yer |
+| `DefaultShipMaintenanceLoc` | nvarchar |  | Sevk düzeltmeleri için varsayılan yer |
 | `DefaultStatusId` | nvarchar |  | Varsayılan durum |
+| `FSHStore` | int |  | Mağaza deposu mu? |
 | `InventLocationId` | nvarchar |  | Depo |
 | `InventLocationIdQuarantine` | nvarchar |  | Karantina deposu |
 | `InventLocationIdReqMain` | nvarchar |  | Ana ikmal deposu |
 | `InventLocationIdTransit` | nvarchar |  | Yoldaki mal deposu |
+| `InventLocationLevel` | int |  | Deponun ikmal sırasındaki düzeyi |
 | `InventLocationType` | int |  | Depo türü (standart, karantina, yoldaki) |
 | `InventSiteId` | nvarchar |  | Site (tesis) |
 | `Manual` | int |  | Elle |
 | `Name` | nvarchar |  | Ad |
+| `PrintBOLBeforeShipConfirm` | int |  | Taşıma belgesi sevk onayından önce basılsın mı? |
+| `ProdReserveOnlyWhse` | int |  | Üretimde yalnızca depo düzeyinde rezerve edilsin mi? |
+| `RBODefaultWMSLocationId` | nvarchar |  | Mağaza için varsayılan yer |
+| `RemoveInventBlockingOnStatusChange` | int |  | Durum değişince stok blokajı kaldırılsın mı? |
+| `ReqCalendarId` | nvarchar |  | Planlama takvimi |
+| `ReqRefill` | int |  | Ana depodan ikmal edilsin mi? |
+| `ReserveAtLoadPost` | int |  | Yük kaydedilince rezerve edilsin mi? |
+| `UniqueCheckDigits` | int |  | Yer denetim rakamları tekil mi olsun? |
 | `VendAccount` | nvarchar |  | Satıcı hesabı |
 | `WHSEnabled` | int |  | Gelişmiş depo yönetimi açık mı? |
+| `WHSRawMaterialPolicy` | int |  | Hammadde çıkış kuralı |
+| `WMSAisleNameActive` | int |  | Yer adına koridor eklensin mi? |
+| `WMSLevelFormat` | nvarchar |  | Kat numarasının biçimi |
+| `WMSLevelNameActive` | int |  | Yer adına kat eklensin mi? |
+| `WMSlocationIdDefaultIssue` | nvarchar |  | Varsayılan çıkış yeri |
 | `WMSLocationIdDefaultReceipt` | nvarchar |  | Varsayılan kabul konumu |
+| `WMSPositionFormat` | nvarchar |  | Göz numarasının biçimi |
+| `WMSPositionNameActive` | int |  | Yer adına göz eklensin mi? |
+| `WMSRackFormat` | nvarchar |  | Raf numarasının biçimi |
+| `WMSRackNameActive` | int |  | Yer adına raf eklensin mi? |
+| `WarehouseAutoReleaseReservation` | int |  | Rezervasyon kendiliğinden depoya aktarılsın mı? |
+| `DefaultProductionInputLocation` | nvarchar |  | Üretime çıkış için varsayılan yer |
+| `DefaultReturnCreditOnlyLocation` | nvarchar |  | Yalnızca alacak kaydı olan iadeler için varsayılan yer |
 | `DefaultContainerTypeCode` | nvarchar |  | Varsayılan koli türü |
+| `ReleaseToWarehouseRule` | int |  | Depoya aktarım kuralı |
 | `WorkProcessingPolicyName` | nvarchar |  | İş işleme ilkesi |
+| `AutoUpdateShipment` | int |  | Sevkiyat kendiliğinden güncellensin mi? |
+| `DefaultQualityMaintenanceLocation` | nvarchar |  | Kalite düzeltmeleri için varsayılan yer |
+| `EnableQualityManagement` | int |  | Kalite yönetimi açık mı? |
+| `RejectOrderFulfillment` | nvarchar |  | Mağaza sipariş karşılamayı reddedebilir mi? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -502,7 +558,7 @@ Stok muhasebe hesapları tanımı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CategoryRelation`, `CostCode`, `CostRelation`, `CustVendCode`, `InventAccountType`, `SHA256Hash`
+> Açıklaması yazılmayan alanlar: `CategoryRelation`, `CostCode`, `CostRelation`, `CustVendCode`, `InventAccountType`
 
 **Birincil anahtar:** `RecId`
 
@@ -515,6 +571,7 @@ Stok muhasebe hesapları tanımı
 | `ItemRelation` | nvarchar |  | Stok ilişkisi (stok veya grup) |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `TaxGroupId` | nvarchar |  | Vergi grubu kodu |
+| `SHA256Hash` | nvarchar |  | Kaydı hızlı bulmak için SHA-256 özeti |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -697,14 +754,18 @@ Transfer emri başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP: geciken çıkışın sayılacağı gün kayması |
+| `ATPApplySupplyTimeFence` | int |  | ATP: geciken girişin sayılacağı gün kayması |
+| `ATPBackwardDemandTimeFence` | int |  | ATP: geciken çıkışların geriye dönük süresi, gün |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP: geciken girişlerin geriye dönük süresi, gün |
+| `ATPInclPlannedOrders` | int |  | ATP hesabına planlı siparişler katılsın mı? |
+| `ATPTimeFence` | int |  | Taahhüt edilebilir miktar (ATP) hesap süresi, gün |
 | `AutoReservation` | int |  | Otomatik rezervasyon |
 | `DeliveryDateControlType` | int |  | Teslimat tarihi denetimi |
 | `DlvModeId` | nvarchar |  | Teslim şekli kodu |
@@ -752,7 +813,7 @@ Transfer emri satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `IntrastatCommodity`, `InventTransIdScrap`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`, `Intracode`
+> Açıklaması yazılmayan alanlar: `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `InventTransIdScrap`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`
 
 **Birincil anahtar:** `RecId`
 
@@ -761,8 +822,15 @@ Transfer emri satırları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AmountValue` | numeric |  | Tutar değeri |
+| `ATPApplyDemandTimeFence` | int |  | ATP: geciken çıkışın sayılacağı gün kayması |
+| `ATPApplySupplyTimeFence` | int |  | ATP: geciken girişin sayılacağı gün kayması |
+| `ATPBackwardDemandTimeFence` | int |  | ATP: geciken çıkışların geriye dönük süresi, gün |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP: geciken girişlerin geriye dönük süresi, gün |
+| `ATPInclPlannedOrders` | int |  | ATP hesabına planlı siparişler katılsın mı? |
+| `ATPTimeFence` | int |  | Taahhüt edilebilir miktar (ATP) hesap süresi, gün |
 | `AutoReservation` | int |  | Otomatik rezervasyon |
 | `DeliveryDateControlType` | int |  | Teslimat tarihi denetimi |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InventTransIdReceive` | nvarchar |  | Giriş lot kimliği |
@@ -799,6 +867,7 @@ Transfer emri satırları
 | `Transport` | nvarchar |  | Taşıma |
 | `UnderDeliveryPct` | numeric |  | Eksik teslimat yüzdesi |
 | `UnitId` | nvarchar |  | Birim kodu |
+| `Intracode` | nvarchar |  | AB içi mal kodu |
 | `NetAmount` | numeric |  | Net tutar |
 | `UnitPrice` | numeric |  | Birim fiyat |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -819,7 +888,7 @@ Transfer emrinin sevk ve kabul kayıtları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AutoReceiveQty`, `IntrastatDispatch`, `UpdatedByWorker`, `UpdateType`
+> Açıklaması yazılmayan alanlar: `AutoReceiveQty`, `UpdatedByWorker`, `UpdateType`
 
 **Birincil anahtar:** `RecId`
 
@@ -834,6 +903,7 @@ Transfer emrinin sevk ve kabul kayıtları
 | `FromAddressName` | nvarchar |  | Gönderen adresindeki ad |
 | `FromContactPerson` | bigint |  | Gönderen ilgili kişi |
 | `FromPostalAddress` | bigint |  | Gönderen posta adresi |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `InventLocationIdFrom` | nvarchar |  | Çıkış deposu |
 | `InventLocationIdTo` | nvarchar |  | Giriş yapılan depo |
 | `InventLocationIdTransit` | nvarchar |  | Yoldaki mal deposu |
@@ -864,7 +934,7 @@ Sevk ve kabul kaydının satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatCommodity`, `IntrastatDispatch`, `InventTransIdTransit`
+> Açıklaması yazılmayan alanlar: `InventTransIdTransit`
 
 **Birincil anahtar:** `RecId`
 
@@ -873,6 +943,8 @@ Sevk ve kabul kaydının satırları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AmountValue` | numeric |  | Tutar değeri |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `ItemId` | nvarchar |  | Stok kodu |

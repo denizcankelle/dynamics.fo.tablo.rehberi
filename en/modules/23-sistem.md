@@ -172,7 +172,7 @@ Scopes of number sequences
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `OperatingUnitType`, `SHA256Hash`
+> Fields without a description: `OperatingUnitType`
 
 **Primary key:** `RecId`
 
@@ -184,6 +184,7 @@ Scopes of number sequences
 | `FiscalCalendarPeriod` | bigint |  | Fiscal calendar period |
 | `LegalEntity` | bigint |  | Legal entity |
 | `OperatingUnit` | bigint |  | Operating unit |
+| `SHA256Hash` | nvarchar |  | SHA-256 hash used to find the record quickly |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 **Related tables**

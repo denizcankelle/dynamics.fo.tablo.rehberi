@@ -4,12 +4,12 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`PurchTable`](#purchtable) | Satınalma siparişi başlığı | 121 |
-| [`PurchLine`](#purchline) | Satınalma siparişi satırları | 149 |
-| [`PurchTableHistory`](#purchtablehistory) | Satınalma siparişi sürümleri | 101 |
-| [`PurchLineHistory`](#purchlinehistory) | Satınalma siparişi satırlarının sürümleri | 121 |
-| [`PurchReqTable`](#purchreqtable) | Satınalma talebi başlığı | 18 |
-| [`PurchReqLine`](#purchreqline) | Satınalma talebi satırları | 54 |
+| [`PurchTable`](#purchtable) | Satınalma siparişi başlığı | 124 |
+| [`PurchLine`](#purchline) | Satınalma siparişi satırları | 159 |
+| [`PurchTableHistory`](#purchtablehistory) | Satınalma siparişi sürümleri | 102 |
+| [`PurchLineHistory`](#purchlinehistory) | Satınalma siparişi satırlarının sürümleri | 127 |
+| [`PurchReqTable`](#purchreqtable) | Satınalma talebi başlığı | 20 |
+| [`PurchReqLine`](#purchreqline) | Satınalma talebi satırları | 88 |
 | [`PurchReqBusinessJustificationCodes`](#purchreqbusinessjustificationcodes) | Satınalma gerekçe kodları | 3 |
 | [`PurchRFQCaseTable`](#purchrfqcasetable) | Teklif isteği başlığı | 35 |
 | [`PurchRFQCaseLine`](#purchrfqcaseline) | Teklif isteği satırları | 58 |
@@ -18,15 +18,15 @@
 | [`PurchRFQReplyTable`](#purchrfqreplytable) | Satıcı teklifi başlığı | 16 |
 | [`PurchRFQReplyLine`](#purchrfqreplyline) | Satıcı teklifi satırları | 27 |
 | [`VendPurchOrderJour`](#vendpurchorderjour) | Satınalma siparişi onay belgeleri | 24 |
-| [`VendPackingSlipJour`](#vendpackingslipjour) | Mal kabul (satıcı irsaliyesi) başlığı | 29 |
-| [`VendPackingSlipTrans`](#vendpackingsliptrans) | Mal kabul satırları | 51 |
+| [`VendPackingSlipJour`](#vendpackingslipjour) | Mal kabul (satıcı irsaliyesi) başlığı | 30 |
+| [`VendPackingSlipTrans`](#vendpackingsliptrans) | Mal kabul satırları | 55 |
 | [`VendPackingSlipPurchLink`](#vendpackingslippurchlink) | Mal kabul ile sipariş bağlantısı | 8 |
 | [`VendReceiptsListJour`](#vendreceiptslistjour) | Kabul listesi başlığı | 17 |
 | [`VendReceiptsListTrans`](#vendreceiptslisttrans) | Kabul listesi satırları | 19 |
 | [`PurchParmTable`](#purchparmtable) | Satınalma kaydetme işleminin başlıkları | 72 |
-| [`PurchParmLine`](#purchparmline) | Satınalma kaydetme işleminin satırları | 50 |
+| [`PurchParmLine`](#purchparmline) | Satınalma kaydetme işleminin satırları | 54 |
 | [`PurchPool`](#purchpool) | Satınalma sipariş havuzları | 4 |
-| [`PurchParameters`](#purchparameters) | Satınalma parametreleri | 24 |
+| [`PurchParameters`](#purchparameters) | Satınalma parametreleri | 25 |
 | [`PurchAgreementHeader`](#purchagreementheader) | Satınalma sözleşmesi başlığı | 6 |
 | [`VendCategory`](#vendcategory) | Satıcının tedarik kategorileri | 3 |
 | [`ConsignmentReplenishmentOrderHeader`](#consignmentreplenishmentorderheader) | Konsinye ikmal siparişi başlığı | 10 |
@@ -38,7 +38,7 @@ Satınalma siparişi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `FSHAutoCreated`, `RetailDriverDetails`, `TAMVendRebateGroupId`, `CXMLOrderEnable`
+> Açıklaması yazılmayan alanlar: `RetailDriverDetails`
 
 **Birincil anahtar:** `RecId`
 
@@ -87,6 +87,7 @@ Satınalma siparişi başlığı
 | `FixedExchRate` | numeric |  | Sabit kur |
 | `FreightSlipType` | int |  | Navlun fişi türü |
 | `FreightZone` | nvarchar |  | Navlun bölgesi |
+| `FSHAutoCreated` | int |  | Kendiliğinden mi oluşturuldu? |
 | `InclTax` | int |  | Vergi dahil |
 | `InterCompanyAllowIndirectCreation` | int |  | Şirketler arası dolaylı oluşturmaya izin ver |
 | `InterCompanyCompanyId` | nvarchar |  | Karşı şirketin kodu |
@@ -149,6 +150,7 @@ Satınalma siparişi başlığı
 | `StatProcId` | nvarchar |  | İstatistik işlem kodu |
 | `SystemEntryChangePolicy` | bigint |  | Sistem kaydını değiştirme ilkesi |
 | `SystemEntrySource` | int |  | Kaydı oluşturan sistem kaynağı |
+| `TAMVendRebateGroupId` | nvarchar |  | Satıcı ciro primi grubu |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
@@ -164,6 +166,7 @@ Satınalma siparişi başlığı
 | `PurchOrderFormNum` | nvarchar |  | Satınalma sipariş formu numarası |
 | `BillToAddress` | bigint |  | Fatura adresi |
 | `ReportingCurrencyFixedExchRate` | numeric |  | Sabit raporlama kuru |
+| `CXMLOrderEnable` | int |  | Siparişler cXML ile gönderilsin mi? |
 | `ExtensionQuantity` | numeric |  | Uzatma miktarı |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -206,7 +209,7 @@ Satınalma siparişi satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IsPwp`, `RBOPackageLineNum`, `RetailLineNumEx1`, `RetailTempValueEx2`, `TAMItemVendRebateGroupId`, `Tax1099Amount`, `Tax1099Fields`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `IntrastatCommodity`, `PurchSupplierAuxId`
+> Açıklaması yazılmayan alanlar: `RetailLineNumEx1`, `RetailTempValueEx2`
 
 **Birincil anahtar:** `RecId`
 
@@ -260,6 +263,7 @@ Satınalma siparişi satırları
 | `IsFinalized` | int |  | Kesinleşti mi? |
 | `IsInvoiceMatched` | int |  | Fatura eşleşti mi? |
 | `IsModified` | int |  | Değiştirildi mi? |
+| `IsPwp` | int |  | Ödeme, müşteriden tahsilata bağlı mı? |
 | `ItemBOMId` | nvarchar |  | Stokun ürün ağacı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `ItemRefType` | int |  | Stok referans türü |
@@ -316,6 +320,7 @@ Satınalma siparişi satırları
 | `PurchStatus` | int |  | Satınalma durumu (0 boş, 1 açık sipariş, 2 teslim alındı, 3 faturalandı, 4 iptal) |
 | `PurchUnit` | nvarchar |  | Satınalma birimi |
 | `QtyOrdered` | numeric |  | Sipariş miktarı |
+| `RBOPackageLineNum` | numeric |  | Paket satır numarası |
 | `Remainder` | numeric |  | Artan |
 | `RemainInventFinancial` | numeric |  | Finansal kalan stok |
 | `RemainInventPhysical` | numeric |  | Fiziksel kalan stok |
@@ -341,6 +346,12 @@ Satınalma siparişi satırları
 | `StockedProduct` | int |  | Stoklu ürün |
 | `SystemEntryChangePolicy` | bigint |  | Sistem kaydını değiştirme ilkesi |
 | `SystemEntrySource` | int |  | Kaydı oluşturan sistem kaynağı |
+| `TAMItemVendRebateGroupId` | nvarchar |  | Satıcı ciro primi ürün grubu |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099RecId` | bigint |  | 1099 kutu tanımının kaydı (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxAutogenerated` | int |  | Vergi otomatik oluştu |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
@@ -352,6 +363,7 @@ Satınalma siparişi satırları
 | `WfInvReceivedState` | int |  | Fatura alındı iş akışı durumu |
 | `WorkflowState` | int |  | İş akışı durumu |
 | `CreditedVendInvoiceTrans` | bigint |  | Alacaklandırılan satıcı faturası satırı |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigStateId` | nvarchar |  | Çıkış ili kodu |
 | `SkipCreateMarkup` | int |  | Masraf oluşturmayı atla |
@@ -361,6 +373,7 @@ Satınalma siparişi satırları
 | `SyncIntercompanySalesLine` | int |  | Karşı şirketteki satış satırını eşitle |
 | `SkipDeliveryScheduleUpdate` | int |  | Teslimat planı güncellemesini atla |
 | `SkipPriceDiscCalc` | int |  | Fiyat ve iskonto hesaplamasını atla |
+| `PurchSupplierAuxId` | nvarchar |  | Satıcının yardımcı parça kodu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -399,8 +412,6 @@ Satınalma siparişi satırları
 Satınalma siparişi sürümleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `CXMLOrderEnable`
 
 **Birincil anahtar:** `RecId`
 
@@ -507,6 +518,7 @@ Satınalma siparişi sürümleri
 | `PurchaseOrderHeaderCreationMethod` | int |  | Sipariş başlığının oluşma biçimi |
 | `PurchOrderFormNum` | nvarchar |  | Satınalma sipariş formu numarası |
 | `ReportingCurrencyFixedExchRate` | numeric |  | Sabit raporlama kuru |
+| `CXMLOrderEnable` | int |  | Siparişler cXML ile gönderilsin mi? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -545,8 +557,6 @@ Satınalma siparişi sürümleri
 Satınalma siparişi satırlarının sürümleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `Tax1099Amount`, `Tax1099Fields`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `IntrastatCommodity`
 
 **Birincil anahtar:** `RecId`
 
@@ -662,6 +672,11 @@ Satınalma siparişi satırlarının sürümleri
 | `StatProcId` | nvarchar |  | İstatistik işlem kodu |
 | `StatTriangularDeal` | int |  | Üçgen ticaret |
 | `StockedProduct` | int |  | Stoklu ürün |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099RecId` | bigint |  | 1099 kutu tanımının kaydı (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxAutogenerated` | int |  | Vergi otomatik oluştu |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
@@ -670,6 +685,7 @@ Satınalma siparişi satırlarının sürümleri
 | `ValidTo` | datetime |  | Geçerlilik sonu |
 | `VendAccount` | nvarchar |  | Satıcı hesabı |
 | `VendGroup` | nvarchar |  | Satıcı grubu |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigStateId` | nvarchar |  | Çıkış ili kodu |
 | `PurchaseOrderLineCreationMethod` | int |  | Sipariş satırının oluşma biçimi |
@@ -710,8 +726,6 @@ Satınalma talebi başlığı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `CompanyInfoDefault`, `HoldExplanation`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -719,6 +733,8 @@ Satınalma talebi başlığı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BusinessJustification` | bigint |  | İş gerekçesi |
+| `CompanyInfoDefault` | bigint |  | Varsayılan alıcı şirket |
+| `HoldExplanation` | nvarchar |  | Bekletme açıklaması |
 | `IsModified` | int |  | Değiştirildi mi? |
 | `IsWorkflowToBeResubmitted` | int |  | İş akışına yeniden gönderilecek mi? |
 | `OnHold` | int |  | Beklemede mi? |
@@ -750,7 +766,7 @@ Satınalma talebi satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ActivityNumberDataArea`, `AssetGroupDataArea`, `AssetRuleQualifierOption`, `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`, `Attention`, `InventDimIdDataArea`, `InventLocationIdDataArea`, `IsPreEncumbranceRequired`, `IsPrepayment`, `IsPurchaseOrderGenerationManual`, `IsSaved`, `ItemIdDataArea`, `ItemIdNonCatalog`, `LineComplete`, `PrePaymentDetails`, `PriceDiscountTransfer`, `ProjCategoryIdDataArea`, `ProjLinePropertyIdDataArea`, `ProjSalesUnitOfMeasure`, `ProjTaxGroupIdDataArea`, `ProjTaxItemGroupIdDataArea`, `ProjTransIdDataArea`, `PurchAgreement`, `PurchIdDataArea`, `PurchLineCreated`, `PurchRFQCaseId`, `PurchRFQCaseIdDataArea`, `ReceivingOperatingUnit`, `RFQRequirement`, `TaxGroupDataArea`, `TaxItemGroupDataArea`, `VendAccountDataArea`, `VendQuoteNumber`, `IsPriceDiscCalculated`, `PurchSupplierAuxId`
+> Açıklaması yazılmayan alanlar: `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`
 
 **Birincil anahtar:** `RecId`
 
@@ -760,9 +776,13 @@ Satınalma talebi satırları
 |---|---|---|---|
 | `AccountingDistributionTemplate` | bigint |  | Muhasebe dağılımı şablonu |
 | `ActivityNumber` | nvarchar |  | Aktivite numarası |
+| `ActivityNumberDataArea` | nvarchar |  | Aktivitenin şirketi |
 | `AddressRefRecId` | bigint |  | Adresin kaynak kaydı |
 | `AddressRefTableId` | int |  | Adresin kaynak tablosu |
 | `AssetGroup` | nvarchar |  | Varlık grubu |
+| `AssetGroupDataArea` | nvarchar |  | Varlık grubunun şirketi |
+| `AssetRuleQualifierOption` | bigint |  | Varlık seçim kuralı seçeneği |
+| `Attention` | nvarchar |  | Dikkatine |
 | `BusinessJustification` | bigint |  | İş gerekçesi |
 | `BuyingLegalEntity` | bigint |  | Alıcı şirket |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
@@ -771,46 +791,76 @@ Satınalma talebi satırları
 | `DeliveryPostalAddress` | bigint |  | Teslimat posta adresi |
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
+| `InventDimIdDataArea` | nvarchar |  | Stok boyutunun şirketi |
 | `InventLocationId` | nvarchar |  | Depo |
+| `InventLocationIdDataArea` | nvarchar |  | Deponun şirketi |
 | `IsModified` | int |  | Değiştirildi mi? |
+| `IsPreEncumbranceRequired` | int |  | Ön ödenek ayırma gerekli mi? |
+| `IsPrepayment` | int |  | Avans mı? |
+| `IsPurchaseOrderGenerationManual` | int |  | Satınalma siparişi elle mi oluşturulacak? |
+| `IsSaved` | int |  | Kaydedildi mi? |
 | `ItemId` | nvarchar |  | Stok kodu |
+| `ItemIdDataArea` | nvarchar |  | Stok kodunun şirketi |
+| `ItemIdNonCatalog` | nvarchar |  | Katalog dışı ürün kodu |
 | `LineAmount` | numeric |  | Satır tutarı |
+| `LineComplete` | int |  | Satır tamamlandı mı? |
 | `LineDisc` | numeric |  | Satır indirimi |
 | `LineNum` | numeric |  | Satır numarası |
 | `LinePercent` | numeric |  | Satır indirim yüzdesi |
 | `LineRefId` | uniqueidentifier |  | Satır referansı |
 | `LineType` | int |  | Satır türü |
 | `Name` | nvarchar |  | Ad |
+| `PrePaymentDetails` | nvarchar |  | Avans açıklaması |
+| `PriceDiscountTransfer` | int |  | Fiyat ve indirim siparişe aktarılsın mı? |
 | `PriceUnit` | numeric |  | Fiyat birimi |
 | `ProcurementCategory` | bigint |  | Tedarik kategorisi |
 | `ProjCategoryId` | nvarchar |  | Proje kategorisi |
+| `ProjCategoryIdDataArea` | nvarchar |  | Proje kategorisinin şirketi |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjIdDataArea` | nvarchar |  | Proje numarasının şirketi |
 | `ProjLinePropertyId` | nvarchar |  | Proje satır özelliği |
+| `ProjLinePropertyIdDataArea` | nvarchar |  | Proje satır özelliğinin şirketi |
 | `ProjSalesCurrencyId` | nvarchar |  | Proje satış para birimi |
 | `ProjSalesPrice` | numeric |  | Proje satış fiyatı |
+| `ProjSalesUnitOfMeasure` | bigint |  | Proje satış birimi |
 | `ProjTaxGroupId` | nvarchar |  | Proje vergi grubu |
+| `ProjTaxGroupIdDataArea` | nvarchar |  | Proje vergi grubunun şirketi |
 | `ProjTaxItemGroupId` | nvarchar |  | Proje stok vergi grubu |
+| `ProjTaxItemGroupIdDataArea` | nvarchar |  | Proje ürün vergi grubunun şirketi |
 | `ProjTransId` | nvarchar |  | Proje hareketi numarası |
+| `ProjTransIdDataArea` | nvarchar |  | Proje hareketinin şirketi |
+| `PurchAgreement` | bigint |  | Satınalma anlaşması |
 | `PurchId` | nvarchar |  | Satınalma siparişi numarası |
+| `PurchIdDataArea` | nvarchar |  | Satınalma siparişinin şirketi |
+| `PurchLineCreated` | int |  | Satınalma satırı oluşturuldu mu? |
 | `PurchMarkup` | numeric |  | Satınalma masrafı |
 | `PurchPrice` | numeric |  | Satınalma fiyatı |
 | `PurchQty` | numeric |  | Satınalma miktarı |
 | `PurchReqConsolidationStatus` | int |  | Talep birleştirme durumu |
 | `PurchReqTable` | bigint |  | Satınalma talebi başlığı |
+| `PurchRFQCaseId` | nvarchar |  | Teklif talebi dosyası |
+| `PurchRFQCaseIdDataArea` | nvarchar |  | Teklif talebi dosyasının şirketi |
 | `PurchUnitOfMeasure` | bigint |  | Satınalma birimi |
 | `ReasonRefRecId` | bigint |  | Neden kaydı |
+| `ReceivingOperatingUnit` | bigint |  | Teslim alan birim |
 | `RequiredDate` | datetime |  | Gereken tarih |
 | `Requisitioner` | bigint |  | Talep eden çalışan |
 | `RequisitionPurpose` | int |  | Talep amacı |
 | `RequisitionStatus` | int |  | Talebin durumu |
+| `RFQRequirement` | int |  | Teklif istenmesi gerekli mi? |
 | `SequenceNumber` | int |  | Sıra numarası |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
+| `TaxGroupDataArea` | nvarchar |  | Vergi grubunun şirketi |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
+| `TaxItemGroupDataArea` | nvarchar |  | Ürün vergi grubunun şirketi |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `URL` | nvarchar |  | Web adresi |
 | `VendAccount` | nvarchar |  | Satıcı hesabı |
+| `VendAccountDataArea` | nvarchar |  | Satıcının şirketi |
+| `VendQuoteNumber` | nvarchar |  | Satıcının teklif numarası |
+| `IsPriceDiscCalculated` | int |  | Fiyat ve indirim hesaplandı mı? |
+| `PurchSupplierAuxId` | nvarchar |  | Satıcının yardımcı parça kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 **İlişkiler**
@@ -1333,8 +1383,6 @@ Mal kabul (satıcı irsaliyesi) başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatDispatch`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1356,6 +1404,7 @@ Mal kabul (satıcı irsaliyesi) başlığı
 | `InterCompanyCompanyId` | nvarchar |  | Karşı şirketin kodu |
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
 | `InterCompanySalesId` | nvarchar |  | Karşı şirketteki satış siparişi |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `ItemBuyerGroupId` | nvarchar |  | Alıcı grubu kodu |
 | `LanguageId` | nvarchar |  | Dil kodu |
@@ -1390,8 +1439,6 @@ Mal kabul satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatDispatchId`, `IntrastatCommodity`, `PurchaseLineExpectedDeliveryDate`, `WorkerPurchaser`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1408,6 +1455,7 @@ Mal kabul satırları
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
 | `FullyMatched` | int |  | Tamamen eşleşti |
 | `InterCompanyInventTransId` | nvarchar |  | Karşı şirketteki lot kimliği |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InventDate` | datetime |  | Stok tarihi |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventQty` | numeric |  | Stok miktarı |
@@ -1416,6 +1464,7 @@ Mal kabul satırları
 | `InventRefType` | int |  | Referans türü |
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InvoiceTransRefRecId` | bigint |  | Fatura satırının kaydı |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LineNum` | numeric |  | Satır numarası |
 | `Name` | nvarchar |  | Ad |
@@ -1431,6 +1480,7 @@ Mal kabul satırları
 | `Port` | nvarchar |  | Liman |
 | `PriceUnit` | numeric |  | Fiyat birimi |
 | `ProcurementCategory` | bigint |  | Tedarik kategorisi |
+| `PurchaseLineExpectedDeliveryDate` | datetime |  | Satınalma satırının beklenen teslim tarihi |
 | `PurchaseLineLineNumber` | bigint |  | Satınalma satır numarası |
 | `PurchUnit` | nvarchar |  | Satınalma birimi |
 | `Qty` | numeric |  | Miktar |
@@ -1446,6 +1496,7 @@ Mal kabul satırları
 | `ValueMST` | numeric |  | Değer (şirket para birimi) |
 | `VendPackingSlipJour` | bigint |  | Mal kabul belgesi |
 | `Weight` | numeric |  | Ağırlık |
+| `WorkerPurchaser` | bigint |  | Satınalmacı |
 | `ItemCodeId` | nvarchar |  | Stok kapsamı kodu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1681,7 +1732,7 @@ Satınalma kaydetme işleminin satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `PdsCWPreviousReceiveNow`, `PdsCWRemainBeforeInvent`, `PreviousDeviationQty`, `PreviousReceiveNow`, `Tax1099Amount`, `Tax1099Fields`, `Tax1099State`, `Tax1099StateAmount`
+> Açıklaması yazılmayan alanlar: `PdsCWPreviousReceiveNow`, `PdsCWRemainBeforeInvent`, `PreviousDeviationQty`, `PreviousReceiveNow`
 
 **Birincil anahtar:** `RecId`
 
@@ -1735,6 +1786,10 @@ Satınalma kaydetme işleminin satırları
 | `RemainBeforeInvent` | numeric |  | Önceki kalan stok |
 | `RemainBeforeInventPhysical` | numeric |  | Önceki fiziksel kalan stok |
 | `TableRefId` | nvarchar |  | Referans tablo kimliği |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -1774,7 +1829,7 @@ Satınalma parametreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CheckPackingSlip`, `Include3wayMatch`, `IntercompanyAgreementAutoSearch`, `MCRAutoDropShip`, `MCRMarginAlertsThreshold`, `OrderBatchTaskSize`, `PrintAmountOnPurchaseOrder`, `PSABlankItemId`, `PurchaseCycle`, `ReturnActionDefault`, `ProductReceiptCharges`, `DisallowLineRenumbering`, `PurchRegisteredQuantitySelectionRule`, `EnableBillToAddress`, `ERModelMappingVendInvoice`, `DoSetReleasedPOToDraft`
+> Açıklaması yazılmayan alanlar: `CheckPackingSlip`, `Include3wayMatch`, `IntercompanyAgreementAutoSearch`, `MCRAutoDropShip`, `MCRMarginAlertsThreshold`, `PrintAmountOnPurchaseOrder`, `PSABlankItemId`, `PurchaseCycle`, `ReturnActionDefault`, `ProductReceiptCharges`, `DisallowLineRenumbering`, `PurchRegisteredQuantitySelectionRule`, `EnableBillToAddress`, `ERModelMappingVendInvoice`, `DoSetReleasedPOToDraft`
 
 **Birincil anahtar:** `RecId`
 
@@ -1794,6 +1849,7 @@ Satınalma parametreleri
 | `MarkupLine` | int |  | Masrafı satıra ekle |
 | `MCREnableMarginAlert` | int |  | Marj uyarısını aç |
 | `MCREnablePriceDetails` | int |  | Fiyat ayrıntılarını aç |
+| `OrderBatchTaskSize` | int |  | Sipariş toplu iş boyutu |
 | `OverDelivery` | int |  | Fazla teslimat |
 | `PriceDateType` | int |  | Fiyat tarihi türü |
 | `PromptQty` | int |  | Miktarı sor |

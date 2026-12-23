@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendTable tablosu: Satıcı (tedarikçi) kartı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendTable tablosu: Satıcı (tedarikçi) kartı. 76 alanın Türkçe açıklaması ve tipi: TaxWithholdGroup, PaymTermId, LineDisc, AccountNum, BankAccount, BankCentralBankPurposeCode.">
+<meta name="description" content="Dynamics 365 VendTable tablosu: Satıcı (tedarikçi) kartı. 102 alanın Türkçe açıklaması ve tipi: TaxWithholdGroup, ResidenceForeignCountryRegionId, PaymTermId, LineDisc, AccountNum, BankAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTable.html">
@@ -18,11 +18,12 @@
 <h1><code>VendTable</code> tablosu</h1>
 <p>Satıcı (tedarikçi) kartı. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ResidenceForeignCountryRegionId</code>, <code>CISCompanyRegNum</code>, <code>CISNationalInsuranceNum</code>, <code>CISStatus</code>, <code>CISUniqueTaxPayerRef</code>, <code>CISVerificationDate</code>, <code>CISVerificationNum</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>DisabledOwned</code>, <code>EthnicOriginId</code>, <code>FATCAFilingRequirement</code>, <code>FemaleOwned</code>, <code>ForeignEntityIndicator</code>, <code>HUBZone</code>, <code>LocallyOwned</code>, <code>LvPaymTransCodes</code>, <code>MinorityOwned</code>, <code>NameControl</code>, <code>PurchAmountPurchaseOrder</code>, <code>SecondTIN</code>, <code>SmallBusiness</code>, <code>TAMRebateGroupID</code>, <code>Tax1099Fields</code>, <code>Tax1099NameChoice</code>, <code>Tax1099RegNum</code>, <code>Tax1099Reports</code>, <code>VeteranOwned</code>, <code>W9</code>, <code>W9Included</code>, <code>CXMLOrderEnable</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>LvPaymTransCodes</code>, <code>SecondTIN</code>, <code>Tax1099NameChoice</code>, <code>Tax1099RegNum</code>, <code>Tax1099Reports</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>TaxWithholdGroup</code></td><td>Stopaj grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ResidenceForeignCountryRegionId</code></td><td>Yabancı ikamet ülkesi</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Ödeme koşulu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineDisc</code></td><td>Satır indirimi</td><td>nvarchar</td></tr>
 <tr><td><code>AccountNum</code></td><td>Hesap numarası (cari veya hesap kodu)</td><td>nvarchar</td></tr>
@@ -37,8 +38,16 @@
 <tr><td><code>ChangeRequestAllowOverride</code></td><td>Değişiklik yönetimi ayarı değiştirilebilir</td><td>int</td></tr>
 <tr><td><code>ChangeRequestEnabled</code></td><td>Değişiklik yönetimi açık</td><td>int</td></tr>
 <tr><td><code>ChangeRequestOverride</code></td><td>Değişiklik yönetimi ayarını geçersiz kıl</td><td>int</td></tr>
+<tr><td><code>CISCompanyRegNum</code></td><td>İnşaat stopajı şirket sicil numarası (Birleşik Krallık)</td><td>nvarchar</td></tr>
+<tr><td><code>CISNationalInsuranceNum</code></td><td>İnşaat stopajı sigorta numarası (Birleşik Krallık)</td><td>nvarchar</td></tr>
+<tr><td><code>CISStatus</code></td><td>İnşaat stopajı durumu (Birleşik Krallık)</td><td>int</td></tr>
+<tr><td><code>CISUniqueTaxPayerRef</code></td><td>İnşaat stopajı vergi mükellefi numarası (Birleşik Krallık)</td><td>nvarchar</td></tr>
+<tr><td><code>CISVerificationDate</code></td><td>İnşaat stopajı doğrulama tarihi (Birleşik Krallık)</td><td>datetime</td></tr>
+<tr><td><code>CISVerificationNum</code></td><td>İnşaat stopajı doğrulama numarası (Birleşik Krallık)</td><td>nvarchar</td></tr>
 <tr><td><code>ClearingPeriod</code></td><td>Takas süresi</td><td>nvarchar</td></tr>
 <tr><td><code>CompanyChainId</code></td><td>Şirket zinciri</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyIdSiret</code></td><td>SIRET işyeri numarası (Fransa)</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Faaliyet kodu, NAF (Fransa)</td><td>bigint</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>CreditMax</code></td><td>Kredi limiti</td><td>numeric</td></tr>
 <tr><td><code>CreditRating</code></td><td>Kredi derecesi</td><td>nvarchar</td></tr>
@@ -47,23 +56,32 @@
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>DefaultInventStatusId</code></td><td>Varsayılan stok durumu</td><td>nvarchar</td></tr>
 <tr><td><code>DestinationCodeId</code></td><td>Varış yeri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>DisabledOwned</code></td><td>Sahibi engelli mi? (ABD)</td><td>int</td></tr>
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>nvarchar</td></tr>
+<tr><td><code>EthnicOriginId</code></td><td>Etnik köken kodu (ABD)</td><td>nvarchar</td></tr>
 <tr><td><code>FactoringAccount</code></td><td>Faktoring hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FATCAFilingRequirement</code></td><td>FATCA bildirimi gerekli mi? (ABD)</td><td>int</td></tr>
+<tr><td><code>FemaleOwned</code></td><td>Sahibi kadın mı? (ABD)</td><td>int</td></tr>
 <tr><td><code>FiscalCode</code></td><td>Mali kod</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignEntityIndicator</code></td><td>Yabancı kuruluş mu?</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Navlun bölgesi</td><td>nvarchar</td></tr>
+<tr><td><code>HUBZone</code></td><td>HUBZone işletmesi mi? (ABD)</td><td>int</td></tr>
 <tr><td><code>InclTax</code></td><td>Vergi dahil</td><td>int</td></tr>
 <tr><td><code>InventLocation</code></td><td>Depo kaydı</td><td>nvarchar</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
 <tr><td><code>ItemBuyerGroupId</code></td><td>Alıcı grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineOfBusinessId</code></td><td>İş kolu</td><td>nvarchar</td></tr>
+<tr><td><code>LocallyOwned</code></td><td>Yerel işletme mi? (ABD)</td><td>int</td></tr>
 <tr><td><code>MainContactWorker</code></td><td>Ana ilgili çalışan</td><td>bigint</td></tr>
 <tr><td><code>MarkupGroup</code></td><td>Masraf grubu</td><td>nvarchar</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Eşleştirme ilkesi</td><td>int</td></tr>
 <tr><td><code>Memo</code></td><td>Not alanı</td><td>nvarchar</td></tr>
+<tr><td><code>MinorityOwned</code></td><td>Azınlık işletmesi mi? (ABD)</td><td>int</td></tr>
 <tr><td><code>MultiLineDisc</code></td><td>Çok satırlı indirim</td><td>nvarchar</td></tr>
+<tr><td><code>NameControl</code></td><td>Vergi idaresi ad denetim kodu (ABD)</td><td>nvarchar</td></tr>
 <tr><td><code>numberSequenceGroup</code></td><td>Numara serisi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>OffsetAccountType</code></td><td>Karşı hesap türü</td><td>int</td></tr>
 <tr><td><code>OffsetLedgerDimension</code></td><td>Karşı hesap ve boyut birleşimi</td><td>bigint</td></tr>
@@ -77,11 +95,15 @@
 <tr><td><code>PaymSched</code></td><td>Ödeme planı kodu</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSpec</code></td><td>Ödeme belirtimi</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroup</code></td><td>Fiyat grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PurchAmountPurchaseOrder</code></td><td>Satınalma siparişi tutarı</td><td>int</td></tr>
 <tr><td><code>PurchCalendarId</code></td><td>Satınalma takvimi</td><td>nvarchar</td></tr>
 <tr><td><code>PurchPoolId</code></td><td>Satınalma sipariş havuzu</td><td>nvarchar</td></tr>
 <tr><td><code>SegmentId</code></td><td>Bölüm (segment)</td><td>nvarchar</td></tr>
+<tr><td><code>SmallBusiness</code></td><td>Küçük işletme mi?</td><td>int</td></tr>
 <tr><td><code>SubsegmentId</code></td><td>Alt bölüm (alt segment)</td><td>nvarchar</td></tr>
 <tr><td><code>SuppItemGroupId</code></td><td>Ek ürün grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TAMRebateGroupID</code></td><td>Satıcı ciro primi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>1099 formundaki kutu (ABD)</td><td>bigint</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxIDType</code></td><td>Vergi numarası türü</td><td>int</td></tr>
 <tr><td><code>TaxWithholdCalculate</code></td><td>Stopaj hesapla</td><td>int</td></tr>
@@ -91,11 +113,15 @@
 <tr><td><code>VendGroup</code></td><td>Satıcı grubu</td><td>nvarchar</td></tr>
 <tr><td><code>VendItemGroupId</code></td><td>Satıcı stok grubu</td><td>nvarchar</td></tr>
 <tr><td><code>VendPriceToleranceGroupId</code></td><td>Satıcı fiyat tolerans grubu</td><td>nvarchar</td></tr>
+<tr><td><code>VeteranOwned</code></td><td>Sahibi gazi mi? (ABD)</td><td>int</td></tr>
+<tr><td><code>W9</code></td><td>W-9 formu alındı mı? (ABD)</td><td>int</td></tr>
+<tr><td><code>W9Included</code></td><td>W-9 formu denetlensin mi? (ABD)</td><td>int</td></tr>
 <tr><td><code>YourAccountNum</code></td><td>Karşı taraftaki hesap numaramız</td><td>nvarchar</td></tr>
 <tr><td><code>VendVendorCollaborationType</code></td><td>Satıcı iş birliği türü</td><td>int</td></tr>
 <tr><td><code>BirthDate</code></td><td>Doğum tarihi</td><td>datetime</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Kurum kodu</td><td>nvarchar</td></tr>
 <tr><td><code>WorkflowState</code></td><td>İş akışı durumu</td><td>int</td></tr>
+<tr><td><code>CXMLOrderEnable</code></td><td>Siparişler cXML ile gönderilsin mi?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

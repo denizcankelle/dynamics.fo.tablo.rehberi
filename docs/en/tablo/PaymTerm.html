@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymTerm table: Terms of payment | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PaymTerm: Terms of payment. Descriptions and types of its 13 fields: AdditionalMonths, Cash, CashLedgerDimension, CutOffDay, Description, NumOfDays.">
+<meta name="description" content="Dynamics 365 table PaymTerm: Terms of payment. Descriptions and types of its 22 fields: AdditionalMonths, Cash, CashLedgerDimension, CreditCardCreditCheck, CreditCardPaymentType, CustomerUpdateDueDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
@@ -18,13 +18,15 @@
 <h1><code>PaymTerm</code> table</h1>
 <p>Terms of payment. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AdditionalMonths</code></td><td>Additional months</td><td>int</td></tr>
 <tr><td><code>Cash</code></td><td>Is it a cash payment?</td><td>int</td></tr>
 <tr><td><code>CashLedgerDimension</code></td><td>Cash account</td><td>bigint</td></tr>
+<tr><td><code>CreditCardCreditCheck</code></td><td>Credit card credit check</td><td>int</td></tr>
+<tr><td><code>CreditCardPaymentType</code></td><td>Credit card payment type</td><td>int</td></tr>
+<tr><td><code>CustomerUpdateDueDate</code></td><td>Update the customer due date</td><td>int</td></tr>
 <tr><td><code>CutOffDay</code></td><td>Cut off day</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Number of days</td><td>int</td></tr>
@@ -33,6 +35,12 @@
 <tr><td><code>PaymMethod</code></td><td>Payment method</td><td>int</td></tr>
 <tr><td><code>PaymSched</code></td><td>Payment scheduled</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
+<tr><td><code>PostOffsettingAR</code></td><td>Post the offset to accounts receivable</td><td>int</td></tr>
+<tr><td><code>ShipCarrierAncillaryCharge</code></td><td>Carrier ancillary charge</td><td>int</td></tr>
+<tr><td><code>ShipCarrierCertifiedCheck</code></td><td>Certified check required by the carrier</td><td>int</td></tr>
+<tr><td><code>VendorUpdateDueDate</code></td><td>Update the vendor due date</td><td>int</td></tr>
+<tr><td><code>CFMPaymentRequestTypePayment</code></td><td>Payment request type: payment</td><td>bigint</td></tr>
+<tr><td><code>CFMPaymentRequestTypePrepayment</code></td><td>Payment request type: prepayment</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

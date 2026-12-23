@@ -191,8 +191,6 @@ Inventory dimensions (site, warehouse, location, batch, serial)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `SHA1HashHex`, `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -212,6 +210,19 @@ Inventory dimensions (site, warehouse, location, batch, serial)
 | `InventVersionId` | nvarchar |  | Inventory version ID |
 | `LicensePlateId` | nvarchar |  | License plate ID |
 | `wMSLocationId` | nvarchar |  | Location ID |
+| `SHA1HashHex` | nvarchar |  | SHA-1 hash of the dimension combination |
+| `InventDimension1` | nvarchar |  | Flexible inventory dimension 1 |
+| `InventDimension2` | nvarchar |  | Flexible inventory dimension 2 |
+| `InventDimension3` | nvarchar |  | Flexible inventory dimension 3 |
+| `InventDimension4` | nvarchar |  | Flexible inventory dimension 4 |
+| `InventDimension5` | nvarchar |  | Flexible inventory dimension 5 |
+| `InventDimension6` | nvarchar |  | Flexible inventory dimension 6 |
+| `InventDimension7` | nvarchar |  | Flexible inventory dimension 7 |
+| `InventDimension8` | nvarchar |  | Flexible inventory dimension 8 |
+| `InventDimension9` | datetime |  | Flexible inventory dimension 9 (date and time) |
+| `InventDimension10` | numeric |  | Flexible inventory dimension 10 (number) |
+| `InventDimension11` | nvarchar |  | Flexible inventory dimension 11 |
+| `InventDimension12` | nvarchar |  | Flexible inventory dimension 12 |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -231,8 +242,6 @@ Inventory dimensions (site, warehouse, location, batch, serial)
 On-hand inventory (by item and dimension)
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
 
 **Primary key:** `RecId`
 
@@ -291,6 +300,18 @@ On-hand inventory (by item and dimension)
 | `InventVersionId` | nvarchar |  | Inventory version ID |
 | `LicensePlateId` | nvarchar |  | License plate ID |
 | `wMSLocationId` | nvarchar |  | Location ID |
+| `InventDimension1` | nvarchar |  | Flexible inventory dimension 1 |
+| `InventDimension2` | nvarchar |  | Flexible inventory dimension 2 |
+| `InventDimension3` | nvarchar |  | Flexible inventory dimension 3 |
+| `InventDimension4` | nvarchar |  | Flexible inventory dimension 4 |
+| `InventDimension5` | nvarchar |  | Flexible inventory dimension 5 |
+| `InventDimension6` | nvarchar |  | Flexible inventory dimension 6 |
+| `InventDimension7` | nvarchar |  | Flexible inventory dimension 7 |
+| `InventDimension8` | nvarchar |  | Flexible inventory dimension 8 |
+| `InventDimension9` | datetime |  | Flexible inventory dimension 9 (date and time) |
+| `InventDimension10` | numeric |  | Flexible inventory dimension 10 (number) |
+| `InventDimension11` | nvarchar |  | Flexible inventory dimension 11 |
+| `InventDimension12` | nvarchar |  | Flexible inventory dimension 12 |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -336,7 +357,7 @@ Warehouses
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AllowLaborStandards`, `AllowMarkingReservationRemoval`, `ConsolidateShipAtRTW`, `CycleCountAllowPalletMove`, `DecrementLoadLine`, `DefaultKanbanFinishedGoodsLocation`, `DefaultProductionFinishGoodsLocation`, `DefaultShipMaintenanceLoc`, `FSHStore`, `InventLocationLevel`, `PrintBOLBeforeShipConfirm`, `ProdReserveOnlyWhse`, `RBODefaultWMSLocationId`, `RemoveInventBlockingOnStatusChange`, `ReqCalendarId`, `ReqRefill`, `ReserveAtLoadPost`, `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`, `UniqueCheckDigits`, `WHSRawMaterialPolicy`, `WMSAisleNameActive`, `WMSLevelFormat`, `WMSLevelNameActive`, `WMSlocationIdDefaultIssue`, `WMSPositionFormat`, `WMSPositionNameActive`, `WMSRackFormat`, `WMSRackNameActive`, `WarehouseAutoReleaseReservation`, `DefaultProductionInputLocation`, `DefaultReturnCreditOnlyLocation`, `ReleaseToWarehouseRule`, `AutoUpdateShipment`, `DefaultQualityMaintenanceLocation`, `EnableQualityManagement`, `RejectOrderFulfillment`
+> Fields without a description: `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`
 
 **Primary key:** `RecId`
 
@@ -344,21 +365,56 @@ Warehouses
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AllowLaborStandards` | int |  | Allow labor standards |
+| `AllowMarkingReservationRemoval` | int |  | Allow removal of marking and reservation |
 | `BranchNumber` | nvarchar |  | Branch number |
+| `ConsolidateShipAtRTW` | int |  | Consolidate shipments at release to warehouse |
+| `CycleCountAllowPalletMove` | int |  | Allow pallet moves during cycle counting |
+| `DecrementLoadLine` | int |  | Decrease the load line when picking short |
+| `DefaultKanbanFinishedGoodsLocation` | nvarchar |  | Default kanban finished goods location |
+| `DefaultProductionFinishGoodsLocation` | nvarchar |  | Default production finished goods location |
+| `DefaultShipMaintenanceLoc` | nvarchar |  | Default shipping maintenance location |
 | `DefaultStatusId` | nvarchar |  | Default status ID |
+| `FSHStore` | int |  | Store warehouse |
 | `InventLocationId` | nvarchar |  | Warehouse ID |
 | `InventLocationIdQuarantine` | nvarchar |  | Quarantine warehouse |
 | `InventLocationIdReqMain` | nvarchar |  | Warehouse ID requirement main |
 | `InventLocationIdTransit` | nvarchar |  | Warehouse ID transit |
+| `InventLocationLevel` | int |  | Level of the warehouse in refilling |
 | `InventLocationType` | int |  | Warehouse type (default, quarantine, transit) |
 | `InventSiteId` | nvarchar |  | Site ID |
 | `Manual` | int |  | Manual |
 | `Name` | nvarchar |  | Name |
+| `PrintBOLBeforeShipConfirm` | int |  | Print the bill of lading before ship confirmation |
+| `ProdReserveOnlyWhse` | int |  | Reserve production at warehouse level only |
+| `RBODefaultWMSLocationId` | nvarchar |  | Default location for the store |
+| `RemoveInventBlockingOnStatusChange` | int |  | Remove inventory blocking on status change |
+| `ReqCalendarId` | nvarchar |  | Planning calendar |
+| `ReqRefill` | int |  | Refill from the main warehouse |
+| `ReserveAtLoadPost` | int |  | Reserve when the load is posted |
+| `UniqueCheckDigits` | int |  | Unique check digits for locations |
 | `VendAccount` | nvarchar |  | Vendor account |
 | `WHSEnabled` | int |  | Is advanced warehouse management enabled? |
+| `WHSRawMaterialPolicy` | int |  | Raw material picking policy |
+| `WMSAisleNameActive` | int |  | Include the aisle in the location name |
+| `WMSLevelFormat` | nvarchar |  | Level number format |
+| `WMSLevelNameActive` | int |  | Include the level in the location name |
+| `WMSlocationIdDefaultIssue` | nvarchar |  | Location ID default issue |
 | `WMSLocationIdDefaultReceipt` | nvarchar |  | Location ID default receipt |
+| `WMSPositionFormat` | nvarchar |  | Bin number format |
+| `WMSPositionNameActive` | int |  | Include the bin in the location name |
+| `WMSRackFormat` | nvarchar |  | Rack number format |
+| `WMSRackNameActive` | int |  | Include the rack in the location name |
+| `WarehouseAutoReleaseReservation` | int |  | Release reservations to the warehouse automatically |
+| `DefaultProductionInputLocation` | nvarchar |  | Default production input location |
+| `DefaultReturnCreditOnlyLocation` | nvarchar |  | Default location for credit-only returns |
 | `DefaultContainerTypeCode` | nvarchar |  | Default container type code |
+| `ReleaseToWarehouseRule` | int |  | Release to warehouse rule |
 | `WorkProcessingPolicyName` | nvarchar |  | Work processing policy name |
+| `AutoUpdateShipment` | int |  | Update the shipment automatically |
+| `DefaultQualityMaintenanceLocation` | nvarchar |  | Default quality maintenance location |
+| `EnableQualityManagement` | int |  | Quality management enabled |
+| `RejectOrderFulfillment` | nvarchar |  | The store can reject order fulfillment |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -502,7 +558,7 @@ Inventory posting accounts
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CategoryRelation`, `CostCode`, `CostRelation`, `CustVendCode`, `InventAccountType`, `SHA256Hash`
+> Fields without a description: `CategoryRelation`, `CostCode`, `CostRelation`, `CustVendCode`, `InventAccountType`
 
 **Primary key:** `RecId`
 
@@ -515,6 +571,7 @@ Inventory posting accounts
 | `ItemRelation` | nvarchar |  | Item relation |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `TaxGroupId` | nvarchar |  | Tax group ID |
+| `SHA256Hash` | nvarchar |  | SHA-256 hash used to find the record quickly |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -697,14 +754,18 @@ Transfer order header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP delayed demand offset in days |
+| `ATPApplySupplyTimeFence` | int |  | ATP delayed supply offset in days |
+| `ATPBackwardDemandTimeFence` | int |  | ATP backward demand time fence in days |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP backward supply time fence in days |
+| `ATPInclPlannedOrders` | int |  | Include planned orders in ATP |
+| `ATPTimeFence` | int |  | Available-to-promise (ATP) time fence in days |
 | `AutoReservation` | int |  | Auto reservation |
 | `DeliveryDateControlType` | int |  | Delivery date control type |
 | `DlvModeId` | nvarchar |  | Mode of delivery ID |
@@ -752,7 +813,7 @@ Transfer order lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `IntrastatCommodity`, `InventTransIdScrap`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`, `Intracode`
+> Fields without a description: `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `InventTransIdScrap`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`
 
 **Primary key:** `RecId`
 
@@ -761,8 +822,15 @@ Transfer order lines
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AmountValue` | numeric |  | Amount value |
+| `ATPApplyDemandTimeFence` | int |  | ATP delayed demand offset in days |
+| `ATPApplySupplyTimeFence` | int |  | ATP delayed supply offset in days |
+| `ATPBackwardDemandTimeFence` | int |  | ATP backward demand time fence in days |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP backward supply time fence in days |
+| `ATPInclPlannedOrders` | int |  | Include planned orders in ATP |
+| `ATPTimeFence` | int |  | Available-to-promise (ATP) time fence in days |
 | `AutoReservation` | int |  | Auto reservation |
 | `DeliveryDateControlType` | int |  | Delivery date control type |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `InventTransIdReceive` | nvarchar |  | Receipt lot ID |
@@ -799,6 +867,7 @@ Transfer order lines
 | `Transport` | nvarchar |  | Transport |
 | `UnderDeliveryPct` | numeric |  | Under delivery percent |
 | `UnitId` | nvarchar |  | Unit ID |
+| `Intracode` | nvarchar |  | Intra-EU commodity code |
 | `NetAmount` | numeric |  | Net amount |
 | `UnitPrice` | numeric |  | Unit price |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -819,7 +888,7 @@ Shipment and receipt records of a transfer order
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AutoReceiveQty`, `IntrastatDispatch`, `UpdatedByWorker`, `UpdateType`
+> Fields without a description: `AutoReceiveQty`, `UpdatedByWorker`, `UpdateType`
 
 **Primary key:** `RecId`
 
@@ -834,6 +903,7 @@ Shipment and receipt records of a transfer order
 | `FromAddressName` | nvarchar |  | From address name |
 | `FromContactPerson` | bigint |  | From contact person |
 | `FromPostalAddress` | bigint |  | From postal address |
+| `IntrastatDispatch` | nvarchar |  | Intrastat dispatch number |
 | `InventLocationIdFrom` | nvarchar |  | Warehouse ID from |
 | `InventLocationIdTo` | nvarchar |  | Warehouse ID to |
 | `InventLocationIdTransit` | nvarchar |  | Warehouse ID transit |
@@ -864,7 +934,7 @@ Lines of a transfer shipment or receipt
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IntrastatCommodity`, `IntrastatDispatch`, `InventTransIdTransit`
+> Fields without a description: `InventTransIdTransit`
 
 **Primary key:** `RecId`
 
@@ -873,6 +943,8 @@ Lines of a transfer shipment or receipt
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AmountValue` | numeric |  | Amount value |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
+| `IntrastatDispatch` | nvarchar |  | Intrastat dispatch number |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `ItemId` | nvarchar |  | Item number |

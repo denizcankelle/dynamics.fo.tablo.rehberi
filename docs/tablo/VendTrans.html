@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendTrans tablosu: Satıcı hareketleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendTrans tablosu: Satıcı hareketleri. 81 alanın Türkçe açıklaması ve tipi: PostingProfile, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
+<meta name="description" content="Dynamics 365 VendTrans tablosu: Satıcı hareketleri. 92 alanın Türkçe açıklaması ve tipi: PostingProfile, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>VendTrans</code> tablosu</h1>
 <p>Satıcı hareketleri. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>RBOVendTrans</code>, <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>Tax1099Amount</code>, <code>Tax1099Date</code>, <code>Tax1099Fields</code>, <code>Tax1099Num</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>TaxInvoicePurchId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -79,6 +78,7 @@
 <tr><td><code>PromissoryNoteID</code></td><td>Borç senedi numarası bilgisi</td><td>nvarchar</td></tr>
 <tr><td><code>PromissoryNoteSeqNum</code></td><td>Borç senedi sıra numarası</td><td>int</td></tr>
 <tr><td><code>PromissoryNoteStatus</code></td><td>Borç senedinin durumu</td><td>int</td></tr>
+<tr><td><code>RBOVendTrans</code></td><td>Mağazadan gelen satıcı hareketi mi?</td><td>int</td></tr>
 <tr><td><code>ReasonRefRecId</code></td><td>Neden kaydı</td><td>bigint</td></tr>
 <tr><td><code>ReleaseDateComment</code></td><td>Serbest bırakma tarihi açıklaması</td><td>nvarchar</td></tr>
 <tr><td><code>RemittanceAddress</code></td><td>Ödeme gönderme adresi</td><td>bigint</td></tr>
@@ -91,6 +91,16 @@
 <tr><td><code>SettleAmountMST</code></td><td>Kapatılan tutar (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>SettleAmountReporting</code></td><td>Kapatılan tutar (raporlama)</td><td>numeric</td></tr>
 <tr><td><code>Settlement</code></td><td>Kapatma</td><td>int</td></tr>
+<tr><td><code>SettleTax1099Amount</code></td><td>Kapamada 1099 tutarı (ABD)</td><td>numeric</td></tr>
+<tr><td><code>SettleTax1099StateAmount</code></td><td>Kapamada 1099 eyalet tutarı (ABD)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>1099 formunda bildirilecek tutar (ABD)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Date</code></td><td>1099 tarihi (ABD)</td><td>datetime</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>1099 formundaki kutu (ABD)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099Num</code></td><td>1099 numarası (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099RecId</code></td><td>1099 kutu tanımının kaydı (ABD)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 eyaleti (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 eyalet tutarı (ABD)</td><td>numeric</td></tr>
+<tr><td><code>TaxInvoicePurchId</code></td><td>Alış vergi faturası numarası</td><td>nvarchar</td></tr>
 <tr><td><code>ThirdPartyBankAccountId</code></td><td>Üçüncü taraf banka hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>TransType</code></td><td>Hareket türü (1 virman, 2 satış, 3 satınalma, 4 stok, 5 üretim, 6 proje, 7 faiz, 8 müşteri, 9 kur farkı, 12 duran varlık, 13 ihtar, 14 satıcı, 15 ödeme, 16 vergi, 17 banka)</td><td>int</td></tr>

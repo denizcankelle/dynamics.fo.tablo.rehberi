@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTable table: Released product (item master by company) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventTable: Released product (item master by company). Descriptions and types of its 99 fields: ItemId, ABCContributionMargin, ABCRevenue, ABCTieUp, ABCValue, AltConfigId.">
+<meta name="description" content="Dynamics 365 table InventTable: Released product (item master by company). Descriptions and types of its 110 fields: ItemId, ABCContributionMargin, ABCRevenue, ABCTieUp, ABCValue, AltConfigId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTable.html">
@@ -18,7 +18,7 @@
 <h1><code>InventTable</code> table</h1>
 <p>Released product (item master by company). Part of the Product Information module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>FiscalLIFOAvoidCalc</code>, <code>FiscalLIFONormalValue</code>, <code>FiscalLIFONormalValueCalc</code>, <code>IntrastatCommodity</code>, <code>IntrastatExclude</code>, <code>MCRPackedExtensions</code>, <code>TaxPackagingQty</code>, <code>Intracode</code>, <code>IntrastatChargePerKg</code>, <code>HMIMIndicator</code>, <code>COODualUseProduct</code>, <code>COODualUseCode</code>, <code>PreventPhysicalDimensionSync</code></p>
+<p class="not">Fields without a description: <code>IntrastatExclude</code>, <code>IntrastatChargePerKg</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -46,17 +46,22 @@
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>Density</code></td><td>Density</td><td>numeric</td></tr>
 <tr><td><code>Depth</code></td><td>Depth</td><td>numeric</td></tr>
+<tr><td><code>FiscalLIFOAvoidCalc</code></td><td>Leave out of the fiscal LIFO calculation</td><td>int</td></tr>
+<tr><td><code>FiscalLIFONormalValue</code></td><td>Fiscal LIFO normal value</td><td>numeric</td></tr>
+<tr><td><code>FiscalLIFONormalValueCalc</code></td><td>Fiscal LIFO normal value calculation</td><td>int</td></tr>
 <tr><td><code>ForecastDMPInclude</code></td><td>Forecast DMP include</td><td>int</td></tr>
 <tr><td><code>grossDepth</code></td><td>Gross depth</td><td>numeric</td></tr>
 <tr><td><code>grossHeight</code></td><td>Gross height</td><td>numeric</td></tr>
 <tr><td><code>grossWidth</code></td><td>Gross width</td><td>numeric</td></tr>
 <tr><td><code>Height</code></td><td>Height</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat commodity code record</td><td>bigint</td></tr>
 <tr><td><code>InventFiscalLIFOGroup</code></td><td>Inventory fiscal LIFO group</td><td>bigint</td></tr>
 <tr><td><code>ItemBuyerGroupId</code></td><td>Item buyer group ID</td><td>nvarchar</td></tr>
 <tr><td><code>ItemDimCostPrice</code></td><td>Item dim cost price</td><td>int</td></tr>
 <tr><td><code>ItemPriceToleranceGroupId</code></td><td>Item price tolerance group ID</td><td>nvarchar</td></tr>
 <tr><td><code>ItemType</code></td><td>Item type</td><td>int</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Matching policy</td><td>int</td></tr>
+<tr><td><code>MCRPackedExtensions</code></td><td>Call center extension data (packed)</td><td>varbinary</td></tr>
 <tr><td><code>NameAlias</code></td><td>Name alias</td><td>nvarchar</td></tr>
 <tr><td><code>NetWeight</code></td><td>Net weight</td><td>numeric</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
@@ -100,12 +105,18 @@
 <tr><td><code>StandardInventVersionId</code></td><td>Standard inventory version ID</td><td>nvarchar</td></tr>
 <tr><td><code>StatisticsFactor</code></td><td>Statistics factor</td><td>numeric</td></tr>
 <tr><td><code>TaraWeight</code></td><td>Tara weight</td><td>numeric</td></tr>
+<tr><td><code>TaxPackagingQty</code></td><td>Packaging quantity for tax</td><td>numeric</td></tr>
 <tr><td><code>UnitVolume</code></td><td>Unit volume</td><td>numeric</td></tr>
 <tr><td><code>UseAltItemId</code></td><td>Use alt item ID</td><td>int</td></tr>
 <tr><td><code>Width</code></td><td>Width</td><td>numeric</td></tr>
 <tr><td><code>WMSArrivalHandlingTime</code></td><td>Arrival handling time</td><td>int</td></tr>
+<tr><td><code>Intracode</code></td><td>Intra-EU commodity code</td><td>nvarchar</td></tr>
 <tr><td><code>ProductLifecycleStateId</code></td><td>Product lifecycle state ID</td><td>nvarchar</td></tr>
 <tr><td><code>TaxRateType</code></td><td>Tax rate type</td><td>bigint</td></tr>
+<tr><td><code>HMIMIndicator</code></td><td>Hazardous material</td><td>int</td></tr>
+<tr><td><code>COODualUseProduct</code></td><td>Dual-use product</td><td>int</td></tr>
+<tr><td><code>COODualUseCode</code></td><td>Dual-use code</td><td>nvarchar</td></tr>
+<tr><td><code>PreventPhysicalDimensionSync</code></td><td>Prevent synchronization of physical dimensions</td><td>int</td></tr>
 <tr><td><code>CostBOMLevel</code></td><td>Cost BOM level</td><td>int</td></tr>
 <tr><td><code>EngChgStandardVersionId</code></td><td>Eng chg standard version ID</td><td>nvarchar</td></tr>
 <tr><td><code>EngChgAltVersionId</code></td><td>Eng chg alt version ID</td><td>nvarchar</td></tr>

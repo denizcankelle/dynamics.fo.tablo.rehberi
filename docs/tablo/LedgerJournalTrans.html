@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerJournalTrans tablosu: Günlük satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 LedgerJournalTrans tablosu: Günlük satırları. 143 alanın Türkçe açıklaması ve tipi: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
+<meta name="description" content="Dynamics 365 LedgerJournalTrans tablosu: Günlük satırları. 152 alanın Türkçe açıklaması ve tipi: PoolRecId, PaymentAccount, Company, AccountType, AcknowledgementDate, AmountCurCredit.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>LedgerJournalTrans</code> tablosu</h1>
 <p>Günlük satırları. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BankReconcileAccountAtPost</code>, <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashDocRepresPersonId</code>, <code>RCashDocRepresType</code>, <code>RCashPayTransType</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099RecId</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>RevRecNewValuesFromReallocation</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CustEinvoicePaymDeliveryNum</code>, <code>CustEinvoicePaymSectionNum</code>, <code>CustEinvoicePaymTransNum</code>, <code>MCRCCGeneralLedgerId</code>, <code>RCashPayTransType</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -43,6 +43,7 @@
 <tr><td><code>BankDepositVoucher</code></td><td>Banka yatırma fişi</td><td>int</td></tr>
 <tr><td><code>BankNegInstRecipientName</code></td><td>Senedin alıcısı</td><td>nvarchar</td></tr>
 <tr><td><code>BankPromissoryNoteNum</code></td><td>Borç senedi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BankReconcileAccountAtPost</code></td><td>Kaydedilince banka mutabakatı yapılsın mı?</td><td>int</td></tr>
 <tr><td><code>BankRemittanceFileId</code></td><td>Banka gönderi dosyası</td><td>nvarchar</td></tr>
 <tr><td><code>BankRemittanceType</code></td><td>Banka gönderi türü</td><td>int</td></tr>
 <tr><td><code>BankTransType</code></td><td>Banka hareket türü</td><td>nvarchar</td></tr>
@@ -117,6 +118,8 @@
 <tr><td><code>PurchIdRange</code></td><td>Satınalma numara aralığı</td><td>nvarchar</td></tr>
 <tr><td><code>PurchLedgerPosting</code></td><td>Satınalmanın muhasebe kaydı</td><td>int</td></tr>
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>RCashDocRepresPersonId</code></td><td>Kasa belgesindeki temsilci</td><td>nvarchar</td></tr>
+<tr><td><code>RCashDocRepresType</code></td><td>Kasa belgesindeki temsilcinin türü</td><td>int</td></tr>
 <tr><td><code>ReasonRefRecID</code></td><td>Neden kaydı</td><td>bigint</td></tr>
 <tr><td><code>ReleaseDate</code></td><td>Serbest bırakma tarihi</td><td>datetime</td></tr>
 <tr><td><code>ReleaseDateComment</code></td><td>Serbest bırakma tarihi açıklaması</td><td>nvarchar</td></tr>
@@ -129,6 +132,11 @@
 <tr><td><code>RevRecId</code></td><td>Gelir tanıma kimliği</td><td>bigint</td></tr>
 <tr><td><code>SettleVoucher</code></td><td>Kapatma fişi</td><td>int</td></tr>
 <tr><td><code>SkipBlockedForManualEntryCheck</code></td><td>Elle giriş engelini atla</td><td>int</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>1099 formunda bildirilecek tutar (ABD)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>1099 formundaki kutu (ABD)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099RecId</code></td><td>1099 kutu tanımının kaydı (ABD)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 eyaleti (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 eyalet tutarı (ABD)</td><td>numeric</td></tr>
 <tr><td><code>TaxCode</code></td><td>Vergi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxDirectionControl</code></td><td>Vergi yönü denetimi</td><td>int</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
@@ -162,6 +170,7 @@
 <tr><td><code>RevRecDeferredRecognizedQty</code></td><td>Gelir yazılan miktar</td><td>numeric</td></tr>
 <tr><td><code>RevRecDeferredType</code></td><td>Ertelenmiş gelir türü</td><td>int</td></tr>
 <tr><td><code>RevRecLedgerPostingType</code></td><td>Gelir tanıma kayıt türü</td><td>int</td></tr>
+<tr><td><code>RevRecNewValuesFromReallocation</code></td><td>Gelir yeniden dağıtımından gelen tutar mı?</td><td>int</td></tr>
 <tr><td><code>RevRecSalesId</code></td><td>Gelir tanımanın satış siparişi</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

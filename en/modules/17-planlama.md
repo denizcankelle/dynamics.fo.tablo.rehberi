@@ -294,37 +294,52 @@ Item coverage settings
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProductionActive`, `LeadTimePurchaseActive`, `LeadTimeTransferActive`, `MaxSafetyKeyId`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `MinSafetyKeyId` | nvarchar |  | Minimum key |
 | `AuthorizationTimeFence` | int |  | Authorization time fence |
+| `CalendarDaysProduction` | int |  | Production lead time in calendar days |
+| `CalendarDaysPurchase` | int |  | Purchase lead time in calendar days |
+| `CalendarDaysTransfer` | int |  | Transfer lead time in calendar days |
 | `CapacityTimeFence` | int |  | Capacity time fence |
+| `CovFieldsActive` | int |  | Coverage fields set here |
 | `CovInventDimId` | nvarchar |  | Coverage inventory dim ID |
 | `CovPeriod` | int |  | Coverage period |
 | `CovRule` | int |  | Coverage rule |
 | `CovTimeFence` | int |  | Coverage time fence |
 | `ExplosionTimeFence` | int |  | Explosion time fence |
 | `InventLocationIdReqMain` | nvarchar |  | Warehouse ID requirement main |
+| `ItemCovFieldsActive` | int |  | Item coverage fields set here |
 | `ItemId` | nvarchar |  | Item number |
 | `LeadTimeProduction` | int |  | Production lead time |
+| `LeadTimeProductionActive` | int |  | Production lead time set here |
 | `LeadTimePurchase` | int |  | Purchase lead time |
+| `LeadTimePurchaseActive` | int |  | Purchase lead time set here |
 | `LeadTimeTransfer` | int |  | Transfer lead time |
+| `LeadTimeTransferActive` | int |  | Transfer lead time set here |
 | `LockingTimeFence` | int |  | Locking time fence |
 | `MaxInventOnhand` | numeric |  | Maximum on-hand inventory |
 | `MaxNegativeDays` | int |  | Max negative days |
 | `MaxPositiveDays` | int |  | Max positive days |
+| `MaxSafetyKeyId` | nvarchar |  | Maximum key |
 | `MinInventOnhand` | numeric |  | Minimum on-hand inventory |
+| `MinSafetyPeriod` | int |  | Minimum period |
+| `MinSatisfy` | int |  | Rule for when to fulfill the minimum |
 | `PmfPlanningItemId` | nvarchar |  | Planning item ID |
 | `PmfPlanPriorityCurrent` | int |  | Plan priority current |
+| `PmfPlanPriorityDateChanged` | datetime |  | Date the planning priority changed |
+| `PmfPlanPriorityDefault` | int |  | Default planning priority |
 | `ReqGroupId` | nvarchar |  | Requirement group ID |
 | `ReqPOType` | int |  | Requirement PO type |
+| `ReqPOTypeActive` | int |  | Planned order type set here |
 | `TimeFenceBackRequisition` | int |  | Time fence back requisition |
+| `TimeFenceFieldsActive` | int |  | Time fences set here |
 | `VendId` | nvarchar |  | Vendor ID |
+| `OnHandActive` | int |  | On-hand settings set here |
 | `OnHandConsumptionStrategy` | int |  | On hand consumption strategy |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

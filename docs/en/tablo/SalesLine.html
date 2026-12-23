@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesLine table: Sales order lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SalesLine: Sales order lines. Descriptions and types of its 164 fields: ActivityNumber, AddressRefRecId, AddressRefTableId, AgreementSkipAutoLink, BarCode, BarCodeType.">
+<meta name="description" content="Dynamics 365 table SalesLine: Sales order lines. Descriptions and types of its 183 fields: ActivityNumber, AddressRefRecId, AddressRefTableId, AgreementSkipAutoLink, BarCode, BarCodeType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesLine.html">
@@ -18,7 +18,6 @@
 <h1><code>SalesLine</code> table</h1>
 <p>Sales order lines. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code>, <code>IntrastatCommodity</code>, <code>SkipDefaultingSourcingVendor</code>, <code>SkipIntercompanyPurchOrderAccountingDistribution</code>, <code>BillSchProrate</code>, <code>BillSchIsActualDate</code>, <code>BillSchPercent</code>, <code>BillSchFrequency</code>, <code>BillSchRenewable</code>, <code>BillSchRenewalDate</code>, <code>BillSchNumberOfInstallments</code>, <code>DOMIterations</code>, <code>DOMProcessed</code>, <code>DOMProcessedDateTime</code>, <code>DOMRecVersion</code>, <code>DOMIgnore</code>, <code>DOMExceptionType</code>, <code>BillSchRevRecArrears</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -46,6 +45,7 @@
 <tr><td><code>DeliveryType</code></td><td>Delivery type</td><td>int</td></tr>
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>E-invoice account code</td><td>nvarchar</td></tr>
 <tr><td><code>ExpectedRetQty</code></td><td>Expected return quantity</td><td>numeric</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>External item ID</td><td>nvarchar</td></tr>
 <tr><td><code>InterCompanyInventTransId</code></td><td>Intercompany lot ID</td><td>nvarchar</td></tr>
@@ -93,6 +93,7 @@
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjLinePropertyId</code></td><td>Project line property ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransId</code></td><td>Project transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Project contract line number</td><td>nvarchar</td></tr>
 <tr><td><code>PSAProjProposalInventQty</code></td><td>Project proposal inventory quantity</td><td>numeric</td></tr>
 <tr><td><code>PSAProjProposalQty</code></td><td>Project proposal quantity</td><td>numeric</td></tr>
 <tr><td><code>PurchorderFormNum</code></td><td>Purchase order form number</td><td>nvarchar</td></tr>
@@ -146,6 +147,7 @@
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Under delivery percent</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat commodity code record</td><td>bigint</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
 <tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
 <tr><td><code>QuantityErrorCorrectionMethods</code></td><td>Quantity error correction methods</td><td>varbinary</td></tr>
@@ -155,6 +157,8 @@
 <tr><td><code>SourcingInventLocationId</code></td><td>Sourcing warehouse ID</td><td>nvarchar</td></tr>
 <tr><td><code>SourcingVendAccount</code></td><td>Sourcing vendor account</td><td>nvarchar</td></tr>
 <tr><td><code>SourcingOrigin</code></td><td>Sourcing origin</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingSourcingVendor</code></td><td>Do not default the sourcing vendor</td><td>int</td></tr>
+<tr><td><code>SkipIntercompanyPurchOrderAccountingDistribution</code></td><td>Skip accounting distribution of the intercompany order</td><td>int</td></tr>
 <tr><td><code>LineCreationSequenceNumber</code></td><td>Line creation sequence number</td><td>int</td></tr>
 <tr><td><code>SyncPurchLine</code></td><td>Sync purchase line</td><td>int</td></tr>
 <tr><td><code>SyncIntercompanyPurchLine</code></td><td>Sync intercompany purchase line</td><td>int</td></tr>
@@ -166,6 +170,19 @@
 <tr><td><code>McrMarginPercent</code></td><td>Margin percent</td><td>numeric</td></tr>
 <tr><td><code>McrMarginUpdated</code></td><td>Margin updated</td><td>int</td></tr>
 <tr><td><code>SalesSalesOrderCreationMethod</code></td><td>Sales order creation method</td><td>int</td></tr>
+<tr><td><code>BillSchProrate</code></td><td>Prorate the billing schedule</td><td>int</td></tr>
+<tr><td><code>BillSchIsActualDate</code></td><td>Use actual dates in the billing schedule</td><td>int</td></tr>
+<tr><td><code>BillSchPercent</code></td><td>Billing schedule percentage</td><td>int</td></tr>
+<tr><td><code>BillSchFrequency</code></td><td>Billing frequency</td><td>int</td></tr>
+<tr><td><code>BillSchRenewable</code></td><td>Billing schedule renewable</td><td>int</td></tr>
+<tr><td><code>BillSchRenewalDate</code></td><td>Billing schedule renewal date</td><td>datetime</td></tr>
+<tr><td><code>BillSchNumberOfInstallments</code></td><td>Number of payment</td><td>int</td></tr>
+<tr><td><code>DOMIterations</code></td><td>Distributed order management: number of runs</td><td>int</td></tr>
+<tr><td><code>DOMProcessed</code></td><td>Distributed order management: processed</td><td>int</td></tr>
+<tr><td><code>DOMProcessedDateTime</code></td><td>Distributed order management: time processed</td><td>datetime</td></tr>
+<tr><td><code>DOMRecVersion</code></td><td>Distributed order management: record version</td><td>int</td></tr>
+<tr><td><code>DOMIgnore</code></td><td>Ignored by distributed order management</td><td>int</td></tr>
+<tr><td><code>DOMExceptionType</code></td><td>Distributed order management: exception type</td><td>int</td></tr>
 <tr><td><code>RevRecRevenueScheduleID</code></td><td>Revenue recognition revenue schedule ID</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecOccurrences</code></td><td>Revenue recognition occurrences</td><td>int</td></tr>
 <tr><td><code>RevRecBundle</code></td><td>Revenue recognition bundle</td><td>int</td></tr>
@@ -184,6 +201,7 @@
 <tr><td><code>RevRecBundleSalesPrice</code></td><td>Revenue recognition bundle sales price</td><td>numeric</td></tr>
 <tr><td><code>RevRecBundleSalesStatus</code></td><td>Revenue recognition bundle sales status</td><td>int</td></tr>
 <tr><td><code>RevRecBundleMainParent</code></td><td>Revenue recognition bundle main parent</td><td>nvarchar</td></tr>
+<tr><td><code>BillSchRevRecArrears</code></td><td>Recognize revenue in arrears</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,41 +4,41 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`VendTable`](#vendtable) | Satıcı (tedarikçi) kartı | 76 |
+| [`VendTable`](#vendtable) | Satıcı (tedarikçi) kartı | 102 |
 | [`VendGroup`](#vendgroup) | Satıcı grupları | 8 |
-| [`VendTrans`](#vendtrans) | Satıcı hareketleri | 81 |
-| [`VendTransOpen`](#vendtransopen) | Satıcının açık kalemleri ve vadeleri | 20 |
-| [`VendSettlement`](#vendsettlement) | Satıcı hareketlerinin kapatılması | 32 |
+| [`VendTrans`](#vendtrans) | Satıcı hareketleri | 92 |
+| [`VendTransOpen`](#vendtransopen) | Satıcının açık kalemleri ve vadeleri | 22 |
+| [`VendSettlement`](#vendsettlement) | Satıcı hareketlerinin kapatılması | 35 |
 | [`VendTransCashDisc`](#vendtranscashdisc) | Satıcı açık kalemlerinin nakit indirimi | 10 |
 | [`VendLedger`](#vendledger) | Satıcı kayıt profilleri | 7 |
 | [`VendLedgerAccounts`](#vendledgeraccounts) | Satıcı kayıt profilinin muhasebe hesapları | 8 |
-| [`VendInvoiceJour`](#vendinvoicejour) | Satıcı faturası başlığı (kaydedilmiş) | 82 |
-| [`VendInvoiceTrans`](#vendinvoicetrans) | Satıcı faturası satırları | 71 |
+| [`VendInvoiceJour`](#vendinvoicejour) | Satıcı faturası başlığı (kaydedilmiş) | 84 |
+| [`VendInvoiceTrans`](#vendinvoicetrans) | Satıcı faturası satırları | 84 |
 | [`VendInvoicePurchLink`](#vendinvoicepurchlink) | Fatura ile satınalma siparişi bağlantısı | 10 |
 | [`VendInvoiceInfoTable`](#vendinvoiceinfotable) | Bekleyen satıcı faturası başlığı | 88 |
-| [`VendInvoiceInfoLine`](#vendinvoiceinfoline) | Bekleyen satıcı faturası satırları | 62 |
+| [`VendInvoiceInfoLine`](#vendinvoiceinfoline) | Bekleyen satıcı faturası satırları | 67 |
 | [`VendInvoiceInfoSubTable`](#vendinvoiceinfosubtable) | Bekleyen faturaya bağlı siparişler | 6 |
 | [`VendInvoiceMatching`](#vendinvoicematching) | Fatura eşleştirme sonucu | 6 |
 | [`VendInvoiceMatchingLine`](#vendinvoicematchingline) | Fatura eşleştirme sonucunun satırları | 11 |
 | [`VendInvoicePackingSlipQuantityMatch`](#vendinvoicepackingslipquantitymatch) | Fatura ile irsaliye miktarlarının eşleşmesi | 2 |
-| [`VendBankAccount`](#vendbankaccount) | Satıcının banka hesapları | 30 |
+| [`VendBankAccount`](#vendbankaccount) | Satıcının banka hesapları | 32 |
 | [`VendDefaultLocation`](#venddefaultlocation) | Satıcının varsayılan adresleri | 4 |
-| [`VendPaymModeTable`](#vendpaymmodetable) | Satıcı ödeme yöntemleri | 29 |
+| [`VendPaymModeTable`](#vendpaymmodetable) | Satıcı ödeme yöntemleri | 30 |
 | [`VendPaymSched`](#vendpaymsched) | Satıcı ödeme planları | 17 |
 | [`VendPaymSchedLine`](#vendpaymschedline) | Satıcı ödeme planının satırları | 10 |
 | [`VendPromissoryNoteJour`](#vendpromissorynotejour) | Borç senetleri | 13 |
 | [`VendPromissoryNoteTrans`](#vendpromissorynotetrans) | Borç senedi hareketleri | 12 |
-| [`VendParameters`](#vendparameters) | Borçlar parametreleri | 41 |
+| [`VendParameters`](#vendparameters) | Borçlar parametreleri | 42 |
 | [`PurchPrepayTable`](#purchprepaytable) | Satınalma avansı tanımı | 10 |
-| [`PaymTerm`](#paymterm) | Ödeme koşulları | 13 |
+| [`PaymTerm`](#paymterm) | Ödeme koşulları | 22 |
 | [`CashDisc`](#cashdisc) | Nakit indirimi kodları | 10 |
 | [`PaymSched`](#paymsched) | Ödeme planı tanımları | 12 |
 | [`PaymDay`](#paymday) | Ödeme günü tanımları | 4 |
 | [`PaymDayLine`](#paymdayline) | Ödeme günleri | 6 |
-| [`MarkupTable`](#markuptable) | Masraf kodları | 12 |
-| [`MarkupTrans`](#markuptrans) | Belgelere eklenen masraflar | 35 |
+| [`MarkupTable`](#markuptable) | Masraf kodları | 13 |
+| [`MarkupTrans`](#markuptrans) | Belgelere eklenen masraflar | 36 |
 | [`MarkupGroup`](#markupgroup) | Masraf grupları | 5 |
-| [`MarkupAutoTable`](#markupautotable) | Otomatik masraf kuralları | 9 |
+| [`MarkupAutoTable`](#markupautotable) | Otomatik masraf kuralları | 10 |
 | [`MarkupAutoLine`](#markupautoline) | Otomatik masraf kuralının satırları | 17 |
 | [`SpecTrans`](#spectrans) | Kapatılmak üzere işaretlenen kalemler | 11 |
 
@@ -48,7 +48,7 @@ Satıcı (tedarikçi) kartı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ResidenceForeignCountryRegionId`, `CISCompanyRegNum`, `CISNationalInsuranceNum`, `CISStatus`, `CISUniqueTaxPayerRef`, `CISVerificationDate`, `CISVerificationNum`, `CompanyIdSiret`, `CompanyNAFCode`, `DisabledOwned`, `EthnicOriginId`, `FATCAFilingRequirement`, `FemaleOwned`, `ForeignEntityIndicator`, `HUBZone`, `LocallyOwned`, `LvPaymTransCodes`, `MinorityOwned`, `NameControl`, `PurchAmountPurchaseOrder`, `SecondTIN`, `SmallBusiness`, `TAMRebateGroupID`, `Tax1099Fields`, `Tax1099NameChoice`, `Tax1099RegNum`, `Tax1099Reports`, `VeteranOwned`, `W9`, `W9Included`, `CXMLOrderEnable`
+> Açıklaması yazılmayan alanlar: `LvPaymTransCodes`, `SecondTIN`, `Tax1099NameChoice`, `Tax1099RegNum`, `Tax1099Reports`
 
 **Birincil anahtar:** `RecId`
 
@@ -57,6 +57,7 @@ Satıcı (tedarikçi) kartı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `TaxWithholdGroup` | nvarchar |  | Stopaj grubu |
+| `ResidenceForeignCountryRegionId` | nvarchar |  | Yabancı ikamet ülkesi |
 | `PaymTermId` | nvarchar |  | Ödeme koşulu kodu |
 | `LineDisc` | nvarchar |  | Satır indirimi |
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
@@ -71,8 +72,16 @@ Satıcı (tedarikçi) kartı
 | `ChangeRequestAllowOverride` | int |  | Değişiklik yönetimi ayarı değiştirilebilir |
 | `ChangeRequestEnabled` | int |  | Değişiklik yönetimi açık |
 | `ChangeRequestOverride` | int |  | Değişiklik yönetimi ayarını geçersiz kıl |
+| `CISCompanyRegNum` | nvarchar |  | İnşaat stopajı şirket sicil numarası (Birleşik Krallık) |
+| `CISNationalInsuranceNum` | nvarchar |  | İnşaat stopajı sigorta numarası (Birleşik Krallık) |
+| `CISStatus` | int |  | İnşaat stopajı durumu (Birleşik Krallık) |
+| `CISUniqueTaxPayerRef` | nvarchar |  | İnşaat stopajı vergi mükellefi numarası (Birleşik Krallık) |
+| `CISVerificationDate` | datetime |  | İnşaat stopajı doğrulama tarihi (Birleşik Krallık) |
+| `CISVerificationNum` | nvarchar |  | İnşaat stopajı doğrulama numarası (Birleşik Krallık) |
 | `ClearingPeriod` | nvarchar |  | Takas süresi |
 | `CompanyChainId` | nvarchar |  | Şirket zinciri |
+| `CompanyIdSiret` | nvarchar |  | SIRET işyeri numarası (Fransa) |
+| `CompanyNAFCode` | bigint |  | Faaliyet kodu, NAF (Fransa) |
 | `ContactPersonId` | nvarchar |  | İlgili kişi kodu |
 | `CreditMax` | numeric |  | Kredi limiti |
 | `CreditRating` | nvarchar |  | Kredi derecesi |
@@ -81,23 +90,32 @@ Satıcı (tedarikçi) kartı
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DefaultInventStatusId` | nvarchar |  | Varsayılan stok durumu |
 | `DestinationCodeId` | nvarchar |  | Varış yeri kodu |
+| `DisabledOwned` | int |  | Sahibi engelli mi? (ABD) |
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
 | `EndDisc` | nvarchar |  | Fatura altı indirim |
+| `EthnicOriginId` | nvarchar |  | Etnik köken kodu (ABD) |
 | `FactoringAccount` | nvarchar |  | Faktoring hesabı |
+| `FATCAFilingRequirement` | int |  | FATCA bildirimi gerekli mi? (ABD) |
+| `FemaleOwned` | int |  | Sahibi kadın mı? (ABD) |
 | `FiscalCode` | nvarchar |  | Mali kod |
+| `ForeignEntityIndicator` | int |  | Yabancı kuruluş mu? |
 | `FreightZone` | nvarchar |  | Navlun bölgesi |
+| `HUBZone` | int |  | HUBZone işletmesi mi? (ABD) |
 | `InclTax` | int |  | Vergi dahil |
 | `InventLocation` | nvarchar |  | Depo kaydı |
 | `InventSiteId` | nvarchar |  | Site (tesis) |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `ItemBuyerGroupId` | nvarchar |  | Alıcı grubu kodu |
 | `LineOfBusinessId` | nvarchar |  | İş kolu |
+| `LocallyOwned` | int |  | Yerel işletme mi? (ABD) |
 | `MainContactWorker` | bigint |  | Ana ilgili çalışan |
 | `MarkupGroup` | nvarchar |  | Masraf grubu |
 | `MatchingPolicy` | int |  | Eşleştirme ilkesi |
 | `Memo` | nvarchar |  | Not alanı |
+| `MinorityOwned` | int |  | Azınlık işletmesi mi? (ABD) |
 | `MultiLineDisc` | nvarchar |  | Çok satırlı indirim |
+| `NameControl` | nvarchar |  | Vergi idaresi ad denetim kodu (ABD) |
 | `numberSequenceGroup` | nvarchar |  | Numara serisi grubu |
 | `OffsetAccountType` | int |  | Karşı hesap türü |
 | `OffsetLedgerDimension` | bigint |  | Karşı hesap ve boyut birleşimi |
@@ -111,11 +129,15 @@ Satıcı (tedarikçi) kartı
 | `PaymSched` | nvarchar |  | Ödeme planı kodu |
 | `PaymSpec` | nvarchar |  | Ödeme belirtimi |
 | `PriceGroup` | nvarchar |  | Fiyat grubu |
+| `PurchAmountPurchaseOrder` | int |  | Satınalma siparişi tutarı |
 | `PurchCalendarId` | nvarchar |  | Satınalma takvimi |
 | `PurchPoolId` | nvarchar |  | Satınalma sipariş havuzu |
 | `SegmentId` | nvarchar |  | Bölüm (segment) |
+| `SmallBusiness` | int |  | Küçük işletme mi? |
 | `SubsegmentId` | nvarchar |  | Alt bölüm (alt segment) |
 | `SuppItemGroupId` | nvarchar |  | Ek ürün grubu |
+| `TAMRebateGroupID` | nvarchar |  | Satıcı ciro primi grubu |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
 | `TaxIDType` | int |  | Vergi numarası türü |
 | `TaxWithholdCalculate` | int |  | Stopaj hesapla |
@@ -125,11 +147,15 @@ Satıcı (tedarikçi) kartı
 | `VendGroup` | nvarchar |  | Satıcı grubu |
 | `VendItemGroupId` | nvarchar |  | Satıcı stok grubu |
 | `VendPriceToleranceGroupId` | nvarchar |  | Satıcı fiyat tolerans grubu |
+| `VeteranOwned` | int |  | Sahibi gazi mi? (ABD) |
+| `W9` | int |  | W-9 formu alındı mı? (ABD) |
+| `W9Included` | int |  | W-9 formu denetlensin mi? (ABD) |
 | `YourAccountNum` | nvarchar |  | Karşı taraftaki hesap numaramız |
 | `VendVendorCollaborationType` | int |  | Satıcı iş birliği türü |
 | `BirthDate` | datetime |  | Doğum tarihi |
 | `EnterpriseCode` | nvarchar |  | Kurum kodu |
 | `WorkflowState` | int |  | İş akışı durumu |
+| `CXMLOrderEnable` | int |  | Siparişler cXML ile gönderilsin mi? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -190,8 +216,6 @@ Satıcı grupları
 Satıcı hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `RBOVendTrans`, `SettleTax1099Amount`, `SettleTax1099StateAmount`, `Tax1099Amount`, `Tax1099Date`, `Tax1099Fields`, `Tax1099Num`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `TaxInvoicePurchId`
 
 **Birincil anahtar:** `RecId`
 
@@ -256,6 +280,7 @@ Satıcı hareketleri
 | `PromissoryNoteID` | nvarchar |  | Borç senedi numarası bilgisi |
 | `PromissoryNoteSeqNum` | int |  | Borç senedi sıra numarası |
 | `PromissoryNoteStatus` | int |  | Borç senedinin durumu |
+| `RBOVendTrans` | int |  | Mağazadan gelen satıcı hareketi mi? |
 | `ReasonRefRecId` | bigint |  | Neden kaydı |
 | `ReleaseDateComment` | nvarchar |  | Serbest bırakma tarihi açıklaması |
 | `RemittanceAddress` | bigint |  | Ödeme gönderme adresi |
@@ -268,6 +293,16 @@ Satıcı hareketleri
 | `SettleAmountMST` | numeric |  | Kapatılan tutar (şirket para birimi) |
 | `SettleAmountReporting` | numeric |  | Kapatılan tutar (raporlama) |
 | `Settlement` | int |  | Kapatma |
+| `SettleTax1099Amount` | numeric |  | Kapamada 1099 tutarı (ABD) |
+| `SettleTax1099StateAmount` | numeric |  | Kapamada 1099 eyalet tutarı (ABD) |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Date` | datetime |  | 1099 tarihi (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099Num` | nvarchar |  | 1099 numarası (ABD) |
+| `Tax1099RecId` | bigint |  | 1099 kutu tanımının kaydı (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
+| `TaxInvoicePurchId` | nvarchar |  | Alış vergi faturası numarası |
 | `ThirdPartyBankAccountId` | nvarchar |  | Üçüncü taraf banka hesabı |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `TransType` | int |  | Hareket türü (1 virman, 2 satış, 3 satınalma, 4 stok, 5 üretim, 6 proje, 7 faiz, 8 müşteri, 9 kur farkı, 12 duran varlık, 13 ihtar, 14 satıcı, 15 ödeme, 16 vergi, 17 banka) |
@@ -302,7 +337,7 @@ Satıcının açık kalemleri ve vadeleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankDiscNoticeDeadline`, `Tax1099Amount`, `Tax1099StateAmount`
+> Açıklaması yazılmayan alanlar: `BankDiscNoticeDeadline`
 
 **Birincil anahtar:** `RecId`
 
@@ -323,6 +358,8 @@ Satıcının açık kalemleri ve vadeleri
 | `PossibleCashDisc` | numeric |  | Kullanılabilecek nakit indirimi |
 | `RefRecId` | bigint |  | Referans kaydın RecId değeri |
 | `ReportingCurrencyAmount` | numeric |  | Raporlama para birimi tutarı |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `ThirdPartyBankAccountId` | nvarchar |  | Üçüncü taraf banka hesabı |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `UseCashDisc` | int |  | Nakit indirimini kullan |
@@ -343,8 +380,6 @@ Satıcının açık kalemleri ve vadeleri
 Satıcı hareketlerinin kapatılması
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `SettleTax1099Amount`, `SettleTax1099StateAmount`, `StatusVoucher`
 
 **Birincil anahtar:** `RecId`
 
@@ -372,6 +407,9 @@ Satıcı hareketlerinin kapatılması
 | `SettleAmountReporting` | numeric |  | Kapatılan tutar (raporlama) |
 | `SettlementGroup` | bigint |  | Kapatma grubu |
 | `SettlementVoucher` | nvarchar |  | Kapatma fişi numarası |
+| `SettleTax1099Amount` | numeric |  | Kapamada 1099 tutarı (ABD) |
+| `SettleTax1099StateAmount` | numeric |  | Kapamada 1099 eyalet tutarı (ABD) |
+| `StatusVoucher` | nvarchar |  | Fişin durumu |
 | `ThirdPartyBankAccountId` | nvarchar |  | Üçüncü taraf banka hesabı |
 | `TransCompany` | nvarchar |  | Hareketin şirketi |
 | `TransDate` | datetime |  | Hareket tarihi |
@@ -475,8 +513,6 @@ Satıcı faturası başlığı (kaydedilmiş)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatDispatch`, `TaxInvoicePurchId`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -515,6 +551,7 @@ Satıcı faturası başlığı (kaydedilmiş)
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
 | `InterCompanySalesId` | nvarchar |  | Karşı şirketteki satış siparişi |
 | `InternalInvoiceId` | nvarchar |  | İç fatura numarası |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoiceAmount` | numeric |  | Fatura tutarı |
 | `InvoiceAmountMST` | numeric |  | Fatura tutarı (şirket para birimi) |
@@ -550,6 +587,7 @@ Satıcı faturası başlığı (kaydedilmiş)
 | `SumMarkupMST` | numeric |  | Masraf toplamı (şirket para birimi) |
 | `SumTax` | numeric |  | Vergi toplamı |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
+| `TaxInvoicePurchId` | nvarchar |  | Alış vergi faturası numarası |
 | `TaxPrintOnInvoice` | int |  | Vergiyi faturada yazdır |
 | `TaxRoundOff` | numeric |  | Vergi yuvarlaması |
 | `TaxSpecifyByLine` | int |  | Vergiyi satır bazında belirt |
@@ -597,8 +635,6 @@ Satıcı faturası satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatDispatchId`, `IsPwp`, `IntrastatCommodity`, `RBOPackageLineNum`, `SettleTax1099Amount`, `SettleTax1099StateAmount`, `Tax1099Amount`, `Tax1099Date`, `Tax1099Fields`, `Tax1099Num`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -620,6 +656,7 @@ Satıcı faturası satırları
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
 | `InterCompanyInventTransId` | nvarchar |  | Karşı şirketteki lot kimliği |
 | `InternalInvoiceId` | nvarchar |  | İç fatura numarası |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InventDate` | datetime |  | Stok tarihi |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventQty` | numeric |  | Stok miktarı |
@@ -629,6 +666,8 @@ Satıcı faturası satırları
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `InvoiceId` | nvarchar |  | Fatura numarası |
+| `IsPwp` | int |  | Ödeme, müşteriden tahsilata bağlı mı? |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `LineAmount` | numeric |  | Satır tutarı |
@@ -659,12 +698,22 @@ Satıcı faturası satırları
 | `PurchUnit` | nvarchar |  | Satınalma birimi |
 | `Qty` | numeric |  | Miktar |
 | `QtyPhysical` | numeric |  | Fiziksel miktar |
+| `RBOPackageLineNum` | numeric |  | Paket satır numarası |
 | `ReadyForPayment` | int |  | Ödemeye hazır |
 | `ReasonTableRef` | bigint |  | Neden referans kaydı |
 | `RetailPackageId` | nvarchar |  | Ürün paketi |
+| `SettleTax1099Amount` | numeric |  | Kapamada 1099 tutarı (ABD) |
+| `SettleTax1099StateAmount` | numeric |  | Kapamada 1099 eyalet tutarı (ABD) |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `StatProcId` | nvarchar |  | İstatistik işlem kodu |
 | `StockedProduct` | int |  | Stoklu ürün |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Date` | datetime |  | 1099 tarihi (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099Num` | nvarchar |  | 1099 numarası (ABD) |
+| `Tax1099RecId` | bigint |  | 1099 kutu tanımının kaydı (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxAmount` | numeric |  | Vergi tutarı |
 | `TaxAutogenerated` | int |  | Vergi otomatik oluştu |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
@@ -848,7 +897,7 @@ Bekleyen satıcı faturası satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `PayrollLedgerDimension`, `PDSCalculatedUnitPrice`, `PdsCWRemainAfter`, `PSAIsFinal`, `PSAReleasePercent`, `PSARetainageBalance`, `PSARetainagePercent`, `Tax1099Amount`, `Tax1099BoxDetail`, `Tax1099Fields`, `Tax1099State`, `Tax1099StateAmount`, `TaxWithholdItemGroupHeadingId`, `IntrastatCommodity`, `InvoiceLineNum`
+> Açıklaması yazılmayan alanlar: `PayrollLedgerDimension`, `PDSCalculatedUnitPrice`, `PdsCWRemainAfter`, `PSAIsFinal`, `PSAReleasePercent`, `PSARetainageBalance`, `PSARetainagePercent`, `Tax1099BoxDetail`, `TaxWithholdItemGroupHeadingId`, `InvoiceLineNum`
 
 **Birincil anahtar:** `RecId`
 
@@ -909,11 +958,16 @@ Bekleyen satıcı faturası satırları
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `StatProcId` | nvarchar |  | İstatistik işlem kodu |
 | `TableRefId` | nvarchar |  | Referans tablo kimliği |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
 | `TaxWithholdGroup` | nvarchar |  | Stopaj grubu |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigStateId` | nvarchar |  | Çıkış ili kodu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -1024,7 +1078,7 @@ Satıcının banka hesapları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ActiveDate`, `BankCIN`, `BankConstantSymbol`, `DirDunsNumber`, `IntermBankAccountId`, `LvDefaultBank`, `SpecificSymbol`, `VendDuns4Number`, `VendPaymentTextCode`
+> Açıklaması yazılmayan alanlar: `ActiveDate`, `BankCIN`, `DirDunsNumber`, `IntermBankAccountId`, `LvDefaultBank`, `VendDuns4Number`, `VendPaymentTextCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -1036,6 +1090,7 @@ Satıcının banka hesapları
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `BankAccountType` | int |  | Banka hesabı türü |
 | `BankCodeType` | int |  | Banka kodu türü |
+| `BankConstantSymbol` | bigint |  | Sabit sembol (Çekya) |
 | `BankContractAccount` | nvarchar |  | Banka sözleşme hesabı |
 | `BankGroupID` | nvarchar |  | Banka grubu |
 | `BankIBAN` | nvarchar |  | IBAN |
@@ -1055,6 +1110,7 @@ Satıcının banka hesapları
 | `PhoneLocal` | nvarchar |  | Dahili telefon |
 | `RegistrationNum` | nvarchar |  | Sicil numarası |
 | `SMS` | nvarchar |  | SMS numarası |
+| `SpecificSymbol` | nvarchar |  | Özel sembol (Çekya) |
 | `SWIFTNo` | nvarchar |  | SWIFT kodu |
 | `TeleFax` | nvarchar |  | Faks |
 | `Telex` | nvarchar |  | Teleks |
@@ -1094,7 +1150,7 @@ Satıcı ödeme yöntemleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IsabelpaymentReference`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERConfigurationForReturn`, `ERReturnConfiguration`, `ERReturnConfigurationSecondary`
+> Açıklaması yazılmayan alanlar: `IsabelpaymentReference`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERConfigurationForReturn`, `ERReturnConfiguration`, `ERReturnConfigurationSecondary`
 
 **Birincil anahtar:** `RecId`
 
@@ -1127,6 +1183,7 @@ Satıcı ödeme yöntemleri
 | `PaymOnInvoice` | int |  | Faturada ödeme bilgisi |
 | `PaymStatus` | int |  | Ödemenin durumu |
 | `PaymSumBy` | int |  | Ödemeleri toplama ölçütü |
+| `PDCClearingPosting` | int |  | Vadeli çek ara hesap kaydı mı? |
 | `TypeOfDraft` | int |  | Senet türü |
 | `DirectDebit` | int |  | Doğrudan borçlandırma |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -1266,7 +1323,7 @@ Borçlar parametreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MCRRoyaltyJournalName`, `AccountReceipt`, `AdvancePostingProfile`, `CheckInvoice`, `CheckTaxInvoice`, `ConfirmingInvoices`, `CreditNoteSettlementType`, `DefaultVend`, `DisplayExtendedPriceToleranceIcon`, `DisplayMiscChargeToleranceIcon`, `DisplayPriceMatchIcon`, `DisplayTotalPriceMatchIcon`, `KeepSalesTaxAdjustmentsForPO`, `MatchingPolicyAllowOverride`, `MCRBrokerDifferentialJournal`, `MCRBrokerExpenseJournal`, `MCRBrokerManualJourPost`, `MCRProcurementCategory`, `MCRRoyaltyLedgerDimension`, `MCRRoyaltyOffsetLedgerDimension`, `MCRStartingDayOfWeekPeriod`, `MiscChargeTolerancePercentage`, `NotesJournalsValidations`, `PolicyViolationAction`, `PostChargeAccount`, `PostingProfileInvoiceRemit`, `PostingProfileNotes`, `PostingProfileRemitNotes`, `PostInvoiceMatchDiscrepancies`, `RTax25ProfitTable`, `RTax25UnrealisedRevenueLedgerDimension`, `UseDocumentDate`, `UseExtendedPriceMatching`, `UseInvoiceMatching`, `UseMiscChargeMatching`, `UseTotalPriceMatching`, `VendDiscountOffsetMethod_psn`, `VendInvoiceDefaultGroupType`, `VendInvoiceDocDate`, `VendInvoiceGroupingEnable`, `VendInvoiceInternalDefaultGroup`, `VendInvoicePolicy`, `VendInvoiceWebServiceDefaultGroup`, `VendNameFromVATNum`, `VendPaymentGroupingEnable`, `VendTaxRegisterApproval`, `W9Validation`, `MCRBrokerProcurementCategory`, `AutomaticHeaderMatching`, `UseFiscalInvoiceAccount`, `PurchPrepayApplicationPolicy`, `CalculateInvoiceTotal`, `VendTableChangeProposalIsEnabled`, `ChangeProposalDataEntityBehavior`, `EnableElectronicPaymentNumber`, `DefaultFilterForVendorTransactions`, `PurchBookFormatMappingID`, `PurchBookAdditionalListFormatMappingID`, `VendInvoiceInUseRecoverEnable`, `MaxInvoicesPerBatch`, `MaxWaitTimeForInvoiceScheduledStatus_Hours`, `PollingInterval_Minutes`, `PreventDuplicateTaxId`
+> Açıklaması yazılmayan alanlar: `MCRRoyaltyJournalName`, `AccountReceipt`, `AdvancePostingProfile`, `CheckInvoice`, `CheckTaxInvoice`, `ConfirmingInvoices`, `CreditNoteSettlementType`, `DefaultVend`, `DisplayExtendedPriceToleranceIcon`, `DisplayMiscChargeToleranceIcon`, `DisplayPriceMatchIcon`, `DisplayTotalPriceMatchIcon`, `KeepSalesTaxAdjustmentsForPO`, `MatchingPolicyAllowOverride`, `MCRBrokerDifferentialJournal`, `MCRBrokerExpenseJournal`, `MCRBrokerManualJourPost`, `MCRProcurementCategory`, `MCRRoyaltyLedgerDimension`, `MCRRoyaltyOffsetLedgerDimension`, `MCRStartingDayOfWeekPeriod`, `MiscChargeTolerancePercentage`, `NotesJournalsValidations`, `PolicyViolationAction`, `PostChargeAccount`, `PostingProfileInvoiceRemit`, `PostingProfileNotes`, `PostingProfileRemitNotes`, `PostInvoiceMatchDiscrepancies`, `RTax25ProfitTable`, `RTax25UnrealisedRevenueLedgerDimension`, `UseDocumentDate`, `UseExtendedPriceMatching`, `UseInvoiceMatching`, `UseMiscChargeMatching`, `UseTotalPriceMatching`, `VendDiscountOffsetMethod_psn`, `VendInvoiceDefaultGroupType`, `VendInvoiceDocDate`, `VendInvoiceGroupingEnable`, `VendInvoiceInternalDefaultGroup`, `VendInvoicePolicy`, `VendInvoiceWebServiceDefaultGroup`, `VendNameFromVATNum`, `VendPaymentGroupingEnable`, `VendTaxRegisterApproval`, `W9Validation`, `MCRBrokerProcurementCategory`, `AutomaticHeaderMatching`, `PurchPrepayApplicationPolicy`, `CalculateInvoiceTotal`, `VendTableChangeProposalIsEnabled`, `ChangeProposalDataEntityBehavior`, `EnableElectronicPaymentNumber`, `DefaultFilterForVendorTransactions`, `PurchBookFormatMappingID`, `PurchBookAdditionalListFormatMappingID`, `VendInvoiceInUseRecoverEnable`, `MaxInvoicesPerBatch`, `MaxWaitTimeForInvoiceScheduledStatus_Hours`, `PollingInterval_Minutes`, `PreventDuplicateTaxId`
 
 **Birincil anahtar:** `RecId`
 
@@ -1307,6 +1364,7 @@ Borçlar parametreleri
 | `PrepaymentPostingProfile` | nvarchar |  | Avans kayıt profili |
 | `TaxOnPrepayment` | int |  | Avansta vergi |
 | `TotalPriceTolerancePercentage` | numeric |  | Toplam fiyat toleransı (yüzde) |
+| `UseFiscalInvoiceAccount` | int |  | Mali fatura hesabı mı kullanılsın? |
 | `EditCashDiscountsWhenDueDateChanged` | int |  | Vade değişince nakit indirimini de değiştir |
 | `SettlementWriteOffEnabled` | int |  | Kapatmada silme açık |
 | `SettlementWriteOffLedgerDimension` | bigint |  | Kapatmada silme hesabı |
@@ -1359,8 +1417,6 @@ Satınalma avansı tanımı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CreditCardCreditCheck`, `CreditCardPaymentType`, `CustomerUpdateDueDate`, `PostOffsettingAR`, `ShipCarrierAncillaryCharge`, `ShipCarrierCertifiedCheck`, `VendorUpdateDueDate`, `CFMPaymentRequestTypePayment`, `CFMPaymentRequestTypePrepayment`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1370,6 +1426,9 @@ Satınalma avansı tanımı
 | `AdditionalMonths` | int |  | Eklenen ay |
 | `Cash` | int |  | Peşin mi? |
 | `CashLedgerDimension` | bigint |  | Kasa hesabı |
+| `CreditCardCreditCheck` | int |  | Kredi kartı limit denetimi türü |
+| `CreditCardPaymentType` | int |  | Kredi kartıyla ödeme türü |
+| `CustomerUpdateDueDate` | int |  | Müşteri vadesi yeniden hesaplansın mı? |
 | `CutOffDay` | int |  | Kesim günü |
 | `Description` | nvarchar |  | Açıklama |
 | `NumOfDays` | int |  | Gün sayısı |
@@ -1378,6 +1437,12 @@ Satınalma avansı tanımı
 | `PaymMethod` | int |  | Vade hesaplama yöntemi |
 | `PaymSched` | nvarchar |  | Ödeme planı kodu |
 | `PaymTermId` | nvarchar |  | Ödeme koşulu kodu |
+| `PostOffsettingAR` | int |  | Karşı kayıt müşteri hesabına yazılsın mı? |
+| `ShipCarrierAncillaryCharge` | int |  | Taşıyıcının ek ücreti |
+| `ShipCarrierCertifiedCheck` | int |  | Taşıyıcı bloke çek istesin mi? |
+| `VendorUpdateDueDate` | int |  | Satıcı vadesi yeniden hesaplansın mı? |
+| `CFMPaymentRequestTypePayment` | bigint |  | Ödeme talebi türü: ödeme |
+| `CFMPaymentRequestTypePrepayment` | bigint |  | Ödeme talebi türü: avans |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1483,7 +1548,7 @@ Masraf kodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustPosting`, `MCRBrokerContractFee`, `MCRProRate`, `UseInMatching`, `VendPosting`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
+> Açıklaması yazılmayan alanlar: `CustPosting`, `MCRProRate`, `UseInMatching`, `VendPosting`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
 
 **Birincil anahtar:** `RecId`
 
@@ -1495,6 +1560,7 @@ Masraf kodları
 | `CustType` | int |  | Müşteri tarafı türü |
 | `MarkupCode` | nvarchar |  | Masraf kodu |
 | `MaxAmount` | numeric |  | En yüksek tutar |
+| `MCRBrokerContractFee` | int |  | Komisyoncu sözleşme ücreti |
 | `ModuleType` | int |  | Modül türü |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
 | `Txt` | nvarchar |  | Açıklama metni |
@@ -1516,7 +1582,7 @@ Belgelere eklenen masraflar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRBrokerContractFee`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
+> Açıklaması yazılmayan alanlar: `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
 
 **Birincil anahtar:** `RecId`
 
@@ -1538,6 +1604,7 @@ Belgelere eklenen masraflar
 | `LineNum` | numeric |  | Satır numarası |
 | `MarkupCategory` | int |  | Masraf kategorisi |
 | `MarkupCode` | nvarchar |  | Masraf kodu |
+| `MCRBrokerContractFee` | int |  | Komisyoncu sözleşme ücreti |
 | `MCRReasonCode` | nvarchar |  | Neden kodu (çağrı merkezi) |
 | `ModuleCategory` | int |  | Modül kategorisi |
 | `ModuleType` | int |  | Modül türü |
@@ -1593,7 +1660,7 @@ Otomatik masraf kuralları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `DlvModeCode`, `DlvModeRelation`, `MarkupReturn`, `ReturnRelation`, `RetailConcessionFeeLegacy`, `RetailConcessionFee`, `SHA256Hash`, `RetailAdvancedChargesDeliveryProrate`, `RetailChannelCode`, `RetailChannelRelation`
+> Açıklaması yazılmayan alanlar: `DlvModeCode`, `DlvModeRelation`, `MarkupReturn`, `ReturnRelation`, `RetailConcessionFeeLegacy`, `RetailConcessionFee`, `RetailAdvancedChargesDeliveryProrate`, `RetailChannelCode`, `RetailChannelRelation`
 
 **Birincil anahtar:** `RecId`
 
@@ -1607,6 +1674,7 @@ Otomatik masraf kuralları
 | `ItemRelation` | nvarchar |  | Stok ilişkisi (stok veya grup) |
 | `ModuleCategory` | int |  | Modül kategorisi |
 | `ModuleType` | int |  | Modül türü |
+| `SHA256Hash` | nvarchar |  | Kaydı hızlı bulmak için SHA-256 özeti |
 | `Description` | nvarchar |  | Açıklama |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

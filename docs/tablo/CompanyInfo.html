@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri. 21 alanın Türkçe açıklaması ve tipi: ActivityCode, AddrFormat, CoRegNum, DataArea, DBA, EnterpriseCode.">
+<meta name="description" content="Dynamics 365 CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri. 54 alanın Türkçe açıklaması ve tipi: AccountOfficeRefNum, ActivityCode, AddrFormat, BranchId, CombinedFedStateFiler, CompanyRegComFR.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
@@ -18,30 +18,63 @@
 <h1><code>CompanyInfo</code> tablosu</h1>
 <p>Şirket (tüzel kişi) bilgileri. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AccountOfficeRefNum</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>Tax1099RegNum</code>, <code>validate1099OnEntry</code>, <code>BankAcctUsedFor1099</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountOfficeRefNum</code></td><td>Vergi dairesi referans numarası (Birleşik Krallık)</td><td>nvarchar</td></tr>
 <tr><td><code>ActivityCode</code></td><td>Faaliyet kodu</td><td>nvarchar</td></tr>
 <tr><td><code>AddrFormat</code></td><td>Adres biçimi</td><td>nvarchar</td></tr>
+<tr><td><code>BranchId</code></td><td>Şube numarası</td><td>nvarchar</td></tr>
+<tr><td><code>CombinedFedStateFiler</code></td><td>Federal ve eyalet bildirimi birlikte mi? (ABD)</td><td>int</td></tr>
+<tr><td><code>CompanyRegComFR</code></td><td>Ticaret sicil bilgisi (Fransa)</td><td>nvarchar</td></tr>
+<tr><td><code>ConversionDate</code></td><td>Dönüşüm tarihi</td><td>datetime</td></tr>
 <tr><td><code>CoRegNum</code></td><td>Ticaret sicil numarası</td><td>nvarchar</td></tr>
 <tr><td><code>DataArea</code></td><td>Şirket kodu</td><td>nvarchar</td></tr>
 <tr><td><code>DBA</code></td><td>Ticari unvan</td><td>nvarchar</td></tr>
+<tr><td><code>DVRid</code></td><td>DVR numarası (Avusturya)</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Kurum kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignEntityIndicator</code></td><td>Yabancı kuruluş mu?</td><td>int</td></tr>
+<tr><td><code>Giro</code></td><td>Giro hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContract</code></td><td>Giro sözleşme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContractAccount</code></td><td>Giro sözleşme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>ImportVATNum</code></td><td>İthalat KDV numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ImportVATNumBranchId</code></td><td>İthalat KDV numarasının şube kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatCode</code></td><td>Intrastat kodu</td><td>nvarchar</td></tr>
 <tr><td><code>IsConsolidationCompany</code></td><td>Birleştirme şirketi mi?</td><td>int</td></tr>
 <tr><td><code>IsEliminationCompany</code></td><td>Eleme şirketi mi?</td><td>int</td></tr>
+<tr><td><code>IssuingSignature</code></td><td>Düzenleyenin imzası</td><td>nvarchar</td></tr>
 <tr><td><code>Key</code></td><td>Anahtar</td><td>int</td></tr>
+<tr><td><code>LastFilingIndicator</code></td><td>Son bildirim mi?</td><td>int</td></tr>
+<tr><td><code>LegalFormFR</code></td><td>Hukuki yapı (Fransa)</td><td>nvarchar</td></tr>
+<tr><td><code>NameControl</code></td><td>Vergi idaresi ad denetim kodu (ABD)</td><td>nvarchar</td></tr>
 <tr><td><code>OrgId</code></td><td>Kuruluş kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>PaymRoutingDNB</code></td><td>DNB yönlendirme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PaymTraderNumber</code></td><td>Ticaret işletmesi numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PlanningCompany</code></td><td>Planlama şirketi mi?</td><td>int</td></tr>
 <tr><td><code>RegNum</code></td><td>Şirket banka yönlendirme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SiaCode</code></td><td>SIA kodu (İtalya)</td><td>nvarchar</td></tr>
+<tr><td><code>TaxRepresentative</code></td><td>Vergi temsilcisi</td><td>nvarchar</td></tr>
+<tr><td><code>TCC</code></td><td>Elektronik bildirim gönderen kodu (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>UPSNum</code></td><td>UPS müşteri numarası</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>VATNumBranchId</code></td><td>KDV numarasının şube kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SubordinateCode</code></td><td>Bağlı kuruluş kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LocalizationCountryRegionCode</code></td><td>Yerelleştirme ülke kodu</td><td>int</td></tr>
+<tr><td><code>DashboardImageType</code></td><td>Pano resminin türü</td><td>int</td></tr>
+<tr><td><code>NAICS</code></td><td>NAICS sektör kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Bank</code></td><td>Banka</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Merkez bankası amaç metni</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeCode</code></td><td>Merkez bankası amaç kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Faaliyet kodu, NAF (Fransa)</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction1</code></td><td>Ödeme yönergesi 1</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction2</code></td><td>Ödeme yönergesi 2</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction3</code></td><td>Ödeme yönergesi 3</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction4</code></td><td>Ödeme yönergesi 4</td><td>bigint</td></tr>
+<tr><td><code>ShippingCalendarId</code></td><td>Sevkiyat takvimi</td><td>nvarchar</td></tr>
+<tr><td><code>PackMaterialFeeLicenseNum</code></td><td>Ambalaj bedeli lisans numarası</td><td>nvarchar</td></tr>
+<tr><td><code>EeEnablePersonalDataReadLog</code></td><td>Kişisel veri okuma kaydı tutulsun mu?</td><td>int</td></tr>
+<tr><td><code>EeEnableRoleChangeLog</code></td><td>Rol değişikliği kaydı tutulsun mu?</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>

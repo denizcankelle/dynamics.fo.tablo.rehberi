@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransferLine tablosu: Transfer emri satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventTransferLine tablosu: Transfer emri satırları. 43 alanın Türkçe açıklaması ve tipi: AmountValue, AutoReservation, DeliveryDateControlType, InventDimId, InventTransId, InventTransIdReceive.">
+<meta name="description" content="Dynamics 365 InventTransferLine tablosu: Transfer emri satırları. 51 alanın Türkçe açıklaması ve tipi: AmountValue, ATPApplyDemandTimeFence, ATPApplySupplyTimeFence, ATPBackwardDemandTimeFence, ATPBackwardSupplyTimeFence, ATPInclPlannedOrders.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferLine.html">
@@ -18,13 +18,20 @@
 <h1><code>InventTransferLine</code> tablosu</h1>
 <p>Transfer emri satırları. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>IntrastatCommodity</code>, <code>InventTransIdScrap</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code>, <code>Intracode</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>InventTransIdScrap</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AmountValue</code></td><td>Tutar değeri</td><td>numeric</td></tr>
+<tr><td><code>ATPApplyDemandTimeFence</code></td><td>ATP: geciken çıkışın sayılacağı gün kayması</td><td>int</td></tr>
+<tr><td><code>ATPApplySupplyTimeFence</code></td><td>ATP: geciken girişin sayılacağı gün kayması</td><td>int</td></tr>
+<tr><td><code>ATPBackwardDemandTimeFence</code></td><td>ATP: geciken çıkışların geriye dönük süresi, gün</td><td>int</td></tr>
+<tr><td><code>ATPBackwardSupplyTimeFence</code></td><td>ATP: geciken girişlerin geriye dönük süresi, gün</td><td>int</td></tr>
+<tr><td><code>ATPInclPlannedOrders</code></td><td>ATP hesabına planlı siparişler katılsın mı?</td><td>int</td></tr>
+<tr><td><code>ATPTimeFence</code></td><td>Taahhüt edilebilir miktar (ATP) hesap süresi, gün</td><td>int</td></tr>
 <tr><td><code>AutoReservation</code></td><td>Otomatik rezervasyon</td><td>int</td></tr>
 <tr><td><code>DeliveryDateControlType</code></td><td>Teslimat tarihi denetimi</td><td>int</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransIdReceive</code></td><td>Giriş lot kimliği</td><td>nvarchar</td></tr>
@@ -61,6 +68,7 @@
 <tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Eksik teslimat yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>UnitId</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Intracode</code></td><td>AB içi mal kodu</td><td>nvarchar</td></tr>
 <tr><td><code>NetAmount</code></td><td>Net tutar</td><td>numeric</td></tr>
 <tr><td><code>UnitPrice</code></td><td>Birim fiyat</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

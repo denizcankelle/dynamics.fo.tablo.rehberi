@@ -4,29 +4,29 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ProjTable`](#projtable) | Projeler | 77 |
+| [`ProjTable`](#projtable) | Projeler | 79 |
 | [`ProjGroup`](#projgroup) | Proje grupları | 9 |
-| [`ProjInvoiceTable`](#projinvoicetable) | Proje sözleşmeleri | 28 |
-| [`ProjFundingSource`](#projfundingsource) | Proje finansman kaynakları | 17 |
+| [`ProjInvoiceTable`](#projinvoicetable) | Proje sözleşmeleri | 29 |
+| [`ProjFundingSource`](#projfundingsource) | Proje finansman kaynakları | 18 |
 | [`ProjCategory`](#projcategory) | Proje kategorileri | 9 |
 | [`ProjCategoryGroup`](#projcategorygroup) | Proje kategori grupları | 5 |
 | [`ProjJournalTable`](#projjournaltable) | Proje günlüğü başlığı | 32 |
 | [`ProjJournalTrans`](#projjournaltrans) | Proje günlüğü satırları | 35 |
-| [`ProjEmplTrans`](#projempltrans) | Saat hareketleri | 33 |
-| [`ProjCostTrans`](#projcosttrans) | Masraf hareketleri | 32 |
-| [`ProjItemTrans`](#projitemtrans) | Stok (malzeme) hareketleri | 32 |
-| [`ProjRevenueTrans`](#projrevenuetrans) | Ücret (gelir) hareketleri | 33 |
-| [`ProjOnAccTrans`](#projonacctrans) | Hakediş (ara fatura) hareketleri | 21 |
+| [`ProjEmplTrans`](#projempltrans) | Saat hareketleri | 34 |
+| [`ProjCostTrans`](#projcosttrans) | Masraf hareketleri | 33 |
+| [`ProjItemTrans`](#projitemtrans) | Stok (malzeme) hareketleri | 33 |
+| [`ProjRevenueTrans`](#projrevenuetrans) | Ücret (gelir) hareketleri | 34 |
+| [`ProjOnAccTrans`](#projonacctrans) | Hakediş (ara fatura) hareketleri | 22 |
 | [`ProjTransPosting`](#projtransposting) | Proje hareketlerinin muhasebe kayıtları | 28 |
 | [`ProjEmplTransSale`](#projempltranssale) | Saat hareketinin satış tutarları | 15 |
 | [`ProjCostTransSale`](#projcosttranssale) | Masraf hareketinin satış tutarları | 15 |
-| [`ProjInvoiceJour`](#projinvoicejour) | Proje faturası başlığı | 64 |
-| [`ProjInvoiceEmpl`](#projinvoiceempl) | Proje faturasındaki saatler | 23 |
-| [`ProjInvoiceCost`](#projinvoicecost) | Proje faturasındaki masraflar | 23 |
-| [`ProjInvoiceItem`](#projinvoiceitem) | Proje faturasındaki malzemeler | 47 |
-| [`ProjInvoiceRevenue`](#projinvoicerevenue) | Proje faturasındaki ücretler | 28 |
-| [`ProjInvoiceOnAcc`](#projinvoiceonacc) | Proje faturasındaki hakedişler | 21 |
-| [`ProjProposalJour`](#projproposaljour) | Fatura teklifi başlığı | 56 |
+| [`ProjInvoiceJour`](#projinvoicejour) | Proje faturası başlığı | 66 |
+| [`ProjInvoiceEmpl`](#projinvoiceempl) | Proje faturasındaki saatler | 25 |
+| [`ProjInvoiceCost`](#projinvoicecost) | Proje faturasındaki masraflar | 25 |
+| [`ProjInvoiceItem`](#projinvoiceitem) | Proje faturasındaki malzemeler | 51 |
+| [`ProjInvoiceRevenue`](#projinvoicerevenue) | Proje faturasındaki ücretler | 30 |
+| [`ProjInvoiceOnAcc`](#projinvoiceonacc) | Proje faturasındaki hakedişler | 23 |
+| [`ProjProposalJour`](#projproposaljour) | Fatura teklifi başlığı | 58 |
 | [`ProjForecastEmpl`](#projforecastempl) | Saat tahminleri | 35 |
 | [`ProjForecastCost`](#projforecastcost) | Masraf tahminleri | 36 |
 | [`ProjForecastRevenue`](#projforecastrevenue) | Ücret tahminleri | 34 |
@@ -48,7 +48,7 @@ Projeler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `OCIP`, `OCIPGL`, `PSADoInvoiceCost`
+> Açıklaması yazılmayan alanlar: `PSADoInvoiceCost`
 
 **Birincil anahtar:** `RecId`
 
@@ -77,6 +77,8 @@ Projeler
 | `JobPayType` | int |  | İş ödeme türü |
 | `MinTimeIncrement` | numeric |  | En küçük süre adımı |
 | `Name` | nvarchar |  | Ad |
+| `OCIP` | int |  | İşveren denetimindeki sigorta programı var mı? |
+| `OCIPGL` | int |  | İşveren sigortası genel sorumluluğu kapsıyor mu? |
 | `ParentId` | nvarchar |  | Üst kayıt kodu |
 | `ProjBudgetaryControlOn` | int |  | Proje bütçe denetimi açık |
 | `ProjBudgetInterval` | int |  | Proje bütçe aralığı |
@@ -175,7 +177,7 @@ Proje sözleşmeleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `TransactionCodeId`
+> Açıklaması yazılmayan alanlar: `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `TransactionCodeId`
 
 **Birincil anahtar:** `RecId`
 
@@ -192,6 +194,7 @@ Proje sözleşmeleri
 | `CustRef` | nvarchar |  | Müşterinin referansı |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Description` | nvarchar |  | Açıklama |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `GiroType` | int |  | Ödeme formu türü |
 | `IndividualBuffer` | nvarchar |  | Tekil tampon |
 | `InvoiceLocation` | bigint |  | Fatura yeri |
@@ -228,7 +231,7 @@ Proje finansman kaynakları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CashDiscountId`, `ContractId`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
+> Açıklaması yazılmayan alanlar: `CashDiscountId`, `ContractId`, `EInvoiceLineSpec`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
 
 **Birincil anahtar:** `RecId`
 
@@ -241,6 +244,7 @@ Proje finansman kaynakları
 | `CustPurchaseOrder` | nvarchar |  | Müşterinin satınalma siparişi |
 | `CustRef` | nvarchar |  | Müşterinin referansı |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `FundingSourceId` | nvarchar |  | Finansman kaynağı |
 | `FundingType` | int |  | Finansman türü |
 | `GiroType` | int |  | Ödeme formu türü |
@@ -432,8 +436,6 @@ Saat hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `PSAContractLineNum`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -450,6 +452,7 @@ Saat hareketleri
 | `IsCorrection` | int |  | Düzeltme kaydı mı? |
 | `LinePropertyId` | nvarchar |  | Satır özelliği |
 | `ProjId` | nvarchar |  | Proje |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAIndirectComponentGroup` | nvarchar |  | Dolaylı bileşen grubu |
 | `PSAPercentCompl` | numeric |  | Tamamlanma yüzdesi |
 | `PSAProjOrigTransId` | nvarchar |  | İlk proje hareketi |
@@ -491,7 +494,7 @@ Masraf hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `InvestmentTaxAmountMST`, `PSAContractLineNum`
+> Açıklaması yazılmayan alanlar: `InvestmentTaxAmountMST`
 
 **Birincil anahtar:** `RecId`
 
@@ -509,6 +512,7 @@ Masraf hareketleri
 | `IsCorrection` | int |  | Düzeltme kaydı mı? |
 | `LinePropertyId` | nvarchar |  | Satır özelliği |
 | `ProjId` | nvarchar |  | Proje |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAProjOrigTransId` | nvarchar |  | İlk proje hareketi |
 | `Qty` | numeric |  | Miktar |
 | `Resource` | bigint |  | Kaynak kaydı |
@@ -551,7 +555,7 @@ Stok (malzeme) hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ProjTransIdRef`, `PSAContractLineNum`, `VendInvoiceTransRecId`
+> Açıklaması yazılmayan alanlar: `ProjTransIdRef`, `VendInvoiceTransRecId`
 
 **Birincil anahtar:** `RecId`
 
@@ -574,6 +578,7 @@ Stok (malzeme) hareketleri
 | `PackingSlipId` | nvarchar |  | İrsaliye numarası |
 | `ProjAdjustRefId` | nvarchar |  | Düzeltilen proje hareketi |
 | `ProjId` | nvarchar |  | Proje |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAProjOrigTransId` | nvarchar |  | İlk proje hareketi |
 | `Qty` | numeric |  | Miktar |
 | `SalesUnit` | nvarchar |  | Satış birimi |
@@ -612,7 +617,7 @@ Stok (malzeme) hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `PSAContractLineNum`, `SMASubscriptionPeriodType`
+> Açıklaması yazılmayan alanlar: `SMASubscriptionPeriodType`
 
 **Birincil anahtar:** `RecId`
 
@@ -631,6 +636,7 @@ Stok (malzeme) hareketleri
 | `LinePropertyId` | nvarchar |  | Satır özelliği |
 | `Price` | numeric |  | Fiyat |
 | `ProjId` | nvarchar |  | Proje |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAProjOrigTransId` | nvarchar |  | İlk proje hareketi |
 | `Qty` | numeric |  | Miktar |
 | `Resource` | bigint |  | Kaynak kaydı |
@@ -670,7 +676,7 @@ Hakediş (ara fatura) hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `PSAContractLineNum`, `PSAProjProgressInvoice`
+> Açıklaması yazılmayan alanlar: `PSAProjProgressInvoice`
 
 **Birincil anahtar:** `RecId`
 
@@ -684,6 +690,7 @@ Hakediş (ara fatura) hareketleri
 | `Description` | nvarchar |  | Açıklama |
 | `IsMilestoneComplete` | int |  | Aşama tamamlandı mı? |
 | `ProjID` | nvarchar |  | Proje |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAIsOnAccount` | int |  | Hakediş mi? |
 | `PSARefRecId` | bigint |  | Proje referans kaydı |
 | `PSARefRecIdBudgetTrans` | bigint |  | Bütçe hareketi kaydı |
@@ -836,7 +843,7 @@ Proje faturası başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatchId`, `PostingJournalId`, `ProjInvoiceType`, `PSAEndDateMaxInvoiceId`, `SMASpecIndexCalc`, `IsProforma`
+> Açıklaması yazılmayan alanlar: `EInvoiceLineSpecific`, `PostingJournalId`, `ProjInvoiceType`, `PSAEndDateMaxInvoiceId`, `SMASpecIndexCalc`, `IsProforma`
 
 **Birincil anahtar:** `RecId`
 
@@ -859,6 +866,7 @@ Proje faturası başlığı
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
 | `DueDate` | datetime |  | Vade tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `EndDisc` | numeric |  | Fatura altı indirim |
 | `EnterpriseNumber` | nvarchar |  | Kurum numarası |
 | `EUSalesList` | nvarchar |  | AB satış listesinde |
@@ -866,6 +874,7 @@ Proje faturası başlığı
 | `ExchrateSecondary` | numeric |  | İkincil kur |
 | `GiroType` | int |  | Ödeme formu türü |
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoiceAmount` | numeric |  | Fatura tutarı |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
@@ -934,8 +943,6 @@ Proje faturasındaki saatler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -946,10 +953,12 @@ Proje faturasındaki saatler
 | `CategoryId` | nvarchar |  | Kategori kodu |
 | `CurrencyId` | nvarchar |  | Para birimi (kod) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `LineAmount` | numeric |  | Satır tutarı |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjInvoiceId` | nvarchar |  | Proje faturası numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `Qty` | numeric |  | Miktar |
 | `Resource` | bigint |  | Kaynak kaydı |
 | `ResourceCategory` | bigint |  | Kaynak kategorisi |
@@ -981,8 +990,6 @@ Proje faturasındaki masraflar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -993,10 +1000,12 @@ Proje faturasındaki masraflar
 | `CategoryId` | nvarchar |  | Kategori kodu |
 | `CurrencyId` | nvarchar |  | Para birimi (kod) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `LineAmount` | numeric |  | Satır tutarı |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjInvoiceId` | nvarchar |  | Proje faturası numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `Qty` | numeric |  | Miktar |
 | `Resource` | bigint |  | Kaynak kaydı |
 | `ResourceCategory` | bigint |  | Kaynak kategorisi |
@@ -1028,7 +1037,7 @@ Proje faturasındaki malzemeler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `IntrastatDispatchId`, `IntrastatCommodity`, `LedgerStatusCost`, `PSAContractLineNum`
+> Açıklaması yazılmayan alanlar: `LedgerStatusCost`
 
 **Birincil anahtar:** `RecId`
 
@@ -1044,10 +1053,13 @@ Proje faturasındaki malzemeler
 | `CurrencyId` | nvarchar |  | Para birimi (kod) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DlvDate` | datetime |  | Teslim tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `inventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `ItemType` | int |  | Stok türü |
 | `LineAmount` | numeric |  | Satır tutarı |
@@ -1062,6 +1074,7 @@ Proje faturasındaki malzemeler
 | `ProjId` | nvarchar |  | Proje |
 | `ProjInvoiceId` | nvarchar |  | Proje faturası numarası |
 | `ProjTransId` | nvarchar |  | Proje hareketi numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `Qty` | numeric |  | Miktar |
 | `QtyPhysical` | numeric |  | Fiziksel miktar |
 | `Remain` | numeric |  | Kalan |
@@ -1105,8 +1118,6 @@ Proje faturasındaki ücretler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1116,12 +1127,14 @@ Proje faturasındaki ücretler
 | `CategoryId` | nvarchar |  | Kategori kodu |
 | `CurrencyId` | nvarchar |  | Para birimi (kod) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `IsReleased` | int |  | Serbest bırakıldı mı? |
 | `IsRetained` | int |  | Alıkonuldu mu? |
 | `LineAmount` | numeric |  | Satır tutarı |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjInvoiceId` | nvarchar |  | Proje faturası numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `Qty` | numeric |  | Miktar |
 | `Resource` | bigint |  | Kaynak kaydı |
 | `ResourceCategory` | bigint |  | Kaynak kategorisi |
@@ -1157,8 +1170,6 @@ Proje faturasındaki hakedişler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1169,9 +1180,11 @@ Proje faturasındaki hakedişler
 | `AmountMST` | numeric |  | Şirket para birimiyle tutar |
 | `CurrencyId` | nvarchar |  | Para birimi (kod) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjInvoiceId` | nvarchar |  | Proje faturası numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAIsOnAccount` | int |  | Hakediş mi? |
 | `PSARefRecIdBudgetTrans` | bigint |  | Bütçe hareketi kaydı |
 | `PSARefTableIdBudgetTrans` | int |  | Bütçe hareketi tablosu |
@@ -1202,7 +1215,7 @@ Fatura teklifi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatchId`, `LineProperty`, `PSAEndDate`, `PSAInvoiceTxtPost`, `PSAInvoiceTxtPre`, `PSAnfRefProjId`, `PSAWorkerSubmittedBy`, `VATInvoiceDescTable`, `WorkerApprovedBy`, `HashedListOfBillableSalesActualIds`
+> Açıklaması yazılmayan alanlar: `EInvoiceLineSpecific`, `LineProperty`, `PSAEndDate`, `PSAInvoiceTxtPost`, `PSAInvoiceTxtPre`, `PSAnfRefProjId`, `PSAWorkerSubmittedBy`, `VATInvoiceDescTable`, `WorkerApprovedBy`, `HashedListOfBillableSalesActualIds`
 
 **Birincil anahtar:** `RecId`
 
@@ -1227,12 +1240,14 @@ Fatura teklifi başlığı
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
 | `DueDate` | datetime |  | Vade tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `EndDisc` | numeric |  | Fatura altı indirim |
 | `exchRate` | numeric |  | Döviz kuru |
 | `ExchrateSecondary` | numeric |  | İkincil kur |
 | `FundingSource` | bigint |  | Finansman kaynağı |
 | `GiroType` | int |  | Ödeme formu türü |
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoiceAmount` | numeric |  | Fatura tutarı |
 | `InvoiceDate` | datetime |  | Fatura tarihi |

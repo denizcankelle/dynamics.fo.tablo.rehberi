@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailTransactionPaymentTrans table: Payments of a store transaction | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table RetailTransactionPaymentTrans: Payments of a store transaction. Descriptions and types of its 32 fields: amountCur, amountMST, amountTendered, businessDate, cardOrAccount, cardTypeId.">
+<meta name="description" content="Dynamics 365 table RetailTransactionPaymentTrans: Payments of a store transaction. Descriptions and types of its 33 fields: amountCur, amountMST, amountTendered, businessDate, cardOrAccount, cardTypeId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionPaymentTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionPaymentTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionPaymentTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailTransactionPaymentTrans</code> table</h1>
 <p>Payments of a store transaction. Part of the Retail and Commerce module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>authenticationCode</code>, <code>changeLine</code>, <code>creditVoucherId</code>, <code>isPrepayment</code>, <code>managerKeyLive</code>, <code>messageNum</code>, <code>paymentAuthorization</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>sigCapData</code>, <code>IsCaptureFailed</code>, <code>paymentCardToken</code>, <code>IsPaymentCaptured</code>, <code>VoidStatus</code>, <code>AuthorizedAmount</code>, <code>PaymentRefRecId</code>, <code>CardPaymentAccountId</code>, <code>CreditCardProcessorStatus</code>, <code>IsCustomerAccountFloorLimitUsed</code>, <code>IsLinkedRefund</code>, <code>LinkedPaymentStore</code>, <code>LinkedPaymentTerminalId</code>, <code>LinkedPaymentTransactionId</code>, <code>LinkedPaymentLineNumber</code>, <code>LinkedPaymentCurrency</code>, <code>RefundableAmount</code>, <code>PaymentCaptureToken</code>, <code>LinkedPaymentRefRecId</code></p>
+<p class="not">Fields without a description: <code>authenticationCode</code>, <code>changeLine</code>, <code>creditVoucherId</code>, <code>managerKeyLive</code>, <code>messageNum</code>, <code>paymentAuthorization</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>sigCapData</code>, <code>IsCaptureFailed</code>, <code>paymentCardToken</code>, <code>IsPaymentCaptured</code>, <code>VoidStatus</code>, <code>AuthorizedAmount</code>, <code>PaymentRefRecId</code>, <code>CardPaymentAccountId</code>, <code>CreditCardProcessorStatus</code>, <code>IsCustomerAccountFloorLimitUsed</code>, <code>IsLinkedRefund</code>, <code>LinkedPaymentStore</code>, <code>LinkedPaymentTerminalId</code>, <code>LinkedPaymentTransactionId</code>, <code>LinkedPaymentLineNumber</code>, <code>LinkedPaymentCurrency</code>, <code>RefundableAmount</code>, <code>PaymentCaptureToken</code>, <code>LinkedPaymentRefRecId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -35,6 +35,7 @@
 <tr><td><code>exchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
 <tr><td><code>exchRateMST</code></td><td>Exchange rate (company currency)</td><td>numeric</td></tr>
 <tr><td><code>giftCardId</code></td><td>Gift card ID</td><td>nvarchar</td></tr>
+<tr><td><code>isPrepayment</code></td><td>Prepayment</td><td>int</td></tr>
 <tr><td><code>lineNum</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>loyaltyCardId</code></td><td>Loyalty card ID</td><td>nvarchar</td></tr>
 <tr><td><code>Origin</code></td><td>Origin</td><td>nvarchar</td></tr>

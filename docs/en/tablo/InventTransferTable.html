@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransferTable table: Transfer order header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventTransferTable: Transfer order header. Descriptions and types of its 30 fields: AutoReservation, DeliveryDateControlType, DlvModeId, DlvTermId, FreightSlipType, FreightZoneId.">
+<meta name="description" content="Dynamics 365 table InventTransferTable: Transfer order header. Descriptions and types of its 36 fields: ATPApplyDemandTimeFence, ATPApplySupplyTimeFence, ATPBackwardDemandTimeFence, ATPBackwardSupplyTimeFence, ATPInclPlannedOrders, ATPTimeFence.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferTable.html">
@@ -18,10 +18,15 @@
 <h1><code>InventTransferTable</code> table</h1>
 <p>Transfer order header. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ATPApplyDemandTimeFence</code></td><td>ATP delayed demand offset in days</td><td>int</td></tr>
+<tr><td><code>ATPApplySupplyTimeFence</code></td><td>ATP delayed supply offset in days</td><td>int</td></tr>
+<tr><td><code>ATPBackwardDemandTimeFence</code></td><td>ATP backward demand time fence in days</td><td>int</td></tr>
+<tr><td><code>ATPBackwardSupplyTimeFence</code></td><td>ATP backward supply time fence in days</td><td>int</td></tr>
+<tr><td><code>ATPInclPlannedOrders</code></td><td>Include planned orders in ATP</td><td>int</td></tr>
+<tr><td><code>ATPTimeFence</code></td><td>Available-to-promise (ATP) time fence in days</td><td>int</td></tr>
 <tr><td><code>AutoReservation</code></td><td>Auto reservation</td><td>int</td></tr>
 <tr><td><code>DeliveryDateControlType</code></td><td>Delivery date control type</td><td>int</td></tr>
 <tr><td><code>DlvModeId</code></td><td>Mode of delivery ID</td><td>nvarchar</td></tr>

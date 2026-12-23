@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTable tablosu: Şirkete açılmış stok kartı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventTable tablosu: Şirkete açılmış stok kartı. 99 alanın Türkçe açıklaması ve tipi: ItemId, ABCContributionMargin, ABCRevenue, ABCTieUp, ABCValue, AltConfigId.">
+<meta name="description" content="Dynamics 365 InventTable tablosu: Şirkete açılmış stok kartı. 110 alanın Türkçe açıklaması ve tipi: ItemId, ABCContributionMargin, ABCRevenue, ABCTieUp, ABCValue, AltConfigId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTable.html">
@@ -18,7 +18,7 @@
 <h1><code>InventTable</code> tablosu</h1>
 <p>Şirkete açılmış stok kartı. Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>FiscalLIFOAvoidCalc</code>, <code>FiscalLIFONormalValue</code>, <code>FiscalLIFONormalValueCalc</code>, <code>IntrastatCommodity</code>, <code>IntrastatExclude</code>, <code>MCRPackedExtensions</code>, <code>TaxPackagingQty</code>, <code>Intracode</code>, <code>IntrastatChargePerKg</code>, <code>HMIMIndicator</code>, <code>COODualUseProduct</code>, <code>COODualUseCode</code>, <code>PreventPhysicalDimensionSync</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>IntrastatExclude</code>, <code>IntrastatChargePerKg</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -46,17 +46,22 @@
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>Density</code></td><td>Yoğunluk</td><td>numeric</td></tr>
 <tr><td><code>Depth</code></td><td>Derinlik</td><td>numeric</td></tr>
+<tr><td><code>FiscalLIFOAvoidCalc</code></td><td>Mali LIFO hesabına girmesin mi?</td><td>int</td></tr>
+<tr><td><code>FiscalLIFONormalValue</code></td><td>Mali LIFO normal değeri</td><td>numeric</td></tr>
+<tr><td><code>FiscalLIFONormalValueCalc</code></td><td>Mali LIFO normal değer hesabı</td><td>int</td></tr>
 <tr><td><code>ForecastDMPInclude</code></td><td>Tahmine dahil et</td><td>int</td></tr>
 <tr><td><code>grossDepth</code></td><td>Brüt derinlik</td><td>numeric</td></tr>
 <tr><td><code>grossHeight</code></td><td>Brüt yükseklik</td><td>numeric</td></tr>
 <tr><td><code>grossWidth</code></td><td>Brüt genişlik</td><td>numeric</td></tr>
 <tr><td><code>Height</code></td><td>Yükseklik</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>InventFiscalLIFOGroup</code></td><td>Mali LIFO grubu</td><td>bigint</td></tr>
 <tr><td><code>ItemBuyerGroupId</code></td><td>Alıcı grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ItemDimCostPrice</code></td><td>Boyuta göre birim maliyet</td><td>int</td></tr>
 <tr><td><code>ItemPriceToleranceGroupId</code></td><td>Stok fiyat tolerans grubu</td><td>nvarchar</td></tr>
 <tr><td><code>ItemType</code></td><td>Stok türü</td><td>int</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Eşleştirme ilkesi</td><td>int</td></tr>
+<tr><td><code>MCRPackedExtensions</code></td><td>Çağrı merkezi ek alanları (paketlenmiş)</td><td>varbinary</td></tr>
 <tr><td><code>NameAlias</code></td><td>Arama adı</td><td>nvarchar</td></tr>
 <tr><td><code>NetWeight</code></td><td>Net ağırlık</td><td>numeric</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
@@ -100,12 +105,18 @@
 <tr><td><code>StandardInventVersionId</code></td><td>Standart sürüm</td><td>nvarchar</td></tr>
 <tr><td><code>StatisticsFactor</code></td><td>İstatistik katsayısı</td><td>numeric</td></tr>
 <tr><td><code>TaraWeight</code></td><td>Dara ağırlığı</td><td>numeric</td></tr>
+<tr><td><code>TaxPackagingQty</code></td><td>Vergiye esas ambalaj miktarı</td><td>numeric</td></tr>
 <tr><td><code>UnitVolume</code></td><td>Birim hacim</td><td>numeric</td></tr>
 <tr><td><code>UseAltItemId</code></td><td>Alternatif stoku kullan</td><td>int</td></tr>
 <tr><td><code>Width</code></td><td>Genişlik</td><td>numeric</td></tr>
 <tr><td><code>WMSArrivalHandlingTime</code></td><td>Varış işleme süresi</td><td>int</td></tr>
+<tr><td><code>Intracode</code></td><td>AB içi mal kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ProductLifecycleStateId</code></td><td>Ürün yaşam döngüsü durumu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxRateType</code></td><td>Vergi oranı türü</td><td>bigint</td></tr>
+<tr><td><code>HMIMIndicator</code></td><td>Tehlikeli madde mi?</td><td>int</td></tr>
+<tr><td><code>COODualUseProduct</code></td><td>Çift kullanımlı ürün mü?</td><td>int</td></tr>
+<tr><td><code>COODualUseCode</code></td><td>Çift kullanımlı ürün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PreventPhysicalDimensionSync</code></td><td>Ölçü ve ağırlık eşitlemesi engellensin mi?</td><td>int</td></tr>
 <tr><td><code>CostBOMLevel</code></td><td>Maliyetin ürün ağacı düzeyi</td><td>int</td></tr>
 <tr><td><code>EngChgStandardVersionId</code></td><td>Mühendislik standart sürümü</td><td>nvarchar</td></tr>
 <tr><td><code>EngChgAltVersionId</code></td><td>Mühendislik alternatif sürümü</td><td>nvarchar</td></tr>

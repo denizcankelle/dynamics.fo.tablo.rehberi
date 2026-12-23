@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventLocation table: Warehouses | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventLocation: Warehouses. Descriptions and types of its 17 fields: BranchNumber, DefaultStatusId, InventLocationId, InventLocationIdQuarantine, InventLocationIdReqMain, InventLocationIdTransit.">
+<meta name="description" content="Dynamics 365 table InventLocation: Warehouses. Descriptions and types of its 52 fields: AllowLaborStandards, AllowMarkingReservationRemoval, BranchNumber, ConsolidateShipAtRTW, CycleCountAllowPalletMove, DecrementLoadLine.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
@@ -18,25 +18,60 @@
 <h1><code>InventLocation</code> table</h1>
 <p>Warehouses. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AllowLaborStandards</code>, <code>AllowMarkingReservationRemoval</code>, <code>ConsolidateShipAtRTW</code>, <code>CycleCountAllowPalletMove</code>, <code>DecrementLoadLine</code>, <code>DefaultKanbanFinishedGoodsLocation</code>, <code>DefaultProductionFinishGoodsLocation</code>, <code>DefaultShipMaintenanceLoc</code>, <code>FSHStore</code>, <code>InventLocationLevel</code>, <code>PrintBOLBeforeShipConfirm</code>, <code>ProdReserveOnlyWhse</code>, <code>RBODefaultWMSLocationId</code>, <code>RemoveInventBlockingOnStatusChange</code>, <code>ReqCalendarId</code>, <code>ReqRefill</code>, <code>ReserveAtLoadPost</code>, <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code>, <code>UniqueCheckDigits</code>, <code>WHSRawMaterialPolicy</code>, <code>WMSAisleNameActive</code>, <code>WMSLevelFormat</code>, <code>WMSLevelNameActive</code>, <code>WMSlocationIdDefaultIssue</code>, <code>WMSPositionFormat</code>, <code>WMSPositionNameActive</code>, <code>WMSRackFormat</code>, <code>WMSRackNameActive</code>, <code>WarehouseAutoReleaseReservation</code>, <code>DefaultProductionInputLocation</code>, <code>DefaultReturnCreditOnlyLocation</code>, <code>ReleaseToWarehouseRule</code>, <code>AutoUpdateShipment</code>, <code>DefaultQualityMaintenanceLocation</code>, <code>EnableQualityManagement</code>, <code>RejectOrderFulfillment</code></p>
+<p class="not">Fields without a description: <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AllowLaborStandards</code></td><td>Allow labor standards</td><td>int</td></tr>
+<tr><td><code>AllowMarkingReservationRemoval</code></td><td>Allow removal of marking and reservation</td><td>int</td></tr>
 <tr><td><code>BranchNumber</code></td><td>Branch number</td><td>nvarchar</td></tr>
+<tr><td><code>ConsolidateShipAtRTW</code></td><td>Consolidate shipments at release to warehouse</td><td>int</td></tr>
+<tr><td><code>CycleCountAllowPalletMove</code></td><td>Allow pallet moves during cycle counting</td><td>int</td></tr>
+<tr><td><code>DecrementLoadLine</code></td><td>Decrease the load line when picking short</td><td>int</td></tr>
+<tr><td><code>DefaultKanbanFinishedGoodsLocation</code></td><td>Default kanban finished goods location</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultProductionFinishGoodsLocation</code></td><td>Default production finished goods location</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultShipMaintenanceLoc</code></td><td>Default shipping maintenance location</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultStatusId</code></td><td>Default status ID</td><td>nvarchar</td></tr>
+<tr><td><code>FSHStore</code></td><td>Store warehouse</td><td>int</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdQuarantine</code></td><td>Quarantine warehouse</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdReqMain</code></td><td>Warehouse ID requirement main</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdTransit</code></td><td>Warehouse ID transit</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationLevel</code></td><td>Level of the warehouse in refilling</td><td>int</td></tr>
 <tr><td><code>InventLocationType</code></td><td>Warehouse type (default, quarantine, transit)</td><td>int</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
 <tr><td><code>Manual</code></td><td>Manual</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>PrintBOLBeforeShipConfirm</code></td><td>Print the bill of lading before ship confirmation</td><td>int</td></tr>
+<tr><td><code>ProdReserveOnlyWhse</code></td><td>Reserve production at warehouse level only</td><td>int</td></tr>
+<tr><td><code>RBODefaultWMSLocationId</code></td><td>Default location for the store</td><td>nvarchar</td></tr>
+<tr><td><code>RemoveInventBlockingOnStatusChange</code></td><td>Remove inventory blocking on status change</td><td>int</td></tr>
+<tr><td><code>ReqCalendarId</code></td><td>Planning calendar</td><td>nvarchar</td></tr>
+<tr><td><code>ReqRefill</code></td><td>Refill from the main warehouse</td><td>int</td></tr>
+<tr><td><code>ReserveAtLoadPost</code></td><td>Reserve when the load is posted</td><td>int</td></tr>
+<tr><td><code>UniqueCheckDigits</code></td><td>Unique check digits for locations</td><td>int</td></tr>
 <tr><td><code>VendAccount</code></td><td>Vendor account</td><td>nvarchar</td></tr>
 <tr><td><code>WHSEnabled</code></td><td>Is advanced warehouse management enabled?</td><td>int</td></tr>
+<tr><td><code>WHSRawMaterialPolicy</code></td><td>Raw material picking policy</td><td>int</td></tr>
+<tr><td><code>WMSAisleNameActive</code></td><td>Include the aisle in the location name</td><td>int</td></tr>
+<tr><td><code>WMSLevelFormat</code></td><td>Level number format</td><td>nvarchar</td></tr>
+<tr><td><code>WMSLevelNameActive</code></td><td>Include the level in the location name</td><td>int</td></tr>
+<tr><td><code>WMSlocationIdDefaultIssue</code></td><td>Location ID default issue</td><td>nvarchar</td></tr>
 <tr><td><code>WMSLocationIdDefaultReceipt</code></td><td>Location ID default receipt</td><td>nvarchar</td></tr>
+<tr><td><code>WMSPositionFormat</code></td><td>Bin number format</td><td>nvarchar</td></tr>
+<tr><td><code>WMSPositionNameActive</code></td><td>Include the bin in the location name</td><td>int</td></tr>
+<tr><td><code>WMSRackFormat</code></td><td>Rack number format</td><td>nvarchar</td></tr>
+<tr><td><code>WMSRackNameActive</code></td><td>Include the rack in the location name</td><td>int</td></tr>
+<tr><td><code>WarehouseAutoReleaseReservation</code></td><td>Release reservations to the warehouse automatically</td><td>int</td></tr>
+<tr><td><code>DefaultProductionInputLocation</code></td><td>Default production input location</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultReturnCreditOnlyLocation</code></td><td>Default location for credit-only returns</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultContainerTypeCode</code></td><td>Default container type code</td><td>nvarchar</td></tr>
+<tr><td><code>ReleaseToWarehouseRule</code></td><td>Release to warehouse rule</td><td>int</td></tr>
 <tr><td><code>WorkProcessingPolicyName</code></td><td>Work processing policy name</td><td>nvarchar</td></tr>
+<tr><td><code>AutoUpdateShipment</code></td><td>Update the shipment automatically</td><td>int</td></tr>
+<tr><td><code>DefaultQualityMaintenanceLocation</code></td><td>Default quality maintenance location</td><td>nvarchar</td></tr>
+<tr><td><code>EnableQualityManagement</code></td><td>Quality management enabled</td><td>int</td></tr>
+<tr><td><code>RejectOrderFulfillment</code></td><td>The store can reject order fulfillment</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

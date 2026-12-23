@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustTrans tablosu: Müşteri hareketleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustTrans tablosu: Müşteri hareketleri. 85 alanın Türkçe açıklaması ve tipi: PostingProfileClose, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
+<meta name="description" content="Dynamics 365 CustTrans tablosu: Müşteri hareketleri. 87 alanın Türkçe açıklaması ve tipi: PostingProfileClose, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>CustTrans</code> tablosu</h1>
 <p>Müşteri hareketleri. Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>TaxInvoiceSalesId</code>, <code>CredManExcludeFromCreditControl</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -98,6 +97,7 @@
 <tr><td><code>SettleAmountMST</code></td><td>Kapatılan tutar (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>SettleAmountReporting</code></td><td>Kapatılan tutar (raporlama)</td><td>numeric</td></tr>
 <tr><td><code>Settlement</code></td><td>Kapatma</td><td>int</td></tr>
+<tr><td><code>TaxInvoiceSalesId</code></td><td>Vergi faturası numarası</td><td>nvarchar</td></tr>
 <tr><td><code>ThirdPartyBankAccountId</code></td><td>Üçüncü taraf banka hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>TransType</code></td><td>Hareket türü (1 virman, 2 satış, 3 satınalma, 4 stok, 5 üretim, 6 proje, 7 faiz, 8 müşteri, 9 kur farkı, 12 duran varlık, 13 ihtar, 14 satıcı, 15 ödeme, 16 vergi, 17 banka)</td><td>int</td></tr>
@@ -105,6 +105,7 @@
 <tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSchedId</code></td><td>Ödeme planı kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Ödeme koşulu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExcludeFromCreditControl</code></td><td>Kayıt kredi kontrolü dışında mı?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

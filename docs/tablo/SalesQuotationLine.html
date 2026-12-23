@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationLine tablosu: Satış teklifi satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SalesQuotationLine tablosu: Satış teklifi satırları. 98 alanın Türkçe açıklaması ve tipi: OffsetCompany, AccountType, AddressRefRecId, AddressRefTableId, BarCode, BarCodeType.">
+<meta name="description" content="Dynamics 365 SalesQuotationLine tablosu: Satış teklifi satırları. 108 alanın Türkçe açıklaması ve tipi: OffsetCompany, AccountType, AddressRefRecId, AddressRefTableId, BarCode, BarCodeType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html">
@@ -18,7 +18,6 @@
 <h1><code>SalesQuotationLine</code> tablosu</h1>
 <p>Satış teklifi satırları. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>NewSalesPrice</code>, <code>NewTotalContributionRatio</code>, <code>OrigCostPrice</code>, <code>ProjActivity</code>, <code>Transferred2Forecast</code>, <code>Transferred2ItemReq</code>, <code>Transferred2Journal</code>, <code>IntrastatCommodity</code>, <code>SkipDefaultingCostPrice</code>, <code>SkipDefaultingSalesPrice</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -65,9 +64,12 @@
 <tr><td><code>MultiLnDisc</code></td><td>Çok satırlı indirim tutarı</td><td>numeric</td></tr>
 <tr><td><code>MultiLnPercent</code></td><td>Çok satırlı indirim yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>NewSalesPrice</code></td><td>Yeni satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>NewTotalContributionRatio</code></td><td>Yeni toplam katkı oranı</td><td>numeric</td></tr>
 <tr><td><code>OffsetAccountType</code></td><td>Karşı hesap türü</td><td>int</td></tr>
 <tr><td><code>OffsetLedgerDimension</code></td><td>Karşı hesap ve boyut birleşimi</td><td>bigint</td></tr>
 <tr><td><code>OffsetTxt</code></td><td>Karşı hareket metni</td><td>nvarchar</td></tr>
+<tr><td><code>OrigCostPrice</code></td><td>İlk maliyet fiyatı</td><td>numeric</td></tr>
 <tr><td><code>OverDeliveryPct</code></td><td>Fazla teslimat yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>PackingUnit</code></td><td>Paketleme birimi</td><td>nvarchar</td></tr>
 <tr><td><code>PackingUnitQty</code></td><td>Paketleme birimi miktarı</td><td>numeric</td></tr>
@@ -77,6 +79,7 @@
 <tr><td><code>Port</code></td><td>Liman</td><td>nvarchar</td></tr>
 <tr><td><code>PriceCalcId</code></td><td>Fiyat hesaplama kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Fiyat birimi</td><td>numeric</td></tr>
+<tr><td><code>ProjActivity</code></td><td>Proje aktivitesi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjDescription</code></td><td>Proje açıklaması</td><td>nvarchar</td></tr>
 <tr><td><code>ProjectResource</code></td><td>Proje kaynağı</td><td>bigint</td></tr>
@@ -110,13 +113,19 @@
 <tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionCode</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>Transferred2Forecast</code></td><td>Tahmine aktarıldı mı?</td><td>int</td></tr>
+<tr><td><code>Transferred2ItemReq</code></td><td>Malzeme ihtiyacına aktarıldı mı?</td><td>int</td></tr>
+<tr><td><code>Transferred2Journal</code></td><td>Günlüğe aktarıldı mı?</td><td>int</td></tr>
 <tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Eksik teslimat yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
 <tr><td><code>OrigStateId</code></td><td>Çıkış ili kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineCreationSequenceNumber</code></td><td>Satır oluşturma sırası</td><td>int</td></tr>
 <tr><td><code>SkipDeliveryScheduleUpdate</code></td><td>Teslimat planı güncellemesini atla</td><td>int</td></tr>
 <tr><td><code>SkipAssignInventTransId</code></td><td>Lot atamayı atla</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingCostPrice</code></td><td>Maliyet fiyatı kendiliğinden gelmesin mi?</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingSalesPrice</code></td><td>Satış fiyatı kendiliğinden gelmesin mi?</td><td>int</td></tr>
 <tr><td><code>QuantityErrorCorrectionMethods</code></td><td>Miktar hatası düzeltme yöntemleri</td><td>varbinary</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankAccountTable tablosu: Şirketin banka hesapları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BankAccountTable tablosu: Şirketin banka hesapları. 57 alanın Türkçe açıklaması ve tipi: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
+<meta name="description" content="Dynamics 365 BankAccountTable tablosu: Şirketin banka hesapları. 73 alanın Türkçe açıklaması ve tipi: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
@@ -18,7 +18,7 @@
 <h1><code>BankAccountTable</code> tablosu</h1>
 <p>Şirketin banka hesapları. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>BankReconAllowedPennyDifference</code>, <code>BankReconciliationEnabled</code>, <code>BankReconciliationMatchRuleSet</code>, <code>BankReconciliationStmtAsPaymConfirm</code>, <code>BankReconMatchAutoAfterImport</code>, <code>BankReconMatchRuleManualMatch</code>, <code>BankReconMatchRuleManualReversal</code>, <code>DivisionPaymId</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>isBankPrenote</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code>, <code>PrenoteResponseDays</code>, <code>SpecificSymbol</code>, <code>IsNACHAFileBlocked</code>, <code>CFMBankBalanceMinimum</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankCIN</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,12 +31,20 @@
 <tr><td><code>BankClearingCode</code></td><td>Banka takas kodu</td><td>nvarchar</td></tr>
 <tr><td><code>BankCodeType</code></td><td>Banka kodu türü</td><td>int</td></tr>
 <tr><td><code>BankCompanyStatementName</code></td><td>Ekstrede görünen şirket adı</td><td>nvarchar</td></tr>
+<tr><td><code>BankConstantSymbol</code></td><td>Sabit sembol (Çekya)</td><td>bigint</td></tr>
 <tr><td><code>BankContractAccount</code></td><td>Banka sözleşme hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>BankDestinationName</code></td><td>Hedef banka adı</td><td>nvarchar</td></tr>
 <tr><td><code>BankGroupId</code></td><td>Banka grubu</td><td>nvarchar</td></tr>
 <tr><td><code>BankMultiCurrency</code></td><td>Çok para birimli</td><td>int</td></tr>
 <tr><td><code>BankPositivePayFormatName</code></td><td>Çek bildirim dosyası biçiminin adı</td><td>nvarchar</td></tr>
 <tr><td><code>BankPositivePayStartDate</code></td><td>Çek bildiriminin başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>BankReconAllowedPennyDifference</code></td><td>Banka mutabakatında izin verilen küçük fark</td><td>numeric</td></tr>
+<tr><td><code>BankReconciliationEnabled</code></td><td>Gelişmiş banka mutabakatı açık mı?</td><td>int</td></tr>
+<tr><td><code>BankReconciliationMatchRuleSet</code></td><td>Mutabakat eşleştirme kuralları takımı</td><td>bigint</td></tr>
+<tr><td><code>BankReconciliationStmtAsPaymConfirm</code></td><td>Banka ekstresi ödeme onayı sayılsın mı?</td><td>int</td></tr>
+<tr><td><code>BankReconMatchAutoAfterImport</code></td><td>Ekstre alındıktan sonra otomatik eşleştirilsin mi?</td><td>int</td></tr>
+<tr><td><code>BankReconMatchRuleManualMatch</code></td><td>Elle eşleştirmede kullanılan kural</td><td>bigint</td></tr>
+<tr><td><code>BankReconMatchRuleManualReversal</code></td><td>Elle iptalde kullanılan kural</td><td>bigint</td></tr>
 <tr><td><code>BankSortCode</code></td><td>Banka şube kodu</td><td>nvarchar</td></tr>
 <tr><td><code>BankStatementFormat</code></td><td>Banka ekstresi biçimi</td><td>bigint</td></tr>
 <tr><td><code>BankStatementName</code></td><td>Banka ekstresi adı</td><td>nvarchar</td></tr>
@@ -51,11 +59,15 @@
 <tr><td><code>DebitDirectId</code></td><td>Doğrudan borçlandırma kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>DiscCreditMaxMST</code></td><td>En yüksek nakit indirimi (şirket para birimi)</td><td>numeric</td></tr>
+<tr><td><code>DivisionPaymId</code></td><td>Bölüm ödeme numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>E-posta</td><td>nvarchar</td></tr>
 <tr><td><code>FeeContractAccount</code></td><td>Masraf sözleşme hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContract</code></td><td>Giro sözleşme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContractAccount</code></td><td>Giro sözleşme hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>IBAN</code></td><td>IBAN numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceRemitAmount</code></td><td>Gönderilen fatura tutarı</td><td>numeric</td></tr>
 <tr><td><code>InvoiceRemittanceLedgerDimension</code></td><td>Fatura gönderme hesabı</td><td>bigint</td></tr>
+<tr><td><code>isBankPrenote</code></td><td>Hesap önce deneme ödemesiyle doğrulansın mı?</td><td>int</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>LedgerJournalNameId</code></td><td>Günlük adının kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Location</code></td><td>Konum</td><td>bigint</td></tr>
@@ -66,17 +78,21 @@
 <tr><td><code>Pager</code></td><td>Çağrı cihazı</td><td>nvarchar</td></tr>
 <tr><td><code>Phone</code></td><td>Telefon</td><td>nvarchar</td></tr>
 <tr><td><code>PhoneLocal</code></td><td>Dahili telefon</td><td>nvarchar</td></tr>
+<tr><td><code>PrenoteResponseDays</code></td><td>Deneme ödemesine yanıt süresi, gün</td><td>int</td></tr>
 <tr><td><code>RegistrationNum</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
 <tr><td><code>RemitCollectionAmount</code></td><td>Tahsile verilen tutar</td><td>numeric</td></tr>
 <tr><td><code>RemitDiscountAmount</code></td><td>İskontoya verilen tutar</td><td>numeric</td></tr>
 <tr><td><code>RemittanceCollectionLedgerDimension</code></td><td>Tahsile verme hesabı</td><td>bigint</td></tr>
 <tr><td><code>RemittanceDiscountLedgerDimension</code></td><td>İskontoya verme hesabı</td><td>bigint</td></tr>
 <tr><td><code>SMS</code></td><td>SMS numarası</td><td>nvarchar</td></tr>
+<tr><td><code>SpecificSymbol</code></td><td>Özel sembol (Çekya)</td><td>nvarchar</td></tr>
 <tr><td><code>SWIFTNo</code></td><td>SWIFT kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TeleFax</code></td><td>Faks</td><td>nvarchar</td></tr>
 <tr><td><code>Telex</code></td><td>Teleks</td><td>nvarchar</td></tr>
 <tr><td><code>URL</code></td><td>Web adresi</td><td>nvarchar</td></tr>
 <tr><td><code>BankPositivePayFormat</code></td><td>Çek bildirim dosyası biçimi</td><td>bigint</td></tr>
+<tr><td><code>IsNACHAFileBlocked</code></td><td>NACHA dosyası bloklara bölünsün mü? (ABD)</td><td>int</td></tr>
+<tr><td><code>CFMBankBalanceMinimum</code></td><td>En düşük banka bakiyesi</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

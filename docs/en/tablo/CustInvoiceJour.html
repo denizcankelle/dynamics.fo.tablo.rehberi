@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInvoiceJour table: Customer invoice header (posted) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustInvoiceJour: Customer invoice header (posted). Descriptions and types of its 103 fields: OrderAccount, InvoiceId, Backorder, BankLCExportLine, BillOfLadingId, CashDisc.">
+<meta name="description" content="Dynamics 365 table CustInvoiceJour: Customer invoice header (posted). Descriptions and types of its 107 fields: OrderAccount, InvoiceId, Backorder, BankLCExportLine, BillOfLadingId, CashDisc.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceJour.html">
@@ -18,7 +18,7 @@
 <h1><code>CustInvoiceJour</code> table</h1>
 <p>Customer invoice header (posted). Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpecific</code>, <code>IntrastatDispatch</code>, <code>OLAPCostValue</code>, <code>TaxInvoiceSalesId</code></p>
+<p class="not">Fields without a description: <code>EInvoiceLineSpecific</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -46,6 +46,7 @@
 <tr><td><code>DocumentDate</code></td><td>Document date</td><td>datetime</td></tr>
 <tr><td><code>DocumentNum</code></td><td>Document number</td><td>nvarchar</td></tr>
 <tr><td><code>DueDate</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>E-invoice account code</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>numeric</td></tr>
 <tr><td><code>EndDiscMST</code></td><td>End discount (company currency)</td><td>numeric</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Enterprise number</td><td>nvarchar</td></tr>
@@ -58,6 +59,7 @@
 <tr><td><code>InterCompanyCompanyId</code></td><td>Intercompany company ID</td><td>nvarchar</td></tr>
 <tr><td><code>InterCompanyPosted</code></td><td>Intercompany posted</td><td>int</td></tr>
 <tr><td><code>InterCompanyPurchId</code></td><td>Intercompany purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatch</code></td><td>Intrastat dispatch number</td><td>nvarchar</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Invoice amount</td><td>numeric</td></tr>
@@ -76,6 +78,7 @@
 <tr><td><code>MCREmail</code></td><td>Email</td><td>nvarchar</td></tr>
 <tr><td><code>MCRPaymAmount</code></td><td>Payment amount</td><td>numeric</td></tr>
 <tr><td><code>numberSequenceGroup</code></td><td>Number sequence group</td><td>nvarchar</td></tr>
+<tr><td><code>OLAPCostValue</code></td><td>Cost value for analysis</td><td>numeric</td></tr>
 <tr><td><code>OnAccountAmount</code></td><td>On account amount</td><td>numeric</td></tr>
 <tr><td><code>OneTimeCustomer</code></td><td>One time customer</td><td>int</td></tr>
 <tr><td><code>ParmId</code></td><td>Parm ID</td><td>nvarchar</td></tr>
@@ -112,6 +115,7 @@
 <tr><td><code>SumTax</code></td><td>Sum tax</td><td>numeric</td></tr>
 <tr><td><code>SumTaxMST</code></td><td>Sum tax (company currency)</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxInvoiceSalesId</code></td><td>Tax invoice number</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxPrintOnInvoice</code></td><td>Tax print on invoice</td><td>int</td></tr>
 <tr><td><code>TaxSpecifyByLine</code></td><td>Tax specify by line</td><td>int</td></tr>

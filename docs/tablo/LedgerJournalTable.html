@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerJournalTable tablosu: Günlük başlığı (yevmiye, ödeme, fatura günlükleri) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 LedgerJournalTable tablosu: Günlük başlığı (yevmiye, ödeme, fatura günlükleri). 60 alanın Türkçe açıklaması ve tipi: UserBlockId, Approver, BankAccountId, BankRemittanceType, CurrencyCode, CustVendNegInstProtestProcess.">
+<meta name="description" content="Dynamics 365 LedgerJournalTable tablosu: Günlük başlığı (yevmiye, ödeme, fatura günlükleri). 61 alanın Türkçe açıklaması ve tipi: UserBlockId, Approver, BankAccountId, BankRemittanceType, CurrencyCode, CurrentOperationsTax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerJournalTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerJournalTable.html">
@@ -18,7 +18,6 @@
 <h1><code>LedgerJournalTable</code> tablosu</h1>
 <p>Günlük başlığı (yevmiye, ödeme, fatura günlükleri). Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CurrentOperationsTax</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +26,7 @@
 <tr><td><code>BankAccountId</code></td><td>Banka hesabı kodu</td><td>nvarchar</td></tr>
 <tr><td><code>BankRemittanceType</code></td><td>Banka gönderi türü</td><td>int</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CurrentOperationsTax</code></td><td>Günlüğün kayıt katmanı (cari, işlem, vergi)</td><td>int</td></tr>
 <tr><td><code>CustVendNegInstProtestProcess</code></td><td>Senet protesto süreci</td><td>int</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>DetailSummaryPosting</code></td><td>Kaydın ayrıntılı veya özet olması</td><td>int</td></tr>

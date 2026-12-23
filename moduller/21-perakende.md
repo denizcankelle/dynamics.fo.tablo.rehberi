@@ -6,14 +6,14 @@
 |---|---|---|
 | [`RetailTransactionTable`](#retailtransactiontable) | Mağaza satış işlemi başlığı | 61 |
 | [`RetailTransactionSalesTrans`](#retailtransactionsalestrans) | Mağaza satış işleminin ürün satırları | 66 |
-| [`RetailTransactionPaymentTrans`](#retailtransactionpaymenttrans) | Mağaza satış işleminin ödemeleri | 32 |
+| [`RetailTransactionPaymentTrans`](#retailtransactionpaymenttrans) | Mağaza satış işleminin ödemeleri | 33 |
 | [`RetailTransactionDiscountTrans`](#retailtransactiondiscounttrans) | Mağaza satış işleminin iskontoları | 12 |
 | [`RetailTransactionTaxTrans`](#retailtransactiontaxtrans) | Mağaza satış işleminin vergileri | 11 |
 | [`RetailTransactionIncomeExpenseTrans`](#retailtransactionincomeexpensetrans) | Mağaza gelir ve gider işlemleri | 21 |
 | [`RetailTransactionTenderDeclarationTrans`](#retailtransactiontenderdeclarationtrans) | Kasa sayım beyanları | 26 |
 | [`RetailTransactionBankedTenderTrans`](#retailtransactionbankedtendertrans) | Bankaya yatırılan tutarlar | 28 |
 | [`RetailTransactionLoyaltyRewardPointTrans`](#retailtransactionloyaltyrewardpointtrans) | İşlemde kazanılan veya kullanılan puanlar | 20 |
-| [`RetailStatementTable`](#retailstatementtable) | Mağaza hesap özeti (ekstre) | 28 |
+| [`RetailStatementTable`](#retailstatementtable) | Mağaza hesap özeti (ekstre) | 29 |
 | [`RetailStatementTrans`](#retailstatementtrans) | Mağaza hesap özetinin satırları | 13 |
 | [`RetailStoreTable`](#retailstoretable) | Mağazalar | 17 |
 | [`RetailChannelTable`](#retailchanneltable) | Satış kanalları | 9 |
@@ -31,7 +31,7 @@
 | [`RetailAssortmentTable`](#retailassortmenttable) | Ürün çeşitleri (assortment) | 5 |
 | [`RetailInventTable`](#retailinventtable) | Stokun perakende ayarları | 5 |
 | [`RetailInfocodeTable`](#retailinfocodetable) | Bilgi kodları | 5 |
-| [`RetailParameters`](#retailparameters) | Perakende parametreleri | 23 |
+| [`RetailParameters`](#retailparameters) | Perakende parametreleri | 24 |
 | [`RetailPosBatchTable`](#retailposbatchtable) | POS vardiyaları | 13 |
 | [`RetailCategoryPriceRuleGroup`](#retailcategorypricerulegroup) | Kategori fiyat kuralı grupları | 5 |
 | [`MCRCoupon`](#mcrcoupon) | Kuponlar | 2 |
@@ -225,7 +225,7 @@ Mağaza satış işleminin ödemeleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `authenticationCode`, `changeLine`, `creditVoucherId`, `isPrepayment`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
+> Açıklaması yazılmayan alanlar: `authenticationCode`, `changeLine`, `creditVoucherId`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
 
 **Birincil anahtar:** `RecId`
 
@@ -246,6 +246,7 @@ Mağaza satış işleminin ödemeleri
 | `exchRate` | numeric |  | Döviz kuru |
 | `exchRateMST` | numeric |  | Şirket para birimi kuru |
 | `giftCardId` | nvarchar |  | Hediye kartı numarası |
+| `isPrepayment` | int |  | Avans mı? |
 | `lineNum` | numeric |  | Satır numarası |
 | `loyaltyCardId` | nvarchar |  | Sadakat kartı |
 | `Origin` | nvarchar |  | Kaynak |
@@ -533,7 +534,7 @@ Mağaza hesap özeti (ekstre)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `calculatedDate`, `CalculatedLines`, `calculatedTime`, `debugMode`, `postedTime`, `postingDate`, `replicationCounter`, `shiftId`, `skipConfirmation`, `staffOrTerminal`, `statementDate`, `stmtCalcInfoLog`, `stmtPostInfoLog`, `transFromDate`, `transFromTime`, `transToDate`, `transToTime`, `PostingStatus`, `PostingErrorCode`, `PostingErrorMessage`, `PostingErrorStatus`, `EodCodeVersion`, `PostingBatchJobId`, `StatementType`, `AggregateBeforePosting`, `CreationVersionIndicator`, `stmtCalcBatchEndTime`, `DisableCountingRequired`, `DisableTransactionConsistencyChecker`, `MaxNumberOfThreadsCustomerOrder`, `AggregatedTransactionsBundleSize`, `UseFinancialDimensionFromReturnStore`, `StmtAutoSettleCustomerDeposit`, `UseChannelCashManagementReconciliation`, `LastAttemptToClear`
+> Açıklaması yazılmayan alanlar: `calculatedDate`, `CalculatedLines`, `calculatedTime`, `debugMode`, `postedTime`, `postingDate`, `replicationCounter`, `shiftId`, `skipConfirmation`, `staffOrTerminal`, `statementDate`, `stmtCalcInfoLog`, `stmtPostInfoLog`, `transFromDate`, `transFromTime`, `transToDate`, `transToTime`, `PostingStatus`, `PostingErrorCode`, `PostingErrorMessage`, `PostingErrorStatus`, `EodCodeVersion`, `PostingBatchJobId`, `StatementType`, `AggregateBeforePosting`, `CreationVersionIndicator`, `stmtCalcBatchEndTime`, `DisableCountingRequired`, `DisableTransactionConsistencyChecker`, `MaxNumberOfThreadsCustomerOrder`, `AggregatedTransactionsBundleSize`, `StmtAutoSettleCustomerDeposit`, `UseChannelCashManagementReconciliation`, `LastAttemptToClear`
 
 **Birincil anahtar:** `RecId`
 
@@ -567,6 +568,7 @@ Mağaza hesap özeti (ekstre)
 | `PrePaymentLedgerJournalName` | nvarchar |  | Avans günlüğü adı |
 | `GiftcardItem` | nvarchar |  | Hediye kartı ürünü |
 | `TaxOnGiftCards` | int |  | Hediye kartında vergi |
+| `UseFinancialDimensionFromReturnStore` | int |  | İadede iade mağazasının mali boyutu mu kullanılsın? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1046,7 +1048,7 @@ Perakende parametreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `mixAndMatchActivityType`, `AccountExportProfile`, `aggregateBeforePosting`, `ApplyDiscountsToPriceKeyedIn`, `ApplyDiscountsToPriceOverrides`, `BuyersPushRespectAssortments`, `CancellationCharge`, `CancellationChargeCode`, `CrossDockingRespectAssortments`, `defaultCustomerPosting`, `defaultInventJournalName`, `DefaultJournalName4CategoryPrice`, `DefaultOrdertype`, `DefaultRCashJournalName`, `DiscountAccountLedgerDimension`, `DiscountAlgorithmMode`, `discountOfferActivityType`, `EANLicenseNo`, `ElectronicDeliveryModeCode`, `EventNotificationProfileId`, `GiftCardLedgerJournalName`, `InventLocationIdForInventory`, `InventLocationIdForPurchaseOrder`, `InventLocationIdForSalesOrder`, `ItemLabelLastAction`, `ItemLabelsForNegativeStock`, `itemSalesStatisticsOn`, `JournalNameForKitPricing`, `ledgerAccountType`, `MaxBestDealStepCount`, `maxSalesOrdersPerTask`, `MCRGiftCardVoidJournalName`, `MinimumDepositForSalesOrder`, `MinimumPasswordLength`, `multibuyActivityType`, `NumberOfPasswordsRemembered`, `OverRideSystemLookup`, `parallelSOPosting`, `paymentStatistics`, `PickUpDeliveryModeCode`, `postBankedSum`, `postCustDisc`, `postInfocodeDisc`, `postLineDisc`, `postPeriodicDisc`, `PostSafeSum`, `postSalesOrderWhenPaid`, `postTotalDisc`, `receiptEmailFilename`, `receiptEmailSubject`, `receiptEmailText`, `receiptOption`, `ReplenishmentAssortmentsCoverageDays`, `RequireNumericChar`, `RequireSpecialChar`, `RequireUppercase`, `ShelfLabelLastAction`, `ShippingChargeCode`, `staffStatistics`, `systemInUse`, `terminalStatistics`, `TotalDiscountLedgerDimension`, `UseDefaultLedgerAccount`, `WishListInvitationEmailId`, `GiftCardClosingLedgerDimension`, `ItemLabelSetupMissingAction`, `UseGiftCardPolicies`, `LockoutThreshold`, `LockoutDuration`, `LoginCounterResetDuration`, `PasswordExpiryInterval`, `PasswordExpiryNotificationThreshold`, `RefundShippingAmtWithoutAppr`, `RefundShippingCharges`, `RecommendationsModelId`, `RecommendationsModelName`, `EnableProductRecommendations`, `RecommendationsActiveBuildType`, `RecommendationsActiveBuildCreatedDate`, `FbtModelId`, `FbtModelName`, `FbtActiveBuildType`, `FbtActiveBuildCreatedDate`, `HoldTogetherForDiscountRounding`, `CarryOutDeliveryModeCode`, `CustomerAttributeGroup`, `ClientBookAttributeGroup`, `CouponBarcodeSetupId`, `SAFTERFileFormatMappingId`, `DisableCountingRequired`, `GrandTotalJournalArchiveERFileFormatMappingId`, `MaxNumberOfStatementsPostInParallel`, `MaxNumberOfThreadsCustomerOrder`, `AggregatedTransactionsBundleSize`, `AllowExchangeOnReturnOrders`, `AllowConcludeGiftCardTransactionsWhenOffline`, `TaxCalculationBehavior`, `UseAdvancedAutoCharges`, `GiftCardInquiryPrintHistoryCount`, `DisableTransactionConsistencyChecker`, `EnableReturnsForMultipleOrderInvoices`, `MaxNumberOfThreadsConsistencyChecker`, `ChargeOverrideReasonCode`, `PostPeriodicDiscountForOrders`, `UseRTSForOnlineOrderCreation`, `UseFinancialDimensionFromReturnStore`, `UseSessionDateForCalculatingPricesAndDiscounts`, `DefaultBatchIdOnSaleForCustomerOrder`, `UseDefaultBatchIdOnSaleForCustomerOrder`, `UseDefaultBatchIdOnSaleForCashAndCarrySales`, `DefaultBatchIdOnSaleForCashAndCarrySales`, `DisablePostRoundingDifference`, `ShowOnlyCarrierOptionsForShipOrders`, `AsyncOrdersEditHoldCode`, `TenderLedgerDimension`, `EnableChannelReturnPolicies`, `StmtAutoSettleCustomerDeposit`, `CustomerOrderTaxCalculationBehavior`, `AllowConcludeCreditMemoTransactionsWhenOffline`, `StmtUseChannelCashManagementReconciliation`, `InventoryAvailabilityQuantityReturnType`, `UseSalesStoreDimensions`, `InventoryEnableAutomaticValidation`
+> Açıklaması yazılmayan alanlar: `mixAndMatchActivityType`, `AccountExportProfile`, `aggregateBeforePosting`, `ApplyDiscountsToPriceKeyedIn`, `ApplyDiscountsToPriceOverrides`, `BuyersPushRespectAssortments`, `CancellationCharge`, `CancellationChargeCode`, `CrossDockingRespectAssortments`, `defaultCustomerPosting`, `defaultInventJournalName`, `DefaultJournalName4CategoryPrice`, `DefaultOrdertype`, `DefaultRCashJournalName`, `DiscountAccountLedgerDimension`, `DiscountAlgorithmMode`, `discountOfferActivityType`, `EANLicenseNo`, `ElectronicDeliveryModeCode`, `EventNotificationProfileId`, `GiftCardLedgerJournalName`, `InventLocationIdForInventory`, `InventLocationIdForPurchaseOrder`, `InventLocationIdForSalesOrder`, `ItemLabelLastAction`, `ItemLabelsForNegativeStock`, `itemSalesStatisticsOn`, `JournalNameForKitPricing`, `ledgerAccountType`, `MaxBestDealStepCount`, `maxSalesOrdersPerTask`, `MCRGiftCardVoidJournalName`, `MinimumDepositForSalesOrder`, `MinimumPasswordLength`, `multibuyActivityType`, `NumberOfPasswordsRemembered`, `OverRideSystemLookup`, `parallelSOPosting`, `paymentStatistics`, `PickUpDeliveryModeCode`, `postBankedSum`, `postCustDisc`, `postInfocodeDisc`, `postLineDisc`, `postPeriodicDisc`, `PostSafeSum`, `postSalesOrderWhenPaid`, `postTotalDisc`, `receiptEmailFilename`, `receiptEmailSubject`, `receiptEmailText`, `receiptOption`, `ReplenishmentAssortmentsCoverageDays`, `RequireNumericChar`, `RequireSpecialChar`, `RequireUppercase`, `ShelfLabelLastAction`, `ShippingChargeCode`, `staffStatistics`, `systemInUse`, `terminalStatistics`, `TotalDiscountLedgerDimension`, `UseDefaultLedgerAccount`, `WishListInvitationEmailId`, `GiftCardClosingLedgerDimension`, `ItemLabelSetupMissingAction`, `UseGiftCardPolicies`, `LockoutThreshold`, `LockoutDuration`, `LoginCounterResetDuration`, `PasswordExpiryInterval`, `PasswordExpiryNotificationThreshold`, `RefundShippingAmtWithoutAppr`, `RefundShippingCharges`, `RecommendationsModelId`, `RecommendationsModelName`, `EnableProductRecommendations`, `RecommendationsActiveBuildType`, `RecommendationsActiveBuildCreatedDate`, `FbtModelId`, `FbtModelName`, `FbtActiveBuildType`, `FbtActiveBuildCreatedDate`, `HoldTogetherForDiscountRounding`, `CarryOutDeliveryModeCode`, `CustomerAttributeGroup`, `ClientBookAttributeGroup`, `CouponBarcodeSetupId`, `SAFTERFileFormatMappingId`, `DisableCountingRequired`, `GrandTotalJournalArchiveERFileFormatMappingId`, `MaxNumberOfStatementsPostInParallel`, `MaxNumberOfThreadsCustomerOrder`, `AggregatedTransactionsBundleSize`, `AllowExchangeOnReturnOrders`, `AllowConcludeGiftCardTransactionsWhenOffline`, `TaxCalculationBehavior`, `UseAdvancedAutoCharges`, `GiftCardInquiryPrintHistoryCount`, `DisableTransactionConsistencyChecker`, `EnableReturnsForMultipleOrderInvoices`, `MaxNumberOfThreadsConsistencyChecker`, `ChargeOverrideReasonCode`, `PostPeriodicDiscountForOrders`, `UseRTSForOnlineOrderCreation`, `UseSessionDateForCalculatingPricesAndDiscounts`, `DefaultBatchIdOnSaleForCustomerOrder`, `UseDefaultBatchIdOnSaleForCustomerOrder`, `UseDefaultBatchIdOnSaleForCashAndCarrySales`, `DefaultBatchIdOnSaleForCashAndCarrySales`, `DisablePostRoundingDifference`, `ShowOnlyCarrierOptionsForShipOrders`, `AsyncOrdersEditHoldCode`, `TenderLedgerDimension`, `EnableChannelReturnPolicies`, `StmtAutoSettleCustomerDeposit`, `CustomerOrderTaxCalculationBehavior`, `AllowConcludeCreditMemoTransactionsWhenOffline`, `StmtUseChannelCashManagementReconciliation`, `InventoryAvailabilityQuantityReturnType`, `UseSalesStoreDimensions`, `InventoryEnableAutomaticValidation`
 
 **Birincil anahtar:** `RecId`
 
@@ -1074,6 +1076,7 @@ Perakende parametreleri
 | `TaxOnGiftCards` | int |  | Hediye kartında vergi |
 | `RecalculateDimensionsOnPostingError` | int |  | Kayıt hatasında boyutları yeniden hesapla |
 | `SkipAggregationForReturns` | int |  | İadelerde toplulaştırmayı atla |
+| `UseFinancialDimensionFromReturnStore` | int |  | İadede iade mağazasının mali boyutu mu kullanılsın? |
 | `IgnoreReturnLink` | int |  | İade bağlantısını yok say |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendInvoiceInfoLine table: Pending vendor invoice lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table VendInvoiceInfoLine: Pending vendor invoice lines. Descriptions and types of its 62 fields: OrderAccount, AccountingDistributionTemplate, AdvanceApplicationId, AddressRefRecId, AddressRefTableId, changedManually.">
+<meta name="description" content="Dynamics 365 table VendInvoiceInfoLine: Pending vendor invoice lines. Descriptions and types of its 67 fields: OrderAccount, AccountingDistributionTemplate, AdvanceApplicationId, AddressRefRecId, AddressRefTableId, changedManually.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceInfoLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceInfoLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceInfoLine.html">
@@ -18,7 +18,7 @@
 <h1><code>VendInvoiceInfoLine</code> table</h1>
 <p>Pending vendor invoice lines. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>PayrollLedgerDimension</code>, <code>PDSCalculatedUnitPrice</code>, <code>PdsCWRemainAfter</code>, <code>PSAIsFinal</code>, <code>PSAReleasePercent</code>, <code>PSARetainageBalance</code>, <code>PSARetainagePercent</code>, <code>Tax1099Amount</code>, <code>Tax1099BoxDetail</code>, <code>Tax1099Fields</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code>, <code>TaxWithholdItemGroupHeadingId</code>, <code>IntrastatCommodity</code>, <code>InvoiceLineNum</code></p>
+<p class="not">Fields without a description: <code>PayrollLedgerDimension</code>, <code>PDSCalculatedUnitPrice</code>, <code>PdsCWRemainAfter</code>, <code>PSAIsFinal</code>, <code>PSAReleasePercent</code>, <code>PSARetainageBalance</code>, <code>PSARetainagePercent</code>, <code>Tax1099BoxDetail</code>, <code>TaxWithholdItemGroupHeadingId</code>, <code>InvoiceLineNum</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -75,11 +75,16 @@
 <tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
 <tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
 <tr><td><code>TableRefId</code></td><td>Table reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>Amount to report on the 1099 form (US)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>Box on the 1099 form (US)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 state (US)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 state amount (US)</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxWithholdGroup</code></td><td>Tax withholding group</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat commodity code record</td><td>bigint</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
 <tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

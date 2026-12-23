@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PriceDiscTable table: Active trade agreements (prices and discounts) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PriceDiscTable: Active trade agreements (prices and discounts). Descriptions and types of its 29 fields: AccountCode, AccountRelation, Agreement, AllocateMarkup, Amount, CalendarDays.">
+<meta name="description" content="Dynamics 365 table PriceDiscTable: Active trade agreements (prices and discounts). Descriptions and types of its 30 fields: AccountCode, AccountRelation, Agreement, AllocateMarkup, Amount, CalendarDays.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PriceDiscTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PriceDiscTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PriceDiscTable.html">
@@ -18,7 +18,7 @@
 <h1><code>PriceDiscTable</code> table</h1>
 <p>Active trade agreements (prices and discounts). Part of the Prices and Discounts module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>MCRFixedAmountCur</code>, <code>MCRMerchandisingEventID</code>, <code>OriginalPriceDiscAdmTransRecId</code></p>
+<p class="not">Fields without a description: <code>MCRFixedAmountCur</code>, <code>MCRMerchandisingEventID</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -39,6 +39,7 @@
 <tr><td><code>Markup</code></td><td>Markup</td><td>numeric</td></tr>
 <tr><td><code>MCRPriceDiscGroupType</code></td><td>Price discount group type</td><td>int</td></tr>
 <tr><td><code>Module</code></td><td>Module</td><td>int</td></tr>
+<tr><td><code>OriginalPriceDiscAdmTransRecId</code></td><td>Trade agreement journal line it came from</td><td>bigint</td></tr>
 <tr><td><code>PDSCalculationId</code></td><td>Calculation ID</td><td>nvarchar</td></tr>
 <tr><td><code>Percent1</code></td><td>Percent 1</td><td>numeric</td></tr>
 <tr><td><code>Percent2</code></td><td>Percent 2</td><td>numeric</td></tr>

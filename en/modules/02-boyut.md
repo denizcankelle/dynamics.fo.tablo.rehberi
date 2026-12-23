@@ -31,7 +31,7 @@ Financial dimension definitions (department, cost center)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BackingEntityKeyFieldId`, `BackingEntityKeyFieldName`, `BackingEntityTableId`, `BackingEntityValueFieldId`, `BackingEntityValueFieldName`, `HashKey`, `KeyAttribute`, `NameAttribute`, `ReportColumnName`, `TranslationKeyFieldId`, `TranslationKeyFieldName`, `TranslationLanguageIdFieldId`, `TranslationLanguageIdFieldName`, `TranslationNameFieldId`, `TranslationNameFieldName`, `TranslationTableId`, `TranslationTableName`, `UseTranslationNameMethod`, `ValueAttribute`, `ViewName`, `TranslationViewKeyFieldName`, `TranslationViewLanguageIdFieldName`, `TranslationViewName`, `TranslationViewNameFieldName`, `TranslationViewSystemLanguageIdFieldName`, `TranslationViewTranslatedNameFieldName`, `TranslationViewValueFieldName`, `TranslationViewId`, `TranslationViewKeyFieldId`, `TranslationViewLanguageIdFieldId`, `TranslationViewNameFieldId`, `TranslationViewSystemLanguageIdFieldId`, `TranslationViewTranslatedNameFieldId`, `TranslationViewValueFieldId`, `DimensionKeyColumnName`, `CopyValuesOnCreate`, `GiveDerivedDimensionsPrecedence`
+> Fields without a description: `BackingEntityKeyFieldId`, `BackingEntityKeyFieldName`, `BackingEntityTableId`, `BackingEntityValueFieldId`, `BackingEntityValueFieldName`, `KeyAttribute`, `NameAttribute`, `ReportColumnName`, `TranslationKeyFieldId`, `TranslationKeyFieldName`, `TranslationLanguageIdFieldId`, `TranslationLanguageIdFieldName`, `TranslationNameFieldId`, `TranslationNameFieldName`, `TranslationTableId`, `TranslationTableName`, `UseTranslationNameMethod`, `ValueAttribute`, `ViewName`, `TranslationViewKeyFieldName`, `TranslationViewLanguageIdFieldName`, `TranslationViewName`, `TranslationViewNameFieldName`, `TranslationViewSystemLanguageIdFieldName`, `TranslationViewTranslatedNameFieldName`, `TranslationViewValueFieldName`, `TranslationViewId`, `TranslationViewKeyFieldId`, `TranslationViewLanguageIdFieldId`, `TranslationViewNameFieldId`, `TranslationViewSystemLanguageIdFieldId`, `TranslationViewTranslatedNameFieldId`, `TranslationViewValueFieldId`, `DimensionKeyColumnName`, `CopyValuesOnCreate`, `GiveDerivedDimensionsPrecedence`
 
 **Primary key:** `RecId`
 
@@ -41,6 +41,7 @@ Financial dimension definitions (department, cost center)
 |---|---|---|---|
 | `BackingEntityTableName` | nvarchar |  | Table behind the dimension |
 | `BackingEntityType` | int |  | Type of the backing entity |
+| `HashKey` | uniqueidentifier |  | Hash key |
 | `Name` | nvarchar |  | Name |
 | `Type` | int |  | Type |
 | `DimensionValueColumnName` | nvarchar |  | Column name of the dimension value |
@@ -52,7 +53,7 @@ Financial dimension values
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `GroupDimension`, `HashKey`, `IsBlockedForManualEntry`, `CachedInvariantName`, `CachedName`
+> Fields without a description: `GroupDimension`, `IsBlockedForManualEntry`, `CachedInvariantName`, `CachedName`
 
 **Primary key:** `RecId`
 
@@ -65,6 +66,7 @@ Financial dimension values
 | `CachedDisplayValue` | nvarchar |  | Dimension value (display) |
 | `DimensionAttribute` | bigint |  | Dimension attribute |
 | `EntityInstance` | bigint |  | Record behind the dimension value |
+| `HashKey` | uniqueidentifier |  | Hash key |
 | `IsDeleted` | int |  | Is deleted? |
 | `IsSuspended` | int |  | Is it suspended? |
 | `IsTotal` | int |  | Is it a total? |
@@ -85,7 +87,7 @@ Account and dimension combinations (LedgerDimension)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `Hash`, `DataAreaForCreation`
+> Fields without a description: `DataAreaForCreation`
 
 **Primary key:** `RecId`
 
@@ -95,6 +97,7 @@ Account and dimension combinations (LedgerDimension)
 |---|---|---|---|
 | `AccountStructure` | bigint |  | Account structure |
 | `DisplayValue` | nvarchar |  | Display value |
+| `Hash` | varbinary |  | Hash used to find the record |
 | `LedgerDimensionType` | int |  | Ledger dimension type |
 | `ImpliedDataAreaId` | nvarchar |  | Implied data area ID |
 | `MainAccount` | bigint |  | Main account |
@@ -113,14 +116,13 @@ Default dimension sets (DefaultDimension)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `Hash`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `Hash` | varbinary |  | Hash used to find the record |
 | `ImpliedDataAreaId` | nvarchar |  | Implied data area ID |
 | `MainAccount` | bigint |  | Main account |
 | `MainAccountValue` | nvarchar |  | Main account value |
@@ -183,8 +185,6 @@ Dimension value groups
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `Hash`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -192,6 +192,7 @@ Dimension value groups
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `DimensionHierarchy` | bigint |  | Dimension hierarchy |
+| `Hash` | varbinary |  | Hash used to find the record |
 | `Levels` | int |  | Number of levels |
 | `ImpliedDataAreaId` | nvarchar |  | Implied data area ID |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -232,7 +233,7 @@ Dimension sets
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BaseEnumType`, `Hash`, `BaseEnumTypeName`
+> Fields without a description: `BaseEnumType`, `BaseEnumTypeName`
 
 **Primary key:** `RecId`
 
@@ -240,6 +241,7 @@ Dimension sets
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `Hash` | varbinary |  | Hash used to find the record |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## DimensionAttributeSetItem
@@ -273,7 +275,7 @@ Dimension hierarchies (account structures)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `DeletedVersion`, `DraftDescription`, `DraftName`, `HashKey`, `IsSystemGenerated`, `FocusState`
+> Fields without a description: `DeletedVersion`, `DraftDescription`, `DraftName`, `IsSystemGenerated`, `FocusState`
 
 **Primary key:** `RecId`
 
@@ -282,6 +284,7 @@ Dimension hierarchies (account structures)
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `Description` | nvarchar |  | Description |
+| `HashKey` | uniqueidentifier |  | Hash key |
 | `IsDraft` | int |  | Is draft? |
 | `Name` | nvarchar |  | Name |
 | `StructureType` | int |  | Structure type |

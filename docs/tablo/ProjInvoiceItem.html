@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjInvoiceItem tablosu: Proje faturasındaki malzemeler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProjInvoiceItem tablosu: Proje faturasındaki malzemeler. 47 alanın Türkçe açıklaması ve tipi: TransactionCode, ActivityNumber, CategoryId, CommissAmountCur, CommissCalc, CurrencyId.">
+<meta name="description" content="Dynamics 365 ProjInvoiceItem tablosu: Proje faturasındaki malzemeler. 51 alanın Türkçe açıklaması ve tipi: TransactionCode, ActivityNumber, CategoryId, CommissAmountCur, CommissCalc, CurrencyId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceItem.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceItem.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceItem.html">
@@ -18,7 +18,7 @@
 <h1><code>ProjInvoiceItem</code> tablosu</h1>
 <p>Proje faturasındaki malzemeler. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>IntrastatDispatchId</code>, <code>IntrastatCommodity</code>, <code>LedgerStatusCost</code>, <code>PSAContractLineNum</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>LedgerStatusCost</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,10 +30,13 @@
 <tr><td><code>CurrencyId</code></td><td>Para birimi (kod)</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>DlvDate</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>inventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ItemType</code></td><td>Stok türü</td><td>int</td></tr>
 <tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
@@ -48,6 +51,7 @@
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjInvoiceId</code></td><td>Proje faturası numarası</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Proje sözleşmesi satır numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
 <tr><td><code>QtyPhysical</code></td><td>Fiziksel miktar</td><td>numeric</td></tr>
 <tr><td><code>Remain</code></td><td>Kalan</td><td>numeric</td></tr>

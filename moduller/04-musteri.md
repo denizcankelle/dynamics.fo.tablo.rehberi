@@ -4,27 +4,27 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CustTable`](#custtable) | Müşteri kartı | 116 |
-| [`CustGroup`](#custgroup) | Müşteri grupları | 11 |
-| [`CustTrans`](#custtrans) | Müşteri hareketleri | 85 |
+| [`CustTable`](#custtable) | Müşteri kartı | 135 |
+| [`CustGroup`](#custgroup) | Müşteri grupları | 12 |
+| [`CustTrans`](#custtrans) | Müşteri hareketleri | 87 |
 | [`CustTransOpen`](#custtransopen) | Müşterinin açık kalemleri ve vadeleri | 21 |
-| [`CustSettlement`](#custsettlement) | Müşteri hareketlerinin kapatılması | 29 |
+| [`CustSettlement`](#custsettlement) | Müşteri hareketlerinin kapatılması | 31 |
 | [`CustTransCashDisc`](#custtranscashdisc) | Açık kalemlerin nakit indirimi | 10 |
 | [`CustLedger`](#custledger) | Müşteri kayıt profilleri | 8 |
 | [`CustLedgerAccounts`](#custledgeraccounts) | Kayıt profilinin muhasebe hesapları | 11 |
-| [`CustInvoiceJour`](#custinvoicejour) | Müşteri faturası başlığı (kaydedilmiş) | 103 |
-| [`CustInvoiceTrans`](#custinvoicetrans) | Müşteri faturası satırları | 91 |
+| [`CustInvoiceJour`](#custinvoicejour) | Müşteri faturası başlığı (kaydedilmiş) | 107 |
+| [`CustInvoiceTrans`](#custinvoicetrans) | Müşteri faturası satırları | 95 |
 | [`CustInvoiceSalesLink`](#custinvoicesaleslink) | Fatura ile satış siparişi bağlantısı | 15 |
-| [`CustInvoiceTable`](#custinvoicetable) | Serbest metin faturası başlığı | 65 |
-| [`CustInvoiceLine`](#custinvoiceline) | Serbest metin faturası satırları | 40 |
+| [`CustInvoiceTable`](#custinvoicetable) | Serbest metin faturası başlığı | 66 |
+| [`CustInvoiceLine`](#custinvoiceline) | Serbest metin faturası satırları | 42 |
 | [`CustInvoiceTemplate`](#custinvoicetemplate) | Yinelenen serbest metin faturası şablonları | 21 |
-| [`CustBankAccount`](#custbankaccount) | Müşterinin banka hesapları | 28 |
+| [`CustBankAccount`](#custbankaccount) | Müşterinin banka hesapları | 30 |
 | [`CustDefaultLocation`](#custdefaultlocation) | Müşterinin varsayılan adresleri | 4 |
-| [`CustPaymModeTable`](#custpaymmodetable) | Müşteri ödeme yöntemleri | 29 |
+| [`CustPaymModeTable`](#custpaymmodetable) | Müşteri ödeme yöntemleri | 31 |
 | [`CustPaymSched`](#custpaymsched) | Müşteri ödeme planları | 15 |
 | [`CustPaymSchedLine`](#custpaymschedline) | Müşteri ödeme planının satırları | 9 |
 | [`CustAging`](#custaging) | Müşteri yaşlandırma özeti | 4 |
-| [`CustAgingLegalEntity`](#custaginglegalentity) | Yaşlandırmanın şirket bazındaki toplamları | 10 |
+| [`CustAgingLegalEntity`](#custaginglegalentity) | Yaşlandırmanın şirket bazındaki toplamları | 11 |
 | [`CustAgingLine`](#custagingline) | Yaşlandırma dilimlerinin tutarları | 4 |
 | [`CustCollectionLetterTable`](#custcollectionlettertable) | İhtar mektubu tanımları | 5 |
 | [`CustCollectionLetterLine`](#custcollectionletterline) | İhtar aşamaları | 13 |
@@ -41,9 +41,9 @@
 | [`CustDirectDebitMandate`](#custdirectdebitmandate) | Doğrudan borçlandırma talimatları | 11 |
 | [`CustDispute`](#custdispute) | Müşteri itirazları | 9 |
 | [`CustStatisticsGroup`](#custstatisticsgroup) | Müşteri istatistik grupları | 2 |
-| [`CustVendExternalItem`](#custvendexternalitem) | Müşteri ve satıcının stok kodları | 9 |
+| [`CustVendExternalItem`](#custvendexternalitem) | Müşteri ve satıcının stok kodları | 10 |
 | [`CustVendItemGroup`](#custvenditemgroup) | Dış stok kodu grupları | 5 |
-| [`CustParameters`](#custparameters) | Alacaklar parametreleri | 42 |
+| [`CustParameters`](#custparameters) | Alacaklar parametreleri | 44 |
 | [`CustBillingCode`](#custbillingcode) | Serbest metin faturasının fatura kodları | 4 |
 | [`CustWriteOffFinancialReasonsSetup`](#custwriteofffinancialreasonssetup) | Alacak silme nedenleri | 6 |
 | [`CredManCreditLimitCustGroup`](#credmancreditlimitcustgroup) | Kredi yönetimi müşteri grupları | 6 |
@@ -58,7 +58,7 @@ Müşteri kartı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AgencyLocationCode`, `BankCustPaymIdTable`, `CompanyIdSiret`, `CompanyNAFCode`, `EInvoice`, `EInvoiceAttachment`, `EinvoiceEANNum`, `FederalComments`, `FedNonFedIndicator`, `IRS1099CIndicator`, `LvPaymTransCodes`, `PackMaterialFeeLicenseNum`, `PdsRebateTMAGroup`, `BlockFloorLimitUseInChannel`, `CredManExclude`, `CredManBusinessStarted`, `CredManTitleHeld`, `CredManCustCreditMaxAlt`, `CredManCustomerSince`, `CredManWithAgency`, `CredManLastReviewDate`, `CredManNextSchedReviewDate`, `CredManCustUnlimitedCredit`, `RevRecDisableIntercompany`
+> Açıklaması yazılmayan alanlar: `EInvoice`, `EInvoiceAttachment`, `IRS1099CIndicator`, `LvPaymTransCodes`, `BlockFloorLimitUseInChannel`
 
 **Birincil anahtar:** `RecId`
 
@@ -71,15 +71,19 @@ Müşteri kartı
 | `PartyCountry` | nvarchar |  | Tarafın ülkesi |
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `AccountStatement` | int |  | Hesap ekstresi |
+| `AgencyLocationCode` | nvarchar |  | Kamu kurumu yer kodu (ABD) |
 | `BankAccount` | nvarchar |  | Banka hesabı |
 | `BankCentralBankPurposeCode` | nvarchar |  | Merkez bankası amaç kodu |
 | `BankCentralBankPurposeText` | nvarchar |  | Merkez bankası amaç metni |
+| `BankCustPaymIdTable` | bigint |  | Müşteri ödeme numarası tanımı |
 | `Blocked` | int |  | Bloke durumu |
 | `CashDisc` | nvarchar |  | Nakit indirimi |
 | `CashDiscBaseDays` | int |  | Nakit indirimi gün esası |
 | `ClearingPeriod` | nvarchar |  | Takas süresi |
 | `CommissionGroup` | nvarchar |  | Komisyon grubu |
 | `CompanyChainId` | nvarchar |  | Şirket zinciri |
+| `CompanyIdSiret` | nvarchar |  | SIRET işyeri numarası (Fransa) |
+| `CompanyNAFCode` | bigint |  | Faaliyet kodu, NAF (Fransa) |
 | `ContactPersonId` | nvarchar |  | İlgili kişi kodu |
 | `CreditCardAddressVerification` | int |  | Kredi kartı adres doğrulaması |
 | `CreditCardAddressVerificationLevel` | int |  | Kredi kartı adres doğrulama düzeyi |
@@ -101,9 +105,12 @@ Müşteri kartı
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvReason` | nvarchar |  | Teslim nedeni |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
+| `EinvoiceEANNum` | nvarchar |  | e-Fatura EAN numarası |
 | `EndDisc` | nvarchar |  | Fatura altı indirim |
 | `ExpressBillOfLading` | int |  | Hızlı konşimento |
 | `FactoringAccount` | nvarchar |  | Faktoring hesabı |
+| `FederalComments` | nvarchar |  | Federal kurum notu (ABD) |
+| `FedNonFedIndicator` | int |  | Federal kurum mu? (ABD) |
 | `FiscalCode` | nvarchar |  | Mali kod |
 | `ForecastDMPInclude` | int |  | Tahmine dahil et |
 | `FreightZone` | nvarchar |  | Navlun bölgesi |
@@ -135,6 +142,7 @@ Müşteri kartı
 | `OrderEntryDeadlineGroupId` | nvarchar |  | Sipariş son saati grubu |
 | `OrgId` | nvarchar |  | Kuruluş kimliği |
 | `OurAccountNum` | nvarchar |  | Bizim hesap numaramız |
+| `PackMaterialFeeLicenseNum` | nvarchar |  | Ambalaj bedeli lisans numarası |
 | `Party` | bigint |  | Taraf (kişi veya kuruluş kaydı) |
 | `PartyState` | nvarchar |  | Tarafın ili |
 | `PaymDayId` | nvarchar |  | Ödeme günü |
@@ -144,6 +152,7 @@ Müşteri kartı
 | `PaymSpec` | nvarchar |  | Ödeme belirtimi |
 | `PdsCustRebateGroupId` | nvarchar |  | Müşteri ciro primi grubu |
 | `PdsFreightAccrued` | int |  | Tahakkuk eden navlun |
+| `PdsRebateTMAGroup` | nvarchar |  | Ciro primi müşteri grubu |
 | `PriceGroup` | nvarchar |  | Fiyat grubu |
 | `SalesCalendarId` | nvarchar |  | Satış takvimi |
 | `SalesDistrictId` | nvarchar |  | Satış bölgesi |
@@ -172,14 +181,24 @@ Müşteri kartı
 | `CollectionLetterCode` | int |  | İhtar mektubu aşaması |
 | `CredManEligibleCreditLimitDate` | datetime |  | Uygun kredi limitinin tarihi |
 | `CredManGroupId` | nvarchar |  | Kredi yönetimi grubu |
+| `CredManExclude` | int |  | Müşteri kredi yönetimi dışında mı? |
 | `CredManNotes` | nvarchar |  | Kredi yönetimi notları |
 | `CredManAccountStatusId` | nvarchar |  | Kredi yönetimi hesap durumu |
 | `CredManEligibleCreditMax` | numeric |  | Uygun kredi limiti |
+| `CredManBusinessStarted` | datetime |  | Müşterinin işe başladığı tarih |
+| `CredManTitleHeld` | int |  | Taşınmazın mülkiyet durumu |
+| `CredManCustCreditMaxAlt` | numeric |  | Farklı para biriminde kredi limiti |
 | `CredManEligibleCreditLimitCurrency` | nvarchar |  | Uygun kredi limitinin para birimi |
+| `CredManCustomerSince` | datetime |  | Müşteri olduğu tarih |
+| `CredManWithAgency` | int |  | Tahsilat kuruluşuna devredildi mi? |
 | `CredManStatusReasonId` | nvarchar |  | Kredi durumu nedeni |
 | `CredManCollectionGroupId` | nvarchar |  | Kredi tahsilat grubu |
 | `CredManCreditLimitExpiryDate` | datetime |  | Kredi limitinin bitiş tarihi |
 | `CredManCreditLimitDate` | datetime |  | Kredi limitinin tarihi |
+| `CredManLastReviewDate` | datetime |  | Son kredi inceleme tarihi |
+| `CredManNextSchedReviewDate` | datetime |  | Sonraki kredi inceleme tarihi |
+| `CredManCustUnlimitedCredit` | int |  | Kredi limiti sınırsız mı? |
+| `RevRecDisableIntercompany` | int |  | Gelir tahakkukunda şirketler arası işlem kapalı mı? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -213,14 +232,13 @@ Müşteri grupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BankCustPaymIdTable` | bigint |  | Müşteri ödeme numarası tanımı |
 | `ClearingPeriod` | nvarchar |  | Takas süresi |
 | `CustGroup` | nvarchar |  | Müşteri grubu |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
@@ -246,8 +264,6 @@ Müşteri grupları
 Müşteri hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `TaxInvoiceSalesId`, `CredManExcludeFromCreditControl`
 
 **Birincil anahtar:** `RecId`
 
@@ -331,6 +347,7 @@ Müşteri hareketleri
 | `SettleAmountMST` | numeric |  | Kapatılan tutar (şirket para birimi) |
 | `SettleAmountReporting` | numeric |  | Kapatılan tutar (raporlama) |
 | `Settlement` | int |  | Kapatma |
+| `TaxInvoiceSalesId` | nvarchar |  | Vergi faturası numarası |
 | `ThirdPartyBankAccountId` | nvarchar |  | Üçüncü taraf banka hesabı |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `TransType` | int |  | Hareket türü (1 virman, 2 satış, 3 satınalma, 4 stok, 5 üretim, 6 proje, 7 faiz, 8 müşteri, 9 kur farkı, 12 duran varlık, 13 ihtar, 14 satıcı, 15 ödeme, 16 vergi, 17 banka) |
@@ -338,6 +355,7 @@ Müşteri hareketleri
 | `Voucher` | nvarchar |  | Fiş numarası |
 | `PaymSchedId` | nvarchar |  | Ödeme planı kimliği |
 | `PaymTermId` | nvarchar |  | Ödeme koşulu kodu |
+| `CredManExcludeFromCreditControl` | int |  | Kayıt kredi kontrolü dışında mı? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -405,8 +423,6 @@ Müşteri hareketlerinin kapatılması
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `SettleTax1099Amount`, `SettleTax1099StateAmount`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -434,6 +450,8 @@ Müşteri hareketlerinin kapatılması
 | `SettleAmountReporting` | numeric |  | Kapatılan tutar (raporlama) |
 | `SettlementGroup` | bigint |  | Kapatma grubu |
 | `SettlementVoucher` | nvarchar |  | Kapatma fişi numarası |
+| `SettleTax1099Amount` | numeric |  | Kapamada 1099 tutarı (ABD) |
+| `SettleTax1099StateAmount` | numeric |  | Kapamada 1099 eyalet tutarı (ABD) |
 | `TransCompany` | nvarchar |  | Hareketin şirketi |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `UtilizedCashDisc` | numeric |  | Kullanılan nakit indirimi |
@@ -538,7 +556,7 @@ Müşteri faturası başlığı (kaydedilmiş)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatch`, `OLAPCostValue`, `TaxInvoiceSalesId`
+> Açıklaması yazılmayan alanlar: `EInvoiceLineSpecific`
 
 **Birincil anahtar:** `RecId`
 
@@ -570,6 +588,7 @@ Müşteri faturası başlığı (kaydedilmiş)
 | `DocumentDate` | datetime |  | Belge tarihi |
 | `DocumentNum` | nvarchar |  | Belge numarası |
 | `DueDate` | datetime |  | Vade tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `EndDisc` | numeric |  | Fatura altı indirim |
 | `EndDiscMST` | numeric |  | Fatura altı indirim (şirket para birimi) |
 | `EnterpriseNumber` | nvarchar |  | Kurum numarası |
@@ -582,6 +601,7 @@ Müşteri faturası başlığı (kaydedilmiş)
 | `InterCompanyCompanyId` | nvarchar |  | Karşı şirketin kodu |
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
 | `InterCompanyPurchId` | nvarchar |  | Karşı şirketteki satınalma siparişi |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `inventLocationId` | nvarchar |  | Depo |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoiceAmount` | numeric |  | Fatura tutarı |
@@ -600,6 +620,7 @@ Müşteri faturası başlığı (kaydedilmiş)
 | `MCREmail` | nvarchar |  | E-posta (çağrı merkezi) |
 | `MCRPaymAmount` | numeric |  | Ödeme tutarı (çağrı merkezi) |
 | `numberSequenceGroup` | nvarchar |  | Numara serisi grubu |
+| `OLAPCostValue` | numeric |  | Analiz için hesaplanan maliyet |
 | `OnAccountAmount` | numeric |  | Hakediş (ara ödeme) tutarı |
 | `OneTimeCustomer` | int |  | Tek seferlik müşteri |
 | `ParmId` | nvarchar |  | Kaydetme işlemi numarası |
@@ -636,6 +657,7 @@ Müşteri faturası başlığı (kaydedilmiş)
 | `SumTax` | numeric |  | Vergi toplamı |
 | `SumTaxMST` | numeric |  | Vergi toplamı (şirket para birimi) |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
+| `TaxInvoiceSalesId` | nvarchar |  | Vergi faturası numarası |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
 | `TaxPrintOnInvoice` | int |  | Vergiyi faturada yazdır |
 | `TaxSpecifyByLine` | int |  | Vergiyi satır bazında belirt |
@@ -684,8 +706,6 @@ Müşteri faturası satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `IntrastatDispatchId`, `IntrastatCommodity`, `OLAPCostValue`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -711,7 +731,9 @@ Müşteri faturası satırları
 | `DiscAmount` | numeric |  | İndirim tutarı |
 | `DiscPercent` | numeric |  | İndirim yüzdesi |
 | `DlvDate` | datetime |  | Teslim tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `InventQty` | numeric |  | Stok miktarı |
 | `InventRefId` | nvarchar |  | Referans belge numarası |
@@ -720,6 +742,7 @@ Müşteri faturası satırları
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `InvoiceId` | nvarchar |  | Fatura numarası |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `LineAmount` | numeric |  | Satır tutarı |
@@ -736,6 +759,7 @@ Müşteri faturası satırları
 | `MultiLnPercent` | numeric |  | Çok satırlı indirim yüzdesi |
 | `Name` | nvarchar |  | Ad |
 | `numberSequenceGroup` | nvarchar |  | Numara serisi grubu |
+| `OLAPCostValue` | numeric |  | Analiz için hesaplanan maliyet |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigSalesId` | nvarchar |  | Asıl satış siparişi |
 | `OrigState` | nvarchar |  | Çıkış ili |
@@ -845,7 +869,7 @@ Serbest metin faturası başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
+> Açıklaması yazılmayan alanlar: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
 
 **Birincil anahtar:** `RecId`
 
@@ -876,6 +900,7 @@ Serbest metin faturası başlığı
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
 | `DocumentDate` | datetime |  | Belge tarihi |
 | `DueDate` | datetime |  | Vade tarihi |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `EnterpriseNumber` | nvarchar |  | Kurum numarası |
 | `GiroType` | int |  | Ödeme formu türü |
 | `InclTax` | int |  | Vergi dahil |
@@ -947,7 +972,7 @@ Serbest metin faturası satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AmountDetails`, `CustBillingCode`, `EInvoiceAccountCode`, `IntrastatCommodity`
+> Açıklaması yazılmayan alanlar: `AmountDetails`, `CustBillingCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -967,7 +992,9 @@ Serbest metin faturası satırları
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DeliveryLocation` | bigint |  | Teslimat yeri |
 | `Description` | nvarchar |  | Açıklama |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `InvoiceTxt` | nvarchar |  | Fatura metni |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `LineNum` | numeric |  | Satır numarası |
 | `OrigState` | nvarchar |  | Çıkış ili |
@@ -1070,7 +1097,7 @@ Müşterinin banka hesapları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCIN`, `BankConstantSymbol`, `CustPaymentTextCode`, `LvDefaultBank`, `SpecificSymbol`
+> Açıklaması yazılmayan alanlar: `BankCIN`, `CustPaymentTextCode`, `LvDefaultBank`
 
 **Birincil anahtar:** `RecId`
 
@@ -1082,6 +1109,7 @@ Müşterinin banka hesapları
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `BankAccountType` | int |  | Banka hesabı türü |
 | `BankCodeType` | int |  | Banka kodu türü |
+| `BankConstantSymbol` | bigint |  | Sabit sembol (Çekya) |
 | `BankContractAccount` | nvarchar |  | Banka sözleşme hesabı |
 | `BankGroupId` | nvarchar |  | Banka grubu |
 | `BankIBAN` | nvarchar |  | IBAN |
@@ -1100,6 +1128,7 @@ Müşterinin banka hesapları
 | `PhoneLocal` | nvarchar |  | Dahili telefon |
 | `RegistrationNum` | nvarchar |  | Sicil numarası |
 | `SMS` | nvarchar |  | SMS numarası |
+| `SpecificSymbol` | nvarchar |  | Özel sembol (Çekya) |
 | `SWIFTNo` | nvarchar |  | SWIFT kodu |
 | `TeleFax` | nvarchar |  | Faks |
 | `Telex` | nvarchar |  | Teleks |
@@ -1138,7 +1167,7 @@ Müşteri ödeme yöntemleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`, `ClassIdIn`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
+> Açıklaması yazılmayan alanlar: `ClassIdIn`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
 
 **Birincil anahtar:** `RecId`
 
@@ -1147,6 +1176,7 @@ Müşteri ödeme yöntemleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AccountType` | int |  | Hesap türü |
+| `BankCustPaymIdTable` | bigint |  | Müşteri ödeme numarası tanımı |
 | `BankTransType` | nvarchar |  | Banka hareket türü |
 | `ClassId` | int |  | Sınıf kimliği |
 | `ClassIdFileAnalyze` | int |  | Dosya çözümleme sınıfı |
@@ -1171,6 +1201,7 @@ Müşteri ödeme yöntemleri
 | `PaymOnInvoice` | int |  | Faturada ödeme bilgisi |
 | `PaymStatus` | int |  | Ödemenin durumu |
 | `PaymSumBy` | int |  | Ödemeleri toplama ölçütü |
+| `PDCClearingPosting` | int |  | Vadeli çek ara hesap kaydı mı? |
 | `TypeOfDraft` | int |  | Senet türü |
 | `DirectDebit` | int |  | Doğrudan borçlandırma |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -1262,7 +1293,7 @@ Yaşlandırmanın şirket bazındaki toplamları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
+> Açıklaması yazılmayan alanlar: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManOldestDebt`, `CredManOverdueAmount`
 
 **Birincil anahtar:** `RecId`
 
@@ -1278,6 +1309,7 @@ Yaşlandırmanın şirket bazındaki toplamları
 | `NumOpenInvoices` | int |  | Açık fatura sayısı |
 | `LastPaymentDate` | datetime |  | Son ödeme tarihi |
 | `LastPaymentAmount` | numeric |  | Son ödeme tutarı |
+| `CredManInCreditControl` | int |  | Kredi kontrolünde bekliyor mu? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1778,7 +1810,7 @@ Müşteri ve satıcının stok kodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ABCCategory`, `SHA256Hash`
+> Açıklaması yazılmayan alanlar: `ABCCategory`
 
 **Birincil anahtar:** `RecId`
 
@@ -1793,6 +1825,7 @@ Müşteri ve satıcının stok kodları
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `ModuleType` | int |  | Modül türü |
+| `SHA256Hash` | nvarchar |  | Kaydı hızlı bulmak için SHA-256 özeti |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1827,7 +1860,7 @@ Alacaklar parametreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AccountConsumption`, `AccountPositions`, `AccountRevenue`, `AdjustmentDateToUse`, `B2BSchemeBankSubmissionDaysFirst`, `B2BSchemeBankSubmissionDaysRecurring`, `BankCustPaymIdTable`, `BillsJournalsValidations`, `CancelPaymentReasonReq`, `CollectionLetterCodeUpdate`, `CollectionLetterIgnoreCreditTransactionCodes`, `CollectionLetterGenerationLevel`, `CollectionsExcludeDisputedTransactions`, `CollectionsGeneralSysEmailId`, `CollectionsOMTeam`, `CollectionsSalespersonSysEmailId`, `CollectionsStatementSysEmailId`, `CollectionsStatRepInterval`, `CollectionsWriteOffLedgerJournalName`, `CollectionsWriteOffReasonTable`, `CollectionsWriteOffSeparateSalesTax`, `Cor1SchemeBankSubmissionDaysFirst`, `Cor1SchemeBankSubmissionDaysRecurring`, `CoreSchemeBankSubmissionDaysFirst`, `CoreSchemeBankSubmissionDaysRecurring`, `CreditCardCostCenterDimensionAttribute`, `CreditCardEstShippingChargeMax`, `CreditCardEstShippingChargeType`, `CreditCardEstShippingChargeValue`, `CreditCardNotes`, `CreditCardPostingAccountType`, `CreditCardPostingBankTransactionType`, `CreditCardPostingLedgerDimension`, `CreditCardPreapprovalLastNoOfDays`, `CreditCardPreAuthorization`, `CreditLimitCheckFreeInvoice`, `CreditLimitCheckSales`, `CreditNoteReasonReq`, `CustInterestCalc`, `CustNameFromVATNum`, `DefaultCust`, `EnableProject`, `InvoiceLinePriority`, `InvoiceReferenceNumberSequenceTable`, `MandateDefaultExpirationMonths`, `MarkOpenInvoiceLine`, `MaximumWaiveDays`, `MCRDefaultDimensionHierarchy`, `MinimumWaiveDays`, `MinRefund`, `PackagingWeightOnInvoice`, `PKWiUCodeRequirement`, `PostingProfileBills`, `PostingProfileBillsEndorsed`, `PostingProfileBillsProtested`, `PostingProfileBillsRemitCollection`, `PostingProfileBillsRemitDiscount`, `ProjLedgerAllowEdit`, `ProrationType`, `ReturnOrdersReasonReq`, `RTax25BadDebtReserveLedgerDimension`, `RTax25ProfitTable`, `RTax25ReceiptPct`, `RTax25UnrealisedExpenseLedgerDimension`, `SalesCycle`, `SpanBillingCodeAcrossInvoices`, `TAMDeductionRequireFullSettle`, `TAMDeductionType`, `TAMRebatePosting`, `TransReversalReasonReq`, `UseFiscalInvoiceAccount`, `UsePriorityOnAutoSettlement`, `UseSettlementPriority`, `FreeTextInvoiceTimezonePreference`, `EnableReturnPostingProfiles`, `CustAgingSnapshotBatchLimit`, `CustTableChangeProposalIsEnabled`, `CustTableChangeProposalDataEntityBehavior`, `DefaultFilterForCustomerTransactions`, `SalesBookFormatMappingID`, `SalesBookAdditionalListFormatMappingID`, `RTax25DebtModel`, `RTax25DebtModelTax`, `EnableSingleLineTaxAdjustment`, `SuppressDepreciationOfPaymentSection`, `CheckForOverlapsAndGaps`, `CustCollectionManagerEnablePerfImprove`
+> Açıklaması yazılmayan alanlar: `AccountConsumption`, `AccountPositions`, `AccountRevenue`, `AdjustmentDateToUse`, `B2BSchemeBankSubmissionDaysFirst`, `B2BSchemeBankSubmissionDaysRecurring`, `BillsJournalsValidations`, `CancelPaymentReasonReq`, `CollectionLetterCodeUpdate`, `CollectionLetterIgnoreCreditTransactionCodes`, `CollectionLetterGenerationLevel`, `CollectionsExcludeDisputedTransactions`, `CollectionsGeneralSysEmailId`, `CollectionsOMTeam`, `CollectionsSalespersonSysEmailId`, `CollectionsStatementSysEmailId`, `CollectionsStatRepInterval`, `CollectionsWriteOffLedgerJournalName`, `CollectionsWriteOffReasonTable`, `CollectionsWriteOffSeparateSalesTax`, `Cor1SchemeBankSubmissionDaysFirst`, `Cor1SchemeBankSubmissionDaysRecurring`, `CoreSchemeBankSubmissionDaysFirst`, `CoreSchemeBankSubmissionDaysRecurring`, `CreditCardCostCenterDimensionAttribute`, `CreditCardEstShippingChargeMax`, `CreditCardEstShippingChargeType`, `CreditCardEstShippingChargeValue`, `CreditCardNotes`, `CreditCardPostingAccountType`, `CreditCardPostingBankTransactionType`, `CreditCardPostingLedgerDimension`, `CreditCardPreapprovalLastNoOfDays`, `CreditCardPreAuthorization`, `CreditLimitCheckFreeInvoice`, `CreditLimitCheckSales`, `CreditNoteReasonReq`, `CustInterestCalc`, `CustNameFromVATNum`, `DefaultCust`, `EnableProject`, `InvoiceLinePriority`, `InvoiceReferenceNumberSequenceTable`, `MandateDefaultExpirationMonths`, `MarkOpenInvoiceLine`, `MaximumWaiveDays`, `MCRDefaultDimensionHierarchy`, `MinimumWaiveDays`, `MinRefund`, `PackagingWeightOnInvoice`, `PKWiUCodeRequirement`, `PostingProfileBills`, `PostingProfileBillsEndorsed`, `PostingProfileBillsProtested`, `PostingProfileBillsRemitCollection`, `PostingProfileBillsRemitDiscount`, `ProjLedgerAllowEdit`, `ProrationType`, `ReturnOrdersReasonReq`, `RTax25BadDebtReserveLedgerDimension`, `RTax25ProfitTable`, `RTax25ReceiptPct`, `RTax25UnrealisedExpenseLedgerDimension`, `SalesCycle`, `SpanBillingCodeAcrossInvoices`, `TAMDeductionRequireFullSettle`, `TAMDeductionType`, `TAMRebatePosting`, `TransReversalReasonReq`, `UsePriorityOnAutoSettlement`, `UseSettlementPriority`, `FreeTextInvoiceTimezonePreference`, `EnableReturnPostingProfiles`, `CustAgingSnapshotBatchLimit`, `CustTableChangeProposalIsEnabled`, `CustTableChangeProposalDataEntityBehavior`, `DefaultFilterForCustomerTransactions`, `SalesBookFormatMappingID`, `SalesBookAdditionalListFormatMappingID`, `RTax25DebtModel`, `RTax25DebtModelTax`, `EnableSingleLineTaxAdjustment`, `SuppressDepreciationOfPaymentSection`, `CheckForOverlapsAndGaps`, `CustCollectionManagerEnablePerfImprove`
 
 **Birincil anahtar:** `RecId`
 
@@ -1840,6 +1873,7 @@ Alacaklar parametreleri
 | `AccountDisc` | int |  | İndirim hesabı |
 | `AutomaticTotalDiscount` | int |  | Toplam indirimi otomatik hesapla |
 | `AutoSettle` | int |  | Otomatik kapatma |
+| `BankCustPaymIdTable` | bigint |  | Müşteri ödeme numarası tanımı |
 | `BudgetSettle` | nvarchar |  | Bütçe kapatıldı |
 | `CashDisc` | int |  | Nakit indirimi |
 | `CashDiscForCreditNote` | int |  | Alacak dekontunda nakit indirimi |
@@ -1867,6 +1901,7 @@ Alacaklar parametreleri
 | `PrenotificationDaysRecurring` | int |  | Sonraki ön bildirim süresi (gün) |
 | `PrepaymentPostingProfile` | nvarchar |  | Avans kayıt profili |
 | `TaxOnPrepayment` | int |  | Avansta vergi |
+| `UseFiscalInvoiceAccount` | int |  | Mali fatura hesabı mı kullanılsın? |
 | `MCREnablePriceDetails` | int |  | Fiyat ayrıntılarını aç |
 | `EnableCancelPostingProfiles` | int |  | İptal edilen kayıt profillerini kullan |
 | `EditCashDiscountsWhenDueDateChanged` | int |  | Vade değişince nakit indirimini de değiştir |

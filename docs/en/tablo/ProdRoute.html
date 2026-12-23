@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdRoute table: Operations of a production order | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProdRoute: Operations of a production order. Descriptions and types of its 40 fields: SetUpCategoryId, AccError, BackorderStatus, CalcProc, CalcQty, CalcSetUp.">
+<meta name="description" content="Dynamics 365 table ProdRoute: Operations of a production order. Descriptions and types of its 49 fields: SetUpCategoryId, AccError, BackorderStatus, CalcProc, CalcQty, CalcSetUp.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRoute.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRoute.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRoute.html">
@@ -18,7 +18,6 @@
 <h1><code>ProdRoute</code> table</h1>
 <p>Operations of a production order. Part of the Production module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ExecutedProcess</code>, <code>ExecutedSetup</code>, <code>JobIdProcess</code>, <code>JobIdSetup</code>, <code>OprStartedUp</code>, <code>OverlapQty</code>, <code>PhantomBOMFactor</code>, <code>RouteOprRefRecId</code>, <code>SkipJobCreation</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,10 +30,14 @@
 <tr><td><code>ConstantReleased</code></td><td>Constant released</td><td>int</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>ErrorPct</code></td><td>Error percent</td><td>numeric</td></tr>
+<tr><td><code>ExecutedProcess</code></td><td>Percentage of the process time completed</td><td>numeric</td></tr>
+<tr><td><code>ExecutedSetup</code></td><td>Percentage of the setup time completed</td><td>numeric</td></tr>
 <tr><td><code>Formula</code></td><td>Formula</td><td>int</td></tr>
 <tr><td><code>FormulaFactor1</code></td><td>Formula factor 1</td><td>numeric</td></tr>
 <tr><td><code>FromDate</code></td><td>From date</td><td>datetime</td></tr>
 <tr><td><code>FromTime</code></td><td>From time</td><td>int</td></tr>
+<tr><td><code>JobIdProcess</code></td><td>Process job ID</td><td>nvarchar</td></tr>
+<tr><td><code>JobIdSetup</code></td><td>Setup job ID</td><td>nvarchar</td></tr>
 <tr><td><code>JobPayType</code></td><td>Job pay type</td><td>int</td></tr>
 <tr><td><code>Level</code></td><td>Level</td><td>int</td></tr>
 <tr><td><code>LinkType</code></td><td>Link type</td><td>int</td></tr>
@@ -43,6 +46,9 @@
 <tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
 <tr><td><code>OprNumNext</code></td><td>Operation number next</td><td>int</td></tr>
 <tr><td><code>OprPriority</code></td><td>Operation priority</td><td>int</td></tr>
+<tr><td><code>OprStartedUp</code></td><td>Operation started</td><td>int</td></tr>
+<tr><td><code>OverlapQty</code></td><td>Overlap quantity</td><td>numeric</td></tr>
+<tr><td><code>PhantomBOMFactor</code></td><td>Phantom BOM factor</td><td>numeric</td></tr>
 <tr><td><code>ProcessCategoryId</code></td><td>Process category ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProcessPerQty</code></td><td>Process per quantity</td><td>numeric</td></tr>
 <tr><td><code>ProcessTime</code></td><td>Process time</td><td>numeric</td></tr>
@@ -52,6 +58,7 @@
 <tr><td><code>QueueTimeAfter</code></td><td>Queue time after</td><td>numeric</td></tr>
 <tr><td><code>QueueTimeBefore</code></td><td>Queue time before</td><td>numeric</td></tr>
 <tr><td><code>RouteGroupId</code></td><td>Route group ID</td><td>nvarchar</td></tr>
+<tr><td><code>RouteOprRefRecId</code></td><td>Route operation it came from</td><td>bigint</td></tr>
 <tr><td><code>RouteType</code></td><td>Route type</td><td>int</td></tr>
 <tr><td><code>SetupTime</code></td><td>Setup time</td><td>numeric</td></tr>
 <tr><td><code>ToDate</code></td><td>To date</td><td>datetime</td></tr>
@@ -60,6 +67,7 @@
 <tr><td><code>TransferBatch</code></td><td>Transfer batch</td><td>numeric</td></tr>
 <tr><td><code>TranspTime</code></td><td>Transp time</td><td>numeric</td></tr>
 <tr><td><code>WrkCtrIdCost</code></td><td>Resource ID cost</td><td>nvarchar</td></tr>
+<tr><td><code>SkipJobCreation</code></td><td>Do not create jobs</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

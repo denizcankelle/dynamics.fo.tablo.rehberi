@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInvoiceTrans tablosu: Müşteri faturası satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustInvoiceTrans tablosu: Müşteri faturası satırları. 91 alanın Türkçe açıklaması ve tipi: SalesId, TaxGroup, InterCompanyInventTransId, AssetBookId, AssetId, BillingCode.">
+<meta name="description" content="Dynamics 365 CustInvoiceTrans tablosu: Müşteri faturası satırları. 95 alanın Türkçe açıklaması ve tipi: SalesId, TaxGroup, InterCompanyInventTransId, AssetBookId, AssetId, BillingCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>CustInvoiceTrans</code> tablosu</h1>
 <p>Müşteri faturası satırları. Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>IntrastatDispatchId</code>, <code>IntrastatCommodity</code>, <code>OLAPCostValue</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -41,7 +40,9 @@
 <tr><td><code>DiscAmount</code></td><td>İndirim tutarı</td><td>numeric</td></tr>
 <tr><td><code>DiscPercent</code></td><td>İndirim yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>DlvDate</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventQty</code></td><td>Stok miktarı</td><td>numeric</td></tr>
 <tr><td><code>InventRefId</code></td><td>Referans belge numarası</td><td>nvarchar</td></tr>
@@ -50,6 +51,7 @@
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
 <tr><td><code>InvoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
@@ -66,6 +68,7 @@
 <tr><td><code>MultiLnPercent</code></td><td>Çok satırlı indirim yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>numberSequenceGroup</code></td><td>Numara serisi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>OLAPCostValue</code></td><td>Analiz için hesaplanan maliyet</td><td>numeric</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
 <tr><td><code>OrigSalesId</code></td><td>Asıl satış siparişi</td><td>nvarchar</td></tr>
 <tr><td><code>OrigState</code></td><td>Çıkış ili</td><td>nvarchar</td></tr>

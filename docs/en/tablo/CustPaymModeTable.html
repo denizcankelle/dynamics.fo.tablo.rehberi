@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustPaymModeTable table: Customer methods of payment | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustPaymModeTable: Customer methods of payment. Descriptions and types of its 29 fields: AccountType, BankTransType, ClassId, ClassIdFileAnalyze, ClassIdRemittance, ClassIdReturn.">
+<meta name="description" content="Dynamics 365 table CustPaymModeTable: Customer methods of payment. Descriptions and types of its 31 fields: AccountType, BankCustPaymIdTable, BankTransType, ClassId, ClassIdFileAnalyze, ClassIdRemittance.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPaymModeTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPaymModeTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPaymModeTable.html">
@@ -18,11 +18,12 @@
 <h1><code>CustPaymModeTable</code> table</h1>
 <p>Customer methods of payment. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankCustPaymIdTable</code>, <code>ClassIdIn</code>, <code>PDCClearingPosting</code>, <code>ERFormatMappingID</code>, <code>UseGERConfiguration</code>, <code>ERModelMappingTable</code>, <code>UseGERImport</code></p>
+<p class="not">Fields without a description: <code>ClassIdIn</code>, <code>ERFormatMappingID</code>, <code>UseGERConfiguration</code>, <code>ERModelMappingTable</code>, <code>UseGERImport</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountType</code></td><td>Account type</td><td>int</td></tr>
+<tr><td><code>BankCustPaymIdTable</code></td><td>Customer payment ID setup</td><td>bigint</td></tr>
 <tr><td><code>BankTransType</code></td><td>Bank transaction type</td><td>nvarchar</td></tr>
 <tr><td><code>ClassId</code></td><td>Class ID</td><td>int</td></tr>
 <tr><td><code>ClassIdFileAnalyze</code></td><td>Class ID file analyze</td><td>int</td></tr>
@@ -47,6 +48,7 @@
 <tr><td><code>PaymOnInvoice</code></td><td>Payment on invoice</td><td>int</td></tr>
 <tr><td><code>PaymStatus</code></td><td>Payment status</td><td>int</td></tr>
 <tr><td><code>PaymSumBy</code></td><td>Payment sum by</td><td>int</td></tr>
+<tr><td><code>PDCClearingPosting</code></td><td>Postdated check clearing posting</td><td>int</td></tr>
 <tr><td><code>TypeOfDraft</code></td><td>Type of draft</td><td>int</td></tr>
 <tr><td><code>DirectDebit</code></td><td>Direct debit</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

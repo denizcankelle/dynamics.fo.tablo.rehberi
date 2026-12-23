@@ -42,7 +42,7 @@ Sales order header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `PdsRebateProgramTMAGroup`, `ASOHOrderClass`, `CredManExcludeSalesOrder`, `CredManReleasedFromCreditControl`, `CredManRejected`, `CredManInCreditControl`, `DOMIterations`, `DOMProcessed`, `DOMProcessedDateTime`, `DOMIgnore`, `DOMExceptionType`, `RevRecFollowOriginalPricingMethod`, `RevRecLatestReverseJournal`, `RevRecMultipleSOReallocation`
+> Fields without a description: `EInvoiceLineSpec`
 
 **Primary key:** `RecId`
 
@@ -88,6 +88,7 @@ Sales order header
 | `DlvReason` | nvarchar |  | Delivery reason |
 | `DlvTerm` | nvarchar |  | Delivery terms |
 | `DocumentStatus` | int |  | Document status |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `Email` | nvarchar |  | Email |
 | `EndDisc` | nvarchar |  | End discount |
 | `EnterpriseNumber` | nvarchar |  | Enterprise number |
@@ -128,6 +129,7 @@ Sales order header
 | `PaymSpec` | nvarchar |  | Payment spec |
 | `PdsBatchAttribAutoRes` | int |  | Batch attribute automatic reservation |
 | `PdsCustRebateGroupId` | nvarchar |  | Customer rebate group ID |
+| `PdsRebateProgramTMAGroup` | nvarchar |  | Rebate program group |
 | `Port` | nvarchar |  | Port |
 | `PostingProfile` | nvarchar |  | Posting profile |
 | `PriceGroupId` | nvarchar |  | Price group ID |
@@ -188,9 +190,22 @@ Sales order header
 | `AccountingDistributionTemplate` | bigint |  | Accounting distribution template |
 | `FundingSource` | bigint |  | Funding source |
 | `ReportingCurrencyFixedExchRate` | numeric |  | Reporting currency fixed exchange rate |
+| `ASOHOrderClass` | nvarchar |  | Order class |
+| `CredManExcludeSalesOrder` | int |  | Exclude the sales order from credit control |
+| `CredManReleasedFromCreditControl` | int |  | Released from credit control |
+| `CredManRejected` | int |  | Rejected by credit control |
 | `CredManId` | nvarchar |  | Credit management ID |
+| `CredManInCreditControl` | int |  | Held in credit control |
+| `DOMIterations` | int |  | Distributed order management: number of runs |
+| `DOMProcessed` | int |  | Distributed order management: processed |
+| `DOMProcessedDateTime` | datetime |  | Distributed order management: time processed |
+| `DOMIgnore` | int |  | Ignored by distributed order management |
+| `DOMExceptionType` | int |  | Distributed order management: exception type |
+| `RevRecFollowOriginalPricingMethod` | int |  | Follow the original pricing method in revenue allocation |
 | `RevRecContractEndDate` | datetime |  | Revenue recognition contract end date |
 | `RevRecContractStartDate` | datetime |  | Revenue recognition contract start date |
+| `RevRecLatestReverseJournal` | bigint |  | Latest revenue reversal journal |
+| `RevRecMultipleSOReallocation` | int |  | Revenue reallocation across several orders |
 | `RevRecReallocationId` | nvarchar |  | Revenue recognition reallocation ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -235,8 +250,6 @@ Sales order lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `PSAContractLineNum`, `IntrastatCommodity`, `SkipDefaultingSourcingVendor`, `SkipIntercompanyPurchOrderAccountingDistribution`, `BillSchProrate`, `BillSchIsActualDate`, `BillSchPercent`, `BillSchFrequency`, `BillSchRenewable`, `BillSchRenewalDate`, `BillSchNumberOfInstallments`, `DOMIterations`, `DOMProcessed`, `DOMProcessedDateTime`, `DOMRecVersion`, `DOMIgnore`, `DOMExceptionType`, `BillSchRevRecArrears`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -267,6 +280,7 @@ Sales order lines
 | `DeliveryType` | int |  | Delivery type |
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvTerm` | nvarchar |  | Delivery terms |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `ExpectedRetQty` | numeric |  | Expected return quantity |
 | `ExternalItemId` | nvarchar |  | External item ID |
 | `InterCompanyInventTransId` | nvarchar |  | Intercompany lot ID |
@@ -314,6 +328,7 @@ Sales order lines
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjLinePropertyId` | nvarchar |  | Project line property ID |
 | `ProjTransId` | nvarchar |  | Project transaction ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAProjProposalInventQty` | numeric |  | Project proposal inventory quantity |
 | `PSAProjProposalQty` | numeric |  | Project proposal quantity |
 | `PurchorderFormNum` | nvarchar |  | Purchase order form number |
@@ -367,6 +382,7 @@ Sales order lines
 | `TransactionCode` | nvarchar |  | Transaction code |
 | `Transport` | nvarchar |  | Transport |
 | `UnderDeliveryPct` | numeric |  | Under delivery percent |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
 | `OrigStateId` | nvarchar |  | Original state ID |
 | `QuantityErrorCorrectionMethods` | varbinary |  | Quantity error correction methods |
@@ -376,6 +392,8 @@ Sales order lines
 | `SourcingInventLocationId` | nvarchar |  | Sourcing warehouse ID |
 | `SourcingVendAccount` | nvarchar |  | Sourcing vendor account |
 | `SourcingOrigin` | int |  | Sourcing origin |
+| `SkipDefaultingSourcingVendor` | int |  | Do not default the sourcing vendor |
+| `SkipIntercompanyPurchOrderAccountingDistribution` | int |  | Skip accounting distribution of the intercompany order |
 | `LineCreationSequenceNumber` | int |  | Line creation sequence number |
 | `SyncPurchLine` | int |  | Sync purchase line |
 | `SyncIntercompanyPurchLine` | int |  | Sync intercompany purchase line |
@@ -387,6 +405,19 @@ Sales order lines
 | `McrMarginPercent` | numeric |  | Margin percent |
 | `McrMarginUpdated` | int |  | Margin updated |
 | `SalesSalesOrderCreationMethod` | int |  | Sales order creation method |
+| `BillSchProrate` | int |  | Prorate the billing schedule |
+| `BillSchIsActualDate` | int |  | Use actual dates in the billing schedule |
+| `BillSchPercent` | int |  | Billing schedule percentage |
+| `BillSchFrequency` | int |  | Billing frequency |
+| `BillSchRenewable` | int |  | Billing schedule renewable |
+| `BillSchRenewalDate` | datetime |  | Billing schedule renewal date |
+| `BillSchNumberOfInstallments` | int |  | Number of payment |
+| `DOMIterations` | int |  | Distributed order management: number of runs |
+| `DOMProcessed` | int |  | Distributed order management: processed |
+| `DOMProcessedDateTime` | datetime |  | Distributed order management: time processed |
+| `DOMRecVersion` | int |  | Distributed order management: record version |
+| `DOMIgnore` | int |  | Ignored by distributed order management |
+| `DOMExceptionType` | int |  | Distributed order management: exception type |
 | `RevRecRevenueScheduleID` | nvarchar |  | Revenue recognition revenue schedule ID |
 | `RevRecOccurrences` | int |  | Revenue recognition occurrences |
 | `RevRecBundle` | int |  | Revenue recognition bundle |
@@ -405,6 +436,7 @@ Sales order lines
 | `RevRecBundleSalesPrice` | numeric |  | Revenue recognition bundle sales price |
 | `RevRecBundleSalesStatus` | int |  | Revenue recognition bundle sales status |
 | `RevRecBundleMainParent` | nvarchar |  | Revenue recognition bundle main parent |
+| `BillSchRevRecArrears` | int |  | Recognize revenue in arrears |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -443,7 +475,7 @@ Sales quotation header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationFollowupActivity`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
+> Fields without a description: `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `ServiceId`
 
 **Primary key:** `RecId`
 
@@ -457,6 +489,7 @@ Sales quotation header
 | `AddressRefTableId` | int |  | Address reference table ID |
 | `BankDocumentType` | int |  | Bank document type |
 | `BusRelAccount` | nvarchar |  | Bus rel account |
+| `CallListID` | nvarchar |  | Call list |
 | `CampaignId` | nvarchar |  | Campaign ID |
 | `CashDisc` | nvarchar |  | Cash discount |
 | `CashDiscPercent` | numeric |  | Cash discount percent |
@@ -477,6 +510,9 @@ Sales quotation header
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvReason` | nvarchar |  | Delivery reason |
 | `DlvTerm` | nvarchar |  | Delivery terms |
+| `DocuConclusion` | nvarchar |  | Document conclusion |
+| `DocuIntro` | nvarchar |  | Document introduction |
+| `DocuTitle` | nvarchar |  | Document title |
 | `Email` | nvarchar |  | Email |
 | `EndDisc` | nvarchar |  | End discount |
 | `EnterpriseNumber` | nvarchar |  | Enterprise number |
@@ -499,6 +535,7 @@ Sales quotation header
 | `MultiLineDisc` | nvarchar |  | Multi line discount |
 | `NumberSequenceGroup` | nvarchar |  | Number sequence group |
 | `OpportunityId` | nvarchar |  | Opportunity ID |
+| `OrigQuotationId` | nvarchar |  | Original quotation ID |
 | `Payment` | nvarchar |  | Terms of payment |
 | `PaymMode` | nvarchar |  | Payment mode |
 | `PaymSpec` | nvarchar |  | Payment spec |
@@ -509,7 +546,9 @@ Sales quotation header
 | `ProjInvoiceProjId` | nvarchar |  | Project invoice project ID |
 | `PSASchedCalendarId` | nvarchar |  | Scheduled calendar ID |
 | `PSASchedIgnoreCalendar` | int |  | Scheduled ignore calendar |
+| `QuotationCategory` | nvarchar |  | Quotation category |
 | `QuotationExpiryDate` | datetime |  | Quotation expiry date |
+| `QuotationFollowupActivity` | nvarchar |  | Quotation follow-up activity |
 | `QuotationFollowUpDate` | datetime |  | Quotation follow up date |
 | `QuotationName` | nvarchar |  | Quotation name |
 | `QuotationStatus` | int |  | Quotation status |
@@ -528,10 +567,13 @@ Sales quotation header
 | `SystemEntryChangePolicy` | bigint |  | System entry change policy |
 | `SystemEntrySource` | int |  | System entry source |
 | `TaxGroup` | nvarchar |  | Tax group |
+| `TemplateActive` | int |  | Template active |
 | `TemplateGroupId` | nvarchar |  | Template group ID |
 | `TemplateName` | nvarchar |  | Template name |
 | `Touched` | int |  | Touched |
 | `TransactionCode` | nvarchar |  | Transaction code |
+| `TransferredToForecast` | int |  | Transferred to the forecast |
+| `TransferredToItemReq` | int |  | Transferred to item requirements |
 | `Transport` | nvarchar |  | Transport |
 | `URL` | nvarchar |  | URL |
 | `VATNum` | nvarchar |  | VAT number |
@@ -572,8 +614,6 @@ Sales quotation header
 Sales quotation lines
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `NewSalesPrice`, `NewTotalContributionRatio`, `OrigCostPrice`, `ProjActivity`, `Transferred2Forecast`, `Transferred2ItemReq`, `Transferred2Journal`, `IntrastatCommodity`, `SkipDefaultingCostPrice`, `SkipDefaultingSalesPrice`
 
 **Primary key:** `RecId`
 
@@ -624,9 +664,12 @@ Sales quotation lines
 | `MultiLnDisc` | numeric |  | Multi line discount |
 | `MultiLnPercent` | numeric |  | Multi line percent |
 | `Name` | nvarchar |  | Name |
+| `NewSalesPrice` | numeric |  | New sales price |
+| `NewTotalContributionRatio` | numeric |  | New total contribution ratio |
 | `OffsetAccountType` | int |  | Offset account type |
 | `OffsetLedgerDimension` | bigint |  | Offset account |
 | `OffsetTxt` | nvarchar |  | Offset text |
+| `OrigCostPrice` | numeric |  | Original cost price |
 | `OverDeliveryPct` | numeric |  | Over delivery percent |
 | `PackingUnit` | nvarchar |  | Packing unit |
 | `PackingUnitQty` | numeric |  | Packing unit quantity |
@@ -636,6 +679,7 @@ Sales quotation lines
 | `Port` | nvarchar |  | Port |
 | `PriceCalcId` | nvarchar |  | Price calculation ID |
 | `PriceUnit` | numeric |  | Price unit |
+| `ProjActivity` | nvarchar |  | Project activity |
 | `ProjCategoryId` | nvarchar |  | Project category ID |
 | `ProjDescription` | nvarchar |  | Project description |
 | `ProjectResource` | bigint |  | Project resource |
@@ -669,13 +713,19 @@ Sales quotation lines
 | `TaxItemGroup` | nvarchar |  | Tax item group |
 | `TransactionCode` | nvarchar |  | Transaction code |
 | `TransDate` | datetime |  | Transaction date |
+| `Transferred2Forecast` | int |  | Transferred to the forecast |
+| `Transferred2ItemReq` | int |  | Transferred to item requirements |
+| `Transferred2Journal` | int |  | Transferred to a journal |
 | `Transport` | nvarchar |  | Transport |
 | `UnderDeliveryPct` | numeric |  | Under delivery percent |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
 | `OrigStateId` | nvarchar |  | Original state ID |
 | `LineCreationSequenceNumber` | int |  | Line creation sequence number |
 | `SkipDeliveryScheduleUpdate` | int |  | Skip delivery schedule update |
 | `SkipAssignInventTransId` | int |  | Skip assign lot ID |
+| `SkipDefaultingCostPrice` | int |  | Do not default the cost price |
+| `SkipDefaultingSalesPrice` | int |  | Do not default the sales price |
 | `QuantityErrorCorrectionMethods` | varbinary |  | Quantity error correction methods |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -790,8 +840,6 @@ Lines of a sent quotation
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `origQuotationId`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -829,6 +877,7 @@ Lines of a sent quotation
 | `Name` | nvarchar |  | Name |
 | `OffsetAccountType` | int |  | Offset account type |
 | `OffsetTxt` | nvarchar |  | Offset text |
+| `origQuotationId` | nvarchar |  | Original quotation ID |
 | `OrigSalesId` | nvarchar |  | Original sales ID |
 | `PdsCWQty` | numeric |  | Catch weight quantity |
 | `PriceUnit` | numeric |  | Price unit |
@@ -1013,8 +1062,6 @@ Sales packing slip header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1023,8 +1070,11 @@ Sales packing slip header
 |---|---|---|---|
 | `OrderAccount` | nvarchar |  | Order account (the party that ordered) |
 | `BillOfLadingId` | nvarchar |  | Bill of lading ID |
+| `BOLAddress` | nvarchar |  | Address on the bill of lading |
 | `BOLCarrierName` | nvarchar |  | BOL carrier name |
 | `BOLFreightedBy` | int |  | BOL freighted by |
+| `BOLPackageAppearance` | nvarchar |  | Package appearance on the bill of lading |
+| `Compiler` | bigint |  | Compiled by |
 | `ContactPersonId` | nvarchar |  | Contact person ID |
 | `CustomerRef` | nvarchar |  | Customer reference |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
@@ -1042,6 +1092,7 @@ Sales packing slip header
 | `InterCompanyPosted` | int |  | Intercompany posted |
 | `InterCompanyPurchId` | nvarchar |  | Intercompany purchase ID |
 | `InternalPackingSlipId` | nvarchar |  | Internal packing slip number |
+| `IntrastatDispatch` | nvarchar |  | Intrastat dispatch number |
 | `inventLocationId` | nvarchar |  | Warehouse ID |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoicePostalAddress` | bigint |  | Invoice postal address |
@@ -1065,8 +1116,13 @@ Sales packing slip header
 | `ShipCarrierAccount` | nvarchar |  | Carrier account |
 | `ShipCarrierBlindShipment` | int |  | Carrier blind shipment |
 | `ShipCarrierDeliveryContact` | nvarchar |  | Carrier delivery contact |
+| `ShipCarrierEmail` | nvarchar |  | Carrier e-mail |
 | `ShipCarrierId` | nvarchar |  | Carrier ID |
+| `ShipCarrierPhone` | nvarchar |  | Carrier phone |
 | `SourceDocumentHeader` | bigint |  | Source document header |
+| `TransportationDeliveryContractor` | bigint |  | Transport contractor |
+| `TransportationDeliveryLoader` | bigint |  | Loader |
+| `TransportationDeliveryOwner` | bigint |  | Owner of the goods |
 | `TransportationDocument` | bigint |  | Transportation document |
 | `Volume` | numeric |  | Volume |
 | `Weight` | numeric |  | Weight |
@@ -1094,8 +1150,6 @@ Sales packing slip lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IntrastatDispatchId`, `IntrastatCommodity`, `SalesLineShippingDateConfirmed`, `SalesLineShippingDateRequested`, `StatValueMST`, `ParmLine`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1113,6 +1167,7 @@ Sales packing slip lines
 | `ExternalItemId` | nvarchar |  | External item ID |
 | `FullyMatched` | int |  | Fully matched |
 | `InterCompanyInventTransId` | nvarchar |  | Intercompany lot ID |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `inventQty` | numeric |  | Inventory quantity |
 | `InventRefId` | nvarchar |  | Inventory reference ID |
@@ -1120,6 +1175,7 @@ Sales packing slip lines
 | `InventRefType` | int |  | Inventory reference type |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `InvoiceTransRefRecId` | bigint |  | Invoice transaction record reference |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `ItemId` | nvarchar |  | Item number |
 | `LineHeader` | nvarchar |  | Line header |
 | `LineNum` | numeric |  | Line number |
@@ -1140,16 +1196,20 @@ Sales packing slip lines
 | `SalesCategory` | bigint |  | Sales category |
 | `SalesGroup` | nvarchar |  | Sales group |
 | `SalesId` | nvarchar |  | Sales ID |
+| `SalesLineShippingDateConfirmed` | datetime |  | Confirmed ship date of the sales line |
+| `SalesLineShippingDateRequested` | datetime |  | Requested ship date of the sales line |
 | `SalesUnit` | nvarchar |  | Sales unit |
 | `Scrap` | int |  | Scrap |
 | `SourceDocumentLine` | bigint |  | Source document line |
 | `StatProcId` | nvarchar |  | Statistics process ID |
+| `StatValueMST` | numeric |  | Statistical value in the accounting currency |
 | `StockedProduct` | int |  | Stocked product |
 | `TransactionCode` | nvarchar |  | Transaction code |
 | `Transport` | nvarchar |  | Transport |
 | `ValueMST` | numeric |  | Value (company currency) |
 | `Weight` | numeric |  | Weight |
 | `ItemCodeId` | nvarchar |  | Item code ID |
+| `ParmLine` | bigint |  | Posting parameter line |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1370,7 +1430,7 @@ Sales parameters
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ApplySmartRoundingAfterConversion`, `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `BillOfLading`, `BOLfreightChargeTerms`, `BOLfreightCounted`, `BOLlanguageId`, `BOLtrailerLoaded`, `CancelSales`, `CustQuotationTypeId`, `DeleteHeading`, `DeleteLine`, `DeliveryDateUpdateInLines`, `EmplPhoneTypeId`, `EPSalesOriginId`, `LeadTimeSalesDefault`, `MCRAcceptableSalesMargin`, `MCRAllowOutOfBalance`, `MCRCheckHoldNumberOfDays`, `MCRCheckHoldThresholdAmt`, `MCRCopyNotes`, `MCRDefQuoteConvHoldCode`, `MCRHoldCodeNoteType`, `MCRHoldOrderDisplayColor`, `MCROverpaidReviewThreshold`, `MCROverUnderPaymentPrompt`, `MCRPickStagingUseReservation`, `MCRPromptForItemList`, `MCRQuestionableSalesMargin`, `MCRUnderpaidReviewThreshold`, `OrderBatchTaskSize`, `OrderEntryStatistics`, `PickinglistDefaultLanguage`, `PickRouteStatusOnUpdate`, `PrePrintLevelShippingLabel`, `QuotationNumOfDaysExpiryDate`, `QuotationNumOfDaysFollowUpDate`, `ReduceInvoice`, `ReducePackingSlip`, `ReducePickingList`, `ReturnPeriodOfValidity`, `ShippingStat`, `SplitDeliveryConfirmation`, `SplitDeliveryInvoice`, `SplitDeliveryPackingSlip`, `SplitDeliveryPickingList`, `SplitSiteInvoice`, `SplitSitePackingSlip`, `SplitSitePickingList`, `TransportationDocumentOnPackingSlip`, `UseSettleExchRate`, `ValidDays`, `DocumentTimezonePreference`, `InvoiceTimezonePreference`, `PackingSlipTimezonePreference`, `ERFormatMappingSalesInvoice`, `ERFormatMappingSalesCreditNote`, `ERFormatMappingProjectInvoice`, `ERFormatMappingProjectCreditNote`, `ERFormatMappingCollection`, `DeferDirectDeliveryCreation`, `CheckMultipleWareHouses`, `ASOHDefaultCheck`, `ASOHMandatoryCheck`, `ASOHMandatoryHold`, `ASOHHoldsControl`
+> Fields without a description: `ApplySmartRoundingAfterConversion`, `BillOfLading`, `BOLfreightChargeTerms`, `BOLfreightCounted`, `BOLlanguageId`, `BOLtrailerLoaded`, `CancelSales`, `CustQuotationTypeId`, `DeleteHeading`, `DeleteLine`, `DeliveryDateUpdateInLines`, `EmplPhoneTypeId`, `EPSalesOriginId`, `LeadTimeSalesDefault`, `MCRAcceptableSalesMargin`, `MCRAllowOutOfBalance`, `MCRCheckHoldNumberOfDays`, `MCRCheckHoldThresholdAmt`, `MCRCopyNotes`, `MCRDefQuoteConvHoldCode`, `MCRHoldCodeNoteType`, `MCRHoldOrderDisplayColor`, `MCROverpaidReviewThreshold`, `MCROverUnderPaymentPrompt`, `MCRPickStagingUseReservation`, `MCRPromptForItemList`, `MCRQuestionableSalesMargin`, `MCRUnderpaidReviewThreshold`, `OrderEntryStatistics`, `PickinglistDefaultLanguage`, `PickRouteStatusOnUpdate`, `PrePrintLevelShippingLabel`, `QuotationNumOfDaysExpiryDate`, `QuotationNumOfDaysFollowUpDate`, `ReduceInvoice`, `ReducePackingSlip`, `ReducePickingList`, `ReturnPeriodOfValidity`, `ShippingStat`, `SplitDeliveryConfirmation`, `SplitDeliveryInvoice`, `SplitDeliveryPackingSlip`, `SplitDeliveryPickingList`, `SplitSiteInvoice`, `SplitSitePackingSlip`, `SplitSitePickingList`, `TransportationDocumentOnPackingSlip`, `UseSettleExchRate`, `ValidDays`, `DocumentTimezonePreference`, `InvoiceTimezonePreference`, `PackingSlipTimezonePreference`, `ERFormatMappingSalesInvoice`, `ERFormatMappingSalesCreditNote`, `ERFormatMappingProjectInvoice`, `ERFormatMappingProjectCreditNote`, `ERFormatMappingCollection`, `DeferDirectDeliveryCreation`, `CheckMultipleWareHouses`, `ASOHDefaultCheck`, `ASOHMandatoryCheck`, `ASOHMandatoryHold`, `ASOHHoldsControl`
 
 **Primary key:** `RecId`
 
@@ -1379,6 +1439,12 @@ Sales parameters
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AccesLevelInvoiced` | int |  | Acces level invoiced |
+| `ATPApplyDemandTimeFence` | int |  | ATP delayed demand offset in days |
+| `ATPApplySupplyTimeFence` | int |  | ATP delayed supply offset in days |
+| `ATPBackwardDemandTimeFence` | int |  | ATP backward demand time fence in days |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP backward supply time fence in days |
+| `ATPInclPlannedOrders` | int |  | Include planned orders in ATP |
+| `ATPTimeFence` | int |  | Available-to-promise (ATP) time fence in days |
 | `BOLcarrierName` | nvarchar |  | BOL carrier name |
 | `BOLFreightedBy` | int |  | BOL freighted by |
 | `Delivery2Invoice` | nvarchar |  | Delivery 2 invoice |
@@ -1391,6 +1457,7 @@ Sales parameters
 | `MarkupHeading` | int |  | Markup heading |
 | `MarkupLine` | int |  | Markup line |
 | `MCREnableMarginAlert` | int |  | Enable margin alert |
+| `OrderBatchTaskSize` | int |  | Order batch task size |
 | `OrderType` | int |  | Order type |
 | `OverDelivery` | int |  | Over delivery |
 | `PdsBatchAttribAutoRes` | int |  | Batch attribute automatic reservation |
@@ -1613,7 +1680,7 @@ Delivery terms
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IntrastatCode`, `ShipCarrierApplyFreeMinimum`, `ShipCarrierFreeMinimum`, `ShipCarrierFreightApplied`, `TaxLocationRole`, `FreightChargeTerm`
+> Fields without a description: `ShipCarrierApplyFreeMinimum`, `ShipCarrierFreeMinimum`, `ShipCarrierFreightApplied`, `TaxLocationRole`, `FreightChargeTerm`
 
 **Primary key:** `RecId`
 
@@ -1622,6 +1689,7 @@ Delivery terms
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `Code` | nvarchar |  | Code |
+| `IntrastatCode` | nvarchar |  | Intrastat code |
 | `Txt` | nvarchar |  | Description text |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

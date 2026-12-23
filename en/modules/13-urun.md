@@ -54,8 +54,6 @@ Product master (shared by all companies)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `PdsCWProduct`, `EngChgProductOwnerId`, `EngChgProductType`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -64,9 +62,12 @@ Product master (shared by all companies)
 |---|---|---|---|
 | `DisplayProductNumber` | nvarchar |  | Product number |
 | `InstanceRelationType` | bigint |  | Table number of the actual (derived) record |
+| `PdsCWProduct` | int |  | Catch weight product |
 | `ProductType` | int |  | Product type |
 | `SearchName` | nvarchar |  | Name alias |
 | `ServiceType` | int |  | Service type |
+| `EngChgProductOwnerId` | nvarchar |  | Engineering product owner |
+| `EngChgProductType` | bigint |  | Engineering product type |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## EcoResProductTranslation
@@ -523,7 +524,7 @@ Released product (item master by company)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `FiscalLIFOAvoidCalc`, `FiscalLIFONormalValue`, `FiscalLIFONormalValueCalc`, `IntrastatCommodity`, `IntrastatExclude`, `MCRPackedExtensions`, `TaxPackagingQty`, `Intracode`, `IntrastatChargePerKg`, `HMIMIndicator`, `COODualUseProduct`, `COODualUseCode`, `PreventPhysicalDimensionSync`
+> Fields without a description: `IntrastatExclude`, `IntrastatChargePerKg`
 
 **Primary key:** `RecId`
 
@@ -555,17 +556,22 @@ Released product (item master by company)
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Density` | numeric |  | Density |
 | `Depth` | numeric |  | Depth |
+| `FiscalLIFOAvoidCalc` | int |  | Leave out of the fiscal LIFO calculation |
+| `FiscalLIFONormalValue` | numeric |  | Fiscal LIFO normal value |
+| `FiscalLIFONormalValueCalc` | int |  | Fiscal LIFO normal value calculation |
 | `ForecastDMPInclude` | int |  | Forecast DMP include |
 | `grossDepth` | numeric |  | Gross depth |
 | `grossHeight` | numeric |  | Gross height |
 | `grossWidth` | numeric |  | Gross width |
 | `Height` | numeric |  | Height |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `InventFiscalLIFOGroup` | bigint |  | Inventory fiscal LIFO group |
 | `ItemBuyerGroupId` | nvarchar |  | Item buyer group ID |
 | `ItemDimCostPrice` | int |  | Item dim cost price |
 | `ItemPriceToleranceGroupId` | nvarchar |  | Item price tolerance group ID |
 | `ItemType` | int |  | Item type |
 | `MatchingPolicy` | int |  | Matching policy |
+| `MCRPackedExtensions` | varbinary |  | Call center extension data (packed) |
 | `NameAlias` | nvarchar |  | Name alias |
 | `NetWeight` | numeric |  | Net weight |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
@@ -609,12 +615,18 @@ Released product (item master by company)
 | `StandardInventVersionId` | nvarchar |  | Standard inventory version ID |
 | `StatisticsFactor` | numeric |  | Statistics factor |
 | `TaraWeight` | numeric |  | Tara weight |
+| `TaxPackagingQty` | numeric |  | Packaging quantity for tax |
 | `UnitVolume` | numeric |  | Unit volume |
 | `UseAltItemId` | int |  | Use alt item ID |
 | `Width` | numeric |  | Width |
 | `WMSArrivalHandlingTime` | int |  | Arrival handling time |
+| `Intracode` | nvarchar |  | Intra-EU commodity code |
 | `ProductLifecycleStateId` | nvarchar |  | Product lifecycle state ID |
 | `TaxRateType` | bigint |  | Tax rate type |
+| `HMIMIndicator` | int |  | Hazardous material |
+| `COODualUseProduct` | int |  | Dual-use product |
+| `COODualUseCode` | nvarchar |  | Dual-use code |
+| `PreventPhysicalDimensionSync` | int |  | Prevent synchronization of physical dimensions |
 | `CostBOMLevel` | int |  | Cost BOM level |
 | `EngChgStandardVersionId` | nvarchar |  | Eng chg standard version ID |
 | `EngChgAltVersionId` | nvarchar |  | Eng chg alt version ID |
@@ -649,7 +661,7 @@ Purchase, inventory and sales price and unit of an item
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InterCompanyBlocked`, `PDSPricingPrecision`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
+> Fields without a description: `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
 
 **Primary key:** `RecId`
 
@@ -659,6 +671,7 @@ Purchase, inventory and sales price and unit of an item
 |---|---|---|---|
 | `AllocateMarkup` | int |  | Allocate markup |
 | `EndDisc` | int |  | End discount |
+| `InterCompanyBlocked` | int |  | Blocked for intercompany |
 | `ItemId` | nvarchar |  | Item number |
 | `LineDisc` | nvarchar |  | Line discount |
 | `Markup` | numeric |  | Markup |
@@ -666,6 +679,7 @@ Purchase, inventory and sales price and unit of an item
 | `ModuleType` | int |  | Module type |
 | `MultiLineDisc` | nvarchar |  | Multi line discount |
 | `OverDeliveryPct` | numeric |  | Over delivery percent |
+| `PDSPricingPrecision` | int |  | Decimal places of the price |
 | `Price` | numeric |  | Price |
 | `PriceDate` | datetime |  | Price date |
 | `PriceQty` | numeric |  | Price quantity |
@@ -690,7 +704,7 @@ Item groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `StandardItemAllocateId`, `RetailSAFTStandardVATCode`
+> Fields without a description: `RetailSAFTStandardVATCode`
 
 **Primary key:** `RecId`
 
@@ -702,6 +716,7 @@ Item groups
 | `ItemGroupId` | nvarchar |  | Item group ID |
 | `LoadTemplateId` | nvarchar |  | Load template ID |
 | `Name` | nvarchar |  | Name |
+| `StandardItemAllocateId` | nvarchar |  | Default allocation key |
 | `TaxItemGroupIdPurch` | nvarchar |  | Item sales tax group for purchasing |
 | `RevRecDefaultRevenueRecognitionSchedule` | nvarchar |  | Revenue recognition default revenue recognition schedule |
 | `RevRecExcludeFromCarveOut` | int |  | Revenue recognition exclude from carve out |
@@ -931,7 +946,7 @@ Sales order settings of an item
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `OverrideSalesLeadTime`
+> Fields without a description: `OverrideSalesLeadTime`
 
 **Primary key:** `RecId`
 
@@ -939,6 +954,12 @@ Sales order settings of an item
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP delayed demand offset in days |
+| `ATPApplySupplyTimeFence` | int |  | ATP delayed supply offset in days |
+| `ATPBackwardDemandTimeFence` | int |  | ATP backward demand time fence in days |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP backward supply time fence in days |
+| `ATPInclPlannedOrders` | int |  | Include planned orders in ATP |
+| `ATPTimeFence` | int |  | Available-to-promise (ATP) time fence in days |
 | `DeliveryDateControlType` | int |  | Delivery date control type |
 | `HighestQty` | numeric |  | Highest quantity |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
@@ -1009,14 +1030,18 @@ Inventory order settings of an item
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP delayed demand offset in days |
+| `ATPApplySupplyTimeFence` | int |  | ATP delayed supply offset in days |
+| `ATPBackwardDemandTimeFence` | int |  | ATP backward demand time fence in days |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP backward supply time fence in days |
+| `ATPInclPlannedOrders` | int |  | Include planned orders in ATP |
+| `ATPTimeFence` | int |  | Available-to-promise (ATP) time fence in days |
 | `CalendarDays` | int |  | Calendar days |
 | `DeliveryDateControlType` | int |  | Delivery date control type |
 | `HighestQty` | numeric |  | Highest quantity |
@@ -1050,7 +1075,7 @@ Warehouse settings of an item
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `WMSLocationIdDefaultIssue`, `wMSPickingLocation`
+> Fields without a description: `wMSPickingLocation`
 
 **Primary key:** `RecId`
 
@@ -1061,6 +1086,7 @@ Warehouse settings of an item
 | `CountGroupId` | nvarchar |  | Count group ID |
 | `inventDimId` | nvarchar |  | Inventory dimension ID |
 | `ItemId` | nvarchar |  | Item number |
+| `WMSLocationIdDefaultIssue` | nvarchar |  | Location ID default issue |
 | `WMSLocationIdDefaultReceipt` | nvarchar |  | Location ID default receipt |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

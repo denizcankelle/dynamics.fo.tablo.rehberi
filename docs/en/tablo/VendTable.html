@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendTable table: Vendor master | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table VendTable: Vendor master. Descriptions and types of its 76 fields: TaxWithholdGroup, PaymTermId, LineDisc, AccountNum, BankAccount, BankCentralBankPurposeCode.">
+<meta name="description" content="Dynamics 365 table VendTable: Vendor master. Descriptions and types of its 102 fields: TaxWithholdGroup, ResidenceForeignCountryRegionId, PaymTermId, LineDisc, AccountNum, BankAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTable.html">
@@ -18,11 +18,12 @@
 <h1><code>VendTable</code> table</h1>
 <p>Vendor master. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ResidenceForeignCountryRegionId</code>, <code>CISCompanyRegNum</code>, <code>CISNationalInsuranceNum</code>, <code>CISStatus</code>, <code>CISUniqueTaxPayerRef</code>, <code>CISVerificationDate</code>, <code>CISVerificationNum</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>DisabledOwned</code>, <code>EthnicOriginId</code>, <code>FATCAFilingRequirement</code>, <code>FemaleOwned</code>, <code>ForeignEntityIndicator</code>, <code>HUBZone</code>, <code>LocallyOwned</code>, <code>LvPaymTransCodes</code>, <code>MinorityOwned</code>, <code>NameControl</code>, <code>PurchAmountPurchaseOrder</code>, <code>SecondTIN</code>, <code>SmallBusiness</code>, <code>TAMRebateGroupID</code>, <code>Tax1099Fields</code>, <code>Tax1099NameChoice</code>, <code>Tax1099RegNum</code>, <code>Tax1099Reports</code>, <code>VeteranOwned</code>, <code>W9</code>, <code>W9Included</code>, <code>CXMLOrderEnable</code></p>
+<p class="not">Fields without a description: <code>LvPaymTransCodes</code>, <code>SecondTIN</code>, <code>Tax1099NameChoice</code>, <code>Tax1099RegNum</code>, <code>Tax1099Reports</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>TaxWithholdGroup</code></td><td>Tax withholding group</td><td>nvarchar</td></tr>
+<tr><td><code>ResidenceForeignCountryRegionId</code></td><td>Foreign country of residence</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
 <tr><td><code>LineDisc</code></td><td>Line discount</td><td>nvarchar</td></tr>
 <tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
@@ -37,8 +38,16 @@
 <tr><td><code>ChangeRequestAllowOverride</code></td><td>Change request allow override</td><td>int</td></tr>
 <tr><td><code>ChangeRequestEnabled</code></td><td>Change request enabled</td><td>int</td></tr>
 <tr><td><code>ChangeRequestOverride</code></td><td>Change request override</td><td>int</td></tr>
+<tr><td><code>CISCompanyRegNum</code></td><td>Construction Industry Scheme company number (United Kingdom)</td><td>nvarchar</td></tr>
+<tr><td><code>CISNationalInsuranceNum</code></td><td>Construction Industry Scheme national insurance number (United Kingdom)</td><td>nvarchar</td></tr>
+<tr><td><code>CISStatus</code></td><td>Construction Industry Scheme status (United Kingdom)</td><td>int</td></tr>
+<tr><td><code>CISUniqueTaxPayerRef</code></td><td>Construction Industry Scheme taxpayer reference (United Kingdom)</td><td>nvarchar</td></tr>
+<tr><td><code>CISVerificationDate</code></td><td>Construction Industry Scheme verification date (United Kingdom)</td><td>datetime</td></tr>
+<tr><td><code>CISVerificationNum</code></td><td>Construction Industry Scheme verification number (United Kingdom)</td><td>nvarchar</td></tr>
 <tr><td><code>ClearingPeriod</code></td><td>Clearing period</td><td>nvarchar</td></tr>
 <tr><td><code>CompanyChainId</code></td><td>Company chain ID</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyIdSiret</code></td><td>SIRET establishment number (France)</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Company NAF activity code (France)</td><td>bigint</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
 <tr><td><code>CreditMax</code></td><td>Credit max</td><td>numeric</td></tr>
 <tr><td><code>CreditRating</code></td><td>Credit rating</td><td>nvarchar</td></tr>
@@ -47,23 +56,32 @@
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>DefaultInventStatusId</code></td><td>Default inventory status ID</td><td>nvarchar</td></tr>
 <tr><td><code>DestinationCodeId</code></td><td>Destination code ID</td><td>nvarchar</td></tr>
+<tr><td><code>DisabledOwned</code></td><td>Disabled owned (US)</td><td>int</td></tr>
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
+<tr><td><code>EthnicOriginId</code></td><td>Ethnic origin (US)</td><td>nvarchar</td></tr>
 <tr><td><code>FactoringAccount</code></td><td>Factoring account</td><td>nvarchar</td></tr>
+<tr><td><code>FATCAFilingRequirement</code></td><td>FATCA filing requirement (US)</td><td>int</td></tr>
+<tr><td><code>FemaleOwned</code></td><td>Female owned (US)</td><td>int</td></tr>
 <tr><td><code>FiscalCode</code></td><td>Fiscal code</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignEntityIndicator</code></td><td>Foreign entity</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
+<tr><td><code>HUBZone</code></td><td>HUBZone business (US)</td><td>int</td></tr>
 <tr><td><code>InclTax</code></td><td>Incl tax</td><td>int</td></tr>
 <tr><td><code>InventLocation</code></td><td>Warehouse</td><td>nvarchar</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
 <tr><td><code>ItemBuyerGroupId</code></td><td>Item buyer group ID</td><td>nvarchar</td></tr>
 <tr><td><code>LineOfBusinessId</code></td><td>Line of business ID</td><td>nvarchar</td></tr>
+<tr><td><code>LocallyOwned</code></td><td>Locally owned (US)</td><td>int</td></tr>
 <tr><td><code>MainContactWorker</code></td><td>Main contact worker</td><td>bigint</td></tr>
 <tr><td><code>MarkupGroup</code></td><td>Markup group</td><td>nvarchar</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Matching policy</td><td>int</td></tr>
 <tr><td><code>Memo</code></td><td>Memo</td><td>nvarchar</td></tr>
+<tr><td><code>MinorityOwned</code></td><td>Minority owned (US)</td><td>int</td></tr>
 <tr><td><code>MultiLineDisc</code></td><td>Multi line discount</td><td>nvarchar</td></tr>
+<tr><td><code>NameControl</code></td><td>IRS name control (US)</td><td>nvarchar</td></tr>
 <tr><td><code>numberSequenceGroup</code></td><td>Number sequence group</td><td>nvarchar</td></tr>
 <tr><td><code>OffsetAccountType</code></td><td>Offset account type</td><td>int</td></tr>
 <tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
@@ -77,11 +95,15 @@
 <tr><td><code>PaymSched</code></td><td>Payment scheduled</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroup</code></td><td>Price group</td><td>nvarchar</td></tr>
+<tr><td><code>PurchAmountPurchaseOrder</code></td><td>Purchase order amount</td><td>int</td></tr>
 <tr><td><code>PurchCalendarId</code></td><td>Purchase calendar ID</td><td>nvarchar</td></tr>
 <tr><td><code>PurchPoolId</code></td><td>Purchase pool ID</td><td>nvarchar</td></tr>
 <tr><td><code>SegmentId</code></td><td>Segment ID</td><td>nvarchar</td></tr>
+<tr><td><code>SmallBusiness</code></td><td>Small business</td><td>int</td></tr>
 <tr><td><code>SubsegmentId</code></td><td>Subsegment ID</td><td>nvarchar</td></tr>
 <tr><td><code>SuppItemGroupId</code></td><td>Supp item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>TAMRebateGroupID</code></td><td>Vendor rebate group</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>Box on the 1099 form (US)</td><td>bigint</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxIDType</code></td><td>Tax ID type</td><td>int</td></tr>
 <tr><td><code>TaxWithholdCalculate</code></td><td>Tax withholding calculate</td><td>int</td></tr>
@@ -91,11 +113,15 @@
 <tr><td><code>VendGroup</code></td><td>Vendor group</td><td>nvarchar</td></tr>
 <tr><td><code>VendItemGroupId</code></td><td>Vendor item group ID</td><td>nvarchar</td></tr>
 <tr><td><code>VendPriceToleranceGroupId</code></td><td>Vendor price tolerance group ID</td><td>nvarchar</td></tr>
+<tr><td><code>VeteranOwned</code></td><td>Veteran owned (US)</td><td>int</td></tr>
+<tr><td><code>W9</code></td><td>W-9 form received (US)</td><td>int</td></tr>
+<tr><td><code>W9Included</code></td><td>Check for the W-9 form (US)</td><td>int</td></tr>
 <tr><td><code>YourAccountNum</code></td><td>Your account number</td><td>nvarchar</td></tr>
 <tr><td><code>VendVendorCollaborationType</code></td><td>Vendor vendor collaboration type</td><td>int</td></tr>
 <tr><td><code>BirthDate</code></td><td>Birth date</td><td>datetime</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Enterprise code</td><td>nvarchar</td></tr>
 <tr><td><code>WorkflowState</code></td><td>Workflow state</td><td>int</td></tr>
+<tr><td><code>CXMLOrderEnable</code></td><td>Send orders by cXML</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

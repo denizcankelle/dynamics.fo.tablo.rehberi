@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankAccountTable table: Company bank accounts | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankAccountTable: Company bank accounts. Descriptions and types of its 57 fields: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
+<meta name="description" content="Dynamics 365 table BankAccountTable: Company bank accounts. Descriptions and types of its 73 fields: NsfLedgerJournalName, AccountID, AccountNum, ActiveFrom, ActiveTo, BankAccountStatus.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountTable.html">
@@ -18,7 +18,7 @@
 <h1><code>BankAccountTable</code> table</h1>
 <p>Company bank accounts. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>BankReconAllowedPennyDifference</code>, <code>BankReconciliationEnabled</code>, <code>BankReconciliationMatchRuleSet</code>, <code>BankReconciliationStmtAsPaymConfirm</code>, <code>BankReconMatchAutoAfterImport</code>, <code>BankReconMatchRuleManualMatch</code>, <code>BankReconMatchRuleManualReversal</code>, <code>DivisionPaymId</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>isBankPrenote</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code>, <code>PrenoteResponseDays</code>, <code>SpecificSymbol</code>, <code>IsNACHAFileBlocked</code>, <code>CFMBankBalanceMinimum</code></p>
+<p class="not">Fields without a description: <code>BankCIN</code>, <code>LvDefaultBank</code>, <code>LvPayOrderType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,12 +31,20 @@
 <tr><td><code>BankClearingCode</code></td><td>Bank clearing code</td><td>nvarchar</td></tr>
 <tr><td><code>BankCodeType</code></td><td>Bank code type</td><td>int</td></tr>
 <tr><td><code>BankCompanyStatementName</code></td><td>Bank company statement name</td><td>nvarchar</td></tr>
+<tr><td><code>BankConstantSymbol</code></td><td>Constant symbol (Czech Republic)</td><td>bigint</td></tr>
 <tr><td><code>BankContractAccount</code></td><td>Bank contract account</td><td>nvarchar</td></tr>
 <tr><td><code>BankDestinationName</code></td><td>Bank destination name</td><td>nvarchar</td></tr>
 <tr><td><code>BankGroupId</code></td><td>Bank group ID</td><td>nvarchar</td></tr>
 <tr><td><code>BankMultiCurrency</code></td><td>Bank multi currency</td><td>int</td></tr>
 <tr><td><code>BankPositivePayFormatName</code></td><td>Bank positive pay format name</td><td>nvarchar</td></tr>
 <tr><td><code>BankPositivePayStartDate</code></td><td>Bank positive pay start date</td><td>datetime</td></tr>
+<tr><td><code>BankReconAllowedPennyDifference</code></td><td>Penny difference allowed in bank reconciliation</td><td>numeric</td></tr>
+<tr><td><code>BankReconciliationEnabled</code></td><td>Advanced bank reconciliation enabled</td><td>int</td></tr>
+<tr><td><code>BankReconciliationMatchRuleSet</code></td><td>Reconciliation matching rule set</td><td>bigint</td></tr>
+<tr><td><code>BankReconciliationStmtAsPaymConfirm</code></td><td>Use the bank statement as payment confirmation</td><td>int</td></tr>
+<tr><td><code>BankReconMatchAutoAfterImport</code></td><td>Match automatically after the statement import</td><td>int</td></tr>
+<tr><td><code>BankReconMatchRuleManualMatch</code></td><td>Rule used for manual matching</td><td>bigint</td></tr>
+<tr><td><code>BankReconMatchRuleManualReversal</code></td><td>Rule used for manual reversal</td><td>bigint</td></tr>
 <tr><td><code>BankSortCode</code></td><td>Bank sort code</td><td>nvarchar</td></tr>
 <tr><td><code>BankStatementFormat</code></td><td>Bank statement format</td><td>bigint</td></tr>
 <tr><td><code>BankStatementName</code></td><td>Bank statement name</td><td>nvarchar</td></tr>
@@ -51,11 +59,15 @@
 <tr><td><code>DebitDirectId</code></td><td>Debit direct ID</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>DiscCreditMaxMST</code></td><td>Discount credit max (company currency)</td><td>numeric</td></tr>
+<tr><td><code>DivisionPaymId</code></td><td>Division payment ID</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>Email</td><td>nvarchar</td></tr>
 <tr><td><code>FeeContractAccount</code></td><td>Fee contract account</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContract</code></td><td>Giro contract number</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContractAccount</code></td><td>Giro contract account</td><td>nvarchar</td></tr>
 <tr><td><code>IBAN</code></td><td>IBAN</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceRemitAmount</code></td><td>Invoice remit amount</td><td>numeric</td></tr>
 <tr><td><code>InvoiceRemittanceLedgerDimension</code></td><td>Invoice remittance account</td><td>bigint</td></tr>
+<tr><td><code>isBankPrenote</code></td><td>Validate the account with a prenote</td><td>int</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>LedgerJournalNameId</code></td><td>Ledger journal name ID</td><td>nvarchar</td></tr>
 <tr><td><code>Location</code></td><td>Location</td><td>bigint</td></tr>
@@ -66,17 +78,21 @@
 <tr><td><code>Pager</code></td><td>Pager</td><td>nvarchar</td></tr>
 <tr><td><code>Phone</code></td><td>Phone</td><td>nvarchar</td></tr>
 <tr><td><code>PhoneLocal</code></td><td>Phone local</td><td>nvarchar</td></tr>
+<tr><td><code>PrenoteResponseDays</code></td><td>Prenote response days</td><td>int</td></tr>
 <tr><td><code>RegistrationNum</code></td><td>Registration number</td><td>nvarchar</td></tr>
 <tr><td><code>RemitCollectionAmount</code></td><td>Remit collection amount</td><td>numeric</td></tr>
 <tr><td><code>RemitDiscountAmount</code></td><td>Remit discount amount</td><td>numeric</td></tr>
 <tr><td><code>RemittanceCollectionLedgerDimension</code></td><td>Remittance collection account</td><td>bigint</td></tr>
 <tr><td><code>RemittanceDiscountLedgerDimension</code></td><td>Remittance discount account</td><td>bigint</td></tr>
 <tr><td><code>SMS</code></td><td>SMS</td><td>nvarchar</td></tr>
+<tr><td><code>SpecificSymbol</code></td><td>Specific symbol (Czech Republic)</td><td>nvarchar</td></tr>
 <tr><td><code>SWIFTNo</code></td><td>SWIFT no</td><td>nvarchar</td></tr>
 <tr><td><code>TeleFax</code></td><td>Fax</td><td>nvarchar</td></tr>
 <tr><td><code>Telex</code></td><td>Telex</td><td>nvarchar</td></tr>
 <tr><td><code>URL</code></td><td>URL</td><td>nvarchar</td></tr>
 <tr><td><code>BankPositivePayFormat</code></td><td>Bank positive pay format</td><td>bigint</td></tr>
+<tr><td><code>IsNACHAFileBlocked</code></td><td>Block the NACHA file (US)</td><td>int</td></tr>
+<tr><td><code>CFMBankBalanceMinimum</code></td><td>Minimum bank balance</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

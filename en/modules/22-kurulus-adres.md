@@ -44,7 +44,7 @@ Company (legal entity) information
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountOfficeRefNum`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
+> Fields without a description: `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `Tax1099RegNum`, `validate1099OnEntry`, `BankAcctUsedFor1099`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
 
 **Primary key:** `RecId`
 
@@ -52,26 +52,59 @@ Company (legal entity) information
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AccountOfficeRefNum` | nvarchar |  | Accounts office reference (United Kingdom) |
 | `ActivityCode` | nvarchar |  | Activity code |
 | `AddrFormat` | nvarchar |  | Address format |
+| `BranchId` | nvarchar |  | Branch number |
+| `CombinedFedStateFiler` | int |  | Combined federal and state filer (US) |
+| `CompanyRegComFR` | nvarchar |  | Commercial register entry (France) |
+| `ConversionDate` | datetime |  | Conversion date |
 | `CoRegNum` | nvarchar |  | Company registration number |
 | `DataArea` | nvarchar |  | Company code |
 | `DBA` | nvarchar |  | Trading name (DBA) |
+| `DVRid` | nvarchar |  | DVR number (Austria) |
 | `EnterpriseCode` | nvarchar |  | Enterprise code |
+| `ForeignEntityIndicator` | int |  | Foreign entity |
+| `Giro` | nvarchar |  | Giro account number |
+| `GiroContract` | nvarchar |  | Giro contract number |
+| `GiroContractAccount` | nvarchar |  | Giro contract account |
+| `ImportVATNum` | nvarchar |  | Import VAT number |
+| `ImportVATNumBranchId` | nvarchar |  | Branch of the import VAT number |
+| `IntrastatCode` | nvarchar |  | Intrastat code |
 | `IsConsolidationCompany` | int |  | Is it a consolidation company? |
 | `IsEliminationCompany` | int |  | Is it an elimination company? |
+| `IssuingSignature` | nvarchar |  | Issuing signature |
 | `Key` | int |  | Key |
+| `LastFilingIndicator` | int |  | Last filing |
+| `LegalFormFR` | nvarchar |  | Legal form (France) |
+| `NameControl` | nvarchar |  | IRS name control (US) |
 | `OrgId` | nvarchar |  | Org ID |
+| `PaymRoutingDNB` | nvarchar |  | DNB routing number |
+| `PaymTraderNumber` | nvarchar |  | Trader number |
 | `PlanningCompany` | int |  | Is it a planning company? |
 | `RegNum` | nvarchar |  | Routing number of the company |
+| `SiaCode` | nvarchar |  | SIA code (Italy) |
+| `TaxRepresentative` | nvarchar |  | Tax representative |
+| `TCC` | nvarchar |  | Transmitter control code (US) |
+| `UPSNum` | nvarchar |  | UPS number |
 | `VATNum` | nvarchar |  | VAT number |
+| `VATNumBranchId` | nvarchar |  | Branch of the VAT number |
+| `SubordinateCode` | nvarchar |  | Subordinate code |
+| `LocalizationCountryRegionCode` | int |  | Localization country code |
+| `DashboardImageType` | int |  | Dashboard image type |
+| `NAICS` | nvarchar |  | NAICS industry code |
 | `Bank` | nvarchar |  | Bank |
 | `BankCentralBankPurposeText` | nvarchar |  | Bank central bank purpose text |
 | `BankCentralBankPurposeCode` | nvarchar |  | Bank central bank purpose code |
+| `CompanyNAFCode` | bigint |  | Company NAF activity code (France) |
 | `PaymInstruction1` | bigint |  | Payment instruction 1 |
 | `PaymInstruction2` | bigint |  | Payment instruction 2 |
 | `PaymInstruction3` | bigint |  | Payment instruction 3 |
 | `PaymInstruction4` | bigint |  | Payment instruction 4 |
+| `ShippingCalendarId` | nvarchar |  | Shipping calendar |
+| `PackMaterialFeeLicenseNum` | nvarchar |  | - |
+| `EeEnablePersonalDataReadLog` | int |  | Log reads of personal data |
+| `EeEnableRoleChangeLog` | int |  | Log role changes |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## DirPartyTable
@@ -79,8 +112,6 @@ Company (legal entity) information
 Parties: shared record of people and organizations
 
 > Shared by all companies; there is no `DataAreaId` column.
-
-> Fields without a description: `LegacyInstanceRelationType`
 
 **Primary key:** `RecId`
 
@@ -104,6 +135,7 @@ Parties: shared record of people and organizations
 | `PrimaryContactTwitter` | bigint |  | Primary contact twitter |
 | `PrimaryContactLinkedIn` | bigint |  | Primary contact linked in |
 | `AddressBookNames` | nvarchar |  | Address book names |
+| `LegacyInstanceRelationType` | bigint |  | Record type kept from an earlier version |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## DirPerson
@@ -293,8 +325,6 @@ Postal addresses
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BuildingCompliment`, `ZipCodeRecId`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -302,6 +332,7 @@ Postal addresses
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `Address` | nvarchar |  | Address |
+| `BuildingCompliment` | nvarchar |  | Building complement (floor, apartment) |
 | `City` | nvarchar |  | City |
 | `CityRecId` | bigint |  | City record reference |
 | `CountryRegionId` | nvarchar |  | Country/region ID |
@@ -321,6 +352,7 @@ Postal addresses
 | `ValidFrom` | datetime |  | Valid from |
 | `ValidTo` | datetime |  | Valid to |
 | `ZipCode` | nvarchar |  | Zip code |
+| `ZipCodeRecId` | bigint |  | Postal code record |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 **Related tables**
@@ -406,7 +438,7 @@ States and provinces
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `GNISLocation`, `IntrastatCode`
+> Fields without a description: `GNISLocation`
 
 **Primary key:** `RecId`
 
@@ -415,6 +447,7 @@ States and provinces
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CountryRegionId` | nvarchar |  | Country/region ID |
+| `IntrastatCode` | nvarchar |  | Intrastat code |
 | `Name` | nvarchar |  | Name |
 | `StateId` | nvarchar |  | State ID |
 | `TimeZone` | int |  | Timezone |

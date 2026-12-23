@@ -4,9 +4,9 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TaxTable`](#taxtable) | Vergi kodları | 16 |
+| [`TaxTable`](#taxtable) | Vergi kodları | 46 |
 | [`TaxData`](#taxdata) | Vergi oranları | 10 |
-| [`TaxTrans`](#taxtrans) | Kaydedilmiş vergi hareketleri | 57 |
+| [`TaxTrans`](#taxtrans) | Kaydedilmiş vergi hareketleri | 58 |
 | [`TaxUncommitted`](#taxuncommitted) | Henüz kaydedilmemiş belge vergileri | 53 |
 | [`TaxGroupHeading`](#taxgroupheading) | Müşteri ve satıcı vergi grupları | 5 |
 | [`TaxGroupData`](#taxgroupdata) | Vergi grubundaki vergi kodları | 9 |
@@ -35,7 +35,7 @@ Vergi kodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ExcludeFromInvoice`, `NotEUSalesList`, `PaymentTaxCode`, `RepFieldBaseIncoming`, `RepFieldBaseIncomingCreditNote`, `RepFieldBaseOutgoing`, `RepFieldBaseOutgoingCreditNote`, `RepFieldBaseUseTax`, `RepFieldBaseUseTaxCreditNote`, `RepFieldBaseUseTaxOffset`, `RepFieldBaseUseTaxOffsetCreditNote`, `RepFieldTaxFreeBuy`, `RepFieldTaxFreeBuyCreditNote`, `RepFieldTaxFreeSales`, `RepFieldTaxFreeSalesCreditNote`, `RepFieldTaxIncoming`, `RepFieldTaxIncomingCreditNote`, `RepFieldTaxOutgoing`, `RepFieldTaxOutgoingCreditNote`, `RepFieldUseTax`, `RepFieldUseTaxCreditNote`, `RepFieldUseTaxOffset`, `RepFieldUseTaxOffsetCreditNote`, `TaxCountryRegionType`, `TaxIncludeInTax`, `TaxLimitBase`, `TaxPackagingSort`, `TaxPackagingTax`, `TaxPurchaseTax`, `TaxRoundOffType`, `TaxWriteSelection`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
+> Açıklaması yazılmayan alanlar: `TaxPackagingSort`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -44,18 +44,48 @@ Vergi kodları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `TaxCode` | nvarchar |  | Vergi kodu |
+| `ExcludeFromInvoice` | int |  | Faturada gösterilmesin mi? |
 | `NegativeTax` | int |  | Eksi vergi |
+| `NotEUSalesList` | int |  | AB satış listesine girmesin mi? |
+| `PaymentTaxCode` | nvarchar |  | Ödemede kullanılacak vergi kodu |
 | `PrintCode` | nvarchar |  | Yazdırma kodu |
+| `RepFieldBaseIncoming` | int |  | Rapor kodu: vergili alış matrahı |
+| `RepFieldBaseIncomingCreditNote` | int |  | Rapor kodu: vergili alış matrahı, iade |
+| `RepFieldBaseOutgoing` | int |  | Rapor kodu: vergili satış matrahı |
+| `RepFieldBaseOutgoingCreditNote` | int |  | Rapor kodu: vergili satış matrahı, iade |
+| `RepFieldBaseUseTax` | int |  | Rapor kodu: sorumlu sıfatıyla KDV matrahı |
+| `RepFieldBaseUseTaxCreditNote` | int |  | Rapor kodu: sorumlu sıfatıyla KDV matrahı, iade |
+| `RepFieldBaseUseTaxOffset` | int |  | Rapor kodu: sorumlu sıfatıyla KDV matrahı karşılığı |
+| `RepFieldBaseUseTaxOffsetCreditNote` | int |  | Rapor kodu: sorumlu sıfatıyla KDV matrahı karşılığı, iade |
+| `RepFieldTaxFreeBuy` | int |  | Rapor kodu: vergisiz alış |
+| `RepFieldTaxFreeBuyCreditNote` | int |  | Rapor kodu: vergisiz alış, iade |
+| `RepFieldTaxFreeSales` | int |  | Rapor kodu: vergisiz satış |
+| `RepFieldTaxFreeSalesCreditNote` | int |  | Rapor kodu: vergisiz satış, iade |
+| `RepFieldTaxIncoming` | int |  | Rapor kodu: indirilecek KDV |
+| `RepFieldTaxIncomingCreditNote` | int |  | Rapor kodu: indirilecek KDV, iade |
+| `RepFieldTaxOutgoing` | int |  | Rapor kodu: hesaplanan KDV |
+| `RepFieldTaxOutgoingCreditNote` | int |  | Rapor kodu: hesaplanan KDV, iade |
+| `RepFieldUseTax` | int |  | Rapor kodu: sorumlu sıfatıyla KDV |
+| `RepFieldUseTaxCreditNote` | int |  | Rapor kodu: sorumlu sıfatıyla KDV, iade |
+| `RepFieldUseTaxOffset` | int |  | Rapor kodu: sorumlu sıfatıyla KDV karşılığı |
+| `RepFieldUseTaxOffsetCreditNote` | int |  | Rapor kodu: sorumlu sıfatıyla KDV karşılığı, iade |
 | `TaxAccountGroup` | nvarchar |  | Vergi hesap grubu |
 | `TaxBase` | int |  | Vergi esası |
 | `TaxCalcMethod` | int |  | Vergi hesaplama yöntemi |
+| `TaxCountryRegionType` | int |  | Ülke türü (yurt içi, AB, diğer) |
 | `TaxCurrencyCode` | nvarchar |  | Vergi para birimi |
+| `TaxIncludeInTax` | int |  | Başka verginin matrahına girsin mi? |
 | `TaxJurisdictionCode` | nvarchar |  | Vergi yetki alanı |
+| `TaxLimitBase` | int |  | Vergi sınırının hangi tutara göre uygulanacağı |
 | `TaxName` | nvarchar |  | Vergi adı |
 | `TaxOnTax` | nvarchar |  | Vergi üzerinden vergi |
+| `TaxPackagingTax` | int |  | Ambalaj vergisi mi? |
 | `TaxPeriod` | nvarchar |  | Vergi dönemi |
+| `TaxPurchaseTax` | int |  | Satınalma vergisi mi? |
 | `TaxRoundOff` | numeric |  | Vergi yuvarlaması |
+| `TaxRoundOffType` | int |  | Yuvarlama yöntemi |
 | `TaxUnit` | nvarchar |  | Vergi birimi |
+| `TaxWriteSelection` | int |  | Belgelerde nasıl yazılacağı |
 | `UnrealizedTax` | int |  | Gerçekleşmemiş vergi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -96,8 +126,6 @@ Vergi oranları
 Kaydedilmiş vergi hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `UnrealizedTaxExt`
 
 **Birincil anahtar:** `RecId`
 
@@ -156,6 +184,7 @@ Kaydedilmiş vergi hareketleri
 | `TaxValue` | numeric |  | Vergi oranı |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `UnrealizedTax` | int |  | Gerçekleşmemiş vergi |
+| `UnrealizedTaxExt` | int |  | Ertelenmiş vergi ek kaydı |
 | `Voucher` | nvarchar |  | Fiş numarası |
 | `TaxAccountType` | int |  | Vergi hesabı türü |
 | `TaxID` | bigint |  | Vergi kimlik numarası |

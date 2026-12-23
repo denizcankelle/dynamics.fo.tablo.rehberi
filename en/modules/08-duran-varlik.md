@@ -30,7 +30,7 @@ Fixed asset master
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AcquisitionValueNO`, `AssessmentNO`, `AssessmentTaxNO`, `GISReferenceNumber`, `ReturnOnInvestmentsNO`, `SubventionNO`, `SubventionTaxFreeNO`, `TaxCountyNO`, `ValueAt19840101NO`
+> Fields without a description: `AssessmentNO`, `AssessmentTaxNO`, `ReturnOnInvestmentsNO`, `SubventionNO`, `SubventionTaxFreeNO`, `TaxCountyNO`, `ValueAt19840101NO`
 
 **Primary key:** `RecId`
 
@@ -38,6 +38,7 @@ Fixed asset master
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AcquisitionValueNO` | numeric |  | Acquisition value (Norway) |
 | `AssetActivityCode` | bigint |  | Asset activity code |
 | `AssetGroup` | nvarchar |  | Asset group |
 | `AssetId` | nvarchar |  | Asset ID |
@@ -50,6 +51,7 @@ Fixed asset master
 | `Department` | bigint |  | Department |
 | `DisposalRestriction` | nvarchar |  | Disposal restriction |
 | `Documents` | nvarchar |  | Documents |
+| `GISReferenceNumber` | nvarchar |  | Geographic information system reference |
 | `GuaranteeDate` | datetime |  | Guarantee date |
 | `InsuranceAgent` | nvarchar |  | Insurance agent |
 | `InsuranceDate1` | datetime |  | Insurance date 1 |
@@ -138,8 +140,6 @@ Books and depreciation data of an asset
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `LastDepreciationDateExtraOrd`, `MaxPercentRB`, `RBSLFactor`, `ReserveTypeId`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -149,14 +149,19 @@ Books and depreciation data of an asset
 | `AcquisitionDate` | datetime |  | Acquisition date |
 | `AcquisitionMethod` | nvarchar |  | Acquisition method |
 | `AcquisitionPrice` | numeric |  | Acquisition price |
+| `AssetFairValue` | numeric |  | Fair value of the asset |
 | `AssetGroup` | nvarchar |  | Asset group |
 | `AssetId` | nvarchar |  | Asset ID |
 | `BookId` | nvarchar |  | Book ID |
 | `CheckMaxPercentRB` | int |  | Check max percent RB |
+| `ConsumptionFactorId` | nvarchar |  | Consumption factor code |
+| `ConsumptionQtyEstimated` | numeric |  | Estimated consumption quantity |
+| `ConsumptionUnitId` | nvarchar |  | Consumption unit |
 | `CustAccount` | nvarchar |  | Customer account |
 | `CustInvoiceId` | nvarchar |  | Customer invoice ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Depreciation` | int |  | Depreciation |
+| `DepreciationAmountUnit` | numeric |  | Depreciation per unit |
 | `DepreciationConvention` | int |  | Depreciation convention |
 | `DepreciationStartDate` | datetime |  | Depreciation start date |
 | `DisposalDate` | datetime |  | Disposal date |
@@ -164,12 +169,16 @@ Books and depreciation data of an asset
 | `IsDisposalSameYear` | int |  | Is disposal same year? |
 | `IsTrueUpDepreciation` | int |  | Is true up depreciation? |
 | `LastDepreciationDate` | datetime |  | Last depreciation date |
+| `LastDepreciationDateExtraOrd` | datetime |  | Last extraordinary depreciation date |
 | `LifeTime` | int |  | Life time |
 | `LifeTimeRest` | numeric |  | Remaining lifetime (periods) |
+| `MaxPercentRB` | numeric |  | Maximum percentage for reducing balance |
 | `NegativeNetBookValue` | int |  | Negative net book value |
 | `PostingProfile` | nvarchar |  | Posting profile |
 | `PurchId` | nvarchar |  | Purchase ID |
+| `RBSLFactor` | numeric |  | Reducing balance factor of the straight-line rate |
 | `ReplacementDate` | datetime |  | Replacement date |
+| `ReserveTypeId` | nvarchar |  | Reserve type |
 | `RevaluationGroupId` | nvarchar |  | Revaluation group ID |
 | `SaleValue` | numeric |  | Sale value |
 | `ScrapValue` | numeric |  | Scrap value |
@@ -185,6 +194,8 @@ Books and depreciation data of an asset
 | `DepreciationAltProfile` | nvarchar |  | Depreciation alt profile |
 | `DepreciationExtProfile` | nvarchar |  | Depreciation ext profile |
 | `AcquisitionPriceReportingCurrency` | numeric |  | Acquisition price (reporting currency) |
+| `ScrapValueReportingCurrency` | numeric |  | Scrap value in the reporting currency |
+| `DepreciationAmountUnitReportingCurrency` | numeric |  | Depreciation per unit in the reporting currency |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -207,7 +218,7 @@ Fixed asset book definitions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CurrentOperationsTax`, `NetBookValueRest`, `RoundOffDepreciation`, `RoundOffDepreciationReportingCurrency`, `NetBookValueRestReportingCurrency`
+> Fields without a description: `NetBookValueRest`, `RoundOffDepreciation`, `RoundOffDepreciationReportingCurrency`, `NetBookValueRestReportingCurrency`
 
 **Primary key:** `RecId`
 
@@ -216,6 +227,7 @@ Fixed asset book definitions
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BookId` | nvarchar |  | Book ID |
+| `CurrentOperationsTax` | int |  | Posting layer of the journal (current, operations, tax) |
 | `Depreciation` | int |  | Depreciation |
 | `DepreciationProfile` | nvarchar |  | Depreciation profile |
 | `DepreciationAltProfile` | nvarchar |  | Depreciation alt profile |

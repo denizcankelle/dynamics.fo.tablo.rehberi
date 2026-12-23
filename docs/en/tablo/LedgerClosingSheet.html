@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerClosingSheet table: Closing sheet header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LedgerClosingSheet: Closing sheet header. Descriptions and types of its 10 fields: AcknowledgementDate, FiscalCalendarPeriod, FromDate, Name, PeriodCode, Sheet.">
+<meta name="description" content="Dynamics 365 table LedgerClosingSheet: Closing sheet header. Descriptions and types of its 11 fields: AcknowledgementDate, CurrentOperationsTax, FiscalCalendarPeriod, FromDate, Name, PeriodCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerClosingSheet.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerClosingSheet.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerClosingSheet.html">
@@ -18,11 +18,12 @@
 <h1><code>LedgerClosingSheet</code> table</h1>
 <p>Closing sheet header. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CurrentOperationsTax</code>, <code>PostDate</code>, <code>SumBalanceSheet</code>, <code>SumCapital</code>, <code>SumResult</code>, <code>SumTransfer</code>, <code>SumTrialBalanceSheet</code></p>
+<p class="not">Fields without a description: <code>PostDate</code>, <code>SumBalanceSheet</code>, <code>SumCapital</code>, <code>SumResult</code>, <code>SumTransfer</code>, <code>SumTrialBalanceSheet</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AcknowledgementDate</code></td><td>Acknowledgement date</td><td>datetime</td></tr>
+<tr><td><code>CurrentOperationsTax</code></td><td>Posting layer of the journal (current, operations, tax)</td><td>int</td></tr>
 <tr><td><code>FiscalCalendarPeriod</code></td><td>Fiscal calendar period</td><td>bigint</td></tr>
 <tr><td><code>FromDate</code></td><td>From date</td><td>datetime</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>

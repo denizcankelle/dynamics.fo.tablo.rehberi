@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendTransOpen tablosu: Satıcının açık kalemleri ve vadeleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendTransOpen tablosu: Satıcının açık kalemleri ve vadeleri. 20 alanın Türkçe açıklaması ve tipi: AccountNum, AmountCur, AmountMST, BankLCImportLine, CashDiscDate, CashDiscountLedgerDimension.">
+<meta name="description" content="Dynamics 365 VendTransOpen tablosu: Satıcının açık kalemleri ve vadeleri. 22 alanın Türkçe açıklaması ve tipi: AccountNum, AmountCur, AmountMST, BankLCImportLine, CashDiscDate, CashDiscountLedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTransOpen.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendTransOpen.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendTransOpen.html">
@@ -18,7 +18,7 @@
 <h1><code>VendTransOpen</code> tablosu</h1>
 <p>Satıcının açık kalemleri ve vadeleri. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BankDiscNoticeDeadline</code>, <code>Tax1099Amount</code>, <code>Tax1099StateAmount</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankDiscNoticeDeadline</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -35,6 +35,8 @@
 <tr><td><code>PossibleCashDisc</code></td><td>Kullanılabilecek nakit indirimi</td><td>numeric</td></tr>
 <tr><td><code>RefRecId</code></td><td>Referans kaydın RecId değeri</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyAmount</code></td><td>Raporlama para birimi tutarı</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>1099 formunda bildirilecek tutar (ABD)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 eyalet tutarı (ABD)</td><td>numeric</td></tr>
 <tr><td><code>ThirdPartyBankAccountId</code></td><td>Üçüncü taraf banka hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>UseCashDisc</code></td><td>Nakit indirimini kullan</td><td>int</td></tr>

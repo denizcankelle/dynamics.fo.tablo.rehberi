@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionHierarchy tablosu: Boyut hiyerarşileri (hesap yapıları) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DimensionHierarchy tablosu: Boyut hiyerarşileri (hesap yapıları). 5 alanın Türkçe açıklaması ve tipi: Description, IsDraft, Name, StructureType, RecId.">
+<meta name="description" content="Dynamics 365 DimensionHierarchy tablosu: Boyut hiyerarşileri (hesap yapıları). 6 alanın Türkçe açıklaması ve tipi: Description, HashKey, IsDraft, Name, StructureType, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionHierarchy.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionHierarchy.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionHierarchy.html">
@@ -18,11 +18,12 @@
 <h1><code>DimensionHierarchy</code> tablosu</h1>
 <p>Boyut hiyerarşileri (hesap yapıları). Dynamics 365 veritabanında, Finansal Boyutlar modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>DeletedVersion</code>, <code>DraftDescription</code>, <code>DraftName</code>, <code>HashKey</code>, <code>IsSystemGenerated</code>, <code>FocusState</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>DeletedVersion</code>, <code>DraftDescription</code>, <code>DraftName</code>, <code>IsSystemGenerated</code>, <code>FocusState</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>HashKey</code></td><td>Özet anahtarı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>IsDraft</code></td><td>Taslak mı?</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>StructureType</code></td><td>Yapı türü</td><td>int</td></tr>

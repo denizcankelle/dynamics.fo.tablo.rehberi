@@ -283,8 +283,6 @@ Operations of a production order
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ExecutedProcess`, `ExecutedSetup`, `JobIdProcess`, `JobIdSetup`, `OprStartedUp`, `OverlapQty`, `PhantomBOMFactor`, `RouteOprRefRecId`, `SkipJobCreation`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -300,10 +298,14 @@ Operations of a production order
 | `ConstantReleased` | int |  | Constant released |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `ErrorPct` | numeric |  | Error percent |
+| `ExecutedProcess` | numeric |  | Percentage of the process time completed |
+| `ExecutedSetup` | numeric |  | Percentage of the setup time completed |
 | `Formula` | int |  | Formula |
 | `FormulaFactor1` | numeric |  | Formula factor 1 |
 | `FromDate` | datetime |  | From date |
 | `FromTime` | int |  | From time |
+| `JobIdProcess` | nvarchar |  | Process job ID |
+| `JobIdSetup` | nvarchar |  | Setup job ID |
 | `JobPayType` | int |  | Job pay type |
 | `Level` | int |  | Level |
 | `LinkType` | int |  | Link type |
@@ -312,6 +314,9 @@ Operations of a production order
 | `OprNum` | int |  | Operation number |
 | `OprNumNext` | int |  | Operation number next |
 | `OprPriority` | int |  | Operation priority |
+| `OprStartedUp` | int |  | Operation started |
+| `OverlapQty` | numeric |  | Overlap quantity |
+| `PhantomBOMFactor` | numeric |  | Phantom BOM factor |
 | `ProcessCategoryId` | nvarchar |  | Process category ID |
 | `ProcessPerQty` | numeric |  | Process per quantity |
 | `ProcessTime` | numeric |  | Process time |
@@ -321,6 +326,7 @@ Operations of a production order
 | `QueueTimeAfter` | numeric |  | Queue time after |
 | `QueueTimeBefore` | numeric |  | Queue time before |
 | `RouteGroupId` | nvarchar |  | Route group ID |
+| `RouteOprRefRecId` | bigint |  | Route operation it came from |
 | `RouteType` | int |  | Route type |
 | `SetupTime` | numeric |  | Setup time |
 | `ToDate` | datetime |  | To date |
@@ -329,6 +335,7 @@ Operations of a production order
 | `TransferBatch` | numeric |  | Transfer batch |
 | `TranspTime` | numeric |  | Transp time |
 | `WrkCtrIdCost` | nvarchar |  | Resource ID cost |
+| `SkipJobCreation` | int |  | Do not create jobs |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -853,7 +860,7 @@ Production control parameters
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BOMJournalDrawNegative`, `BOMJournalReducePhysical`, `InventCostProdRecalcMultiBundleSize`, `ItemReservation`, `JournalAcceptError`, `LeanCostEnableFullBatchParallelization`, `LeanCostingTimeBucketPeriod`, `LeanCostingTimeBucketPeriodUnit`, `LeanCostSplitLedgerVoucherTransactions`, `PmfAlertNonStdVersionUsage`, `PmfBurdenCostCategory`, `ProdAutoPurchCollectPerBuyer`, `ProdAutoPurchCollectPerPurchAgreement`, `ProdAutoPurchCollectPerVendor`, `ProdAutoPurchSearchPurchAgreement`, `ProdParamInventDimLookup`, `ProductionFlowDefaultQuantityUnit`, `ProductionFlowDefaultTimeUnit`, `ProductionInstructionDocumentType`, `SkipUpdateOfProdCalcTransWhenPosting`, `MachineNotRespondingThresholdMins`
+> Fields without a description: `BOMJournalDrawNegative`, `BOMJournalReducePhysical`, `InventCostProdRecalcMultiBundleSize`, `ItemReservation`, `JournalAcceptError`, `LeanCostEnableFullBatchParallelization`, `LeanCostingTimeBucketPeriod`, `LeanCostingTimeBucketPeriodUnit`, `LeanCostSplitLedgerVoucherTransactions`, `PmfAlertNonStdVersionUsage`, `PmfBurdenCostCategory`, `ProdAutoPurchCollectPerBuyer`, `ProdAutoPurchCollectPerPurchAgreement`, `ProdAutoPurchCollectPerVendor`, `ProdAutoPurchSearchPurchAgreement`, `ProdParamInventDimLookup`, `ProductionFlowDefaultQuantityUnit`, `ProductionFlowDefaultTimeUnit`, `ProductionInstructionDocumentType`, `SkipUpdateOfProdCalcTransWhenPosting`
 
 **Primary key:** `RecId`
 
@@ -869,6 +876,7 @@ Production control parameters
 | `ProdWHSReleasePolicy` | int |  | Production WHS release policy |
 | `ProfitSet` | int |  | Profit set |
 | `RouteAutoPickList` | int |  | Route auto pick list |
+| `MachineNotRespondingThresholdMins` | int |  | Machine not responding threshold in minutes |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1287,8 +1295,6 @@ Time and resource settings of an operation
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EngChgEngineeringRouteOprRecId`, `DelayNotificationThresholdPercent`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1320,6 +1326,8 @@ Time and resource settings of an operation
 | `TranspTime` | numeric |  | Transp time |
 | `WrkCtrIdCost` | nvarchar |  | Resource ID cost |
 | `EngChgEngineeringReferenceId` | nvarchar |  | Eng chg engineering reference ID |
+| `EngChgEngineeringRouteOprRecId` | bigint |  | Operation in the engineering route |
+| `DelayNotificationThresholdPercent` | numeric |  | Delay notification threshold in percent |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1419,8 +1427,6 @@ Resources (machines, labor)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CapacityBatch`, `CapLimited`, `PMFSequenceGroupId`, `PropertyLimited`, `MachineNotRespondingThresholdMins`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1430,6 +1436,8 @@ Resources (machines, labor)
 | `SetUpCategoryId` | nvarchar |  | Set up category ID |
 | `BottleneckResource` | int |  | Is it a bottleneck resource? |
 | `Capacity` | numeric |  | Capacity |
+| `CapacityBatch` | numeric |  | Batch capacity |
+| `CapLimited` | int |  | Finite capacity |
 | `CapUnit` | int |  | Capacity unit |
 | `Created` | datetime |  | Created |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
@@ -1439,9 +1447,11 @@ Resources (machines, labor)
 | `IsIndividualResource` | int |  | Is it an individual resource? |
 | `Name` | nvarchar |  | Name |
 | `OperationSchedPct` | numeric |  | Operation scheduling percentage |
+| `PMFSequenceGroupId` | nvarchar |  | Sequence group |
 | `ProcessCategoryId` | nvarchar |  | Process category ID |
 | `ProcessPerQty` | numeric |  | Process per quantity |
 | `ProcessTime` | numeric |  | Process time |
+| `PropertyLimited` | int |  | Finite property |
 | `QtyCategoryId` | nvarchar |  | Quantity category ID |
 | `QueueTimeAfter` | numeric |  | Queue time after |
 | `QueueTimeBefore` | numeric |  | Queue time before |
@@ -1458,6 +1468,7 @@ Resources (machines, labor)
 | `Worker` | bigint |  | Worker |
 | `WrkCtrId` | nvarchar |  | Resource ID |
 | `WrkCtrType` | int |  | Resource type (machine, person, tool) |
+| `MachineNotRespondingThresholdMins` | int |  | Machine not responding threshold in minutes |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

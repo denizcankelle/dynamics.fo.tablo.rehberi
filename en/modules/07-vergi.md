@@ -35,7 +35,7 @@ Sales tax codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ExcludeFromInvoice`, `NotEUSalesList`, `PaymentTaxCode`, `RepFieldBaseIncoming`, `RepFieldBaseIncomingCreditNote`, `RepFieldBaseOutgoing`, `RepFieldBaseOutgoingCreditNote`, `RepFieldBaseUseTax`, `RepFieldBaseUseTaxCreditNote`, `RepFieldBaseUseTaxOffset`, `RepFieldBaseUseTaxOffsetCreditNote`, `RepFieldTaxFreeBuy`, `RepFieldTaxFreeBuyCreditNote`, `RepFieldTaxFreeSales`, `RepFieldTaxFreeSalesCreditNote`, `RepFieldTaxIncoming`, `RepFieldTaxIncomingCreditNote`, `RepFieldTaxOutgoing`, `RepFieldTaxOutgoingCreditNote`, `RepFieldUseTax`, `RepFieldUseTaxCreditNote`, `RepFieldUseTaxOffset`, `RepFieldUseTaxOffsetCreditNote`, `TaxCountryRegionType`, `TaxIncludeInTax`, `TaxLimitBase`, `TaxPackagingSort`, `TaxPackagingTax`, `TaxPurchaseTax`, `TaxRoundOffType`, `TaxWriteSelection`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
+> Fields without a description: `TaxPackagingSort`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
 
 **Primary key:** `RecId`
 
@@ -44,18 +44,48 @@ Sales tax codes
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `TaxCode` | nvarchar |  | Tax code |
+| `ExcludeFromInvoice` | int |  | Exclude from the invoice |
 | `NegativeTax` | int |  | Negative tax |
+| `NotEUSalesList` | int |  | Exclude from the EU sales list |
+| `PaymentTaxCode` | nvarchar |  | Tax code used at payment |
 | `PrintCode` | nvarchar |  | Print code |
+| `RepFieldBaseIncoming` | int |  | Report code: taxable purchases |
+| `RepFieldBaseIncomingCreditNote` | int |  | Report code: taxable purchases, credit note |
+| `RepFieldBaseOutgoing` | int |  | Report code: taxable sales |
+| `RepFieldBaseOutgoingCreditNote` | int |  | Report code: taxable sales, credit note |
+| `RepFieldBaseUseTax` | int |  | Report code: use tax base |
+| `RepFieldBaseUseTaxCreditNote` | int |  | Report code: use tax base, credit note |
+| `RepFieldBaseUseTaxOffset` | int |  | Report code: offset use tax base |
+| `RepFieldBaseUseTaxOffsetCreditNote` | int |  | Report code: offset use tax base, credit note |
+| `RepFieldTaxFreeBuy` | int |  | Report code: tax-free purchases |
+| `RepFieldTaxFreeBuyCreditNote` | int |  | Report code: tax-free purchases, credit note |
+| `RepFieldTaxFreeSales` | int |  | Report code: tax-free sales |
+| `RepFieldTaxFreeSalesCreditNote` | int |  | Report code: tax-free sales, credit note |
+| `RepFieldTaxIncoming` | int |  | Report code: sales tax receivable |
+| `RepFieldTaxIncomingCreditNote` | int |  | Report code: sales tax receivable, credit note |
+| `RepFieldTaxOutgoing` | int |  | Report code: sales tax payable |
+| `RepFieldTaxOutgoingCreditNote` | int |  | Report code: sales tax payable, credit note |
+| `RepFieldUseTax` | int |  | Report code: use tax |
+| `RepFieldUseTaxCreditNote` | int |  | Report code: use tax, credit note |
+| `RepFieldUseTaxOffset` | int |  | Report code: offset use tax |
+| `RepFieldUseTaxOffsetCreditNote` | int |  | Report code: offset use tax, credit note |
 | `TaxAccountGroup` | nvarchar |  | Tax account group |
 | `TaxBase` | int |  | Tax base |
 | `TaxCalcMethod` | int |  | Tax calculation method |
+| `TaxCountryRegionType` | int |  | Country type (domestic, EU, other) |
 | `TaxCurrencyCode` | nvarchar |  | Tax currency code |
+| `TaxIncludeInTax` | int |  | Include in the base of another tax |
 | `TaxJurisdictionCode` | nvarchar |  | Tax jurisdiction code |
+| `TaxLimitBase` | int |  | Amount the tax limit is based on |
 | `TaxName` | nvarchar |  | Tax name |
 | `TaxOnTax` | nvarchar |  | Tax on tax |
+| `TaxPackagingTax` | int |  | Packaging duty |
 | `TaxPeriod` | nvarchar |  | Tax period |
+| `TaxPurchaseTax` | int |  | Purchase tax |
 | `TaxRoundOff` | numeric |  | Tax round off |
+| `TaxRoundOffType` | int |  | Rounding method |
 | `TaxUnit` | nvarchar |  | Tax unit |
+| `TaxWriteSelection` | int |  | How it is printed on documents |
 | `UnrealizedTax` | int |  | Unrealized tax |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -96,8 +126,6 @@ Sales tax rates
 Posted sales tax transactions
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `UnrealizedTaxExt`
 
 **Primary key:** `RecId`
 
@@ -156,6 +184,7 @@ Posted sales tax transactions
 | `TaxValue` | numeric |  | Tax value |
 | `TransDate` | datetime |  | Transaction date |
 | `UnrealizedTax` | int |  | Unrealized tax |
+| `UnrealizedTaxExt` | int |  | Unrealized tax extension |
 | `Voucher` | nvarchar |  | Voucher number |
 | `TaxAccountType` | int |  | Tax account type |
 | `TaxID` | bigint |  | Tax ID |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AssetTable table: Fixed asset master | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table AssetTable: Fixed asset master. Descriptions and types of its 61 fields: AssetActivityCode, AssetGroup, AssetId, AssetPropertyGroup, AssetReplaceCost, AssetType.">
+<meta name="description" content="Dynamics 365 table AssetTable: Fixed asset master. Descriptions and types of its 63 fields: AcquisitionValueNO, AssetActivityCode, AssetGroup, AssetId, AssetPropertyGroup, AssetReplaceCost.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetTable.html">
@@ -18,10 +18,11 @@
 <h1><code>AssetTable</code> table</h1>
 <p>Fixed asset master. Part of the Fixed Assets module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AcquisitionValueNO</code>, <code>AssessmentNO</code>, <code>AssessmentTaxNO</code>, <code>GISReferenceNumber</code>, <code>ReturnOnInvestmentsNO</code>, <code>SubventionNO</code>, <code>SubventionTaxFreeNO</code>, <code>TaxCountyNO</code>, <code>ValueAt19840101NO</code></p>
+<p class="not">Fields without a description: <code>AssessmentNO</code>, <code>AssessmentTaxNO</code>, <code>ReturnOnInvestmentsNO</code>, <code>SubventionNO</code>, <code>SubventionTaxFreeNO</code>, <code>TaxCountyNO</code>, <code>ValueAt19840101NO</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AcquisitionValueNO</code></td><td>Acquisition value (Norway)</td><td>numeric</td></tr>
 <tr><td><code>AssetActivityCode</code></td><td>Asset activity code</td><td>bigint</td></tr>
 <tr><td><code>AssetGroup</code></td><td>Asset group</td><td>nvarchar</td></tr>
 <tr><td><code>AssetId</code></td><td>Asset ID</td><td>nvarchar</td></tr>
@@ -34,6 +35,7 @@
 <tr><td><code>Department</code></td><td>Department</td><td>bigint</td></tr>
 <tr><td><code>DisposalRestriction</code></td><td>Disposal restriction</td><td>nvarchar</td></tr>
 <tr><td><code>Documents</code></td><td>Documents</td><td>nvarchar</td></tr>
+<tr><td><code>GISReferenceNumber</code></td><td>Geographic information system reference</td><td>nvarchar</td></tr>
 <tr><td><code>GuaranteeDate</code></td><td>Guarantee date</td><td>datetime</td></tr>
 <tr><td><code>InsuranceAgent</code></td><td>Insurance agent</td><td>nvarchar</td></tr>
 <tr><td><code>InsuranceDate1</code></td><td>Insurance date 1</td><td>datetime</td></tr>
