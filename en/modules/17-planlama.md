@@ -49,7 +49,7 @@ Master plans
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ForecastReduceType`, `MCRReqPlanIdContinuity`, `PlanType`, `UseForecastDemand`, `UseForecastSupply`, `MPSPlanFilter`, `MPSPlanFilterSerialized`
+> Fields without a description: `ForecastReduceType`, `MCRReqPlanIdContinuity`, `UseForecastDemand`, `UseForecastSupply`, `MPSPlanFilter`, `MPSPlanFilterSerialized`
 
 **Primary key:** `RecId`
 
@@ -59,6 +59,7 @@ Master plans
 |---|---|---|---|
 | `ForecastModelId` | nvarchar |  | Forecast model ID |
 | `Name` | nvarchar |  | Name |
+| `PlanType` | int |  | Plan type |
 | `ReqPlanId` | nvarchar |  | Requirement plan ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -107,7 +108,7 @@ Planned orders
 | `PurchQty` | numeric |  | Purchase quantity |
 | `PurchUnit` | nvarchar |  | Purchase unit |
 | `Qty` | numeric |  | Quantity |
-| `RefId` | nvarchar |  | Reference ID |
+| `RefId` | nvarchar |  | Reference number |
 | `RefType` | int |  | Reference type |
 | `ReqDate` | datetime |  | Requirement date |
 | `ReqDateDlv` | datetime |  | Requirement date delivery |
@@ -196,7 +197,7 @@ Requirement and supply transactions
 | `PmfPlanPriorityCurrent` | int |  | Plan priority current |
 | `Priority` | int |  | Priority |
 | `Qty` | numeric |  | Quantity |
-| `RefId` | nvarchar |  | Reference ID |
+| `RefId` | nvarchar |  | Reference number |
 | `RefType` | int |  | Reference type |
 | `ReqDate` | datetime |  | Requirement date |
 | `ReqDateDlvOrig` | datetime |  | Requirement date delivery original |
@@ -293,7 +294,7 @@ Item coverage settings
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProduction`, `LeadTimeProductionActive`, `LeadTimePurchase`, `LeadTimePurchaseActive`, `LeadTimeTransfer`, `LeadTimeTransferActive`, `MaxInventOnhand`, `MaxSafetyKeyId`, `MinInventOnhand`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
+> Fields without a description: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProductionActive`, `LeadTimePurchaseActive`, `LeadTimeTransferActive`, `MaxSafetyKeyId`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
 
 **Primary key:** `RecId`
 
@@ -310,9 +311,14 @@ Item coverage settings
 | `ExplosionTimeFence` | int |  | Explosion time fence |
 | `InventLocationIdReqMain` | nvarchar |  | Warehouse ID requirement main |
 | `ItemId` | nvarchar |  | Item number |
+| `LeadTimeProduction` | int |  | Production lead time |
+| `LeadTimePurchase` | int |  | Purchase lead time |
+| `LeadTimeTransfer` | int |  | Transfer lead time |
 | `LockingTimeFence` | int |  | Locking time fence |
+| `MaxInventOnhand` | numeric |  | Maximum on-hand inventory |
 | `MaxNegativeDays` | int |  | Max negative days |
 | `MaxPositiveDays` | int |  | Max positive days |
+| `MinInventOnhand` | numeric |  | Minimum on-hand inventory |
 | `PmfPlanningItemId` | nvarchar |  | Planning item ID |
 | `PmfPlanPriorityCurrent` | int |  | Plan priority current |
 | `ReqGroupId` | nvarchar |  | Requirement group ID |

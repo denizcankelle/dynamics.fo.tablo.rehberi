@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchPrepayTable table: Purchase prepayment definition | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchPrepayTable: Purchase prepayment definition. Descriptions and types of its 8 fields: Currency, Description, IsDeleted, IsModified, Type, Value.">
+<meta name="description" content="Dynamics 365 table PurchPrepayTable: Purchase prepayment definition. Descriptions and types of its 10 fields: Currency, Description, IsDeleted, IsModified, PrepayAvailable, PrepayLimit.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchPrepayTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchPrepayTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchPrepayTable.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchPrepayTable</code> table</h1>
 <p>Purchase prepayment definition. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>PrepayApplicationRemaining</code>, <code>PrepayAvailable</code>, <code>PrepayCategoryId</code>, <code>PrepayLimit</code>, <code>PurchTable</code></p>
+<p class="not">Fields without a description: <code>PrepayApplicationRemaining</code>, <code>PrepayCategoryId</code>, <code>PurchTable</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +26,8 @@
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>IsDeleted</code></td><td>Is deleted?</td><td>int</td></tr>
 <tr><td><code>IsModified</code></td><td>Is modified?</td><td>int</td></tr>
+<tr><td><code>PrepayAvailable</code></td><td>Available prepayment</td><td>numeric</td></tr>
+<tr><td><code>PrepayLimit</code></td><td>Prepayment limit</td><td>numeric</td></tr>
 <tr><td><code>Type</code></td><td>Type</td><td>int</td></tr>
 <tr><td><code>Value</code></td><td>Value</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

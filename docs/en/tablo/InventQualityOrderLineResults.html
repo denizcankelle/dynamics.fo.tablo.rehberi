@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventQualityOrderLineResults table: Results of quality tests | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventQualityOrderLineResults: Results of quality tests. Descriptions and types of its 9 fields: IncludeResults, LineNum, PdsCWTestResultQuantity, QualityOrderId, TestId, TestResult.">
+<meta name="description" content="Dynamics 365 table InventQualityOrderLineResults: Results of quality tests. Descriptions and types of its 11 fields: IncludeResults, LineNum, PdsCWTestResultQuantity, QualityOrderId, TestId, TestResult.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventQualityOrderLineResults.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventQualityOrderLineResults.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventQualityOrderLineResults.html">
@@ -18,7 +18,7 @@
 <h1><code>InventQualityOrderLineResults</code> table</h1>
 <p>Results of quality tests. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>TestResultQuantity</code>, <code>TestResultValueOutcome</code>, <code>TestResultValueReal</code></p>
+<p class="not">Fields without a description: <code>TestResultValueOutcome</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +28,8 @@
 <tr><td><code>QualityOrderId</code></td><td>Quality order ID</td><td>nvarchar</td></tr>
 <tr><td><code>TestId</code></td><td>Test ID</td><td>nvarchar</td></tr>
 <tr><td><code>TestResult</code></td><td>Test result</td><td>int</td></tr>
+<tr><td><code>TestResultQuantity</code></td><td>Test result quantity</td><td>numeric</td></tr>
+<tr><td><code>TestResultValueReal</code></td><td>Test result value</td><td>numeric</td></tr>
 <tr><td><code>TestSequence</code></td><td>Test sequence</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

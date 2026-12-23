@@ -349,7 +349,7 @@ Jobs of a production order
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CalcTimeHours`, `JobControl`, `JobStatus`, `Link`, `NumPrimary`, `NumSecondary`, `NumType`, `RealizedEndDate`, `RealizedEndTime`, `RealizedStartDate`, `RealizedStartTime`, `SchedCancelled`
+> Fields without a description: `CalcTimeHours`, `JobControl`, `Link`, `NumPrimary`, `NumSecondary`, `NumType`, `RealizedEndTime`, `RealizedStartTime`, `SchedCancelled`
 
 **Primary key:** `RecId`
 
@@ -363,12 +363,15 @@ Jobs of a production order
 | `JobFinished` | int |  | Job finished |
 | `JobId` | nvarchar |  | Job ID |
 | `JobPayType` | int |  | Job pay type |
+| `JobStatus` | int |  | Work status |
 | `JobType` | int |  | Job type |
 | `LinkType` | int |  | Link type |
 | `OprNum` | int |  | Operation number |
 | `OprPriority` | int |  | Operation priority |
 | `ProdId` | nvarchar |  | Production ID |
 | `PropertyId` | nvarchar |  | Property ID |
+| `RealizedEndDate` | datetime |  | Realized end date |
+| `RealizedStartDate` | datetime |  | Realized start date |
 | `SchedTimeHours` | numeric |  | Scheduled time hours |
 | `ToDate` | datetime |  | To date |
 | `ToTime` | int |  | To time |
@@ -389,7 +392,7 @@ Production journal header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AcceptError`, `DrawNegative`, `EndJob`, `JournalNameIdPickList`, `JournalNameIdReportFinish`, `ReducePhysical`, `RefPurchId`, `WaitCreateLine`, `RFUserId`
+> Fields without a description: `AcceptError`, `DrawNegative`, `JournalNameIdPickList`, `JournalNameIdReportFinish`, `ReducePhysical`, `RefPurchId`, `WaitCreateLine`, `RFUserId`
 
 **Primary key:** `RecId`
 
@@ -403,6 +406,7 @@ Production journal header
 | `DeletePostedLines` | int |  | Delete posted lines |
 | `Description` | nvarchar |  | Description |
 | `DetailSummary` | int |  | Detail summary |
+| `EndJob` | int |  | Is the job finished? |
 | `InventControlProposal` | int |  | Inventory control proposal |
 | `JournalId` | nvarchar |  | Journal ID |
 | `JournalIdOriginal` | nvarchar |  | Journal ID original |
@@ -441,7 +445,7 @@ Material consumption journal lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BOMProposal`, `BOMScrap`, `InventConsump`, `InventProposal`, `PdsCWInventConsump`, `PdsCWInventProposal`
+> Fields without a description: `BOMScrap`, `PdsCWInventConsump`, `PdsCWInventProposal`
 
 **Primary key:** `RecId`
 
@@ -451,12 +455,15 @@ Material consumption journal lines
 |---|---|---|---|
 | `ActivityNumber` | nvarchar |  | Activity number |
 | `BOMConsump` | numeric |  | BOM consumption |
+| `BOMProposal` | numeric |  | Proposed material quantity |
 | `BOMUnitId` | nvarchar |  | BOM unit ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `EndConsump` | int |  | End consumption |
 | `ErrorCause` | int |  | Error cause |
+| `InventConsump` | numeric |  | Consumption (inventory unit) |
 | `InventControlProposal` | int |  | Inventory control proposal |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
+| `InventProposal` | numeric |  | Proposal (inventory unit) |
 | `InventReturnFlag` | int |  | Inventory return flag |
 | `InventTransChildRefId` | nvarchar |  | Inventory transaction child reference ID |
 | `InventTransChildType` | int |  | Inventory transaction child type |
@@ -557,7 +564,7 @@ Report as finished journal lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PmfAcceptError`, `ProdFinished`
+> Fields without a description: `PmfAcceptError`
 
 **Primary key:** `RecId`
 
@@ -578,6 +585,7 @@ Report as finished journal lines
 | `PdsCWBatchErr` | numeric |  | Catch weight batch err |
 | `PdsCWBatchGood` | numeric |  | Catch weight batch good |
 | `PmfProductType` | int |  | Product type |
+| `ProdFinished` | int |  | Is production finished? |
 | `ProdId` | nvarchar |  | Production ID |
 | `ProdPickList` | int |  | Production pick list |
 | `ProdPickListJournalId` | nvarchar |  | Production pick list journal ID |
@@ -626,7 +634,7 @@ Estimated and realized cost of a production order
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ConsumpConstant`, `ConsumpVariable`, `DerivedReference`, `DerivedRefNum`, `IdRefRecId`, `IdRefTableId`, `PmfCostAllocation`, `PmfCostAllocationPct`, `PmfOverheadAmt`, `PmfOverheadPct`, `Production`, `RealConsump`, `RealCostAdjustment`, `RealCostAmount`, `RealQty`
+> Fields without a description: `DerivedReference`, `DerivedRefNum`, `IdRefRecId`, `IdRefTableId`, `PmfCostAllocation`, `PmfCostAllocationPct`, `PmfOverheadAmt`, `PmfOverheadPct`, `Production`
 
 **Primary key:** `RecId`
 
@@ -639,7 +647,9 @@ Estimated and realized cost of a production order
 | `CalcType` | int |  | Calculation type |
 | `CollectRefLevel` | int |  | Collect reference level |
 | `CollectRefProdId` | nvarchar |  | Collect reference production ID |
+| `ConsumpConstant` | numeric |  | Constant consumption |
 | `ConsumpType` | int |  | Consumption type |
+| `ConsumpVariable` | numeric |  | Variable consumption |
 | `CostAmount` | numeric |  | Cost amount |
 | `CostGroupId` | nvarchar |  | Cost group ID |
 | `CostMarkup` | numeric |  | Cost markup |
@@ -651,6 +661,10 @@ Estimated and realized cost of a production order
 | `OprNum` | int |  | Operation number |
 | `PriceDiscQty` | numeric |  | Price discount quantity |
 | `Qty` | numeric |  | Quantity |
+| `RealConsump` | numeric |  | Realized consumption |
+| `RealCostAdjustment` | numeric |  | Realized cost adjustment |
+| `RealCostAmount` | numeric |  | Realized cost amount |
+| `RealQty` | numeric |  | Realized quantity |
 | `Resource` | nvarchar |  | Resource |
 | `SalesAmount` | numeric |  | Sales amount |
 | `SalesMarkup` | numeric |  | Sales markup |
@@ -1273,7 +1287,7 @@ Time and resource settings of an operation
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `RouteRelation`, `EngChgEngineeringRouteOprRecId`, `DelayNotificationThresholdPercent`
+> Fields without a description: `EngChgEngineeringRouteOprRecId`, `DelayNotificationThresholdPercent`
 
 **Primary key:** `RecId`
 
@@ -1297,6 +1311,7 @@ Time and resource settings of an operation
 | `QueueTimeBefore` | numeric |  | Queue time before |
 | `RouteCode` | int |  | Route code |
 | `RouteGroupId` | nvarchar |  | Route group ID |
+| `RouteRelation` | nvarchar |  | Route relation |
 | `RouteType` | int |  | Route type |
 | `SetupTime` | numeric |  | Setup time |
 | `SiteId` | nvarchar |  | Site ID |
@@ -1404,7 +1419,7 @@ Resources (machines, labor)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BottleneckResource`, `Capacity`, `CapacityBatch`, `CapLimited`, `CapUnit`, `EffectivityPct`, `Exclusive`, `IsIndividualResource`, `OperationSchedPct`, `PMFSequenceGroupId`, `PropertyLimited`, `WrkCtrType`, `MachineNotRespondingThresholdMins`
+> Fields without a description: `CapacityBatch`, `CapLimited`, `PMFSequenceGroupId`, `PropertyLimited`, `MachineNotRespondingThresholdMins`
 
 **Primary key:** `RecId`
 
@@ -1413,10 +1428,17 @@ Resources (machines, labor)
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `SetUpCategoryId` | nvarchar |  | Set up category ID |
+| `BottleneckResource` | int |  | Is it a bottleneck resource? |
+| `Capacity` | numeric |  | Capacity |
+| `CapUnit` | int |  | Capacity unit |
 | `Created` | datetime |  | Created |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EffectivityPct` | numeric |  | Yield percent |
 | `ErrorPct` | numeric |  | Error percent |
+| `Exclusive` | int |  | Takes one job at a time? |
+| `IsIndividualResource` | int |  | Is it an individual resource? |
 | `Name` | nvarchar |  | Name |
+| `OperationSchedPct` | numeric |  | Operation scheduling percentage |
 | `ProcessCategoryId` | nvarchar |  | Process category ID |
 | `ProcessPerQty` | numeric |  | Process per quantity |
 | `ProcessTime` | numeric |  | Process time |
@@ -1435,6 +1457,7 @@ Resources (machines, labor)
 | `WIPValuationLedgerDimension` | bigint |  | WIP valuation account |
 | `Worker` | bigint |  | Worker |
 | `WrkCtrId` | nvarchar |  | Resource ID |
+| `WrkCtrType` | int |  | Resource type (machine, person, tool) |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1535,7 +1558,7 @@ Capacity reservations
 | `OprPriority` | int |  | Operation priority |
 | `PlanVersion` | bigint |  | Plan version |
 | `PropertyId` | nvarchar |  | Property ID |
-| `RefId` | nvarchar |  | Reference ID |
+| `RefId` | nvarchar |  | Reference number |
 | `RefType` | int |  | Reference type |
 | `StartTime` | int |  | Start time |
 | `TransDate` | datetime |  | Transaction date |

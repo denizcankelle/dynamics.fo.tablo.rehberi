@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CashDisc tablosu: Nakit indirimi kodları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CashDisc tablosu: Nakit indirimi kodları. 6 alanın Türkçe açıklaması ve tipi: CashDiscCode, Description, NumOfDays, NumOfMonths, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 CashDisc tablosu: Nakit indirimi kodları. 10 alanın Türkçe açıklaması ve tipi: CashDiscCode, CashDiscCodeNext, Description, NumOfDays, NumOfMonths, PaidLedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CashDisc.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CashDisc.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CashDisc.html">
@@ -18,14 +18,18 @@
 <h1><code>CashDisc</code> tablosu</h1>
 <p>Nakit indirimi kodları. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscCodeNext</code>, <code>DiscMethod</code>, <code>PaidLedgerDimension</code>, <code>Percent</code>, <code>ReceivedLedgerDimension</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>DiscMethod</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>CashDiscCode</code></td><td>Nakit indirimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscCodeNext</code></td><td>Sonraki iskonto kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Gün sayısı</td><td>int</td></tr>
 <tr><td><code>NumOfMonths</code></td><td>Ay sayısı</td><td>int</td></tr>
+<tr><td><code>PaidLedgerDimension</code></td><td>Verilen iskonto hesabı</td><td>bigint</td></tr>
+<tr><td><code>Percent</code></td><td>Yüzde</td><td>numeric</td></tr>
+<tr><td><code>ReceivedLedgerDimension</code></td><td>Alınan iskonto hesabı</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

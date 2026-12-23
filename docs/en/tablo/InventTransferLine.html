@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransferLine table: Transfer order lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventTransferLine: Transfer order lines. Descriptions and types of its 34 fields: AmountValue, AutoReservation, DeliveryDateControlType, InventDimId, InventTransId, ItemId.">
+<meta name="description" content="Dynamics 365 table InventTransferLine: Transfer order lines. Descriptions and types of its 43 fields: AmountValue, AutoReservation, DeliveryDateControlType, InventDimId, InventTransId, InventTransIdReceive.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferLine.html">
@@ -18,7 +18,7 @@
 <h1><code>InventTransferLine</code> table</h1>
 <p>Transfer order lines. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>IntrastatCommodity</code>, <code>InventTransIdReceive</code>, <code>InventTransIdScrap</code>, <code>InventTransIdTransitFrom</code>, <code>InventTransIdTransitTo</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>QtyReceiveNow</code>, <code>QtyRemainReceive</code>, <code>QtyRemainShip</code>, <code>QtyShipNow</code>, <code>QtyTransfer</code>, <code>RemainStatus</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code>, <code>Intracode</code></p>
+<p class="not">Fields without a description: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>IntrastatCommodity</code>, <code>InventTransIdScrap</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code>, <code>Intracode</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +27,9 @@
 <tr><td><code>DeliveryDateControlType</code></td><td>Delivery date control type</td><td>int</td></tr>
 <tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdReceive</code></td><td>Receipt lot ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdTransitFrom</code></td><td>Transit issue lot ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdTransitTo</code></td><td>Transit receipt lot ID</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
@@ -39,9 +42,15 @@
 <tr><td><code>PdsOverrideFEFO</code></td><td>Override FEFO</td><td>int</td></tr>
 <tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
 <tr><td><code>QtyReceived</code></td><td>Quantity received</td><td>numeric</td></tr>
+<tr><td><code>QtyReceiveNow</code></td><td>Quantity to receive now</td><td>numeric</td></tr>
+<tr><td><code>QtyRemainReceive</code></td><td>Quantity remaining to receive</td><td>numeric</td></tr>
+<tr><td><code>QtyRemainShip</code></td><td>Quantity remaining to ship</td><td>numeric</td></tr>
 <tr><td><code>QtyScrapped</code></td><td>Quantity scrapped</td><td>numeric</td></tr>
+<tr><td><code>QtyShipNow</code></td><td>Quantity to ship now</td><td>numeric</td></tr>
 <tr><td><code>QtyShipped</code></td><td>Quantity shipped</td><td>numeric</td></tr>
+<tr><td><code>QtyTransfer</code></td><td>Quantity transfer</td><td>numeric</td></tr>
 <tr><td><code>ReceiveDate</code></td><td>Receive date</td><td>datetime</td></tr>
+<tr><td><code>RemainStatus</code></td><td>Remaining status</td><td>int</td></tr>
 <tr><td><code>RetailReplenishRefRecId</code></td><td>Retail replenish record reference</td><td>bigint</td></tr>
 <tr><td><code>RetailReplenishRefTableId</code></td><td>Retail replenish reference table ID</td><td>int</td></tr>
 <tr><td><code>ShipDate</code></td><td>Ship date</td><td>datetime</td></tr>

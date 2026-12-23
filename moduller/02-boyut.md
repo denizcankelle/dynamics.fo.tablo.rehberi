@@ -4,20 +4,20 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`DimensionAttribute`](#dimensionattribute) | Finansal boyut tanımları (departman, masraf merkezi) | 3 |
-| [`DimensionAttributeValue`](#dimensionattributevalue) | Finansal boyut değerleri | 8 |
-| [`DimensionAttributeValueCombination`](#dimensionattributevaluecombination) | Hesap ve boyut birleşimleri (LedgerDimension) | 6 |
+| [`DimensionAttribute`](#dimensionattribute) | Finansal boyut tanımları (departman, masraf merkezi) | 6 |
+| [`DimensionAttributeValue`](#dimensionattributevalue) | Finansal boyut değerleri | 12 |
+| [`DimensionAttributeValueCombination`](#dimensionattributevaluecombination) | Hesap ve boyut birleşimleri (LedgerDimension) | 7 |
 | [`DimensionAttributeValueSet`](#dimensionattributevalueset) | Varsayılan boyut kümeleri (DefaultDimension) | 4 |
-| [`DimensionAttributeValueSetItem`](#dimensionattributevaluesetitem) | Varsayılan boyut kümesinin değerleri | 4 |
+| [`DimensionAttributeValueSetItem`](#dimensionattributevaluesetitem) | Varsayılan boyut kümesinin değerleri | 5 |
 | [`DimensionAttributeLevelValue`](#dimensionattributelevelvalue) | Birleşimdeki boyutların sıralı değerleri | 6 |
-| [`DimensionAttributeValueGroup`](#dimensionattributevaluegroup) | Boyut değeri grupları | 3 |
+| [`DimensionAttributeValueGroup`](#dimensionattributevaluegroup) | Boyut değeri grupları | 4 |
 | [`DimensionAttributeValueGroupCombination`](#dimensionattributevaluegroupcombination) | Birleşim ile değer grubunun bağlantısı | 4 |
 | [`DimensionAttributeSet`](#dimensionattributeset) | Boyut kümeleri | 1 |
 | [`DimensionAttributeSetItem`](#dimensionattributesetitem) | Boyut kümesindeki boyutlar | 3 |
-| [`DimensionHierarchy`](#dimensionhierarchy) | Boyut hiyerarşileri (hesap yapıları) | 4 |
+| [`DimensionHierarchy`](#dimensionhierarchy) | Boyut hiyerarşileri (hesap yapıları) | 5 |
 | [`DimensionHierarchyLevel`](#dimensionhierarchylevel) | Hiyerarşinin düzeyleri | 4 |
-| [`DimensionFinancialTag`](#dimensionfinancialtag) | Özel boyut değerleri | 3 |
-| [`DimensionFinancialTagTranslation`](#dimensionfinancialtagtranslation) | Özel boyut değerlerinin çevirileri | 3 |
+| [`DimensionFinancialTag`](#dimensionfinancialtag) | Özel boyut değerleri | 4 |
+| [`DimensionFinancialTagTranslation`](#dimensionfinancialtagtranslation) | Özel boyut değerlerinin çevirileri | 4 |
 | [`DimensionConstraintTree`](#dimensionconstrainttree) | Hesap yapısının kısıt ağacı | 2 |
 | [`DimensionConstraintNode`](#dimensionconstraintnode) | Kısıt ağacının düğümleri | 6 |
 | [`DimensionConstraintNodeCriteria`](#dimensionconstraintnodecriteria) | Kısıt düğümünün izin verdiği değerler | 2 |
@@ -31,7 +31,7 @@ Finansal boyut tanımları (departman, masraf merkezi)
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BackingEntityKeyFieldId`, `BackingEntityKeyFieldName`, `BackingEntityTableId`, `BackingEntityTableName`, `BackingEntityType`, `BackingEntityValueFieldId`, `BackingEntityValueFieldName`, `HashKey`, `KeyAttribute`, `NameAttribute`, `ReportColumnName`, `TranslationKeyFieldId`, `TranslationKeyFieldName`, `TranslationLanguageIdFieldId`, `TranslationLanguageIdFieldName`, `TranslationNameFieldId`, `TranslationNameFieldName`, `TranslationTableId`, `TranslationTableName`, `UseTranslationNameMethod`, `ValueAttribute`, `ViewName`, `TranslationViewKeyFieldName`, `TranslationViewLanguageIdFieldName`, `TranslationViewName`, `TranslationViewNameFieldName`, `TranslationViewSystemLanguageIdFieldName`, `TranslationViewTranslatedNameFieldName`, `TranslationViewValueFieldName`, `TranslationViewId`, `TranslationViewKeyFieldId`, `TranslationViewLanguageIdFieldId`, `TranslationViewNameFieldId`, `TranslationViewSystemLanguageIdFieldId`, `TranslationViewTranslatedNameFieldId`, `TranslationViewValueFieldId`, `DimensionKeyColumnName`, `DimensionValueColumnName`, `CopyValuesOnCreate`, `GiveDerivedDimensionsPrecedence`
+> Açıklaması yazılmayan alanlar: `BackingEntityKeyFieldId`, `BackingEntityKeyFieldName`, `BackingEntityTableId`, `BackingEntityValueFieldId`, `BackingEntityValueFieldName`, `HashKey`, `KeyAttribute`, `NameAttribute`, `ReportColumnName`, `TranslationKeyFieldId`, `TranslationKeyFieldName`, `TranslationLanguageIdFieldId`, `TranslationLanguageIdFieldName`, `TranslationNameFieldId`, `TranslationNameFieldName`, `TranslationTableId`, `TranslationTableName`, `UseTranslationNameMethod`, `ValueAttribute`, `ViewName`, `TranslationViewKeyFieldName`, `TranslationViewLanguageIdFieldName`, `TranslationViewName`, `TranslationViewNameFieldName`, `TranslationViewSystemLanguageIdFieldName`, `TranslationViewTranslatedNameFieldName`, `TranslationViewValueFieldName`, `TranslationViewId`, `TranslationViewKeyFieldId`, `TranslationViewLanguageIdFieldId`, `TranslationViewNameFieldId`, `TranslationViewSystemLanguageIdFieldId`, `TranslationViewTranslatedNameFieldId`, `TranslationViewValueFieldId`, `DimensionKeyColumnName`, `CopyValuesOnCreate`, `GiveDerivedDimensionsPrecedence`
 
 **Birincil anahtar:** `RecId`
 
@@ -39,8 +39,11 @@ Finansal boyut tanımları (departman, masraf merkezi)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BackingEntityTableName` | nvarchar |  | Boyutun kaynak tablosu |
+| `BackingEntityType` | int |  | Boyutun kaynak türü |
 | `Name` | nvarchar |  | Ad |
 | `Type` | int |  | Tür |
+| `DimensionValueColumnName` | nvarchar |  | Boyut değerinin sütun adı |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## DimensionAttributeValue
@@ -49,7 +52,7 @@ Finansal boyut değerleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `CachedDisplayValue`, `EntityInstance`, `GroupDimension`, `HashKey`, `IsBlockedForManualEntry`, `IsSuspended`, `IsTotal`, `CachedInvariantName`, `CachedName`
+> Açıklaması yazılmayan alanlar: `GroupDimension`, `HashKey`, `IsBlockedForManualEntry`, `CachedInvariantName`, `CachedName`
 
 **Birincil anahtar:** `RecId`
 
@@ -59,8 +62,12 @@ Finansal boyut değerleri
 |---|---|---|---|
 | `ActiveFrom` | datetime |  | Etkinlik başlangıcı |
 | `ActiveTo` | datetime |  | Etkinlik bitişi |
+| `CachedDisplayValue` | nvarchar |  | Boyut değeri (görünen) |
 | `DimensionAttribute` | bigint |  | Finansal boyut |
+| `EntityInstance` | bigint |  | Boyutun bağlı olduğu kayıt |
 | `IsDeleted` | int |  | Silindi mi? |
+| `IsSuspended` | int |  | Askıda mı? |
+| `IsTotal` | int |  | Toplam değeri mi? |
 | `DisplayValue` | nvarchar |  | Görünen değer |
 | `BackingRecordDataAreaId` | nvarchar |  | Kaynak kaydın şirketi |
 | `Owner` | bigint |  | Sahibi |
@@ -78,7 +85,7 @@ Hesap ve boyut birleşimleri (LedgerDimension)
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `Hash`, `LedgerDimensionType`, `DataAreaForCreation`
+> Açıklaması yazılmayan alanlar: `Hash`, `DataAreaForCreation`
 
 **Birincil anahtar:** `RecId`
 
@@ -88,6 +95,7 @@ Hesap ve boyut birleşimleri (LedgerDimension)
 |---|---|---|---|
 | `AccountStructure` | bigint |  | Hesap yapısı |
 | `DisplayValue` | nvarchar |  | Görünen değer |
+| `LedgerDimensionType` | int |  | Hesap birleşimi türü |
 | `ImpliedDataAreaId` | nvarchar |  | Bağlı şirket |
 | `MainAccount` | bigint |  | Ana hesap |
 | `MainAccountValue` | nvarchar |  | Ana hesap değeri |
@@ -124,8 +132,6 @@ Varsayılan boyut kümesinin değerleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `DimensionAttributeValueSet`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -133,6 +139,7 @@ Varsayılan boyut kümesinin değerleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `DimensionAttributeValue` | bigint |  | Finansal boyut değeri |
+| `DimensionAttributeValueSet` | bigint |  | Boyut kümesi |
 | `DisplayValue` | nvarchar |  | Görünen değer |
 | `BackingRecordDataAreaId` | nvarchar |  | Kaynak kaydın şirketi |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -142,6 +149,7 @@ Varsayılan boyut kümesinin değerleri
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `DimensionAttributeValue` | [`DimensionAttributeValue`](#dimensionattributevalue) | RecId ile eşleşir |
+| `DimensionAttributeValueSet` | [`DimensionAttributeValueSet`](#dimensionattributevalueset) | RecId ile eşleşir |
 
 ## DimensionAttributeLevelValue
 
@@ -175,7 +183,7 @@ Boyut değeri grupları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `Hash`, `Levels`
+> Açıklaması yazılmayan alanlar: `Hash`
 
 **Birincil anahtar:** `RecId`
 
@@ -184,6 +192,7 @@ Boyut değeri grupları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `DimensionHierarchy` | bigint |  | Boyut hiyerarşisi |
+| `Levels` | int |  | Düzey sayısı |
 | `ImpliedDataAreaId` | nvarchar |  | Bağlı şirket |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -264,7 +273,7 @@ Boyut hiyerarşileri (hesap yapıları)
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `DeletedVersion`, `DraftDescription`, `DraftName`, `HashKey`, `IsSystemGenerated`, `StructureType`, `FocusState`
+> Açıklaması yazılmayan alanlar: `DeletedVersion`, `DraftDescription`, `DraftName`, `HashKey`, `IsSystemGenerated`, `FocusState`
 
 **Birincil anahtar:** `RecId`
 
@@ -275,6 +284,7 @@ Boyut hiyerarşileri (hesap yapıları)
 | `Description` | nvarchar |  | Açıklama |
 | `IsDraft` | int |  | Taslak mı? |
 | `Name` | nvarchar |  | Ad |
+| `StructureType` | int |  | Yapı türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## DimensionHierarchyLevel
@@ -309,8 +319,6 @@ Hiyerarşinin düzeyleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `FinancialTagCategory`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -318,6 +326,7 @@ Hiyerarşinin düzeyleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Description` | nvarchar |  | Açıklama |
+| `FinancialTagCategory` | bigint |  | Özel boyut kategorisi |
 | `Value` | nvarchar |  | Değer |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -327,8 +336,6 @@ Hiyerarşinin düzeyleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `DimensionFinancialTag`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -336,8 +343,15 @@ Hiyerarşinin düzeyleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Description` | nvarchar |  | Açıklama |
+| `DimensionFinancialTag` | bigint |  | Özel boyut değeri |
 | `LanguageId` | nvarchar |  | Dil kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `DimensionFinancialTag` | [`DimensionFinancialTag`](#dimensionfinancialtag) | RecId ile eşleşir |
 
 ## DimensionConstraintTree
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailTransactionTable table: Store transaction header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table RetailTransactionTable: Store transaction header. Descriptions and types of its 54 fields: terminal, BatchID, businessDate, Channel, comment, costAmount.">
+<meta name="description" content="Dynamics 365 table RetailTransactionTable: Store transaction header. Descriptions and types of its 61 fields: terminal, BatchID, businessDate, Channel, comment, costAmount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailTransactionTable</code> table</h1>
 <p>Store transaction header. Part of the Retail and Commerce module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>amountToAccount</code>, <code>BatchTerminalId</code>, <code>ChannelReferenceId</code>, <code>CreatedOffline</code>, <code>createdOnPosTerminal</code>, <code>entryStatus</code>, <code>FiscalDocumentId</code>, <code>FiscalSerialId</code>, <code>grossAmount</code>, <code>includedInStatistics</code>, <code>incomeExpenseAmount</code>, <code>infocodeDiscGroup</code>, <code>InvoiceComment</code>, <code>itemsPosted</code>, <code>numberOfInvoices</code>, <code>numberOfItemLines</code>, <code>numberOfItems</code>, <code>numberOfPaymentLines</code>, <code>paymentAmount</code>, <code>postAsShipment</code>, <code>receiptEmail</code>, <code>receiptEmailSent</code>, <code>refundReceiptId</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>retrievedFromReceiptId</code>, <code>roundedAmount</code>, <code>saleIsReturnSale</code>, <code>salesInvoiceAmount</code>, <code>salesOrderAmount</code>, <code>salesPaymentDifference</code>, <code>sellToContactId</code>, <code>SkipAggregation</code>, <code>timeWhenTotalPressed</code>, <code>timeWhenTransClosed</code>, <code>toAccount</code>, <code>TotalManualDiscountAmount</code>, <code>TotalManualDiscountPercentage</code>, <code>transCode</code>, <code>wrongShift</code>, <code>CustAccountAsync</code>, <code>FTCExempt</code>, <code>OutOfBalanceReleaseType</code>, <code>PaymOutOfBalanceType</code>, <code>InstallmentBillingPrompt</code>, <code>AllocationPriority</code>, <code>TaxCalculationType</code>, <code>ValidationStatus</code>, <code>ValidationDateTime</code>, <code>IsTaxIncludedInPrice</code>, <code>SuspendedTransactionId</code>, <code>GiftCardActiveFrom</code>, <code>GiftCardExpireDate</code>, <code>GiftCardIssueAmount</code>, <code>GiftCardHistoryDetails</code>, <code>GiftCardIdMasked</code>, <code>RetailTransactionAggregationFieldList</code>, <code>TransactionOrderType</code>, <code>BeginDateTime</code>, <code>DefaultDimensionStamped</code>, <code>IsTaxExemptedForPriceInclusive</code></p>
+<p class="not">Fields without a description: <code>amountToAccount</code>, <code>BatchTerminalId</code>, <code>ChannelReferenceId</code>, <code>CreatedOffline</code>, <code>createdOnPosTerminal</code>, <code>FiscalDocumentId</code>, <code>FiscalSerialId</code>, <code>includedInStatistics</code>, <code>incomeExpenseAmount</code>, <code>infocodeDiscGroup</code>, <code>InvoiceComment</code>, <code>itemsPosted</code>, <code>numberOfInvoices</code>, <code>numberOfItemLines</code>, <code>numberOfPaymentLines</code>, <code>postAsShipment</code>, <code>receiptEmailSent</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>retrievedFromReceiptId</code>, <code>roundedAmount</code>, <code>salesInvoiceAmount</code>, <code>salesOrderAmount</code>, <code>salesPaymentDifference</code>, <code>sellToContactId</code>, <code>SkipAggregation</code>, <code>timeWhenTotalPressed</code>, <code>timeWhenTransClosed</code>, <code>toAccount</code>, <code>TotalManualDiscountAmount</code>, <code>TotalManualDiscountPercentage</code>, <code>transCode</code>, <code>wrongShift</code>, <code>CustAccountAsync</code>, <code>FTCExempt</code>, <code>OutOfBalanceReleaseType</code>, <code>PaymOutOfBalanceType</code>, <code>InstallmentBillingPrompt</code>, <code>AllocationPriority</code>, <code>TaxCalculationType</code>, <code>ValidationStatus</code>, <code>ValidationDateTime</code>, <code>IsTaxIncludedInPrice</code>, <code>SuspendedTransactionId</code>, <code>GiftCardActiveFrom</code>, <code>GiftCardExpireDate</code>, <code>GiftCardIssueAmount</code>, <code>GiftCardHistoryDetails</code>, <code>GiftCardIdMasked</code>, <code>RetailTransactionAggregationFieldList</code>, <code>TransactionOrderType</code>, <code>BeginDateTime</code>, <code>DefaultDimensionStamped</code>, <code>IsTaxExemptedForPriceInclusive</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,7 +38,9 @@
 <tr><td><code>discAmount</code></td><td>Discount amount</td><td>numeric</td></tr>
 <tr><td><code>discAmountWithoutTax</code></td><td>Discount amount without tax</td><td>numeric</td></tr>
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
+<tr><td><code>entryStatus</code></td><td>Entry status (valid, voided)</td><td>int</td></tr>
 <tr><td><code>exchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>grossAmount</code></td><td>Gross amount</td><td>numeric</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
 <tr><td><code>invoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
@@ -46,10 +48,15 @@
 <tr><td><code>loyaltyCardId</code></td><td>Loyalty card ID</td><td>nvarchar</td></tr>
 <tr><td><code>netAmount</code></td><td>Net amount</td><td>numeric</td></tr>
 <tr><td><code>netPrice</code></td><td>Net price</td><td>numeric</td></tr>
+<tr><td><code>numberOfItems</code></td><td>Number of items</td><td>numeric</td></tr>
 <tr><td><code>openDrawer</code></td><td>Open drawer</td><td>int</td></tr>
 <tr><td><code>Origin</code></td><td>Origin</td><td>nvarchar</td></tr>
+<tr><td><code>paymentAmount</code></td><td>Payment amount</td><td>numeric</td></tr>
 <tr><td><code>ReceiptDateRequested</code></td><td>Receipt date requested</td><td>datetime</td></tr>
+<tr><td><code>receiptEmail</code></td><td>Receipt email</td><td>nvarchar</td></tr>
 <tr><td><code>receiptId</code></td><td>Receipt ID</td><td>nvarchar</td></tr>
+<tr><td><code>refundReceiptId</code></td><td>Refund receipt ID</td><td>nvarchar</td></tr>
+<tr><td><code>saleIsReturnSale</code></td><td>Is it a return?</td><td>int</td></tr>
 <tr><td><code>salesOrderId</code></td><td>Sales order ID</td><td>nvarchar</td></tr>
 <tr><td><code>shift</code></td><td>Shift</td><td>nvarchar</td></tr>
 <tr><td><code>shiftDate</code></td><td>Shift date</td><td>datetime</td></tr>

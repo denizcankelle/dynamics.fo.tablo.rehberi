@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankReconciliationHeader table: Advanced bank reconciliation header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankReconciliationHeader: Advanced bank reconciliation header. Descriptions and types of its 9 fields: AccountId, Description, InUseBy, Log, SessionId, SessionLoginDateTime.">
+<meta name="description" content="Dynamics 365 table BankReconciliationHeader: Advanced bank reconciliation header. Descriptions and types of its 13 fields: AccountId, CutOffDate, Description, InUseBy, IsReconciled, Log.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankReconciliationHeader.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankReconciliationHeader.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankReconciliationHeader.html">
@@ -18,14 +18,18 @@
 <h1><code>BankReconciliationHeader</code> table</h1>
 <p>Advanced bank reconciliation header. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankReconciliationApprovalWFStatus</code>, <code>CutOffDate</code>, <code>IsReconciled</code>, <code>ReconciledDate</code>, <code>ReconciliationId</code></p>
+<p class="not">Fields without a description: <code>BankReconciliationApprovalWFStatus</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Account ID</td><td>nvarchar</td></tr>
+<tr><td><code>CutOffDate</code></td><td>Cut off date</td><td>datetime</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>InUseBy</code></td><td>In use by</td><td>nvarchar</td></tr>
+<tr><td><code>IsReconciled</code></td><td>Is it reconciled?</td><td>int</td></tr>
 <tr><td><code>Log</code></td><td>Log</td><td>nvarchar</td></tr>
+<tr><td><code>ReconciledDate</code></td><td>Reconciled date</td><td>datetime</td></tr>
+<tr><td><code>ReconciliationId</code></td><td>Reconciliation ID</td><td>nvarchar</td></tr>
 <tr><td><code>SessionId</code></td><td>Session ID</td><td>int</td></tr>
 <tr><td><code>SessionLoginDateTime</code></td><td>Session login date time</td><td>datetime</td></tr>
 <tr><td><code>SystemBlocked</code></td><td>System blocked</td><td>int</td></tr>

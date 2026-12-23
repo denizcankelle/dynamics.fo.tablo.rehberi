@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventItemGroup table: Item groups | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventItemGroup: Item groups. Descriptions and types of its 12 fields: ItemGroupId, LoadTemplateId, Name, RevRecDefaultRevenueRecognitionSchedule, RevRecExcludeFromCarveOut, RevRecMedianPrice.">
+<meta name="description" content="Dynamics 365 table InventItemGroup: Item groups. Descriptions and types of its 14 fields: TaxItemGroupIdSales, ItemGroupId, LoadTemplateId, Name, TaxItemGroupIdPurch, RevRecDefaultRevenueRecognitionSchedule.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventItemGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventItemGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventItemGroup.html">
@@ -18,13 +18,15 @@
 <h1><code>InventItemGroup</code> table</h1>
 <p>Item groups. Part of the Product Information module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>TaxItemGroupIdSales</code>, <code>StandardItemAllocateId</code>, <code>TaxItemGroupIdPurch</code>, <code>RetailSAFTStandardVATCode</code></p>
+<p class="not">Fields without a description: <code>StandardItemAllocateId</code>, <code>RetailSAFTStandardVATCode</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroupIdSales</code></td><td>Item sales tax group for sales</td><td>nvarchar</td></tr>
 <tr><td><code>ItemGroupId</code></td><td>Item group ID</td><td>nvarchar</td></tr>
 <tr><td><code>LoadTemplateId</code></td><td>Load template ID</td><td>nvarchar</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupIdPurch</code></td><td>Item sales tax group for purchasing</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecDefaultRevenueRecognitionSchedule</code></td><td>Revenue recognition default revenue recognition schedule</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecExcludeFromCarveOut</code></td><td>Revenue recognition exclude from carve out</td><td>int</td></tr>
 <tr><td><code>RevRecMedianPrice</code></td><td>Revenue recognition median price</td><td>int</td></tr>

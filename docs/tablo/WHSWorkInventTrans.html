@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSWorkInventTrans tablosu: Depo işinin stok hareketleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 WHSWorkInventTrans tablosu: Depo işinin stok hareketleri. 8 alanın Türkçe açıklaması ve tipi: InventQtyRemain, ItemId, LineNum, Qty, WorkId, InventTransOriginIdSupply.">
+<meta name="description" content="Dynamics 365 WHSWorkInventTrans tablosu: Depo işinin stok hareketleri. 13 alanın Türkçe açıklaması ve tipi: InventDimIdFrom, InventDimIdTo, InventQtyRemain, InventTransIdFrom, InventTransIdTo, ItemId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkInventTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWorkInventTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWorkInventTrans.html">
@@ -18,14 +18,19 @@
 <h1><code>WHSWorkInventTrans</code> tablosu</h1>
 <p>Depo işinin stok hareketleri. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>InventDimIdFrom</code>, <code>InventDimIdTo</code>, <code>InventTransIdFrom</code>, <code>InventTransIdParent</code>, <code>InventTransIdTo</code>, <code>TransDateTime</code>, <code>WorkHasReservation</code>, <code>TransactionWeight</code>, <code>RemainingTransactionWeight</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>InventTransIdParent</code>, <code>WorkHasReservation</code>, <code>TransactionWeight</code>, <code>RemainingTransactionWeight</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>InventDimIdFrom</code></td><td>Çıkış stok boyutu</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimIdTo</code></td><td>Giriş stok boyutu</td><td>nvarchar</td></tr>
 <tr><td><code>InventQtyRemain</code></td><td>Kalan stok miktarı</td><td>numeric</td></tr>
+<tr><td><code>InventTransIdFrom</code></td><td>Çıkış lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdTo</code></td><td>Giriş lot kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
+<tr><td><code>TransDateTime</code></td><td>Hareket zamanı</td><td>datetime</td></tr>
 <tr><td><code>WorkId</code></td><td>İş numarası (depo)</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransOriginIdSupply</code></td><td>Karşılayan stok hareketi</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

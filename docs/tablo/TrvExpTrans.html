@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TrvExpTrans tablosu: Masraf raporu satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TrvExpTrans tablosu: Masraf raporu satırları. 37 alanın Türkçe açıklaması ve tipi: AmountMST, ApplyAction, ApprovalStatus, ApprovedDate, City, CostOwner.">
+<meta name="description" content="Dynamics 365 TrvExpTrans tablosu: Masraf raporu satırları. 44 alanın Türkçe açıklaması ve tipi: ExpTransNumber, AmountCurr, AmountMST, ApplyAction, ApprovalStatus, ApprovedDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TrvExpTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TrvExpTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TrvExpTrans.html">
@@ -18,18 +18,23 @@
 <h1><code>TrvExpTrans</code> tablosu</h1>
 <p>Masraf raporu satırları. Dynamics 365 veritabanında, İnsan Kaynakları ve Masraf modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExpTransNumber</code>, <code>ExchangeCode</code>, <code>AccountingCurrencyOverBudgetAmount</code>, <code>AccountingCurrencyReconciledAmount</code>, <code>AdditionalInformation</code>, <code>AddressCity</code>, <code>AddressZipCode</code>, <code>AmountCurr</code>, <code>BillIssuedTo</code>, <code>BusinessPurpose</code>, <code>CashAdvanceRecId</code>, <code>CorrectedTaxAmount</code>, <code>CorrectedTaxAmountMST</code>, <code>CountryRegion</code>, <code>CreditCardTransactionCurrency</code>, <code>CreditCardTransactionCurrencyAmount</code>, <code>DateFrom</code>, <code>DateTo</code>, <code>Deduktion</code>, <code>DeduktionBreakfest</code>, <code>DeduktionDinner</code>, <code>DeduktionLunch</code>, <code>EntertainmentLocation</code>, <code>IntercompanyBilled</code>, <code>InterCompanyCategory</code>, <code>IntercompanySalesCurrency</code>, <code>IntercompanySalesPrice</code>, <code>IntercompanyTransferCurrency</code>, <code>IntercompanyTransferPrice</code>, <code>InvoiceAmt</code>, <code>IsPreAuthorized</code>, <code>IsSplit</code>, <code>KMOwnCar</code>, <code>KMPrice</code>, <code>MappedToRequisitionLine</code>, <code>MerchantId</code>, <code>MileageFromAddress</code>, <code>MileageToAddress</code>, <code>NetTransactionAmount</code>, <code>NotApprovedDate</code>, <code>NumberOfPassengers</code>, <code>OriginalReceiptsRecvd</code>, <code>OriginalSourceDocumentLine</code>, <code>PBS_Statement</code>, <code>PBSRecId</code>, <code>PostingErrors</code>, <code>ReceiptNumber</code>, <code>ReceiptRequired</code>, <code>ReceiptsAttached</code>, <code>ReimburseAmt</code>, <code>SubCategoryRecId</code>, <code>TicketClass</code>, <code>TicketNumber</code>, <code>TicketUsed</code>, <code>TransactionText</code>, <code>TransRowNum</code>, <code>TrvExpTable</code>, <code>VehicleType</code>, <code>Mobile_Statement</code>, <code>AddressState</code>, <code>LineLevelPosting</code>, <code>PostAccount</code>, <code>PostAccountType</code>, <code>SplitLineType</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ExchangeCode</code>, <code>AccountingCurrencyOverBudgetAmount</code>, <code>AccountingCurrencyReconciledAmount</code>, <code>AdditionalInformation</code>, <code>AddressCity</code>, <code>AddressZipCode</code>, <code>BillIssuedTo</code>, <code>CashAdvanceRecId</code>, <code>CorrectedTaxAmount</code>, <code>CorrectedTaxAmountMST</code>, <code>CountryRegion</code>, <code>CreditCardTransactionCurrency</code>, <code>CreditCardTransactionCurrencyAmount</code>, <code>Deduktion</code>, <code>DeduktionBreakfest</code>, <code>DeduktionDinner</code>, <code>DeduktionLunch</code>, <code>EntertainmentLocation</code>, <code>IntercompanyBilled</code>, <code>InterCompanyCategory</code>, <code>IntercompanySalesCurrency</code>, <code>IntercompanySalesPrice</code>, <code>IntercompanyTransferCurrency</code>, <code>IntercompanyTransferPrice</code>, <code>InvoiceAmt</code>, <code>IsPreAuthorized</code>, <code>IsSplit</code>, <code>KMOwnCar</code>, <code>KMPrice</code>, <code>MappedToRequisitionLine</code>, <code>MileageFromAddress</code>, <code>MileageToAddress</code>, <code>NetTransactionAmount</code>, <code>NotApprovedDate</code>, <code>NumberOfPassengers</code>, <code>OriginalReceiptsRecvd</code>, <code>OriginalSourceDocumentLine</code>, <code>PBS_Statement</code>, <code>PBSRecId</code>, <code>PostingErrors</code>, <code>ReceiptRequired</code>, <code>ReceiptsAttached</code>, <code>ReimburseAmt</code>, <code>SubCategoryRecId</code>, <code>TicketClass</code>, <code>TicketNumber</code>, <code>TicketUsed</code>, <code>TransactionText</code>, <code>TransRowNum</code>, <code>TrvExpTable</code>, <code>VehicleType</code>, <code>Mobile_Statement</code>, <code>AddressState</code>, <code>LineLevelPosting</code>, <code>PostAccount</code>, <code>PostAccountType</code>, <code>SplitLineType</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ExpTransNumber</code></td><td>Masraf satırı numarası</td><td>nvarchar</td></tr>
+<tr><td><code>AmountCurr</code></td><td>Masraf tutarı (işlem para birimi)</td><td>numeric</td></tr>
 <tr><td><code>AmountMST</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
 <tr><td><code>ApplyAction</code></td><td>Uygulanacak işlem</td><td>int</td></tr>
 <tr><td><code>ApprovalStatus</code></td><td>Onay durumu</td><td>int</td></tr>
 <tr><td><code>ApprovedDate</code></td><td>Onaylanma tarihi</td><td>datetime</td></tr>
+<tr><td><code>BusinessPurpose</code></td><td>İş amacı</td><td>nvarchar</td></tr>
 <tr><td><code>City</code></td><td>Şehir</td><td>nvarchar</td></tr>
 <tr><td><code>CostOwner</code></td><td>Maliyetin sahibi</td><td>int</td></tr>
 <tr><td><code>CostType</code></td><td>Maliyet türü</td><td>nvarchar</td></tr>
 <tr><td><code>CreatingWorker</code></td><td>Oluşturan çalışan</td><td>bigint</td></tr>
+<tr><td><code>DateFrom</code></td><td>Başlangıç (masraf)</td><td>datetime</td></tr>
+<tr><td><code>DateTo</code></td><td>Bitiş (masraf)</td><td>datetime</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>ExchangeRate</code></td><td>Döviz kuru değeri</td><td>numeric</td></tr>
@@ -41,6 +46,7 @@
 <tr><td><code>LineNumber</code></td><td>Satır no</td><td>numeric</td></tr>
 <tr><td><code>LineType</code></td><td>Satır türü</td><td>int</td></tr>
 <tr><td><code>Location</code></td><td>Konum</td><td>nvarchar</td></tr>
+<tr><td><code>MerchantId</code></td><td>Satıcı işyeri</td><td>nvarchar</td></tr>
 <tr><td><code>ParentRecId</code></td><td>Üst kayıt</td><td>bigint</td></tr>
 <tr><td><code>PayMethod</code></td><td>Masraf ödeme yöntemi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjActivityNumber</code></td><td>Proje aktivitesi</td><td>nvarchar</td></tr>
@@ -49,6 +55,7 @@
 <tr><td><code>ProjPolicyText</code></td><td>Proje ilke metni</td><td>nvarchar</td></tr>
 <tr><td><code>ProjStatusId</code></td><td>Proje aşaması kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Reason</code></td><td>Neden</td><td>nvarchar</td></tr>
+<tr><td><code>ReceiptNumber</code></td><td>Fiş veya makbuz numarası</td><td>nvarchar</td></tr>
 <tr><td><code>ReferenceDataAreaId</code></td><td>Referans kaydın şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Kaynak belge satırı kaydı</td><td>bigint</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>

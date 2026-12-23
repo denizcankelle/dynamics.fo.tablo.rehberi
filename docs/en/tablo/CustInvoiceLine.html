@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInvoiceLine table: Free text invoice lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustInvoiceLine: Free text invoice lines. Descriptions and types of its 38 fields: OrigCountryRegionId, AccountingDistributionTemplate, AmountCur, AssetBookId, AssetId, BillingCode.">
+<meta name="description" content="Dynamics 365 table CustInvoiceLine: Free text invoice lines. Descriptions and types of its 40 fields: OrigCountryRegionId, AccountingDistributionTemplate, AmountCur, AssetBookId, AssetId, BillingCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceLine.html">
@@ -18,7 +18,7 @@
 <h1><code>CustInvoiceLine</code> table</h1>
 <p>Free text invoice lines. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AmountDetails</code>, <code>CorrectedCustInvoiceLine</code>, <code>CustBillingCode</code>, <code>EInvoiceAccountCode</code>, <code>InvoiceTxt</code>, <code>IntrastatCommodity</code></p>
+<p class="not">Fields without a description: <code>AmountDetails</code>, <code>CustBillingCode</code>, <code>EInvoiceAccountCode</code>, <code>IntrastatCommodity</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,11 +28,13 @@
 <tr><td><code>AssetBookId</code></td><td>Asset book ID</td><td>nvarchar</td></tr>
 <tr><td><code>AssetId</code></td><td>Asset ID</td><td>nvarchar</td></tr>
 <tr><td><code>BillingCode</code></td><td>Billing code</td><td>nvarchar</td></tr>
+<tr><td><code>CorrectedCustInvoiceLine</code></td><td>Corrected invoice line</td><td>bigint</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
 <tr><td><code>CustInvoiceLineTemplate</code></td><td>Customer invoice line template</td><td>bigint</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>DeliveryLocation</code></td><td>Delivery location</td><td>bigint</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceTxt</code></td><td>Invoice text</td><td>nvarchar</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>OrigState</code></td><td>Original state</td><td>nvarchar</td></tr>

@@ -44,7 +44,7 @@ Company (legal entity) information
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountOfficeRefNum`, `ActivityCode`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `CoRegNum`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IsConsolidationCompany`, `IsEliminationCompany`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `PlanningCompany`, `RAlienCorpCountry`, `RAlienCorpName`, `RegNum`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
+> Fields without a description: `AccountOfficeRefNum`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
 
 **Primary key:** `RecId`
 
@@ -52,12 +52,18 @@ Company (legal entity) information
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ActivityCode` | nvarchar |  | Activity code |
 | `AddrFormat` | nvarchar |  | Address format |
+| `CoRegNum` | nvarchar |  | Company registration number |
 | `DataArea` | nvarchar |  | Company code |
 | `DBA` | nvarchar |  | Trading name (DBA) |
 | `EnterpriseCode` | nvarchar |  | Enterprise code |
+| `IsConsolidationCompany` | int |  | Is it a consolidation company? |
+| `IsEliminationCompany` | int |  | Is it an elimination company? |
 | `Key` | int |  | Key |
 | `OrgId` | nvarchar |  | Org ID |
+| `PlanningCompany` | int |  | Is it a planning company? |
+| `RegNum` | nvarchar |  | Routing number of the company |
 | `VATNum` | nvarchar |  | VAT number |
 | `Bank` | nvarchar |  | Bank |
 | `BankCentralBankPurposeText` | nvarchar |  | Bank central bank purpose text |
@@ -106,7 +112,7 @@ Persons
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AnniversaryDay`, `AnniversaryMonth`, `AnniversaryYear`, `BirthDay`, `BirthMonth`, `BirthYear`, `ChildrenNames`, `CommunicatorSignIn`, `Gender`, `Hobbies`, `Initials`, `MaritalStatus`, `NameSequence`, `PersonalSuffix`, `PersonalTitle`, `PhoneticFirstName`, `PhoneticLastName`, `PhoneticMiddleName`, `ProfessionalSuffix`, `ProfessionalTitle`
+> Fields without a description: `AnniversaryDay`, `AnniversaryMonth`, `AnniversaryYear`, `ChildrenNames`, `CommunicatorSignIn`, `Hobbies`, `NameSequence`, `PersonalSuffix`, `PhoneticFirstName`, `PhoneticLastName`, `PhoneticMiddleName`, `ProfessionalSuffix`
 
 **Primary key:** `RecId`
 
@@ -114,6 +120,14 @@ Persons
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BirthDay` | int |  | Birth day |
+| `BirthMonth` | int |  | Birth month |
+| `BirthYear` | int |  | Birth year |
+| `Gender` | int |  | Gender |
+| `Initials` | nvarchar |  | Initials |
+| `MaritalStatus` | int |  | Marital status |
+| `PersonalTitle` | bigint |  | Personal title |
+| `ProfessionalTitle` | nvarchar |  | Professional title |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## DirPersonName
@@ -122,7 +136,7 @@ Person names
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `FirstName`, `LastNamePrefix`, `LastName`, `MiddleName`
+> Fields without a description: `LastNamePrefix`
 
 **Primary key:** `RecId`
 
@@ -130,6 +144,9 @@ Person names
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `FirstName` | nvarchar |  | First name |
+| `LastName` | nvarchar |  | Last name |
+| `MiddleName` | nvarchar |  | Middle name |
 | `Person` | bigint |  | Person |
 | `ValidFrom` | datetime |  | Valid from |
 | `ValidTo` | datetime |  | Valid to |
@@ -174,7 +191,7 @@ Address and contact links of a party
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AttentionToAddressLine`, `IsLocationOwner`, `IsPrimaryTaxRegistration`, `IsRoleBusiness`, `IsRoleDelivery`, `IsRoleHome`, `IsRoleInvoice`, `PostalAddressRoles`
+> Fields without a description: `AttentionToAddressLine`, `IsLocationOwner`, `IsPrimaryTaxRegistration`, `PostalAddressRoles`
 
 **Primary key:** `RecId`
 
@@ -185,6 +202,10 @@ Address and contact links of a party
 | `IsPostalAddress` | int |  | Is postal address? |
 | `IsPrimary` | int |  | Is primary? |
 | `IsPrivate` | int |  | Is private? |
+| `IsRoleBusiness` | int |  | Is it a business address? |
+| `IsRoleDelivery` | int |  | Is it a delivery address? |
+| `IsRoleHome` | int |  | Is it a home address? |
+| `IsRoleInvoice` | int |  | Is it an invoice address? |
 | `Location` | bigint |  | Location |
 | `Party` | bigint |  | Party (person or organization record) |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -253,8 +274,6 @@ Locations (addresses and contacts)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ParentLocation`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -265,6 +284,7 @@ Locations (addresses and contacts)
 | `DunsNumberRecId` | bigint |  | Duns number record reference |
 | `IsPostalAddress` | int |  | Is postal address? |
 | `LocationId` | nvarchar |  | Location ID |
+| `ParentLocation` | bigint |  | Parent location |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## LogisticsPostalAddress
@@ -273,7 +293,7 @@ Postal addresses
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BuildingCompliment`, `Latitude`, `Longitude`, `PostBox`, `Street`, `StreetNumber`, `ZipCodeRecId`
+> Fields without a description: `BuildingCompliment`, `ZipCodeRecId`
 
 **Primary key:** `RecId`
 
@@ -289,9 +309,14 @@ Postal addresses
 | `District` | bigint |  | District |
 | `DistrictName` | nvarchar |  | District name |
 | `IsPrivate` | int |  | Is private? |
+| `Latitude` | numeric |  | Latitude |
 | `Location` | bigint |  | Location |
+| `Longitude` | numeric |  | Longitude |
+| `PostBox` | nvarchar |  | Post box |
 | `PrivateForParty` | bigint |  | Private for party |
 | `State` | nvarchar |  | State |
+| `Street` | nvarchar |  | Street |
+| `StreetNumber` | nvarchar |  | Street number |
 | `TimeZone` | int |  | Timezone |
 | `ValidFrom` | datetime |  | Valid from |
 | `ValidTo` | datetime |  | Valid to |
@@ -310,7 +335,7 @@ Phone numbers, emails and URLs
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `CountryRegionCode`, `IsInstantMessage`, `IsMobilePhone`, `Locator`, `LocatorExtension`, `ElectronicAddressRoles`, `RetailMarketingOptIn`
+> Fields without a description: `CountryRegionCode`, `IsInstantMessage`, `ElectronicAddressRoles`, `RetailMarketingOptIn`
 
 **Primary key:** `RecId`
 
@@ -319,9 +344,12 @@ Phone numbers, emails and URLs
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `Description` | nvarchar |  | Description |
+| `IsMobilePhone` | int |  | Is it a mobile phone? |
 | `IsPrimary` | int |  | Is primary? |
 | `IsPrivate` | int |  | Is private? |
 | `Location` | bigint |  | Location |
+| `Locator` | nvarchar |  | Phone number, email or URL |
+| `LocatorExtension` | nvarchar |  | Extension |
 | `PrivateForParty` | bigint |  | Private for party |
 | `Type` | int |  | Type |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -520,7 +548,7 @@ Operating units (department, cost center)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `OMOperatingUnitNumber`, `OMOperatingUnitType`, `HcmWorker`
+> Fields without a description: `HcmWorker`
 
 **Primary key:** `RecId`
 
@@ -528,6 +556,8 @@ Operating units (department, cost center)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `OMOperatingUnitNumber` | nvarchar |  | Operating unit number |
+| `OMOperatingUnitType` | int |  | Operating unit type (department, cost center) |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## OMTeam
@@ -554,7 +584,7 @@ Currencies
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `CurrencyCodeISO`, `IsEuro`, `RoundingPrecision`, `RoundOffPrice`, `RoundOffPurch`, `RoundOffSales`, `RoundOffTypePrice`, `RoundOffTypePurch`, `RoundOffTypeSales`, `Symbol`
+> Fields without a description: `IsEuro`, `RoundOffPurch`, `RoundOffSales`, `RoundOffTypePrice`, `RoundOffTypePurch`, `RoundOffTypeSales`
 
 **Primary key:** `RecId`
 
@@ -563,6 +593,10 @@ Currencies
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CurrencyCode` | nvarchar |  | Currency code |
+| `CurrencyCodeISO` | nvarchar |  | ISO currency code |
+| `RoundingPrecision` | numeric |  | Rounding precision |
+| `RoundOffPrice` | numeric |  | Price rounding |
+| `Symbol` | nvarchar |  | Symbol |
 | `Txt` | nvarchar |  | Description text |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -572,8 +606,6 @@ Exchange rates
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ExchangeRateCurrencyPair`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -581,9 +613,16 @@ Exchange rates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `ExchangeRate` | numeric |  | Exchange rate |
+| `ExchangeRateCurrencyPair` | bigint |  | Currency pair |
 | `ValidFrom` | datetime |  | Valid from |
 | `ValidTo` | datetime |  | Valid to |
 | `RecId` | bigint |  | Record ID (primary key) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ExchangeRateCurrencyPair` | [`ExchangeRateCurrencyPair`](#exchangeratecurrencypair) | matches RecId |
 
 ## ExchangeRateCurrencyPair
 
@@ -591,15 +630,16 @@ Exchange rate currency pairs
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ExchangeRateDisplayFactor`, `FromCurrencyCode`, `ToCurrencyCode`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ExchangeRateDisplayFactor` | int |  | Exchange rate display factor |
 | `ExchangeRateType` | bigint |  | Exchange rate type |
+| `FromCurrencyCode` | nvarchar |  | From currency |
+| `ToCurrencyCode` | nvarchar |  | To currency |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 **Related tables**
@@ -607,6 +647,8 @@ Exchange rate currency pairs
 | Field | Table | Condition |
 |---|---|---|
 | `ExchangeRateType` | [`ExchangeRateType`](#exchangeratetype) | matches RecId |
+| `FromCurrencyCode` | [`Currency`](#currency) | matches CurrencyCode |
+| `ToCurrencyCode` | [`Currency`](#currency) | matches CurrencyCode |
 
 ## ExchangeRateType
 
@@ -661,7 +703,7 @@ Attachments and notes on records
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `RefCompanyId`, `ActualCompanyId`, `Author`, `Restriction`, `ValueRecId`, `DocumentId`, `DefaultAttachment`, `IsJustification`, `smmEMailEntryID`, `smmEMailStoreID`, `smmTable`, `EncyclopediaItemId`, `EngChgEngineeringDocumentRecId`
+> Fields without a description: `ActualCompanyId`, `ValueRecId`, `DocumentId`, `DefaultAttachment`, `IsJustification`, `smmEMailEntryID`, `smmEMailStoreID`, `smmTable`, `EncyclopediaItemId`, `EngChgEngineeringDocumentRecId`
 
 **Primary key:** `RecId`
 
@@ -669,12 +711,15 @@ Attachments and notes on records
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `RefCompanyId` | nvarchar |  | Company of the linked record |
+| `Author` | bigint |  | Author |
 | `InterCompanySkipUpdate` | int |  | Intercompany skip update |
 | `Name` | nvarchar |  | Name |
 | `Notes` | nvarchar |  | Notes |
 | `Party` | bigint |  | Party (person or organization record) |
 | `RefRecId` | bigint |  | Record reference |
 | `RefTableId` | int |  | Reference table ID |
+| `Restriction` | int |  | Restriction (internal, external) |
 | `TypeId` | nvarchar |  | Type ID |
 | `ContactPersonId` | nvarchar |  | Contact person ID |
 | `EngChgEngineeringReferenceId` | nvarchar |  | Eng chg engineering reference ID |
@@ -711,7 +756,7 @@ Document types
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ActionClassId`, `ArchivePath`, `DocuStructureType`, `FilePlace`, `FileRemovalConfirmation`, `RemoveOption`, `TypeGroup`, `Host`, `FolderPath`
+> Fields without a description: `ActionClassId`, `ArchivePath`, `DocuStructureType`, `FileRemovalConfirmation`, `RemoveOption`, `Host`, `FolderPath`
 
 **Primary key:** `RecId`
 
@@ -719,8 +764,10 @@ Document types
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `FilePlace` | int |  | File location |
 | `Name` | nvarchar |  | Name |
 | `Parameters` | varbinary |  | Parameters |
+| `TypeGroup` | int |  | Attachment type group |
 | `TypeId` | nvarchar |  | Type ID |
 | `Site` | nvarchar |  | Site |
 | `DataAreaId` | nvarchar | 4 | Company code |

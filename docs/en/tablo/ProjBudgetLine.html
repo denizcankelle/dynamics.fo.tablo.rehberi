@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjBudgetLine table: Project budget lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjBudgetLine: Project budget lines. Descriptions and types of its 6 fields: ActivityNumber, CategoryId, ProjId, ProjTransType, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table ProjBudgetLine: Project budget lines. Descriptions and types of its 10 fields: ActivityNumber, CategoryId, CommittedRevisions, OriginalBudget, ProjBudget, ProjId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjBudgetLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjBudgetLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjBudgetLine.html">
@@ -18,19 +18,24 @@
 <h1><code>ProjBudgetLine</code> table</h1>
 <p>Project budget lines. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CommittedRevisions</code>, <code>OriginalBudget</code>, <code>ProjAllocationMethod</code>, <code>ProjBudget</code>, <code>ProjBudgetLineType</code>, <code>TotalBudget</code>, <code>UncommittedRevisions</code></p>
+<p class="not">Fields without a description: <code>ProjAllocationMethod</code>, <code>ProjBudgetLineType</code>, <code>UncommittedRevisions</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
 <tr><td><code>CategoryId</code></td><td>Category ID</td><td>nvarchar</td></tr>
+<tr><td><code>CommittedRevisions</code></td><td>Committed revisions</td><td>numeric</td></tr>
+<tr><td><code>OriginalBudget</code></td><td>Original budget</td><td>numeric</td></tr>
+<tr><td><code>ProjBudget</code></td><td>Project budget header</td><td>bigint</td></tr>
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransType</code></td><td>Project transaction type</td><td>int</td></tr>
+<tr><td><code>TotalBudget</code></td><td>Total budget</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ProjBudget</code></td><td><a href="ProjBudget.html"><code>ProjBudget</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>matches ProjId</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projbudgetline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

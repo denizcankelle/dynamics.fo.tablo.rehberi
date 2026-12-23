@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransferLine tablosu: Transfer emri satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventTransferLine tablosu: Transfer emri satırları. 34 alanın Türkçe açıklaması ve tipi: AmountValue, AutoReservation, DeliveryDateControlType, InventDimId, InventTransId, ItemId.">
+<meta name="description" content="Dynamics 365 InventTransferLine tablosu: Transfer emri satırları. 43 alanın Türkçe açıklaması ve tipi: AmountValue, AutoReservation, DeliveryDateControlType, InventDimId, InventTransId, InventTransIdReceive.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferLine.html">
@@ -18,7 +18,7 @@
 <h1><code>InventTransferLine</code> tablosu</h1>
 <p>Transfer emri satırları. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>IntrastatCommodity</code>, <code>InventTransIdReceive</code>, <code>InventTransIdScrap</code>, <code>InventTransIdTransitFrom</code>, <code>InventTransIdTransitTo</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>QtyReceiveNow</code>, <code>QtyRemainReceive</code>, <code>QtyRemainShip</code>, <code>QtyShipNow</code>, <code>QtyTransfer</code>, <code>RemainStatus</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code>, <code>Intracode</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ATPApplyDemandTimeFence</code>, <code>ATPApplySupplyTimeFence</code>, <code>ATPBackwardDemandTimeFence</code>, <code>ATPBackwardSupplyTimeFence</code>, <code>ATPInclPlannedOrders</code>, <code>ATPTimeFence</code>, <code>CombinedTransferOrderLineDelivery</code>, <code>HHTHandheldUserId</code>, <code>HHTTransDate</code>, <code>HHTTransTime</code>, <code>IntrastatCommodity</code>, <code>InventTransIdScrap</code>, <code>PdsCWQtyReceiveNow</code>, <code>PdsCWQtyRemainReceive</code>, <code>PdsCWQtyRemainShip</code>, <code>PdsCWQtyShipNow</code>, <code>PdsCWQtyTransfer</code>, <code>RetailAreaId</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>DimensionDefaultShipFrom</code>, <code>DimensionDefaultShipTo</code>, <code>Intracode</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +27,9 @@
 <tr><td><code>DeliveryDateControlType</code></td><td>Teslimat tarihi denetimi</td><td>int</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdReceive</code></td><td>Giriş lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdTransitFrom</code></td><td>Yoldan çıkış lot kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventTransIdTransitTo</code></td><td>Yola giriş lot kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
@@ -39,9 +42,15 @@
 <tr><td><code>PdsOverrideFEFO</code></td><td>İlk biten ilk çıkar kuralını atla</td><td>int</td></tr>
 <tr><td><code>Port</code></td><td>Liman</td><td>nvarchar</td></tr>
 <tr><td><code>QtyReceived</code></td><td>Teslim alınan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyReceiveNow</code></td><td>Şimdi alınacak miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyRemainReceive</code></td><td>Alınması kalan miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyRemainShip</code></td><td>Sevki kalan miktar</td><td>numeric</td></tr>
 <tr><td><code>QtyScrapped</code></td><td>Hurda miktarı</td><td>numeric</td></tr>
+<tr><td><code>QtyShipNow</code></td><td>Şimdi sevk edilecek miktar</td><td>numeric</td></tr>
 <tr><td><code>QtyShipped</code></td><td>Sevk edilen miktar</td><td>numeric</td></tr>
+<tr><td><code>QtyTransfer</code></td><td>Transfer miktarı</td><td>numeric</td></tr>
 <tr><td><code>ReceiveDate</code></td><td>Teslim alma tarihi</td><td>datetime</td></tr>
+<tr><td><code>RemainStatus</code></td><td>Kalan durumu</td><td>int</td></tr>
 <tr><td><code>RetailReplenishRefRecId</code></td><td>Perakende ikmal kaydı</td><td>bigint</td></tr>
 <tr><td><code>RetailReplenishRefTableId</code></td><td>Perakende ikmal tablosu</td><td>int</td></tr>
 <tr><td><code>ShipDate</code></td><td>Sevk tarihi</td><td>datetime</td></tr>

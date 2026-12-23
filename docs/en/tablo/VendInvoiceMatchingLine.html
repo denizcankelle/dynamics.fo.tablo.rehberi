@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendInvoiceMatchingLine table: Invoice matching result lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table VendInvoiceMatchingLine: Invoice matching result lines. Descriptions and types of its 8 fields: ExpectedMarkup, ExtendedPriceToleranceAmount, ExtendedPriceTolerancePercentage, MatchingPolicy, RefRecId, RefTableId.">
+<meta name="description" content="Dynamics 365 table VendInvoiceMatchingLine: Invoice matching result lines. Descriptions and types of its 11 fields: ExpectedLineAmount, ExpectedMarkup, ExpectedPrice, ExpectedQty, ExtendedPriceToleranceAmount, ExtendedPriceTolerancePercentage.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceMatchingLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceMatchingLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceMatchingLine.html">
@@ -18,11 +18,14 @@
 <h1><code>VendInvoiceMatchingLine</code> table</h1>
 <p>Invoice matching result lines. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ExpectedCurrencyCode</code>, <code>ExpectedLineAmount</code>, <code>ExpectedLineDisc</code>, <code>ExpectedLinePercent</code>, <code>ExpectedMultiLnDisc</code>, <code>ExpectedMultiLnPercent</code>, <code>ExpectedPrice</code>, <code>ExpectedPriceUnit</code>, <code>ExpectedQty</code>, <code>ExtendedPriceVarianceAmount</code>, <code>ExtendedPriceVarianceAmountMST</code>, <code>PriceTolerancePercentage</code></p>
+<p class="not">Fields without a description: <code>ExpectedCurrencyCode</code>, <code>ExpectedLineDisc</code>, <code>ExpectedLinePercent</code>, <code>ExpectedMultiLnDisc</code>, <code>ExpectedMultiLnPercent</code>, <code>ExpectedPriceUnit</code>, <code>ExtendedPriceVarianceAmount</code>, <code>ExtendedPriceVarianceAmountMST</code>, <code>PriceTolerancePercentage</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ExpectedLineAmount</code></td><td>Expected line amount</td><td>numeric</td></tr>
 <tr><td><code>ExpectedMarkup</code></td><td>Expected markup</td><td>numeric</td></tr>
+<tr><td><code>ExpectedPrice</code></td><td>Expected price</td><td>numeric</td></tr>
+<tr><td><code>ExpectedQty</code></td><td>Expected quantity</td><td>numeric</td></tr>
 <tr><td><code>ExtendedPriceToleranceAmount</code></td><td>Extended price tolerance amount</td><td>numeric</td></tr>
 <tr><td><code>ExtendedPriceTolerancePercentage</code></td><td>Extended price tolerance percentage</td><td>numeric</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Matching policy</td><td>int</td></tr>

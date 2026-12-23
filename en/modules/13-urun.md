@@ -54,7 +54,7 @@ Product master (shared by all companies)
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `DisplayProductNumber`, `PdsCWProduct`, `SearchName`, `ServiceType`, `EngChgProductOwnerId`, `EngChgProductType`
+> Fields without a description: `PdsCWProduct`, `EngChgProductOwnerId`, `EngChgProductType`
 
 **Primary key:** `RecId`
 
@@ -62,8 +62,11 @@ Product master (shared by all companies)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `DisplayProductNumber` | nvarchar |  | Product number |
 | `InstanceRelationType` | bigint |  | Table number of the actual (derived) record |
 | `ProductType` | int |  | Product type |
+| `SearchName` | nvarchar |  | Name alias |
+| `ServiceType` | int |  | Service type |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## EcoResProductTranslation
@@ -151,7 +154,7 @@ Product categories
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ChangeStatus`, `DefaultProjectGlobalCategory`, `IsCategoryAttributesInherited`, `IsTangible`, `NestedSetLeft`, `NestedSetRight`, `ParentCategory`, `PKWiUCode`
+> Fields without a description: `ChangeStatus`, `IsCategoryAttributesInherited`, `IsTangible`, `NestedSetLeft`, `NestedSetRight`, `PKWiUCode`
 
 **Primary key:** `RecId`
 
@@ -161,10 +164,12 @@ Product categories
 |---|---|---|---|
 | `CategoryHierarchy` | bigint |  | Category hierarchy |
 | `Code` | nvarchar |  | Code |
+| `DefaultProjectGlobalCategory` | bigint |  | Default project category |
 | `InstanceRelationType` | bigint |  | Table number of the actual (derived) record |
 | `IsActive` | int |  | Is active? |
 | `Level` | bigint |  | Level |
 | `Name` | nvarchar |  | Name |
+| `ParentCategory` | bigint |  | Parent category |
 | `DisplayOrder` | numeric |  | Display order |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -644,7 +649,7 @@ Purchase, inventory and sales price and unit of an item
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InterCompanyBlocked`, `MarkupGroupId`, `PDSPricingPrecision`, `PriceDate`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
+> Fields without a description: `InterCompanyBlocked`, `PDSPricingPrecision`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
 
 **Primary key:** `RecId`
 
@@ -657,10 +662,12 @@ Purchase, inventory and sales price and unit of an item
 | `ItemId` | nvarchar |  | Item number |
 | `LineDisc` | nvarchar |  | Line discount |
 | `Markup` | numeric |  | Markup |
+| `MarkupGroupId` | nvarchar |  | Markup group |
 | `ModuleType` | int |  | Module type |
 | `MultiLineDisc` | nvarchar |  | Multi line discount |
 | `OverDeliveryPct` | numeric |  | Over delivery percent |
 | `Price` | numeric |  | Price |
+| `PriceDate` | datetime |  | Price date |
 | `PriceQty` | numeric |  | Price quantity |
 | `PriceUnit` | numeric |  | Price unit |
 | `SuppItemGroupId` | nvarchar |  | Supp item group ID |
@@ -683,7 +690,7 @@ Item groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TaxItemGroupIdSales`, `StandardItemAllocateId`, `TaxItemGroupIdPurch`, `RetailSAFTStandardVATCode`
+> Fields without a description: `StandardItemAllocateId`, `RetailSAFTStandardVATCode`
 
 **Primary key:** `RecId`
 
@@ -691,9 +698,11 @@ Item groups
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `TaxItemGroupIdSales` | nvarchar |  | Item sales tax group for sales |
 | `ItemGroupId` | nvarchar |  | Item group ID |
 | `LoadTemplateId` | nvarchar |  | Load template ID |
 | `Name` | nvarchar |  | Name |
+| `TaxItemGroupIdPurch` | nvarchar |  | Item sales tax group for purchasing |
 | `RevRecDefaultRevenueRecognitionSchedule` | nvarchar |  | Revenue recognition default revenue recognition schedule |
 | `RevRecExcludeFromCarveOut` | int |  | Revenue recognition exclude from carve out |
 | `RevRecMedianPrice` | int |  | Revenue recognition median price |
@@ -736,7 +745,7 @@ Item model (valuation) groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InclPhysicalValueInCost`, `InventModel`, `MandatoryDeduct`, `MandatoryPick`, `MandatoryReceive`, `MandatoryRegister`, `MCRReservation`, `NegativeFinancial`, `NegativePhysical`, `PdsCheck`, `PdsConsReq`, `PdsPickCriteria`, `PdsReqVendBatchDetail`, `PostOnhandFinancial`, `PostOnhandPhysical`, `PostPhysicalPurchase`, `PostPhysicalRevenue`, `QuarantineControl`, `ReserveByDate`, `ReserveReversed`, `StandardCost`
+> Fields without a description: `InclPhysicalValueInCost`, `MandatoryDeduct`, `MandatoryPick`, `MandatoryReceive`, `MandatoryRegister`, `MCRReservation`, `PdsCheck`, `PdsConsReq`, `PdsPickCriteria`, `PdsReqVendBatchDetail`, `PostOnhandFinancial`, `PostOnhandPhysical`, `PostPhysicalPurchase`, `PostPhysicalRevenue`, `ReserveByDate`, `ReserveReversed`
 
 **Primary key:** `RecId`
 
@@ -744,11 +753,16 @@ Item model (valuation) groups
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `InventModel` | int |  | Inventory model (FIFO, LIFO, average, standard) |
 | `ModelGroupId` | nvarchar |  | Model group ID |
 | `Name` | nvarchar |  | Name |
+| `NegativeFinancial` | int |  | Is negative financial inventory allowed? |
+| `NegativePhysical` | int |  | Is negative physical inventory allowed? |
 | `PdsDispositionCode` | nvarchar |  | Disposition code |
 | `PdsSameLot` | int |  | Same lot |
 | `PdsVendorCheckItem` | int |  | Vendor check item |
+| `QuarantineControl` | int |  | Quarantine control |
+| `StandardCost` | int |  | Is it standard cost? |
 | `StockedProduct` | int |  | Stocked product |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -785,7 +799,7 @@ Item barcodes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `itemBarCode`, `RetailShowForItem`, `useForInput`, `useForPrinting`
+> Fields without a description: `RetailShowForItem`
 
 **Primary key:** `RecId`
 
@@ -797,10 +811,13 @@ Item barcodes
 | `Blocked` | int |  | Blocked |
 | `description` | nvarchar |  | Description |
 | `inventDimId` | nvarchar |  | Inventory dimension ID |
+| `itemBarCode` | nvarchar |  | Barcode |
 | `itemId` | nvarchar |  | Item number |
 | `qty` | numeric |  | Quantity |
 | `RetailVariantId` | nvarchar |  | Retail variant ID |
 | `UnitID` | nvarchar |  | Unit ID |
+| `useForInput` | int |  | Used for scanning? |
+| `useForPrinting` | int |  | Used for printing? |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

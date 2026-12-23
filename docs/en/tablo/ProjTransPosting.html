@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjTransPosting table: Ledger postings of project transactions | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjTransPosting: Ledger postings of project transactions. Descriptions and types of its 26 fields: ActivityNumber, AmountMst, CategoryId, DefaultDimension, InventTransId, LedgerDimension.">
+<meta name="description" content="Dynamics 365 table ProjTransPosting: Ledger postings of project transactions. Descriptions and types of its 28 fields: ActivityNumber, AmountMst, CategoryId, costSales, DefaultDimension, InventTransId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjTransPosting.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjTransPosting.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjTransPosting.html">
@@ -18,13 +18,14 @@
 <h1><code>ProjTransPosting</code> table</h1>
 <p>Ledger postings of project transactions. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>costSales</code>, <code>EmplItemId</code>, <code>LedgerOrigin</code>, <code>ProjType</code></p>
+<p class="not">Fields without a description: <code>EmplItemId</code>, <code>LedgerOrigin</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
 <tr><td><code>AmountMst</code></td><td>Amount in company currency</td><td>numeric</td></tr>
 <tr><td><code>CategoryId</code></td><td>Category ID</td><td>nvarchar</td></tr>
+<tr><td><code>costSales</code></td><td>Cost or sales?</td><td>int</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
@@ -37,6 +38,7 @@
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransDate</code></td><td>Project transaction date</td><td>datetime</td></tr>
 <tr><td><code>ProjTransType</code></td><td>Project transaction type</td><td>int</td></tr>
+<tr><td><code>ProjType</code></td><td>Project type (time and material, fixed price, internal)</td><td>int</td></tr>
 <tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
 <tr><td><code>Resource</code></td><td>Resource</td><td>bigint</td></tr>
 <tr><td><code>ResourceCategory</code></td><td>Resource category</td><td>bigint</td></tr>

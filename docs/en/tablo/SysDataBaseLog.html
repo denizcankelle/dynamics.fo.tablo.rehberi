@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SysDataBaseLog table: Database change log | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SysDataBaseLog: Database change log. Descriptions and types of its 5 fields: Description, Username, SequenceNumber, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table SysDataBaseLog: Database change log. Descriptions and types of its 10 fields: Data, Description, LogRecId, LogType, table, Username.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SysDataBaseLog.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SysDataBaseLog.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SysDataBaseLog.html">
@@ -18,12 +18,16 @@
 <h1><code>SysDataBaseLog</code> table</h1>
 <p>Database change log. Part of the System, Security and Workflow module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>Data</code>, <code>LogRecId</code>, <code>LogType</code>, <code>table</code>, <code>NewData</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Data</code></td><td>Old and new values (packed)</td><td>varbinary</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>LogRecId</code></td><td>Record ID of the changed record</td><td>bigint</td></tr>
+<tr><td><code>LogType</code></td><td>Log type (insert, delete, update)</td><td>int</td></tr>
+<tr><td><code>table</code></td><td>Table of the changed record</td><td>int</td></tr>
 <tr><td><code>Username</code></td><td>User name</td><td>nvarchar</td></tr>
+<tr><td><code>NewData</code></td><td>New values (packed)</td><td>nvarchar</td></tr>
 <tr><td><code>SequenceNumber</code></td><td>Sequence number</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

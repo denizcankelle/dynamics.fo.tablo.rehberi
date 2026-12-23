@@ -112,7 +112,7 @@ Service orders
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CalendarConflict`, `Compliance`, `IncomingWebOrder`, `Progress`, `ServiceAddressName`, `ServiceDateTime`, `ServiceLevelAgreement`, `ServiceLevelAgreementStatus`, `ServicePostalAddress`, `SignOffDateTime`, `StageId`
+> Fields without a description: `CalendarConflict`, `Compliance`, `IncomingWebOrder`, `ServiceAddressName`, `ServiceLevelAgreement`, `ServiceLevelAgreementStatus`, `ServicePostalAddress`, `SignOffDateTime`
 
 **Primary key:** `RecId`
 
@@ -131,9 +131,12 @@ Service orders
 | `Description` | nvarchar |  | Description |
 | `Origin` | int |  | Origin |
 | `Priority` | int |  | Priority |
+| `Progress` | int |  | Progress |
 | `ProjId` | nvarchar |  | Project ID |
+| `ServiceDateTime` | datetime |  | Service date and time |
 | `ServiceOrderId` | nvarchar |  | Service order ID |
 | `SignOff` | int |  | Sign off |
+| `StageId` | nvarchar |  | Stage ID |
 | `WorkerPreferredTechnician` | bigint |  | Worker preferred technician |
 | `WorkerResponsible` | bigint |  | Worker responsible |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -154,7 +157,7 @@ Service order lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ProjCurrencyCode`, `DateCalculated`, `DateExecution`, `DateRangeFrom`, `DateRangeTo`, `IsSalesPriceModified`, `OffsetAccountTypeExpense`, `ProjTaxGroup`, `ProjTaxItemGroup`, `ServiceOrderLineNum`, `ServiceOrderStatus`, `TaxGroupExpense`, `TaxItemGroupExpense`, `TimeSheetEndTime`, `TimeSheetStartTime`
+> Fields without a description: `ProjCurrencyCode`, `DateCalculated`, `DateRangeFrom`, `DateRangeTo`, `IsSalesPriceModified`, `OffsetAccountTypeExpense`, `ProjTaxGroup`, `ProjTaxItemGroup`, `TaxGroupExpense`, `TaxItemGroupExpense`, `TimeSheetEndTime`, `TimeSheetStartTime`
 
 **Primary key:** `RecId`
 
@@ -167,6 +170,7 @@ Service order lines
 | `AgreementId` | nvarchar |  | Agreement ID |
 | `AgreementLineNum` | int |  | Agreement line number |
 | `CurrencyIdCost` | nvarchar |  | Currency ID cost |
+| `DateExecution` | datetime |  | Execution date |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Description` | nvarchar |  | Description |
 | `DescriptionService` | nvarchar |  | Description service |
@@ -186,6 +190,8 @@ Service order lines
 | `ServiceObjectId` | nvarchar |  | Service object ID |
 | `ServiceObjectRelationId` | nvarchar |  | Service object relation ID |
 | `ServiceOrderId` | nvarchar |  | Service order ID |
+| `ServiceOrderLineNum` | numeric |  | Service order line number |
+| `ServiceOrderStatus` | int |  | Service order status |
 | `ServiceTaskId` | nvarchar |  | Service task ID |
 | `ServiceTimeEndBefore` | int |  | Service time end before |
 | `ServiceTimeStartAfter` | int |  | Service time start after |

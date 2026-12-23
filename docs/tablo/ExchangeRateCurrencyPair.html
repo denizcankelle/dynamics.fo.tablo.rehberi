@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ExchangeRateCurrencyPair tablosu: Kur çiftleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ExchangeRateCurrencyPair tablosu: Kur çiftleri. 2 alanın Türkçe açıklaması ve tipi: ExchangeRateType, RecId.">
+<meta name="description" content="Dynamics 365 ExchangeRateCurrencyPair tablosu: Kur çiftleri. 5 alanın Türkçe açıklaması ve tipi: ExchangeRateDisplayFactor, ExchangeRateType, FromCurrencyCode, ToCurrencyCode, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ExchangeRateCurrencyPair.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ExchangeRateCurrencyPair.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ExchangeRateCurrencyPair.html">
@@ -18,17 +18,23 @@
 <h1><code>ExchangeRateCurrencyPair</code> tablosu</h1>
 <p>Kur çiftleri. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExchangeRateDisplayFactor</code>, <code>FromCurrencyCode</code>, <code>ToCurrencyCode</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ExchangeRateDisplayFactor</code></td><td>Kur gösterim katsayısı</td><td>int</td></tr>
 <tr><td><code>ExchangeRateType</code></td><td>Kur türü</td><td>bigint</td></tr>
+<tr><td><code>FromCurrencyCode</code></td><td>Kaynak para birimi (kur)</td><td>nvarchar</td></tr>
+<tr><td><code>ToCurrencyCode</code></td><td>Hedef para birimi (kur)</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>ExchangeRateType</code></td><td><a href="ExchangeRateType.html"><code>ExchangeRateType</code></a></td><td>RecId ile eşleşir</td></tr>
+<tr><td><code>FromCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
+<tr><td><code>ToCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ExchangeRate.html"><code>ExchangeRate</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#exchangeratecurrencypair">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

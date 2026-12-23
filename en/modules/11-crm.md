@@ -26,8 +26,6 @@ Leads
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `DateClose`, `DateOpen`, `LeadDescription`, `LeadId`, `Rating`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -35,12 +33,17 @@ Leads
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `ClosedByWorker` | bigint |  | Closed by worker |
+| `DateClose` | datetime |  | Closed date |
+| `DateOpen` | datetime |  | Date opened |
 | `DaysToClose` | int |  | Days to close |
+| `LeadDescription` | nvarchar |  | Lead description |
+| `LeadId` | nvarchar |  | Lead ID |
 | `OpenedByWorker` | bigint |  | Opened by worker |
 | `OwnerWorker` | bigint |  | Worker responsible |
 | `Party` | bigint |  | Party (person or organization record) |
 | `Priority` | nvarchar |  | Priority |
 | `ProcessName` | nvarchar |  | Process name |
+| `Rating` | nvarchar |  | Rating |
 | `ReasonId` | nvarchar |  | Reason ID |
 | `SalesUnitId` | nvarchar |  | Sales unit ID |
 | `SourceDescription` | nvarchar |  | Source description |
@@ -66,7 +69,7 @@ Opportunities
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EstimatedRevenue`, `OpenedDate`, `ProbabilityId`, `PrognosisId`
+> Fields without a description: `PrognosisId`
 
 **Primary key:** `RecId`
 
@@ -77,11 +80,14 @@ Opportunities
 | `ClosedByWorker` | bigint |  | Closed by worker |
 | `ClosedDate` | datetime |  | Closed date |
 | `DaysToClose` | int |  | Days to close |
+| `EstimatedRevenue` | numeric |  | Estimated revenue |
 | `Memo` | nvarchar |  | Memo |
 | `OpenedByWorker` | bigint |  | Opened by worker |
+| `OpenedDate` | datetime |  | Opened date |
 | `OpportunityId` | nvarchar |  | Opportunity ID |
 | `OwnerWorker` | bigint |  | Worker responsible |
 | `Party` | bigint |  | Party (person or organization record) |
+| `ProbabilityId` | int |  | Probability ID |
 | `ProcessName` | nvarchar |  | Process name |
 | `Reason` | nvarchar |  | Reason |
 | `SalesUnitId` | nvarchar |  | Sales unit ID |

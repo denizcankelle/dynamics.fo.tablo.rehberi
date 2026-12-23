@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymTerm table: Terms of payment | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PaymTerm: Terms of payment. Descriptions and types of its 9 fields: Description, NumOfDays, NumOfMonths, PaymDayId, PaymMethod, PaymSched.">
+<meta name="description" content="Dynamics 365 table PaymTerm: Terms of payment. Descriptions and types of its 13 fields: AdditionalMonths, Cash, CashLedgerDimension, CutOffDay, Description, NumOfDays.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
@@ -18,10 +18,14 @@
 <h1><code>PaymTerm</code> table</h1>
 <p>Terms of payment. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AdditionalMonths</code>, <code>Cash</code>, <code>CashLedgerDimension</code>, <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>CutOffDay</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
+<p class="not">Fields without a description: <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AdditionalMonths</code></td><td>Additional months</td><td>int</td></tr>
+<tr><td><code>Cash</code></td><td>Is it a cash payment?</td><td>int</td></tr>
+<tr><td><code>CashLedgerDimension</code></td><td>Cash account</td><td>bigint</td></tr>
+<tr><td><code>CutOffDay</code></td><td>Cut off day</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Number of days</td><td>int</td></tr>
 <tr><td><code>NumOfMonths</code></td><td>Number of months</td><td>int</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjBudget tablosu: Proje bütçesi | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProjBudget tablosu: Proje bütçesi. 3 alanın Türkçe açıklaması ve tipi: Description, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 ProjBudget tablosu: Proje bütçesi. 6 alanın Türkçe açıklaması ve tipi: BudgetId, BudgetState, Description, RootProjId, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjBudget.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjBudget.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjBudget.html">
@@ -18,14 +18,19 @@
 <h1><code>ProjBudget</code> tablosu</h1>
 <p>Proje bütçesi. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BudgetId</code>, <code>BudgetState</code>, <code>BudgetWorkflowStatus</code>, <code>OriginalBudgetForecastModel</code>, <code>RemainingBudgetForecastModel</code>, <code>RootProjId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BudgetWorkflowStatus</code>, <code>OriginalBudgetForecastModel</code>, <code>RemainingBudgetForecastModel</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BudgetId</code></td><td>Bütçe numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetState</code></td><td>Bütçe durumu</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>RootProjId</code></td><td>Ana proje</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="ProjBudgetLine.html"><code>ProjBudgetLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/18-proje.md#projbudget">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

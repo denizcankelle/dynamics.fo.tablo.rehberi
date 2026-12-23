@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>smmOpportunityTable tablosu: Satış fırsatları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 smmOpportunityTable tablosu: Satış fırsatları. 19 alanın Türkçe açıklaması ve tipi: ClosedByWorker, ClosedDate, DaysToClose, Memo, OpenedByWorker, OpportunityId.">
+<meta name="description" content="Dynamics 365 smmOpportunityTable tablosu: Satış fırsatları. 22 alanın Türkçe açıklaması ve tipi: ClosedByWorker, ClosedDate, DaysToClose, EstimatedRevenue, Memo, OpenedByWorker.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmOpportunityTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmOpportunityTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmOpportunityTable.html">
@@ -18,18 +18,21 @@
 <h1><code>smmOpportunityTable</code> tablosu</h1>
 <p>Satış fırsatları. Dynamics 365 veritabanında, Satış ve Pazarlama (CRM) modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EstimatedRevenue</code>, <code>OpenedDate</code>, <code>ProbabilityId</code>, <code>PrognosisId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>PrognosisId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>ClosedByWorker</code></td><td>Kapatan çalışan</td><td>bigint</td></tr>
 <tr><td><code>ClosedDate</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
 <tr><td><code>DaysToClose</code></td><td>Kapanmasına kalan gün</td><td>int</td></tr>
+<tr><td><code>EstimatedRevenue</code></td><td>Tahmini gelir</td><td>numeric</td></tr>
 <tr><td><code>Memo</code></td><td>Not alanı</td><td>nvarchar</td></tr>
 <tr><td><code>OpenedByWorker</code></td><td>Açan çalışan</td><td>bigint</td></tr>
+<tr><td><code>OpenedDate</code></td><td>Açıldığı tarih</td><td>datetime</td></tr>
 <tr><td><code>OpportunityId</code></td><td>Fırsat numarası</td><td>nvarchar</td></tr>
 <tr><td><code>OwnerWorker</code></td><td>Sorumlu çalışan</td><td>bigint</td></tr>
 <tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
+<tr><td><code>ProbabilityId</code></td><td>Olasılık</td><td>int</td></tr>
 <tr><td><code>ProcessName</code></td><td>Süreç adı</td><td>nvarchar</td></tr>
 <tr><td><code>Reason</code></td><td>Neden</td><td>nvarchar</td></tr>
 <tr><td><code>SalesUnitId</code></td><td>Satış birimi kodu</td><td>nvarchar</td></tr>

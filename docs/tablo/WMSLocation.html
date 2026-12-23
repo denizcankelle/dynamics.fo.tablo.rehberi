@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WMSLocation tablosu: Depo konumları (raf) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 WMSLocation tablosu: Depo konumları (raf). 16 alanın Türkçe açıklaması ve tipi: aisleId, depth, height, inventLocationId, level, LocProfileId.">
+<meta name="description" content="Dynamics 365 WMSLocation tablosu: Depo konumları (raf). 18 alanın Türkçe açıklaması ve tipi: aisleId, depth, height, inventLocationId, level, locationType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WMSLocation.html">
@@ -18,7 +18,7 @@
 <h1><code>WMSLocation</code> tablosu</h1>
 <p>Depo konumları (raf). Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>absoluteHeight</code>, <code>checkText</code>, <code>inputBlockingCauseId</code>, <code>inputLocation</code>, <code>LastCountedUTCDateTime</code>, <code>locationType</code>, <code>manualName</code>, <code>manualSortCode</code>, <code>MCRReservationPriority</code>, <code>outputBlockingCauseId</code>, <code>rack</code>, <code>AdditionalZone1</code>, <code>AdditionalZone2</code>, <code>AdditionalZone3</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>absoluteHeight</code>, <code>checkText</code>, <code>inputBlockingCauseId</code>, <code>inputLocation</code>, <code>LastCountedUTCDateTime</code>, <code>manualName</code>, <code>manualSortCode</code>, <code>MCRReservationPriority</code>, <code>outputBlockingCauseId</code>, <code>AdditionalZone1</code>, <code>AdditionalZone2</code>, <code>AdditionalZone3</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,10 +27,12 @@
 <tr><td><code>height</code></td><td>Yükseklik</td><td>numeric</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>level</code></td><td>Düzey</td><td>int</td></tr>
+<tr><td><code>locationType</code></td><td>Konum türü (toplama, dökme, rampa)</td><td>int</td></tr>
 <tr><td><code>LocProfileId</code></td><td>Konum profili</td><td>nvarchar</td></tr>
 <tr><td><code>maxVolume</code></td><td>En yüksek hacim</td><td>numeric</td></tr>
 <tr><td><code>maxWeight</code></td><td>En yüksek ağırlık</td><td>numeric</td></tr>
 <tr><td><code>position</code></td><td>Pozisyon</td><td>int</td></tr>
+<tr><td><code>rack</code></td><td>Raf</td><td>int</td></tr>
 <tr><td><code>sortCode</code></td><td>Banka sıralama kodu</td><td>int</td></tr>
 <tr><td><code>volume</code></td><td>Hacim</td><td>numeric</td></tr>
 <tr><td><code>width</code></td><td>Genişlik</td><td>numeric</td></tr>

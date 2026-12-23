@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankLC table: Letters of credit | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankLC: Letters of credit. Descriptions and types of its 5 fields: ExpiryDateTime, InstanceRelationType, Version, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table BankLC: Letters of credit. Descriptions and types of its 6 fields: BankLCNumber, ExpiryDateTime, InstanceRelationType, Version, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankLC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankLC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankLC.html">
@@ -18,10 +18,11 @@
 <h1><code>BankLC</code> table</h1>
 <p>Letters of credit. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankLCNumber</code>, <code>DocumentaryCreditNature</code>, <code>DocumentaryCreditType</code>, <code>IssueDateTime</code>, <code>PlaceOfExpiry</code>, <code>ToleranceAmountCur</code>, <code>TolerancePercentage</code>, <code>ToleranceType</code></p>
+<p class="not">Fields without a description: <code>DocumentaryCreditNature</code>, <code>DocumentaryCreditType</code>, <code>IssueDateTime</code>, <code>PlaceOfExpiry</code>, <code>ToleranceAmountCur</code>, <code>TolerancePercentage</code>, <code>ToleranceType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BankLCNumber</code></td><td>Letter of credit number</td><td>nvarchar</td></tr>
 <tr><td><code>ExpiryDateTime</code></td><td>Expiry date time</td><td>datetime</td></tr>
 <tr><td><code>InstanceRelationType</code></td><td>Table number of the actual (derived) record</td><td>bigint</td></tr>
 <tr><td><code>Version</code></td><td>Version</td><td>int</td></tr>

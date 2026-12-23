@@ -43,7 +43,7 @@ Store transaction header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `amountToAccount`, `BatchTerminalId`, `ChannelReferenceId`, `CreatedOffline`, `createdOnPosTerminal`, `entryStatus`, `FiscalDocumentId`, `FiscalSerialId`, `grossAmount`, `includedInStatistics`, `incomeExpenseAmount`, `infocodeDiscGroup`, `InvoiceComment`, `itemsPosted`, `numberOfInvoices`, `numberOfItemLines`, `numberOfItems`, `numberOfPaymentLines`, `paymentAmount`, `postAsShipment`, `receiptEmail`, `receiptEmailSent`, `refundReceiptId`, `replicated`, `replicationCounterFromOrigin`, `retrievedFromReceiptId`, `roundedAmount`, `saleIsReturnSale`, `salesInvoiceAmount`, `salesOrderAmount`, `salesPaymentDifference`, `sellToContactId`, `SkipAggregation`, `timeWhenTotalPressed`, `timeWhenTransClosed`, `toAccount`, `TotalManualDiscountAmount`, `TotalManualDiscountPercentage`, `transCode`, `wrongShift`, `CustAccountAsync`, `FTCExempt`, `OutOfBalanceReleaseType`, `PaymOutOfBalanceType`, `InstallmentBillingPrompt`, `AllocationPriority`, `TaxCalculationType`, `ValidationStatus`, `ValidationDateTime`, `IsTaxIncludedInPrice`, `SuspendedTransactionId`, `GiftCardActiveFrom`, `GiftCardExpireDate`, `GiftCardIssueAmount`, `GiftCardHistoryDetails`, `GiftCardIdMasked`, `RetailTransactionAggregationFieldList`, `TransactionOrderType`, `BeginDateTime`, `DefaultDimensionStamped`, `IsTaxExemptedForPriceInclusive`
+> Fields without a description: `amountToAccount`, `BatchTerminalId`, `ChannelReferenceId`, `CreatedOffline`, `createdOnPosTerminal`, `FiscalDocumentId`, `FiscalSerialId`, `includedInStatistics`, `incomeExpenseAmount`, `infocodeDiscGroup`, `InvoiceComment`, `itemsPosted`, `numberOfInvoices`, `numberOfItemLines`, `numberOfPaymentLines`, `postAsShipment`, `receiptEmailSent`, `replicated`, `replicationCounterFromOrigin`, `retrievedFromReceiptId`, `roundedAmount`, `salesInvoiceAmount`, `salesOrderAmount`, `salesPaymentDifference`, `sellToContactId`, `SkipAggregation`, `timeWhenTotalPressed`, `timeWhenTransClosed`, `toAccount`, `TotalManualDiscountAmount`, `TotalManualDiscountPercentage`, `transCode`, `wrongShift`, `CustAccountAsync`, `FTCExempt`, `OutOfBalanceReleaseType`, `PaymOutOfBalanceType`, `InstallmentBillingPrompt`, `AllocationPriority`, `TaxCalculationType`, `ValidationStatus`, `ValidationDateTime`, `IsTaxIncludedInPrice`, `SuspendedTransactionId`, `GiftCardActiveFrom`, `GiftCardExpireDate`, `GiftCardIssueAmount`, `GiftCardHistoryDetails`, `GiftCardIdMasked`, `RetailTransactionAggregationFieldList`, `TransactionOrderType`, `BeginDateTime`, `DefaultDimensionStamped`, `IsTaxExemptedForPriceInclusive`
 
 **Primary key:** `RecId`
 
@@ -67,7 +67,9 @@ Store transaction header
 | `discAmount` | numeric |  | Discount amount |
 | `discAmountWithoutTax` | numeric |  | Discount amount without tax |
 | `DlvMode` | nvarchar |  | Mode of delivery |
+| `entryStatus` | int |  | Entry status (valid, voided) |
 | `exchRate` | numeric |  | Exchange rate |
+| `grossAmount` | numeric |  | Gross amount |
 | `InventLocationId` | nvarchar |  | Warehouse ID |
 | `InventSiteId` | nvarchar |  | Site ID |
 | `invoiceId` | nvarchar |  | Invoice ID |
@@ -75,10 +77,15 @@ Store transaction header
 | `loyaltyCardId` | nvarchar |  | Loyalty card ID |
 | `netAmount` | numeric |  | Net amount |
 | `netPrice` | numeric |  | Net price |
+| `numberOfItems` | numeric |  | Number of items |
 | `openDrawer` | int |  | Open drawer |
 | `Origin` | nvarchar |  | Origin |
+| `paymentAmount` | numeric |  | Payment amount |
 | `ReceiptDateRequested` | datetime |  | Receipt date requested |
+| `receiptEmail` | nvarchar |  | Receipt email |
 | `receiptId` | nvarchar |  | Receipt ID |
+| `refundReceiptId` | nvarchar |  | Refund receipt ID |
+| `saleIsReturnSale` | int |  | Is it a return? |
 | `salesOrderId` | nvarchar |  | Sales order ID |
 | `shift` | nvarchar |  | Shift |
 | `shiftDate` | datetime |  | Shift date |
@@ -122,7 +129,7 @@ Item lines of a store transaction
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BlockQty`, `Catalog`, `custInvoiceDiscAmount`, `discAmountFromStdPrice`, `discGroupId`, `discOfferId`, `DiscountAmountForPrinting`, `ElectronicDeliveryEmail`, `ElectronicDeliveryEmailContent`, `giftcard`, `infocodeDiscAmount`, `inventStatusSales`, `itemCorrectedLine`, `itemIdScanned`, `itemPostingGroup`, `keyboardItemEntry`, `lineDscAmount`, `LineManualDiscountAmount`, `LineManualDiscountPercentage`, `lineWasDiscounted`, `linkedItemNotOriginal`, `ListingId`, `netAmountInclTax`, `originalOfLinkedItemList`, `originalPrice`, `OriginalTaxGroup`, `OriginalTaxItemGroup`, `periodicDiscAmount`, `periodicDiscGroup`, `periodicDiscType`, `PeriodicPercentageDiscount`, `prescriptionId`, `priceChange`, `priceInBarcode`, `pumpId`, `replicated`, `replicationCounterFromOrigin`, `returnLineNum`, `returnNoSale`, `returnQty`, `returnStore`, `returnTerminalId`, `returnTransactionId`, `section`, `shelf`, `stdNetPrice`, `totalDiscInfoCodeLineNum`, `totalDiscPct`, `totalRoundedAmount`, `unitQty`, `weightItem`, `weightManuallyEntered`, `CustAccountAsync`, `FulfillmentStoreId`, `GiftCardNumber`, `ContinuityScheduleId`, `CustInvoiceTransRecId`, `InstallmentEligible`, `UpSellOrigin`, `UpSellOriginOfferId`, `ParentInventTransId`, `WarehouseLocation`, `LicensePlate`, `InventStatus`, `LinePercentageDiscount`, `ReturnInventDimId`, `PostingCalculatedWMSLocationId`, `TaxOverrideCode`, `IsTaxExemptByTaxOverride`, `GiftCardOperation`, `GiftCardType`, `TenderDiscountAmount`, `TenderDiscountPercentage`, `TaxRatePercent`
+> Fields without a description: `BlockQty`, `Catalog`, `custInvoiceDiscAmount`, `discAmountFromStdPrice`, `discGroupId`, `discOfferId`, `DiscountAmountForPrinting`, `ElectronicDeliveryEmail`, `ElectronicDeliveryEmailContent`, `giftcard`, `infocodeDiscAmount`, `inventStatusSales`, `itemCorrectedLine`, `itemIdScanned`, `itemPostingGroup`, `keyboardItemEntry`, `lineDscAmount`, `LineManualDiscountAmount`, `LineManualDiscountPercentage`, `lineWasDiscounted`, `linkedItemNotOriginal`, `ListingId`, `originalOfLinkedItemList`, `OriginalTaxGroup`, `OriginalTaxItemGroup`, `periodicDiscGroup`, `periodicDiscType`, `PeriodicPercentageDiscount`, `prescriptionId`, `priceChange`, `priceInBarcode`, `pumpId`, `replicated`, `replicationCounterFromOrigin`, `returnLineNum`, `returnNoSale`, `returnStore`, `returnTerminalId`, `section`, `shelf`, `stdNetPrice`, `totalDiscInfoCodeLineNum`, `totalDiscPct`, `totalRoundedAmount`, `unitQty`, `weightItem`, `weightManuallyEntered`, `CustAccountAsync`, `FulfillmentStoreId`, `GiftCardNumber`, `ContinuityScheduleId`, `CustInvoiceTransRecId`, `InstallmentEligible`, `UpSellOrigin`, `UpSellOriginOfferId`, `ParentInventTransId`, `WarehouseLocation`, `LicensePlate`, `InventStatus`, `LinePercentageDiscount`, `ReturnInventDimId`, `PostingCalculatedWMSLocationId`, `TaxOverrideCode`, `IsTaxExemptByTaxOverride`, `GiftCardOperation`, `GiftCardType`, `TenderDiscountAmount`, `TenderDiscountPercentage`, `TaxRatePercent`
 
 **Primary key:** `RecId`
 
@@ -159,13 +166,18 @@ Item lines of a store transaction
 | `lineNum` | numeric |  | Line number |
 | `LogisticsPostalAddress` | bigint |  | Logistics postal address |
 | `netAmount` | numeric |  | Net amount |
+| `netAmountInclTax` | numeric |  | Net amount including tax |
 | `netPrice` | numeric |  | Net price |
 | `Origin` | nvarchar |  | Origin |
+| `originalPrice` | numeric |  | Original price |
+| `periodicDiscAmount` | numeric |  | Periodic discount amount |
 | `price` | numeric |  | Price |
 | `purchId` | nvarchar |  | Purchase ID |
 | `qty` | numeric |  | Quantity |
 | `ReceiptDateRequested` | datetime |  | Receipt date requested |
 | `receiptId` | nvarchar |  | Receipt ID |
+| `returnQty` | numeric |  | Return quantity |
+| `returnTransactionId` | nvarchar |  | Return transaction ID |
 | `scaleItem` | int |  | Scale item |
 | `shift` | nvarchar |  | Shift |
 | `shiftDate` | datetime |  | Shift date |
@@ -213,7 +225,7 @@ Payments of a store transaction
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `authenticationCode`, `cardOrAccount`, `changeLine`, `creditVoucherId`, `giftCardId`, `isPrepayment`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
+> Fields without a description: `authenticationCode`, `changeLine`, `creditVoucherId`, `isPrepayment`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
 
 **Primary key:** `RecId`
 
@@ -225,6 +237,7 @@ Payments of a store transaction
 | `amountMST` | numeric |  | Amount in company currency |
 | `amountTendered` | numeric |  | Amount tendered |
 | `businessDate` | datetime |  | Business date |
+| `cardOrAccount` | nvarchar |  | Card or account number (masked) |
 | `cardTypeId` | nvarchar |  | Card type ID |
 | `Channel` | bigint |  | Channel |
 | `counter` | int |  | Counter |
@@ -232,6 +245,7 @@ Payments of a store transaction
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `exchRate` | numeric |  | Exchange rate |
 | `exchRateMST` | numeric |  | Exchange rate (company currency) |
+| `giftCardId` | nvarchar |  | Gift card ID |
 | `lineNum` | numeric |  | Line number |
 | `loyaltyCardId` | nvarchar |  | Loyalty card ID |
 | `Origin` | nvarchar |  | Origin |
@@ -425,7 +439,7 @@ Tenders sent to the bank
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `amountCurPOS`, `amountMSTPOS`, `amountTenderedPOS`, `BankBagNo`, `CardorAccount`, `ChangeLine`, `ManagersKeyLive`, `MessageNum`, `Replicated`, `replicationCounterFromOrigin`, `statusType`
+> Fields without a description: `amountCurPOS`, `amountMSTPOS`, `amountTenderedPOS`, `BankBagNo`, `ChangeLine`, `ManagersKeyLive`, `MessageNum`, `Replicated`, `replicationCounterFromOrigin`, `statusType`
 
 **Primary key:** `RecId`
 
@@ -437,6 +451,7 @@ Tenders sent to the bank
 | `amountMST` | numeric |  | Amount in company currency |
 | `AmountTendered` | numeric |  | Amount tendered |
 | `businessDate` | datetime |  | Business date |
+| `CardorAccount` | nvarchar |  | Card or account number (masked) |
 | `CardTypeId` | nvarchar |  | Card type ID |
 | `Channel` | bigint |  | Channel |
 | `Counter` | numeric |  | Counter |
@@ -604,7 +619,7 @@ Stores
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `createLabelsForZeroPrice`, `DatabaseName`, `functionalityProfile`, `generatesItemLabels`, `generatesShelfLabels`, `hideTrainingMode`, `InventLocationIdForCustomerOrder`, `inventoryLookup`, `maximumPostingDifference`, `maximumTextLengthOnReceipt`, `maxRoundingAmount`, `maxRoundingTaxAmount`, `maxShiftDifferenceAmount`, `maxTransactionDifferenceAmount`, `numberOfTopOrBottomLines`, `OfflineProfile`, `openFrom`, `openTo`, `Password`, `poItemFilter`, `removeAddTender`, `replicationCounter`, `RetailReqPlanIdSched`, `RoundingAccountLedgerDimension`, `roundingTaxAccount`, `separateStmtPerStaffTerminal`, `serviceChargePct`, `serviceChargePrompt`, `SQLServerName`, `stmtCalcBatchEndTime`, `stmtPostAsBusinessDay`, `StoreNumber`, `TaxGroupDataAreaId`, `TaxIdentificationNumber`, `TaxOverrideGroup`, `UseCustomerBasedTax`, `UseDefaultCustAccount`, `UseDestinationBasedTax`, `EFTStoreNumber`, `IsCallCenter`, `LinkedCallCenter`, `UseCustomerBasedTaxExemption`, `IsSpokeChannel`
+> Fields without a description: `createLabelsForZeroPrice`, `DatabaseName`, `functionalityProfile`, `generatesItemLabels`, `generatesShelfLabels`, `hideTrainingMode`, `InventLocationIdForCustomerOrder`, `inventoryLookup`, `maximumPostingDifference`, `maximumTextLengthOnReceipt`, `maxRoundingAmount`, `maxRoundingTaxAmount`, `maxShiftDifferenceAmount`, `maxTransactionDifferenceAmount`, `numberOfTopOrBottomLines`, `OfflineProfile`, `Password`, `poItemFilter`, `removeAddTender`, `replicationCounter`, `RetailReqPlanIdSched`, `RoundingAccountLedgerDimension`, `roundingTaxAccount`, `separateStmtPerStaffTerminal`, `serviceChargePct`, `serviceChargePrompt`, `SQLServerName`, `stmtCalcBatchEndTime`, `stmtPostAsBusinessDay`, `TaxGroupDataAreaId`, `TaxOverrideGroup`, `UseCustomerBasedTax`, `UseDefaultCustAccount`, `UseDestinationBasedTax`, `EFTStoreNumber`, `IsCallCenter`, `LinkedCallCenter`, `UseCustomerBasedTaxExemption`, `IsSpokeChannel`
 
 **Primary key:** `RecId`
 
@@ -617,8 +632,12 @@ Stores
 | `cultureName` | nvarchar |  | Culture name |
 | `itemIdOnReceipt` | int |  | Item ID on receipt |
 | `oneStatementPerDay` | int |  | One statement per day |
+| `openFrom` | int |  | Open from time |
+| `openTo` | int |  | Open to time |
 | `phone` | nvarchar |  | Phone |
 | `statementMethod` | int |  | Statement method |
+| `StoreNumber` | nvarchar |  | Store number |
+| `TaxIdentificationNumber` | nvarchar |  | Tax identification number |
 | `tenderDeclarationCalculation` | int |  | Tender declaration calculation |
 | `UserName` | nvarchar |  | User name |
 | `layoutId` | nvarchar |  | Layout ID |

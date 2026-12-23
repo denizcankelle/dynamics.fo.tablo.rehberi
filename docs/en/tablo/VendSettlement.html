@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendSettlement table: Settlement of vendor transactions | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table VendSettlement: Settlement of vendor transactions. Descriptions and types of its 31 fields: AccountNum, CanBeReversed, CashDiscountLedgerDimension, DefaultDimension, DueDate, EUSalesList.">
+<meta name="description" content="Dynamics 365 table VendSettlement: Settlement of vendor transactions. Descriptions and types of its 32 fields: AccountNum, CanBeReversed, CashDiscountLedgerDimension, DefaultDimension, DueDate, EUSalesList.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendSettlement.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendSettlement.html">
@@ -18,7 +18,7 @@
 <h1><code>VendSettlement</code> table</h1>
 <p>Settlement of vendor transactions. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>StatusVoucher</code>, <code>VendCashDiscDate</code></p>
+<p class="not">Fields without a description: <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>StatusVoucher</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -47,6 +47,7 @@
 <tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
 <tr><td><code>TransRecId</code></td><td>Transaction record reference</td><td>bigint</td></tr>
 <tr><td><code>UtilizedCashDisc</code></td><td>Utilized cash discount</td><td>numeric</td></tr>
+<tr><td><code>VendCashDiscDate</code></td><td>Vendor cash discount date</td><td>datetime</td></tr>
 <tr><td><code>VendPaymentGroup</code></td><td>Vendor payment group</td><td>nvarchar</td></tr>
 <tr><td><code>ClosedDate</code></td><td>Closed date</td><td>datetime</td></tr>
 <tr><td><code>TransOpen</code></td><td>Transaction open</td><td>bigint</td></tr>

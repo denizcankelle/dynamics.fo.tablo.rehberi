@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPersonName table: Person names | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DirPersonName: Person names. Descriptions and types of its 4 fields: Person, ValidFrom, ValidTo, RecId.">
+<meta name="description" content="Dynamics 365 table DirPersonName: Person names. Descriptions and types of its 7 fields: FirstName, LastName, MiddleName, Person, ValidFrom, ValidTo.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPersonName.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPersonName.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPersonName.html">
@@ -18,10 +18,13 @@
 <h1><code>DirPersonName</code> table</h1>
 <p>Person names. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>FirstName</code>, <code>LastNamePrefix</code>, <code>LastName</code>, <code>MiddleName</code></p>
+<p class="not">Fields without a description: <code>LastNamePrefix</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FirstName</code></td><td>First name</td><td>nvarchar</td></tr>
+<tr><td><code>LastName</code></td><td>Last name</td><td>nvarchar</td></tr>
+<tr><td><code>MiddleName</code></td><td>Middle name</td><td>nvarchar</td></tr>
 <tr><td><code>Person</code></td><td>Person</td><td>bigint</td></tr>
 <tr><td><code>ValidFrom</code></td><td>Valid from</td><td>datetime</td></tr>
 <tr><td><code>ValidTo</code></td><td>Valid to</td><td>datetime</td></tr>

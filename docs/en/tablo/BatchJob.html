@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BatchJob table: Batch jobs | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BatchJob: Batch jobs. Descriptions and types of its 13 fields: CanceledBy, Caption, Company, DataPartition, EndDateTime, Finishing.">
+<meta name="description" content="Dynamics 365 table BatchJob: Batch jobs. Descriptions and types of its 14 fields: CanceledBy, Caption, Company, DataPartition, EndDateTime, Finishing.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BatchJob.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BatchJob.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BatchJob.html">
@@ -18,7 +18,7 @@
 <h1><code>BatchJob</code> table</h1>
 <p>Batch jobs. Part of the System, Security and Workflow module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>LogLevel</code>, <code>recurrenceData</code>, <code>RuntimeJob</code>, <code>Critical</code>, <code>MonitoringCategory</code>, <code>Managed</code>, <code>ActivePeriod</code>, <code>ExecutingBy</code>, <code>SchedulingPriorityIsOverridden</code>, <code>BatchGroup</code></p>
+<p class="not">Fields without a description: <code>LogLevel</code>, <code>recurrenceData</code>, <code>RuntimeJob</code>, <code>Critical</code>, <code>MonitoringCategory</code>, <code>Managed</code>, <code>ActivePeriod</code>, <code>SchedulingPriorityIsOverridden</code>, <code>BatchGroup</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,6 +33,7 @@
 <tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>
 <tr><td><code>StartDate</code></td><td>Start date</td><td>datetime</td></tr>
 <tr><td><code>StartTime</code></td><td>Start time</td><td>int</td></tr>
+<tr><td><code>ExecutingBy</code></td><td>Executed by</td><td>nvarchar</td></tr>
 <tr><td><code>SchedulingPriority</code></td><td>Scheduling priority</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

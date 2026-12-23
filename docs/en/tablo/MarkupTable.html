@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MarkupTable table: Charges codes | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table MarkupTable: Charges codes. Descriptions and types of its 7 fields: MarkupCode, ModuleType, TaxItemGroup, Txt, TaxRateType, DataAreaId.">
+<meta name="description" content="Dynamics 365 table MarkupTable: Charges codes. Descriptions and types of its 12 fields: CustomerLedgerDimension, CustType, MarkupCode, MaxAmount, ModuleType, TaxItemGroup.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MarkupTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MarkupTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MarkupTable.html">
@@ -18,14 +18,19 @@
 <h1><code>MarkupTable</code> table</h1>
 <p>Charges codes. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CustomerLedgerDimension</code>, <code>CustPosting</code>, <code>CustType</code>, <code>MaxAmount</code>, <code>MCRBrokerContractFee</code>, <code>MCRProRate</code>, <code>UseInMatching</code>, <code>VendorLedgerDimension</code>, <code>VendPosting</code>, <code>VendType</code>, <code>IncludeIntoIntrastatInvoiceValue</code>, <code>IncludeIntoIntrastatStatisticalValue</code>, <code>IsShipping</code>, <code>Refundable</code></p>
+<p class="not">Fields without a description: <code>CustPosting</code>, <code>MCRBrokerContractFee</code>, <code>MCRProRate</code>, <code>UseInMatching</code>, <code>VendPosting</code>, <code>IncludeIntoIntrastatInvoiceValue</code>, <code>IncludeIntoIntrastatStatisticalValue</code>, <code>IsShipping</code>, <code>Refundable</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CustomerLedgerDimension</code></td><td>Customer side account</td><td>bigint</td></tr>
+<tr><td><code>CustType</code></td><td>Customer side type</td><td>int</td></tr>
 <tr><td><code>MarkupCode</code></td><td>Markup code</td><td>nvarchar</td></tr>
+<tr><td><code>MaxAmount</code></td><td>Maximum amount</td><td>numeric</td></tr>
 <tr><td><code>ModuleType</code></td><td>Module type</td><td>int</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
 <tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
+<tr><td><code>VendorLedgerDimension</code></td><td>Vendor side account</td><td>bigint</td></tr>
+<tr><td><code>VendType</code></td><td>Vendor side type</td><td>int</td></tr>
 <tr><td><code>TaxRateType</code></td><td>Tax rate type</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

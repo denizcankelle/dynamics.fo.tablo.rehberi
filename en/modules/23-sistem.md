@@ -114,7 +114,7 @@ Number sequences
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AllowChangeDown`, `AllowChangeUp`, `AnnotatedFormat`, `CleanAtAccess`, `CleanInterval`, `Continuous`, `Cyclic`, `FetchAhead`, `FetchAheadQty`, `Highest`, `InUse`, `LatestCleanDateTime`, `Lowest`, `NoIncrement`, `NumberSequence`, `SkipReferenceCheckOnDelete`, `DefaultRangeSizePerDeployment`, `SkipUpdateOnDeployment`
+> Fields without a description: `AllowChangeDown`, `AllowChangeUp`, `CleanAtAccess`, `CleanInterval`, `FetchAhead`, `FetchAheadQty`, `InUse`, `LatestCleanDateTime`, `NoIncrement`, `SkipReferenceCheckOnDelete`, `DefaultRangeSizePerDeployment`, `SkipUpdateOnDeployment`
 
 **Primary key:** `RecId`
 
@@ -122,10 +122,16 @@ Number sequences
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AnnotatedFormat` | nvarchar |  | Number format |
 | `Blocked` | int |  | Blocked |
+| `Continuous` | int |  | Is it continuous? |
+| `Cyclic` | int |  | Does it restart? |
 | `Format` | nvarchar |  | Format |
+| `Highest` | int |  | Highest number |
+| `Lowest` | int |  | Lowest number |
 | `Manual` | int |  | Manual |
 | `NextRec` | int |  | Next record |
+| `NumberSequence` | nvarchar |  | Number sequence |
 | `NumberSequenceScope` | bigint |  | Number sequence scope |
 | `Txt` | nvarchar |  | Description text |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -213,7 +219,7 @@ Batch jobs
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `LogLevel`, `recurrenceData`, `RuntimeJob`, `Critical`, `MonitoringCategory`, `Managed`, `ActivePeriod`, `ExecutingBy`, `SchedulingPriorityIsOverridden`, `BatchGroup`
+> Fields without a description: `LogLevel`, `recurrenceData`, `RuntimeJob`, `Critical`, `MonitoringCategory`, `Managed`, `ActivePeriod`, `SchedulingPriorityIsOverridden`, `BatchGroup`
 
 **Primary key:** `RecId`
 
@@ -232,6 +238,7 @@ Batch jobs
 | `Status` | int |  | Status |
 | `StartDate` | datetime |  | Start date |
 | `StartTime` | int |  | Start time |
+| `ExecutingBy` | nvarchar |  | Executed by |
 | `SchedulingPriority` | int |  | Scheduling priority |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -241,7 +248,7 @@ Batch tasks
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AutomaticTransaction`, `ClassNumber`, `ConstraintType`, `ExceptionCode`, `IgnoreOnFail`, `Info`, `PrivateTask`, `retriesOnFailure`, `retryCount`, `RunTimeTask`, `RunType`, `ServerId`, `SessionIdx`
+> Fields without a description: `AutomaticTransaction`, `ConstraintType`, `ExceptionCode`, `IgnoreOnFail`, `Info`, `PrivateTask`, `retriesOnFailure`, `RunTimeTask`, `RunType`, `SessionIdx`
 
 **Primary key:** `RecId`
 
@@ -251,6 +258,7 @@ Batch tasks
 |---|---|---|---|
 | `BatchJobId` | bigint |  | Batch job ID |
 | `Caption` | nvarchar |  | Caption |
+| `ClassNumber` | int |  | Class number |
 | `Company` | nvarchar |  | Company |
 | `DataPartition` | nvarchar |  | Data partition |
 | `EndDateTime` | datetime |  | End date time |
@@ -258,6 +266,8 @@ Batch tasks
 | `GroupId` | nvarchar |  | Group ID |
 | `Parameters` | varbinary |  | Parameters |
 | `Priority` | int |  | Priority |
+| `retryCount` | int |  | Retry count |
+| `ServerId` | nvarchar |  | Server ID |
 | `SessionLoginDateTime` | datetime |  | Session login date time |
 | `StartDateTime` | datetime |  | Start date time |
 | `Status` | int |  | Status |
@@ -313,16 +323,19 @@ Database change log
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `Data`, `LogRecId`, `LogType`, `table`, `NewData`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `Data` | varbinary |  | Old and new values (packed) |
 | `Description` | nvarchar |  | Description |
+| `LogRecId` | bigint |  | Record ID of the changed record |
+| `LogType` | int |  | Log type (insert, delete, update) |
+| `table` | int |  | Table of the changed record |
 | `Username` | nvarchar |  | User name |
+| `NewData` | nvarchar |  | New values (packed) |
 | `SequenceNumber` | bigint |  | Sequence number |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -374,7 +387,7 @@ Workflow statuses
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `InstanceNumber`, `ConfigurationName`, `ConfigurationNumber`, `ConfigurationVersionId`, `ContextCompanyId`, `ContextRecId`, `ContextTableId`, `Document`, `TrackingStatus`, `WorkflowType`, `WorkflowVersionTable`
+> Fields without a description: `InstanceNumber`, `ConfigurationNumber`, `ConfigurationVersionId`, `Document`, `WorkflowVersionTable`
 
 **Primary key:** `RecId`
 
@@ -382,6 +395,10 @@ Workflow statuses
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ConfigurationName` | nvarchar |  | Workflow configuration |
+| `ContextCompanyId` | nvarchar |  | Company of the record in the workflow |
+| `ContextRecId` | bigint |  | Record in the workflow |
+| `ContextTableId` | int |  | Table of the record in the workflow |
 | `CorrelationId` | uniqueidentifier |  | Correlation ID |
 | `DocumentType` | nvarchar |  | Document type |
 | `Originator` | nvarchar |  | Originator |
@@ -389,6 +406,8 @@ Workflow statuses
 | `ParentCorrelationId` | uniqueidentifier |  | Parent correlation ID |
 | `RootCorrelationId` | uniqueidentifier |  | Root correlation ID |
 | `SubWorkflowId` | uniqueidentifier |  | Sub workflow ID |
+| `TrackingStatus` | int |  | Workflow state |
+| `WorkflowType` | int |  | Workflow type |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 ## WorkflowTrackingTable

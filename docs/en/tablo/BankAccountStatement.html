@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankAccountStatement table: Bank account statements for reconciliation | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankAccountStatement: Bank account statements for reconciliation. Descriptions and types of its 5 fields: AccountId, AccountStatementDate, CurrencyCode, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table BankAccountStatement: Bank account statements for reconciliation. Descriptions and types of its 8 fields: AccountId, AccountStatementDate, AccountStatementNum, CurrencyCode, EndingBalance, ReconcileDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountStatement.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountStatement.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountStatement.html">
@@ -18,13 +18,16 @@
 <h1><code>BankAccountStatement</code> table</h1>
 <p>Bank account statements for reconciliation. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AccountStatementNum</code>, <code>EndingBalance</code>, <code>ReconcileDate</code>, <code>CancelDate</code></p>
+<p class="not">Fields without a description: <code>CancelDate</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Account ID</td><td>nvarchar</td></tr>
 <tr><td><code>AccountStatementDate</code></td><td>Account statement date</td><td>datetime</td></tr>
+<tr><td><code>AccountStatementNum</code></td><td>Statement number</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>EndingBalance</code></td><td>End balance</td><td>numeric</td></tr>
+<tr><td><code>ReconcileDate</code></td><td>Reconciliation date</td><td>datetime</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

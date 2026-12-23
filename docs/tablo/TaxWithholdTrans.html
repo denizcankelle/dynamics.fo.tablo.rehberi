@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxWithholdTrans tablosu: Stopaj hareketleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TaxWithholdTrans tablosu: Stopaj hareketleri. 14 alanın Türkçe açıklaması ve tipi: VendAccount, CustAccount, Invoice, InvoiceAmount, JournalNum, LedgerDimension.">
+<meta name="description" content="Dynamics 365 TaxWithholdTrans tablosu: Stopaj hareketleri. 16 alanın Türkçe açıklaması ve tipi: VendAccount, CustAccount, Invoice, InvoiceAmount, JournalNum, LedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxWithholdTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxWithholdTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxWithholdTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>TaxWithholdTrans</code> tablosu</h1>
 <p>Stopaj hareketleri. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CompetenceDate</code>, <code>CustTransInvoiceId</code>, <code>CustTransPaymId</code>, <code>ExemptedAmount</code>, <code>InvoiceBaseAmount</code>, <code>InvoiceCurrency</code>, <code>InvoiceExemptedAmount</code>, <code>InvoiceNotTaxableByTreaty</code>, <code>InvoiceNotTaxableExpenses</code>, <code>InvoiceTaxAmount</code>, <code>InvoiceTaxWithholdAmount</code>, <code>InvoiceWithholdBaseAmount</code>, <code>NotTaxableByTreaty</code>, <code>NotTaxableExpenses</code>, <code>PaymCompany</code>, <code>PaymCurrency</code>, <code>PaymExemptedAmount</code>, <code>PaymNotTaxableByTreaty</code>, <code>PaymNotTaxableExpenses</code>, <code>PaymTaxWithholdAmount</code>, <code>PaymVendor</code>, <code>PaymWithholdBaseAmount</code>, <code>Settled</code>, <code>SpecTransId</code>, <code>TaxExemptedAmount</code>, <code>TaxNotTaxableByTreaty</code>, <code>TaxNotTaxableExpenses</code>, <code>TaxTaxWithholdAmount</code>, <code>TaxWithholdAmount</code>, <code>TaxWithholdBaseAmount</code>, <code>TaxWithholdCurrency</code>, <code>VendTransInvoiceId</code>, <code>VendTransPaymId</code>, <code>VoucherInvoice</code>, <code>WithholdBaseAmount</code>, <code>TaxWithholdAccumulatedBaseAmount</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CompetenceDate</code>, <code>CustTransInvoiceId</code>, <code>CustTransPaymId</code>, <code>ExemptedAmount</code>, <code>InvoiceBaseAmount</code>, <code>InvoiceCurrency</code>, <code>InvoiceExemptedAmount</code>, <code>InvoiceNotTaxableByTreaty</code>, <code>InvoiceNotTaxableExpenses</code>, <code>InvoiceTaxAmount</code>, <code>InvoiceTaxWithholdAmount</code>, <code>InvoiceWithholdBaseAmount</code>, <code>NotTaxableByTreaty</code>, <code>NotTaxableExpenses</code>, <code>PaymCompany</code>, <code>PaymCurrency</code>, <code>PaymExemptedAmount</code>, <code>PaymNotTaxableByTreaty</code>, <code>PaymNotTaxableExpenses</code>, <code>PaymTaxWithholdAmount</code>, <code>PaymVendor</code>, <code>PaymWithholdBaseAmount</code>, <code>Settled</code>, <code>SpecTransId</code>, <code>TaxExemptedAmount</code>, <code>TaxNotTaxableByTreaty</code>, <code>TaxNotTaxableExpenses</code>, <code>TaxTaxWithholdAmount</code>, <code>TaxWithholdCurrency</code>, <code>VendTransInvoiceId</code>, <code>VendTransPaymId</code>, <code>VoucherInvoice</code>, <code>WithholdBaseAmount</code>, <code>TaxWithholdAccumulatedBaseAmount</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -30,6 +30,8 @@
 <tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>Posted</code></td><td>Kaydedildi</td><td>int</td></tr>
 <tr><td><code>SettlementVoucher</code></td><td>Kapatma fişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdAmount</code></td><td>Stopaj tutarı</td><td>numeric</td></tr>
+<tr><td><code>TaxWithholdBaseAmount</code></td><td>Stopaj matrahı</td><td>numeric</td></tr>
 <tr><td><code>TaxWithholdCode</code></td><td>Stopaj kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxWithholdGroup</code></td><td>Stopaj grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>

@@ -2,7 +2,7 @@
 
 # Dynamics 365 Finance & Operations Table Guide
 
-A reference for Microsoft Dynamics 365 Finance and Supply Chain Management (formerly Dynamics AX, Axapta), organized by module. 675 tables and 10,630 fields with their types, descriptions, codes and relations.
+A reference for Microsoft Dynamics 365 Finance and Supply Chain Management (formerly Dynamics AX, Axapta), organized by module. 675 tables and 11,027 fields with their types, descriptions, codes and relations.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official Microsoft documentation and may contain errors. Tables vary by version and extensions; check your own system before relying on them.
 

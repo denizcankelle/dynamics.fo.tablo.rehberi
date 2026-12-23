@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionFinancialTag tablosu: Özel boyut değerleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DimensionFinancialTag tablosu: Özel boyut değerleri. 3 alanın Türkçe açıklaması ve tipi: Description, Value, RecId.">
+<meta name="description" content="Dynamics 365 DimensionFinancialTag tablosu: Özel boyut değerleri. 4 alanın Türkçe açıklaması ve tipi: Description, FinancialTagCategory, Value, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionFinancialTag.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionFinancialTag.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionFinancialTag.html">
@@ -18,14 +18,16 @@
 <h1><code>DimensionFinancialTag</code> tablosu</h1>
 <p>Özel boyut değerleri. Dynamics 365 veritabanında, Finansal Boyutlar modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>FinancialTagCategory</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>FinancialTagCategory</code></td><td>Özel boyut kategorisi</td><td>bigint</td></tr>
 <tr><td><code>Value</code></td><td>Değer</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="DimensionFinancialTagTranslation.html"><code>DimensionFinancialTagTranslation</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/02-boyut.md#dimensionfinancialtag">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

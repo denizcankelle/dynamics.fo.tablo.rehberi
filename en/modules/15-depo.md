@@ -58,7 +58,7 @@ Warehouse locations
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `locationType`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `rack`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
+> Fields without a description: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
 
 **Primary key:** `RecId`
 
@@ -71,10 +71,12 @@ Warehouse locations
 | `height` | numeric |  | Height |
 | `inventLocationId` | nvarchar |  | Warehouse ID |
 | `level` | int |  | Level |
+| `locationType` | int |  | Location type (picking, bulk, dock) |
 | `LocProfileId` | nvarchar |  | Location profile ID |
 | `maxVolume` | numeric |  | Max volume |
 | `maxWeight` | numeric |  | Max weight |
 | `position` | int |  | Position |
+| `rack` | int |  | Rack |
 | `sortCode` | int |  | Sort code |
 | `volume` | numeric |  | Volume |
 | `width` | numeric |  | Width |
@@ -377,7 +379,7 @@ Load header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadNetWeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadSchedShipUTCDateTime`, `LoadShipConfirmUTCDateTime`, `LoadStatus`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWeight`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
+> Fields without a description: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
 
 **Primary key:** `RecId`
 
@@ -401,7 +403,12 @@ Load header
 | `InventSiteId` | nvarchar |  | Site ID |
 | `LoadDirection` | int |  | Load direction |
 | `LoadId` | nvarchar |  | Load ID |
+| `LoadNetWeight` | numeric |  | Net load weight |
+| `LoadSchedShipUTCDateTime` | datetime |  | Scheduled ship date and time (UTC) |
+| `LoadShipConfirmUTCDateTime` | datetime |  | Ship confirm date and time (UTC) |
+| `LoadStatus` | int |  | Load status |
 | `LoadTemplateId` | nvarchar |  | Load template ID |
+| `LoadWeight` | numeric |  | Load weight |
 | `ModeCode` | nvarchar |  | Mode code |
 | `OrderNum` | nvarchar |  | Order number |
 | `OriginName` | nvarchar |  | Origin name |
@@ -430,7 +437,7 @@ Load lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `LoadClosedUTCDateTime`, `LoadInProcessUTCDateTime`, `LoadOpenUTCDateTime`, `LoadReadyToShipUTCDateTime`, `PackingQty`, `ParentInventTransType`, `ParentOrderNum`, `PickedQty`, `QtyLeftToStructure`, `ReleaseToWarehouseId`, `TransportRequest`, `PickedWeight`, `CrossDockEvaluatedQuantity`, `CrossDockQuantity`, `CrossDockReservedPhysical`
+> Fields without a description: `LoadClosedUTCDateTime`, `LoadInProcessUTCDateTime`, `LoadOpenUTCDateTime`, `LoadReadyToShipUTCDateTime`, `PackingQty`, `ParentInventTransType`, `ParentOrderNum`, `QtyLeftToStructure`, `ReleaseToWarehouseId`, `TransportRequest`, `PickedWeight`, `CrossDockEvaluatedQuantity`, `CrossDockQuantity`, `CrossDockReservedPhysical`
 
 **Primary key:** `RecId`
 
@@ -448,6 +455,7 @@ Load lines
 | `LoadId` | nvarchar |  | Load ID |
 | `OrderNum` | nvarchar |  | Order number |
 | `OverDeliveryPct` | numeric |  | Over delivery percent |
+| `PickedQty` | numeric |  | Picked |
 | `Qty` | numeric |  | Quantity |
 | `ShipmentId` | nvarchar |  | Shipment ID |
 | `UnderDeliveryPct` | numeric |  | Under delivery percent |
@@ -472,7 +480,7 @@ Shipments
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipConfirmUTCDateTime`, `ShipmentArrivalUTCDateTime`, `ShipmentStatus`, `StopNum`, `WayBill`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
+> Fields without a description: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
 
 **Primary key:** `RecId`
 
@@ -501,8 +509,11 @@ Shipments
 | `Reference` | nvarchar |  | Reference |
 | `RouteCode` | nvarchar |  | Route code |
 | `ShipCarrierAccount` | nvarchar |  | Carrier account |
+| `ShipConfirmUTCDateTime` | datetime |  | Shipment confirm date and time (UTC) |
 | `ShipmentId` | nvarchar |  | Shipment ID |
+| `ShipmentStatus` | int |  | Shipment status |
 | `WaveId` | nvarchar |  | Wave ID |
+| `WayBill` | nvarchar |  | Transportation document |
 | `WorkTransType` | int |  | Work transaction type |
 | `ShipConsolidationPolicy` | bigint |  | Ship consolidation policy |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -526,7 +537,7 @@ Waves
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `DemandWaveId`, `Execute`, `ExecutingUTCDateTime`, `HeldUTCDateTime`, `ReleasedUTCDateTime`, `WaveStatus`
+> Fields without a description: `DemandWaveId`, `Execute`, `ExecutingUTCDateTime`, `HeldUTCDateTime`
 
 **Primary key:** `RecId`
 
@@ -537,8 +548,10 @@ Waves
 | `Description` | nvarchar |  | Description |
 | `InventLocationId` | nvarchar |  | Warehouse ID |
 | `InventSiteId` | nvarchar |  | Site ID |
+| `ReleasedUTCDateTime` | datetime |  | Released date and time (UTC) |
 | `WaveAttributeCode` | nvarchar |  | Wave attribute code |
 | `WaveId` | nvarchar |  | Wave ID |
+| `WaveStatus` | int |  | Wave status |
 | `WaveTemplateName` | nvarchar |  | Wave template name |
 | `WorkBuildId` | nvarchar |  | Work build ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -771,7 +784,7 @@ Mobile device users
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AllowLocOverridePick`, `AllowLocOverridePut`, `Disabled`, `MenuName`, `UserDefaultWarehouse`, `UserPasswordHash`, `UserPasswordIterations`, `UserPasswordSalt`, `WorkCountIsSupervisor`, `WorkCountMaxPercent`, `WorkCountMaxQty`, `WorkCountMaxValue`, `AllowOverpickSales`, `AllowOverpickTransfer`, `AllowInventoryMovementWithAssociatedWork`, `AllowManualItemReallocation`, `AuthenticationFailures`, `UserGuid`, `AllowAdjustmentsFromUserLocation`
+> Fields without a description: `AllowLocOverridePick`, `AllowLocOverridePut`, `MenuName`, `UserPasswordHash`, `UserPasswordIterations`, `UserPasswordSalt`, `WorkCountIsSupervisor`, `WorkCountMaxPercent`, `WorkCountMaxQty`, `WorkCountMaxValue`, `AllowOverpickSales`, `AllowOverpickTransfer`, `AllowInventoryMovementWithAssociatedWork`, `AllowManualItemReallocation`, `AuthenticationFailures`, `UserGuid`, `AllowAdjustmentsFromUserLocation`
 
 **Primary key:** `RecId`
 
@@ -779,6 +792,8 @@ Mobile device users
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `Disabled` | int |  | Is it disabled? |
+| `UserDefaultWarehouse` | nvarchar |  | Default warehouse of the user |
 | `UserId` | nvarchar |  | User ID |
 | `UserName` | nvarchar |  | User name |
 | `Worker` | bigint |  | Worker |
@@ -824,7 +839,7 @@ Inventory transactions of warehouse work
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InventDimIdFrom`, `InventDimIdTo`, `InventTransIdFrom`, `InventTransIdParent`, `InventTransIdTo`, `TransDateTime`, `WorkHasReservation`, `TransactionWeight`, `RemainingTransactionWeight`
+> Fields without a description: `InventTransIdParent`, `WorkHasReservation`, `TransactionWeight`, `RemainingTransactionWeight`
 
 **Primary key:** `RecId`
 
@@ -832,10 +847,15 @@ Inventory transactions of warehouse work
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `InventDimIdFrom` | nvarchar |  | From inventory dimension ID |
+| `InventDimIdTo` | nvarchar |  | To inventory dimension ID |
 | `InventQtyRemain` | numeric |  | Inventory quantity remaining |
+| `InventTransIdFrom` | nvarchar |  | From lot ID |
+| `InventTransIdTo` | nvarchar |  | Receipt lot ID |
 | `ItemId` | nvarchar |  | Item number |
 | `LineNum` | numeric |  | Line number |
 | `Qty` | numeric |  | Quantity |
+| `TransDateTime` | datetime |  | Transaction date and time |
 | `WorkId` | nvarchar |  | Work ID |
 | `InventTransOriginIdSupply` | bigint |  | Inventory transaction origin ID supply |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -873,7 +893,7 @@ License plates
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `LicensePlateLevel`, `LicensePlateParent`
+> Fields without a description: `LicensePlateLevel`
 
 **Primary key:** `RecId`
 
@@ -884,6 +904,7 @@ License plates
 | `AgingDate` | datetime |  | Aging date |
 | `ContainerTypeCode` | nvarchar |  | Container type code |
 | `LicensePlateId` | nvarchar |  | License plate ID |
+| `LicensePlateParent` | nvarchar |  | Parent license plate |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -985,7 +1006,7 @@ Location profiles
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AllowMixedBatches`, `AllowMixedItems`, `AllowMixedStatus`, `CycleCountable`, `DimensionFillPCT`, `DockMgmtProfileId`, `FillPercentage`, `GenCheckDigit`, `IgnoreBatchDates`, `LocFormatId`, `LocProfileName`, `LPControlled`, `StorageUnit`, `TotalVolume`, `UsableDepth`, `UsableHeight`, `UsableVolume`, `UsableWidth`, `AllowedContainerTypeGroup`, `EnableLocationActivityDateTimeUpdate`, `EnableItemInLocationUpdate`, `EnableLocationStatusUpdate`, `WorkAvailabilityThresholdType`, `ReplenishmentExceedLocationCapacity`, `ReplenishmentOverflowCapacityPercent`, `ReplenishmentOverflowCapacityQty`, `ReplenishmentOverflowCapacityUnit`, `EnableLocationLicensePlatePositioning`, `DisplayMobileDeviceLocationLicensePlatePositioning`, `ProductDimFixed`, `EnableLocationProductDimensionSpecificMixing`
+> Fields without a description: `AllowMixedStatus`, `CycleCountable`, `DimensionFillPCT`, `DockMgmtProfileId`, `FillPercentage`, `GenCheckDigit`, `IgnoreBatchDates`, `LocFormatId`, `LPControlled`, `StorageUnit`, `TotalVolume`, `UsableDepth`, `UsableHeight`, `UsableVolume`, `UsableWidth`, `AllowedContainerTypeGroup`, `EnableLocationActivityDateTimeUpdate`, `EnableItemInLocationUpdate`, `EnableLocationStatusUpdate`, `WorkAvailabilityThresholdType`, `ReplenishmentExceedLocationCapacity`, `ReplenishmentOverflowCapacityPercent`, `ReplenishmentOverflowCapacityQty`, `ReplenishmentOverflowCapacityUnit`, `EnableLocationLicensePlatePositioning`, `DisplayMobileDeviceLocationLicensePlatePositioning`, `ProductDimFixed`, `EnableLocationProductDimensionSpecificMixing`
 
 **Primary key:** `RecId`
 
@@ -993,10 +1014,13 @@ Location profiles
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AllowMixedBatches` | int |  | Are mixed batches allowed? |
+| `AllowMixedItems` | int |  | Are mixed items allowed? |
 | `AllowNegative` | int |  | Allow negative |
 | `Depth` | numeric |  | Depth |
 | `Height` | numeric |  | Height |
 | `LocProfileId` | nvarchar |  | Location profile ID |
+| `LocProfileName` | nvarchar |  | Location profile name |
 | `LocType` | nvarchar |  | Location type |
 | `MaxWeight` | numeric |  | Max weight |
 | `Width` | numeric |  | Width |

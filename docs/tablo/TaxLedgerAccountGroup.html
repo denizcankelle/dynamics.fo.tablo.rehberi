@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxLedgerAccountGroup tablosu: Vergi muhasebe kayıt grupları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TaxLedgerAccountGroup tablosu: Vergi muhasebe kayıt grupları. 6 alanın Türkçe açıklaması ve tipi: Name, TaxAccountGroup, TaxOffsetUseTaxLedgerDimension, TaxReportLedgerDimension, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 TaxLedgerAccountGroup tablosu: Vergi muhasebe kayıt grupları. 8 alanın Türkçe açıklaması ve tipi: Name, TaxAccountGroup, TaxIncomingLedgerDimension, TaxOffsetUseTaxLedgerDimension, TaxOutgoingLedgerDimension, TaxReportLedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxLedgerAccountGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxLedgerAccountGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxLedgerAccountGroup.html">
@@ -18,13 +18,15 @@
 <h1><code>TaxLedgerAccountGroup</code> tablosu</h1>
 <p>Vergi muhasebe kayıt grupları. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscountIncomingLedgerDimension</code>, <code>CashDiscountOutgoingLedgerDimension</code>, <code>PennyDifferenceCustomerLedgerDimension</code>, <code>PennyDifferenceVendorLedgerDimension</code>, <code>TaxFreePercentLedgerDimension</code>, <code>TaxIncomingDifferenceLedgerDimension</code>, <code>TaxIncomingDiffOffsetLedgerDimension</code>, <code>TaxIncomingLedgerDimension</code>, <code>TaxOutgoingDifferenceLedgerDimension</code>, <code>TaxOutgoingDiffOffsetLedgerDimension</code>, <code>TaxOutgoingLedgerDimension</code>, <code>TaxUnrealizedPayablesLedgerDimension</code>, <code>TaxUnrealizedReceivablesLedgerDimension</code>, <code>TaxUseTaxLedgerDimension</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscountIncomingLedgerDimension</code>, <code>CashDiscountOutgoingLedgerDimension</code>, <code>PennyDifferenceCustomerLedgerDimension</code>, <code>PennyDifferenceVendorLedgerDimension</code>, <code>TaxFreePercentLedgerDimension</code>, <code>TaxIncomingDifferenceLedgerDimension</code>, <code>TaxIncomingDiffOffsetLedgerDimension</code>, <code>TaxOutgoingDifferenceLedgerDimension</code>, <code>TaxOutgoingDiffOffsetLedgerDimension</code>, <code>TaxUnrealizedPayablesLedgerDimension</code>, <code>TaxUnrealizedReceivablesLedgerDimension</code>, <code>TaxUseTaxLedgerDimension</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>TaxAccountGroup</code></td><td>Vergi hesap grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxIncomingLedgerDimension</code></td><td>İndirilecek vergi hesabı</td><td>bigint</td></tr>
 <tr><td><code>TaxOffsetUseTaxLedgerDimension</code></td><td>Kullanım vergisi karşı hesabı</td><td>bigint</td></tr>
+<tr><td><code>TaxOutgoingLedgerDimension</code></td><td>Hesaplanan vergi hesabı</td><td>bigint</td></tr>
 <tr><td><code>TaxReportLedgerDimension</code></td><td>Vergi beyan hesabı</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

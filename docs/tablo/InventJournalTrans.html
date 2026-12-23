@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventJournalTrans tablosu: Stok günlüğü satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventJournalTrans tablosu: Stok günlüğü satırları. 41 alanın Türkçe açıklaması ve tipi: ActivityNumber, AssetBookId, AssetId, CostAmount, CostMarkup, CostPrice.">
+<meta name="description" content="Dynamics 365 InventJournalTrans tablosu: Stok günlüğü satırları. 44 alanın Türkçe açıklaması ve tipi: ActivityNumber, AssetBookId, AssetId, CostAmount, CostMarkup, CostPrice.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventJournalTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventJournalTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventJournalTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>InventJournalTrans</code> tablosu</h1>
 <p>Stok günlüğü satırları. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AssetTransType</code>, <code>BOMLine</code>, <code>Counted</code>, <code>InventOnHand</code>, <code>InventTransIdFather</code>, <code>PdsCopyBatchAttrib</code>, <code>PdsCWInventOnHand</code>, <code>PdsCWInventQtyCounted</code>, <code>ProjUnitID</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>ToInventTransId</code>, <code>CountingReasonCode</code>, <code>UnitQty</code>, <code>EntAssetWorkOrderLine</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AssetTransType</code>, <code>BOMLine</code>, <code>InventTransIdFather</code>, <code>PdsCopyBatchAttrib</code>, <code>PdsCWInventOnHand</code>, <code>PdsCWInventQtyCounted</code>, <code>ProjUnitID</code>, <code>RetailInfocodeIdEx2</code>, <code>RetailInformationSubcodeIdEx2</code>, <code>CountingReasonCode</code>, <code>UnitQty</code>, <code>EntAssetWorkOrderLine</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,8 +28,10 @@
 <tr><td><code>CostAmount</code></td><td>Maliyet tutarı</td><td>numeric</td></tr>
 <tr><td><code>CostMarkup</code></td><td>Maliyet masrafı</td><td>numeric</td></tr>
 <tr><td><code>CostPrice</code></td><td>Birim maliyet</td><td>numeric</td></tr>
+<tr><td><code>Counted</code></td><td>Sayılan miktar</td><td>numeric</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventOnHand</code></td><td>Sistemdeki stok</td><td>numeric</td></tr>
 <tr><td><code>InventRefId</code></td><td>Referans belge numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InventRefTransId</code></td><td>Referans lot kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventRefType</code></td><td>Referans türü</td><td>int</td></tr>
@@ -57,6 +59,7 @@
 <tr><td><code>ReqPOId</code></td><td>Planlı sipariş numarası</td><td>nvarchar</td></tr>
 <tr><td><code>SalesAmount</code></td><td>Satış tutarı</td><td>numeric</td></tr>
 <tr><td><code>ToInventDimId</code></td><td>Hedef stok boyutu</td><td>nvarchar</td></tr>
+<tr><td><code>ToInventTransId</code></td><td>Hedef lot kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>Voucher</code></td><td>Fiş numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Worker</code></td><td>Çalışan</td><td>bigint</td></tr>

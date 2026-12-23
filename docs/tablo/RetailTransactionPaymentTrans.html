@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailTransactionPaymentTrans tablosu: Mağaza satış işleminin ödemeleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 RetailTransactionPaymentTrans tablosu: Mağaza satış işleminin ödemeleri. 30 alanın Türkçe açıklaması ve tipi: amountCur, amountMST, amountTendered, businessDate, cardTypeId, Channel.">
+<meta name="description" content="Dynamics 365 RetailTransactionPaymentTrans tablosu: Mağaza satış işleminin ödemeleri. 32 alanın Türkçe açıklaması ve tipi: amountCur, amountMST, amountTendered, businessDate, cardOrAccount, cardTypeId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionPaymentTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionPaymentTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionPaymentTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailTransactionPaymentTrans</code> tablosu</h1>
 <p>Mağaza satış işleminin ödemeleri. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>authenticationCode</code>, <code>cardOrAccount</code>, <code>changeLine</code>, <code>creditVoucherId</code>, <code>giftCardId</code>, <code>isPrepayment</code>, <code>managerKeyLive</code>, <code>messageNum</code>, <code>paymentAuthorization</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>sigCapData</code>, <code>IsCaptureFailed</code>, <code>paymentCardToken</code>, <code>IsPaymentCaptured</code>, <code>VoidStatus</code>, <code>AuthorizedAmount</code>, <code>PaymentRefRecId</code>, <code>CardPaymentAccountId</code>, <code>CreditCardProcessorStatus</code>, <code>IsCustomerAccountFloorLimitUsed</code>, <code>IsLinkedRefund</code>, <code>LinkedPaymentStore</code>, <code>LinkedPaymentTerminalId</code>, <code>LinkedPaymentTransactionId</code>, <code>LinkedPaymentLineNumber</code>, <code>LinkedPaymentCurrency</code>, <code>RefundableAmount</code>, <code>PaymentCaptureToken</code>, <code>LinkedPaymentRefRecId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>authenticationCode</code>, <code>changeLine</code>, <code>creditVoucherId</code>, <code>isPrepayment</code>, <code>managerKeyLive</code>, <code>messageNum</code>, <code>paymentAuthorization</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>sigCapData</code>, <code>IsCaptureFailed</code>, <code>paymentCardToken</code>, <code>IsPaymentCaptured</code>, <code>VoidStatus</code>, <code>AuthorizedAmount</code>, <code>PaymentRefRecId</code>, <code>CardPaymentAccountId</code>, <code>CreditCardProcessorStatus</code>, <code>IsCustomerAccountFloorLimitUsed</code>, <code>IsLinkedRefund</code>, <code>LinkedPaymentStore</code>, <code>LinkedPaymentTerminalId</code>, <code>LinkedPaymentTransactionId</code>, <code>LinkedPaymentLineNumber</code>, <code>LinkedPaymentCurrency</code>, <code>RefundableAmount</code>, <code>PaymentCaptureToken</code>, <code>LinkedPaymentRefRecId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +26,7 @@
 <tr><td><code>amountMST</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
 <tr><td><code>amountTendered</code></td><td>Alınan ödeme tutarı</td><td>numeric</td></tr>
 <tr><td><code>businessDate</code></td><td>İş günü tarihi</td><td>datetime</td></tr>
+<tr><td><code>cardOrAccount</code></td><td>Kart veya hesap numarası (maskeli)</td><td>nvarchar</td></tr>
 <tr><td><code>cardTypeId</code></td><td>Kart türü</td><td>nvarchar</td></tr>
 <tr><td><code>Channel</code></td><td>Satış kanalı</td><td>bigint</td></tr>
 <tr><td><code>counter</code></td><td>Sayaç</td><td>int</td></tr>
@@ -33,6 +34,7 @@
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>exchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
 <tr><td><code>exchRateMST</code></td><td>Şirket para birimi kuru</td><td>numeric</td></tr>
+<tr><td><code>giftCardId</code></td><td>Hediye kartı numarası</td><td>nvarchar</td></tr>
 <tr><td><code>lineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>loyaltyCardId</code></td><td>Sadakat kartı</td><td>nvarchar</td></tr>
 <tr><td><code>Origin</code></td><td>Kaynak</td><td>nvarchar</td></tr>

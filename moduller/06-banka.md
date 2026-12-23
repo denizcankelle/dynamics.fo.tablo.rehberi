@@ -6,17 +6,17 @@
 |---|---|---|
 | [`BankAccountTable`](#bankaccounttable) | Şirketin banka hesapları | 57 |
 | [`BankAccountTrans`](#bankaccounttrans) | Banka hareketleri | 34 |
-| [`BankAccountStatement`](#bankaccountstatement) | Banka mutabakatı ekstreleri | 5 |
+| [`BankAccountStatement`](#bankaccountstatement) | Banka mutabakatı ekstreleri | 8 |
 | [`BankGroup`](#bankgroup) | Banka grupları | 24 |
 | [`BankTransType`](#banktranstype) | Banka hareket türleri | 5 |
-| [`BankChequeTable`](#bankchequetable) | Çekler | 20 |
-| [`BankChequePaymTrans`](#bankchequepaymtrans) | Çekin ödediği hareketler | 14 |
+| [`BankChequeTable`](#bankchequetable) | Çekler | 21 |
+| [`BankChequePaymTrans`](#bankchequepaymtrans) | Çekin ödediği hareketler | 16 |
 | [`BankDeposit`](#bankdeposit) | Banka para yatırma fişleri | 28 |
-| [`BankStmtISOAccountStatement`](#bankstmtisoaccountstatement) | İçe aktarılan banka ekstreleri | 14 |
-| [`BankStmtISOReportEntry`](#bankstmtisoreportentry) | Banka ekstresi satırları | 7 |
-| [`BankReconciliationHeader`](#bankreconciliationheader) | Gelişmiş banka mutabakatı başlığı | 9 |
+| [`BankStmtISOAccountStatement`](#bankstmtisoaccountstatement) | İçe aktarılan banka ekstreleri | 17 |
+| [`BankStmtISOReportEntry`](#bankstmtisoreportentry) | Banka ekstresi satırları | 11 |
+| [`BankReconciliationHeader`](#bankreconciliationheader) | Gelişmiş banka mutabakatı başlığı | 13 |
 | [`BankReconciliationMatchRule`](#bankreconciliationmatchrule) | Banka mutabakatı eşleştirme kuralları | 4 |
-| [`BankLC`](#banklc) | Akreditifler | 5 |
+| [`BankLC`](#banklc) | Akreditifler | 6 |
 | [`BankLCLine`](#banklcline) | Akreditif satırları | 4 |
 | [`BankLGGuarantee`](#banklgguarantee) | Teminat mektupları | 5 |
 | [`BankParameters`](#bankparameters) | Kasa ve banka parametreleri | 4 |
@@ -170,7 +170,7 @@ Banka mutabakatı ekstreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AccountStatementNum`, `EndingBalance`, `ReconcileDate`, `CancelDate`
+> Açıklaması yazılmayan alanlar: `CancelDate`
 
 **Birincil anahtar:** `RecId`
 
@@ -180,7 +180,10 @@ Banka mutabakatı ekstreleri
 |---|---|---|---|
 | `AccountId` | nvarchar |  | Hesap kimliği |
 | `AccountStatementDate` | datetime |  | Hesap ekstresi tarihi |
+| `AccountStatementNum` | nvarchar |  | Ekstre numarası |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
+| `EndingBalance` | numeric |  | Kapanış bakiyesi |
+| `ReconcileDate` | datetime |  | Mutabakat tarihi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -266,7 +269,7 @@ Banka hareket türleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ChequeStatus`, `ProcessedByPositivePay`, `RecipientTransVoucher`
+> Açıklaması yazılmayan alanlar: `ProcessedByPositivePay`, `RecipientTransVoucher`
 
 **Birincil anahtar:** `RecId`
 
@@ -280,6 +283,7 @@ Banka hareket türleri
 | `BankCurrencyAmount` | numeric |  | Banka para birimiyle tutar |
 | `BankNegInstRecipientName` | nvarchar |  | Senedin alıcısı |
 | `ChequeNum` | nvarchar |  | Çekin numarası |
+| `ChequeStatus` | int |  | Çek durumu |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
 | `ReasonRefRecID` | bigint |  | Neden kaydı |
 | `RecipientAccountNum` | nvarchar |  | Alıcı hesap numarası |
@@ -308,7 +312,7 @@ Banka hareket türleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CashDiscAmountCur`, `InvoiceAccountNum`, `InvoiceAmountCur`, `InvoiceCompany`, `InvoiceTransDate`, `InvoiceVoucher`, `PaymentAmountCur`
+> Açıklaması yazılmayan alanlar: `CashDiscAmountCur`, `InvoiceAccountNum`, `InvoiceCompany`, `InvoiceTransDate`, `InvoiceVoucher`
 
 **Birincil anahtar:** `RecId`
 
@@ -319,8 +323,10 @@ Banka hareket türleri
 | `AccountId` | nvarchar |  | Hesap kimliği |
 | `ChequeNum` | nvarchar |  | Çekin numarası |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
+| `InvoiceAmountCur` | numeric |  | Fatura tutarı (işlem para birimi) |
 | `InvoiceDate` | datetime |  | Fatura tarihi |
 | `InvoiceId` | nvarchar |  | Fatura numarası |
+| `PaymentAmountCur` | numeric |  | Ödeme tutarı (işlem para birimi) |
 | `RecipientAccountNum` | nvarchar |  | Alıcı hesap numarası |
 | `RecipientCompany` | nvarchar |  | Alıcının şirketi |
 | `RecipientType` | int |  | Alıcı türü |
@@ -398,7 +404,7 @@ Banka para yatırma fişleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AccountCurrency`, `AccountIdOtherId`, `AdditionalStatementInfo`, `AsOfDateModifier`, `BankAccountTable`, `BankStatementType`, `BankStmtISODocument`, `FromDateTime`, `GroupControlTotal`, `GroupStatus`, `OriginatorId`, `RegistrationId`, `ToDateTime`, `TotalAccountsInGroup`, `TotalEntriesNumberOfEntries`, `TotalRecordsInGroup`, `UltimateReceiverId`, `ValidatedBy`, `ValidatedDate`
+> Açıklaması yazılmayan alanlar: `AccountIdOtherId`, `AdditionalStatementInfo`, `AsOfDateModifier`, `BankAccountTable`, `BankStatementType`, `BankStmtISODocument`, `GroupControlTotal`, `GroupStatus`, `OriginatorId`, `RegistrationId`, `TotalAccountsInGroup`, `TotalEntriesNumberOfEntries`, `TotalRecordsInGroup`, `UltimateReceiverId`, `ValidatedBy`, `ValidatedDate`
 
 **Birincil anahtar:** `RecId`
 
@@ -406,9 +412,11 @@ Banka para yatırma fişleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AccountCurrency` | nvarchar |  | Hesap para birimi |
 | `AccountingDate` | datetime |  | Muhasebe tarihi |
 | `AccountingDistributionTemplate` | bigint |  | Muhasebe dağılımı şablonu |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
+| `FromDateTime` | datetime |  | Başlangıç zamanı (ekstre) |
 | `IBAN` | nvarchar |  | IBAN numarası |
 | `Identification` | nvarchar |  | Kimlik bilgisi |
 | `Manual` | int |  | Elle |
@@ -417,6 +425,7 @@ Banka para yatırma fişleri
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
 | `Status` | int |  | Durum |
 | `SwiftNo` | nvarchar |  | SWIFT kodu |
+| `ToDateTime` | datetime |  | Bitiş zamanı (ekstre) |
 | `Voucher` | nvarchar |  | Fiş numarası |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -434,7 +443,7 @@ Banka ekstresi satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AccountServicerReference`, `AdditionalEntryInformation`, `AmountCreditDebitIndicator`, `BankDocumentNumber`, `BankStatementCounterCurrency`, `BankStatementCounterCurrencyAmount`, `BankStatementCounterExchangeRate`, `BankStatementLineStatus`, `BankStmtISOAccountStatement`, `BookingDateTime`, `ChargeRate`, `EntryReference`, `InterestRate`, `IsNewBankDocument`, `ParentBankStmtISOReportEntry`, `ProprietaryBankTransactionCode`, `ReferenceNumber`, `RelatedBankAccount`, `RelatedBankName`, `ReversalIndicator`, `TaxRate`, `TradingParty`, `BankStatementInstructedCurrency`, `BankStatementInstructedCurrencyAmt`, `BankStatementInstructedExchangeRate`, `CreditorReferenceInformation`
+> Açıklaması yazılmayan alanlar: `AccountServicerReference`, `AdditionalEntryInformation`, `BankDocumentNumber`, `BankStatementCounterCurrency`, `BankStatementCounterCurrencyAmount`, `BankStatementCounterExchangeRate`, `BankStatementLineStatus`, `BankStmtISOAccountStatement`, `ChargeRate`, `InterestRate`, `IsNewBankDocument`, `ParentBankStmtISOReportEntry`, `ProprietaryBankTransactionCode`, `RelatedBankAccount`, `RelatedBankName`, `ReversalIndicator`, `TaxRate`, `TradingParty`, `BankStatementInstructedCurrency`, `BankStatementInstructedCurrencyAmt`, `BankStatementInstructedExchangeRate`, `CreditorReferenceInformation`
 
 **Birincil anahtar:** `RecId`
 
@@ -443,7 +452,11 @@ Banka ekstresi satırları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Amount` | numeric |  | Tutar |
+| `AmountCreditDebitIndicator` | int |  | Borç/alacak göstergesi |
+| `BookingDateTime` | datetime |  | Kayıt zamanı (banka) |
+| `EntryReference` | nvarchar |  | Hareket referansı |
 | `Reconciled` | int |  | Mutabakatı yapıldı |
+| `ReferenceNumber` | nvarchar |  | Referans numarası |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `TaxAmount` | numeric |  | Vergi tutarı |
 | `TaxId` | nvarchar |  | Vergi kimlik numarası |
@@ -462,7 +475,7 @@ Gelişmiş banka mutabakatı başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankReconciliationApprovalWFStatus`, `CutOffDate`, `IsReconciled`, `ReconciledDate`, `ReconciliationId`
+> Açıklaması yazılmayan alanlar: `BankReconciliationApprovalWFStatus`
 
 **Birincil anahtar:** `RecId`
 
@@ -471,9 +484,13 @@ Gelişmiş banka mutabakatı başlığı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AccountId` | nvarchar |  | Hesap kimliği |
+| `CutOffDate` | datetime |  | Kesim tarihi |
 | `Description` | nvarchar |  | Açıklama |
 | `InUseBy` | nvarchar |  | Kullanan |
+| `IsReconciled` | int |  | Mutabık mı? |
 | `Log` | nvarchar |  | Günlük kaydı |
+| `ReconciledDate` | datetime |  | Mutabakatın yapıldığı tarih |
+| `ReconciliationId` | nvarchar |  | Mutabakat numarası |
 | `SessionId` | int |  | Oturum |
 | `SessionLoginDateTime` | datetime |  | Oturum açma zamanı |
 | `SystemBlocked` | int |  | Sistem engelledi |
@@ -511,7 +528,7 @@ Akreditifler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankLCNumber`, `DocumentaryCreditNature`, `DocumentaryCreditType`, `IssueDateTime`, `PlaceOfExpiry`, `ToleranceAmountCur`, `TolerancePercentage`, `ToleranceType`
+> Açıklaması yazılmayan alanlar: `DocumentaryCreditNature`, `DocumentaryCreditType`, `IssueDateTime`, `PlaceOfExpiry`, `ToleranceAmountCur`, `TolerancePercentage`, `ToleranceType`
 
 **Birincil anahtar:** `RecId`
 
@@ -519,6 +536,7 @@ Akreditifler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BankLCNumber` | nvarchar |  | Akreditif numarası |
 | `ExpiryDateTime` | datetime |  | Geçerlilik bitiş zamanı |
 | `InstanceRelationType` | bigint |  | Kaydın gerçek (alt) tablo numarası |
 | `Version` | int |  | Sürüm |

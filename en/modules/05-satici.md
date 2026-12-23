@@ -163,8 +163,6 @@ Vendor groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `VendAccountNumSeq`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -176,6 +174,7 @@ Vendor groups
 | `PaymTermId` | nvarchar |  | Payment term ID |
 | `TaxGroupId` | nvarchar |  | Tax group ID |
 | `VendGroup` | nvarchar |  | Vendor group |
+| `VendAccountNumSeq` | bigint |  | Vendor number sequence |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -345,7 +344,7 @@ Settlement of vendor transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `SettleTax1099Amount`, `SettleTax1099StateAmount`, `StatusVoucher`, `VendCashDiscDate`
+> Fields without a description: `SettleTax1099Amount`, `SettleTax1099StateAmount`, `StatusVoucher`
 
 **Primary key:** `RecId`
 
@@ -378,6 +377,7 @@ Settlement of vendor transactions
 | `TransDate` | datetime |  | Transaction date |
 | `TransRecId` | bigint |  | Transaction record reference |
 | `UtilizedCashDisc` | numeric |  | Utilized cash discount |
+| `VendCashDiscDate` | datetime |  | Vendor cash discount date |
 | `VendPaymentGroup` | nvarchar |  | Vendor payment group |
 | `ClosedDate` | datetime |  | Closed date |
 | `TransOpen` | bigint |  | Transaction open |
@@ -723,7 +723,7 @@ Pending vendor invoice header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ErrorInvalidDistribution`, `MatchStatus`, `VarianceApprover`, `ProcessingAdvanced`, `CreditCorrection`, `PerformFullInvoiceMatching`, `MobileWorkflowStatus`
+> Fields without a description: `ErrorInvalidDistribution`, `VarianceApprover`, `ProcessingAdvanced`, `CreditCorrection`, `PerformFullInvoiceMatching`, `MobileWorkflowStatus`
 
 **Primary key:** `RecId`
 
@@ -775,6 +775,7 @@ Pending vendor invoice header
 | `Log` | nvarchar |  | Log |
 | `LogisticsElectronicAddress` | bigint |  | Logistics electronic address |
 | `MarkupGroup` | nvarchar |  | Markup group |
+| `MatchStatus` | int |  | Match status |
 | `Num` | nvarchar |  | Number |
 | `NumberSequenceGroup` | nvarchar |  | Number sequence group |
 | `Ordering` | int |  | Ordering |
@@ -980,7 +981,7 @@ Invoice matching result lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ExpectedCurrencyCode`, `ExpectedLineAmount`, `ExpectedLineDisc`, `ExpectedLinePercent`, `ExpectedMultiLnDisc`, `ExpectedMultiLnPercent`, `ExpectedPrice`, `ExpectedPriceUnit`, `ExpectedQty`, `ExtendedPriceVarianceAmount`, `ExtendedPriceVarianceAmountMST`, `PriceTolerancePercentage`
+> Fields without a description: `ExpectedCurrencyCode`, `ExpectedLineDisc`, `ExpectedLinePercent`, `ExpectedMultiLnDisc`, `ExpectedMultiLnPercent`, `ExpectedPriceUnit`, `ExtendedPriceVarianceAmount`, `ExtendedPriceVarianceAmountMST`, `PriceTolerancePercentage`
 
 **Primary key:** `RecId`
 
@@ -988,7 +989,10 @@ Invoice matching result lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ExpectedLineAmount` | numeric |  | Expected line amount |
 | `ExpectedMarkup` | numeric |  | Expected markup |
+| `ExpectedPrice` | numeric |  | Expected price |
+| `ExpectedQty` | numeric |  | Expected quantity |
 | `ExtendedPriceToleranceAmount` | numeric |  | Extended price tolerance amount |
 | `ExtendedPriceTolerancePercentage` | numeric |  | Extended price tolerance percentage |
 | `MatchingPolicy` | int |  | Matching policy |
@@ -1324,7 +1328,7 @@ Purchase prepayment definition
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PrepayApplicationRemaining`, `PrepayAvailable`, `PrepayCategoryId`, `PrepayLimit`, `PurchTable`
+> Fields without a description: `PrepayApplicationRemaining`, `PrepayCategoryId`, `PurchTable`
 
 **Primary key:** `RecId`
 
@@ -1336,6 +1340,8 @@ Purchase prepayment definition
 | `Description` | nvarchar |  | Description |
 | `IsDeleted` | int |  | Is deleted? |
 | `IsModified` | int |  | Is modified? |
+| `PrepayAvailable` | numeric |  | Available prepayment |
+| `PrepayLimit` | numeric |  | Prepayment limit |
 | `Type` | int |  | Type |
 | `Value` | numeric |  | Value |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1353,7 +1359,7 @@ Terms of payment
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AdditionalMonths`, `Cash`, `CashLedgerDimension`, `CreditCardCreditCheck`, `CreditCardPaymentType`, `CustomerUpdateDueDate`, `CutOffDay`, `PostOffsettingAR`, `ShipCarrierAncillaryCharge`, `ShipCarrierCertifiedCheck`, `VendorUpdateDueDate`, `CFMPaymentRequestTypePayment`, `CFMPaymentRequestTypePrepayment`
+> Fields without a description: `CreditCardCreditCheck`, `CreditCardPaymentType`, `CustomerUpdateDueDate`, `PostOffsettingAR`, `ShipCarrierAncillaryCharge`, `ShipCarrierCertifiedCheck`, `VendorUpdateDueDate`, `CFMPaymentRequestTypePayment`, `CFMPaymentRequestTypePrepayment`
 
 **Primary key:** `RecId`
 
@@ -1361,6 +1367,10 @@ Terms of payment
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AdditionalMonths` | int |  | Additional months |
+| `Cash` | int |  | Is it a cash payment? |
+| `CashLedgerDimension` | bigint |  | Cash account |
+| `CutOffDay` | int |  | Cut off day |
 | `Description` | nvarchar |  | Description |
 | `NumOfDays` | int |  | Number of days |
 | `NumOfMonths` | int |  | Number of months |
@@ -1383,7 +1393,7 @@ Cash discount codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CashDiscCodeNext`, `DiscMethod`, `PaidLedgerDimension`, `Percent`, `ReceivedLedgerDimension`
+> Fields without a description: `DiscMethod`
 
 **Primary key:** `RecId`
 
@@ -1392,9 +1402,13 @@ Cash discount codes
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CashDiscCode` | nvarchar |  | Cash discount code |
+| `CashDiscCodeNext` | nvarchar |  | Next cash discount code |
 | `Description` | nvarchar |  | Description |
 | `NumOfDays` | int |  | Number of days |
 | `NumOfMonths` | int |  | Number of months |
+| `PaidLedgerDimension` | bigint |  | Account for discounts given |
+| `Percent` | numeric |  | Percentage |
+| `ReceivedLedgerDimension` | bigint |  | Account for discounts received |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1404,7 +1418,7 @@ Payment schedule definitions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MCRFlexiblePlan`, `MCRMaxNumInstallments`, `MCRMaxOrderValue`, `MCRMinNumInstallments`, `MCRMinOrderValue`, `MCRMiscChargeDist`, `PaymBy`
+> Fields without a description: `MCRFlexiblePlan`, `MCRMaxNumInstallments`, `MCRMaxOrderValue`, `MCRMinNumInstallments`, `MCRMinOrderValue`, `MCRMiscChargeDist`
 
 **Primary key:** `RecId`
 
@@ -1418,6 +1432,7 @@ Payment schedule definitions
 | `Name` | nvarchar |  | Name |
 | `Notes` | nvarchar |  | Notes |
 | `NumOfPayment` | int |  | Number of payment |
+| `PaymBy` | int |  | Installment split method |
 | `PeriodUnit` | int |  | Period unit |
 | `QtyUnit` | int |  | Quantity unit |
 | `TaxDistribution` | int |  | Tax distribution |
@@ -1447,7 +1462,7 @@ Payment day lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MonthDay`, `WeekDay`, `WeekMonth`
+> Fields without a description: `WeekMonth`
 
 **Primary key:** `RecId`
 
@@ -1455,7 +1470,9 @@ Payment day lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `MonthDay` | int |  | Day of month |
 | `PaymDayId` | nvarchar |  | Payment day ID |
+| `WeekDay` | int |  | Day of week |
 | `LineNumber` | numeric |  | Line number |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1466,7 +1483,7 @@ Charges codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustomerLedgerDimension`, `CustPosting`, `CustType`, `MaxAmount`, `MCRBrokerContractFee`, `MCRProRate`, `UseInMatching`, `VendorLedgerDimension`, `VendPosting`, `VendType`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
+> Fields without a description: `CustPosting`, `MCRBrokerContractFee`, `MCRProRate`, `UseInMatching`, `VendPosting`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
 
 **Primary key:** `RecId`
 
@@ -1474,10 +1491,15 @@ Charges codes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `CustomerLedgerDimension` | bigint |  | Customer side account |
+| `CustType` | int |  | Customer side type |
 | `MarkupCode` | nvarchar |  | Markup code |
+| `MaxAmount` | numeric |  | Maximum amount |
 | `ModuleType` | int |  | Module type |
 | `TaxItemGroup` | nvarchar |  | Tax item group |
 | `Txt` | nvarchar |  | Description text |
+| `VendorLedgerDimension` | bigint |  | Vendor side account |
+| `VendType` | int |  | Vendor side type |
 | `TaxRateType` | bigint |  | Tax rate type |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1494,7 +1516,7 @@ Charges added to documents
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CalculatedAmount`, `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRBrokerContractFee`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
+> Fields without a description: `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRBrokerContractFee`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
 
 **Primary key:** `RecId`
 
@@ -1502,6 +1524,7 @@ Charges added to documents
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `CalculatedAmount` | numeric |  | Calculation amount |
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `CustInvoiceLineIdRef` | bigint |  | Customer invoice line ID reference |
 | `CustInvoiceLineTemplate` | bigint |  | Customer invoice line template |
@@ -1636,7 +1659,7 @@ Items marked for settlement
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `Balance01`, `CashDiscToTake`, `CrossRate`, `FullSettlement`, `SelectedDateUsedToCalcCashDisc`, `SpecCompany`, `SpecRecId`, `SpecTableId`
+> Fields without a description: `CashDiscToTake`, `CrossRate`, `FullSettlement`, `SelectedDateUsedToCalcCashDisc`, `SpecCompany`
 
 **Primary key:** `RecId`
 
@@ -1644,6 +1667,7 @@ Items marked for settlement
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `Balance01` | numeric |  | Amount to settle |
 | `Code` | nvarchar |  | Code |
 | `ErrorCodePayment` | nvarchar |  | Error code payment |
 | `Payment` | int |  | Terms of payment |
@@ -1651,4 +1675,6 @@ Items marked for settlement
 | `RefCompany` | nvarchar |  | Reference company |
 | `RefRecId` | bigint |  | Record reference |
 | `RefTableId` | int |  | Reference table ID |
+| `SpecRecId` | bigint |  | Selected transaction record |
+| `SpecTableId` | int |  | Selected transaction table |
 | `RecId` | bigint |  | Record ID (primary key) |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OMOperatingUnit tablosu: İşletme birimleri (departman, masraf merkezi) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 OMOperatingUnit tablosu: İşletme birimleri (departman, masraf merkezi). 1 alanın Türkçe açıklaması ve tipi: RecId.">
+<meta name="description" content="Dynamics 365 OMOperatingUnit tablosu: İşletme birimleri (departman, masraf merkezi). 3 alanın Türkçe açıklaması ve tipi: OMOperatingUnitNumber, OMOperatingUnitType, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/OMOperatingUnit.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/OMOperatingUnit.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/OMOperatingUnit.html">
@@ -18,10 +18,12 @@
 <h1><code>OMOperatingUnit</code> tablosu</h1>
 <p>İşletme birimleri (departman, masraf merkezi). Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>OMOperatingUnitNumber</code>, <code>OMOperatingUnitType</code>, <code>HcmWorker</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>HcmWorker</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>OMOperatingUnitNumber</code></td><td>İşletme birimi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>OMOperatingUnitType</code></td><td>İşletme birimi türü (departman, masraf merkezi)</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#omoperatingunit">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

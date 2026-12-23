@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustDispute table: Customer disputes | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustDispute: Customer disputes. Descriptions and types of its 7 fields: ReasonTableRef, Status, AmountCur, TransactionCurrency, Note, DataAreaId.">
+<meta name="description" content="Dynamics 365 table CustDispute: Customer disputes. Descriptions and types of its 9 fields: ReasonTableRef, Status, StatusChangedDate, FollowUpDate, AmountCur, TransactionCurrency.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustDispute.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustDispute.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustDispute.html">
@@ -18,12 +18,14 @@
 <h1><code>CustDispute</code> table</h1>
 <p>Customer disputes. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CustTrans</code>, <code>StatusChangedDate</code>, <code>FollowUpDate</code>, <code>TransactionBalance</code>, <code>IsAutomaticUpdate</code>, <code>LastPayment</code></p>
+<p class="not">Fields without a description: <code>CustTrans</code>, <code>TransactionBalance</code>, <code>IsAutomaticUpdate</code>, <code>LastPayment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ReasonTableRef</code></td><td>Reason table reference</td><td>bigint</td></tr>
 <tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>
+<tr><td><code>StatusChangedDate</code></td><td>Status change date</td><td>datetime</td></tr>
+<tr><td><code>FollowUpDate</code></td><td>Follow up date</td><td>datetime</td></tr>
 <tr><td><code>AmountCur</code></td><td>Amount in transaction currency</td><td>numeric</td></tr>
 <tr><td><code>TransactionCurrency</code></td><td>Transaction currency</td><td>nvarchar</td></tr>
 <tr><td><code>Note</code></td><td>Note</td><td>nvarchar</td></tr>

@@ -6,13 +6,13 @@
 |---|---|---|
 | [`SalesTable`](#salestable) | Satış siparişi başlığı | 144 |
 | [`SalesLine`](#salesline) | Satış siparişi satırları | 164 |
-| [`SalesQuotationTable`](#salesquotationtable) | Satış teklifi başlığı | 84 |
+| [`SalesQuotationTable`](#salesquotationtable) | Satış teklifi başlığı | 88 |
 | [`SalesQuotationLine`](#salesquotationline) | Satış teklifi satırları | 98 |
 | [`CustQuotationJour`](#custquotationjour) | Gönderilen teklif belgeleri | 49 |
 | [`CustQuotationTrans`](#custquotationtrans) | Gönderilen teklifin satırları | 57 |
 | [`CustConfirmJour`](#custconfirmjour) | Sipariş onay belgeleri | 39 |
 | [`CustConfirmTrans`](#custconfirmtrans) | Sipariş onayının satırları | 39 |
-| [`CustPackingSlipJour`](#custpackingslipjour) | Satış irsaliyesi başlığı | 52 |
+| [`CustPackingSlipJour`](#custpackingslipjour) | Satış irsaliyesi başlığı | 53 |
 | [`CustPackingSlipTrans`](#custpackingsliptrans) | Satış irsaliyesi satırları | 50 |
 | [`CustPackingSlipSalesLink`](#custpackingslipsaleslink) | İrsaliye ile satış siparişi bağlantısı | 13 |
 | [`SalesParmTable`](#salesparmtable) | Sipariş kaydetme işleminin başlıkları | 39 |
@@ -30,7 +30,7 @@
 | [`DlvTerm`](#dlvterm) | Teslim koşulları | 4 |
 | [`DlvReason`](#dlvreason) | Teslimat nedenleri | 4 |
 | [`CommissionSalesGroup`](#commissionsalesgroup) | Komisyon satış grupları | 4 |
-| [`CommissionSalesRep`](#commissionsalesrep) | Komisyon alan satış temsilcileri | 4 |
+| [`CommissionSalesRep`](#commissionsalesrep) | Komisyon alan satış temsilcileri | 5 |
 | [`CommissionCalc`](#commissioncalc) | Komisyon hesaplama kuralları | 7 |
 | [`CommissionTrans`](#commissiontrans) | Komisyon hareketleri | 11 |
 | [`MCRHoldCodeTable`](#mcrholdcodetable) | Sipariş bekletme kodları | 3 |
@@ -443,7 +443,7 @@ Satış teklifi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationExpiryDate`, `QuotationFollowupActivity`, `QuotationFollowUpDate`, `QuotationName`, `SalesIdRef`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
+> Açıklaması yazılmayan alanlar: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationFollowupActivity`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
 
 **Birincil anahtar:** `RecId`
 
@@ -509,12 +509,16 @@ Satış teklifi başlığı
 | `ProjInvoiceProjId` | nvarchar |  | Faturalanan proje sözleşmesi |
 | `PSASchedCalendarId` | nvarchar |  | Plan takvimi |
 | `PSASchedIgnoreCalendar` | int |  | Plan takvimini yok say |
+| `QuotationExpiryDate` | datetime |  | Teklifin geçerlilik sonu |
+| `QuotationFollowUpDate` | datetime |  | Teklif takip tarihi |
+| `QuotationName` | nvarchar |  | Teklif adı |
 | `QuotationStatus` | int |  | Teklif durumu |
 | `QuotationType` | int |  | Teklif türü bilgisi |
 | `ReasonId` | nvarchar |  | Neden kodu |
 | `ReceiptDateRequested` | datetime |  | İstenen teslim alma tarihi |
 | `RetailChannelTable` | bigint |  | Satış kanalı kaydı |
 | `SalesGroup` | nvarchar |  | Komisyon satış grubu |
+| `SalesIdRef` | nvarchar |  | Tekliften oluşan sipariş |
 | `SalesOriginId` | nvarchar |  | Satış kaynağı |
 | `SalesPoolId` | nvarchar |  | Satış havuzu |
 | `SalesUnitId` | nvarchar |  | Satış birimi kodu |
@@ -1009,7 +1013,7 @@ Satış irsaliyesi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `InternalPackingSlipId`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
+> Açıklaması yazılmayan alanlar: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
 
 **Birincil anahtar:** `RecId`
 
@@ -1037,6 +1041,7 @@ Satış irsaliyesi başlığı
 | `InterCompanyCompanyId` | nvarchar |  | Karşı şirketin kodu |
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
 | `InterCompanyPurchId` | nvarchar |  | Karşı şirketteki satınalma siparişi |
+| `InternalPackingSlipId` | nvarchar |  | İç irsaliye numarası |
 | `inventLocationId` | nvarchar |  | Depo |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoicePostalAddress` | bigint |  | Fatura posta adresi |
@@ -1661,7 +1666,7 @@ Komisyon alan satış temsilcileri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustomersContact`, `Proportion`
+> Açıklaması yazılmayan alanlar: `CustomersContact`
 
 **Birincil anahtar:** `RecId`
 
@@ -1671,6 +1676,7 @@ Komisyon alan satış temsilcileri
 |---|---|---|---|
 | `GroupId` | nvarchar |  | Grup kodu |
 | `Person` | bigint |  | Kişi |
+| `Proportion` | numeric |  | Komisyon payı (yüzde) |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 

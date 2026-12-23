@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionAttribute tablosu: Finansal boyut tanımları (departman, masraf merkezi) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DimensionAttribute tablosu: Finansal boyut tanımları (departman, masraf merkezi). 3 alanın Türkçe açıklaması ve tipi: Name, Type, RecId.">
+<meta name="description" content="Dynamics 365 DimensionAttribute tablosu: Finansal boyut tanımları (departman, masraf merkezi). 6 alanın Türkçe açıklaması ve tipi: BackingEntityTableName, BackingEntityType, Name, Type, DimensionValueColumnName, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttribute.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttribute.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttribute.html">
@@ -18,12 +18,15 @@
 <h1><code>DimensionAttribute</code> tablosu</h1>
 <p>Finansal boyut tanımları (departman, masraf merkezi). Dynamics 365 veritabanında, Finansal Boyutlar modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BackingEntityKeyFieldId</code>, <code>BackingEntityKeyFieldName</code>, <code>BackingEntityTableId</code>, <code>BackingEntityTableName</code>, <code>BackingEntityType</code>, <code>BackingEntityValueFieldId</code>, <code>BackingEntityValueFieldName</code>, <code>HashKey</code>, <code>KeyAttribute</code>, <code>NameAttribute</code>, <code>ReportColumnName</code>, <code>TranslationKeyFieldId</code>, <code>TranslationKeyFieldName</code>, <code>TranslationLanguageIdFieldId</code>, <code>TranslationLanguageIdFieldName</code>, <code>TranslationNameFieldId</code>, <code>TranslationNameFieldName</code>, <code>TranslationTableId</code>, <code>TranslationTableName</code>, <code>UseTranslationNameMethod</code>, <code>ValueAttribute</code>, <code>ViewName</code>, <code>TranslationViewKeyFieldName</code>, <code>TranslationViewLanguageIdFieldName</code>, <code>TranslationViewName</code>, <code>TranslationViewNameFieldName</code>, <code>TranslationViewSystemLanguageIdFieldName</code>, <code>TranslationViewTranslatedNameFieldName</code>, <code>TranslationViewValueFieldName</code>, <code>TranslationViewId</code>, <code>TranslationViewKeyFieldId</code>, <code>TranslationViewLanguageIdFieldId</code>, <code>TranslationViewNameFieldId</code>, <code>TranslationViewSystemLanguageIdFieldId</code>, <code>TranslationViewTranslatedNameFieldId</code>, <code>TranslationViewValueFieldId</code>, <code>DimensionKeyColumnName</code>, <code>DimensionValueColumnName</code>, <code>CopyValuesOnCreate</code>, <code>GiveDerivedDimensionsPrecedence</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BackingEntityKeyFieldId</code>, <code>BackingEntityKeyFieldName</code>, <code>BackingEntityTableId</code>, <code>BackingEntityValueFieldId</code>, <code>BackingEntityValueFieldName</code>, <code>HashKey</code>, <code>KeyAttribute</code>, <code>NameAttribute</code>, <code>ReportColumnName</code>, <code>TranslationKeyFieldId</code>, <code>TranslationKeyFieldName</code>, <code>TranslationLanguageIdFieldId</code>, <code>TranslationLanguageIdFieldName</code>, <code>TranslationNameFieldId</code>, <code>TranslationNameFieldName</code>, <code>TranslationTableId</code>, <code>TranslationTableName</code>, <code>UseTranslationNameMethod</code>, <code>ValueAttribute</code>, <code>ViewName</code>, <code>TranslationViewKeyFieldName</code>, <code>TranslationViewLanguageIdFieldName</code>, <code>TranslationViewName</code>, <code>TranslationViewNameFieldName</code>, <code>TranslationViewSystemLanguageIdFieldName</code>, <code>TranslationViewTranslatedNameFieldName</code>, <code>TranslationViewValueFieldName</code>, <code>TranslationViewId</code>, <code>TranslationViewKeyFieldId</code>, <code>TranslationViewLanguageIdFieldId</code>, <code>TranslationViewNameFieldId</code>, <code>TranslationViewSystemLanguageIdFieldId</code>, <code>TranslationViewTranslatedNameFieldId</code>, <code>TranslationViewValueFieldId</code>, <code>DimensionKeyColumnName</code>, <code>CopyValuesOnCreate</code>, <code>GiveDerivedDimensionsPrecedence</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BackingEntityTableName</code></td><td>Boyutun kaynak tablosu</td><td>nvarchar</td></tr>
+<tr><td><code>BackingEntityType</code></td><td>Boyutun kaynak türü</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>Type</code></td><td>Tür</td><td>int</td></tr>
+<tr><td><code>DimensionValueColumnName</code></td><td>Boyut değerinin sütun adı</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>

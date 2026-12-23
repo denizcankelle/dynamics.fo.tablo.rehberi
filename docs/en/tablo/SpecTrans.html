@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SpecTrans table: Items marked for settlement | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SpecTrans: Items marked for settlement. Descriptions and types of its 8 fields: Code, ErrorCodePayment, Payment, PaymentStatus, RefCompany, RefRecId.">
+<meta name="description" content="Dynamics 365 table SpecTrans: Items marked for settlement. Descriptions and types of its 11 fields: Balance01, Code, ErrorCodePayment, Payment, PaymentStatus, RefCompany.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SpecTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SpecTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SpecTrans.html">
@@ -18,10 +18,11 @@
 <h1><code>SpecTrans</code> table</h1>
 <p>Items marked for settlement. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>Balance01</code>, <code>CashDiscToTake</code>, <code>CrossRate</code>, <code>FullSettlement</code>, <code>SelectedDateUsedToCalcCashDisc</code>, <code>SpecCompany</code>, <code>SpecRecId</code>, <code>SpecTableId</code></p>
+<p class="not">Fields without a description: <code>CashDiscToTake</code>, <code>CrossRate</code>, <code>FullSettlement</code>, <code>SelectedDateUsedToCalcCashDisc</code>, <code>SpecCompany</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Balance01</code></td><td>Amount to settle</td><td>numeric</td></tr>
 <tr><td><code>Code</code></td><td>Code</td><td>nvarchar</td></tr>
 <tr><td><code>ErrorCodePayment</code></td><td>Error code payment</td><td>nvarchar</td></tr>
 <tr><td><code>Payment</code></td><td>Terms of payment</td><td>int</td></tr>
@@ -29,6 +30,8 @@
 <tr><td><code>RefCompany</code></td><td>Reference company</td><td>nvarchar</td></tr>
 <tr><td><code>RefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
 <tr><td><code>RefTableId</code></td><td>Reference table ID</td><td>int</td></tr>
+<tr><td><code>SpecRecId</code></td><td>Selected transaction record</td><td>bigint</td></tr>
+<tr><td><code>SpecTableId</code></td><td>Selected transaction table</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/05-satici.md#spectrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

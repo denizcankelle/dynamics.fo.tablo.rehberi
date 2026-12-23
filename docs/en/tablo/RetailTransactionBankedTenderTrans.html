@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailTransactionBankedTenderTrans table: Tenders sent to the bank | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table RetailTransactionBankedTenderTrans: Tenders sent to the bank. Descriptions and types of its 27 fields: AmountCur, amountMST, AmountTendered, businessDate, CardTypeId, Channel.">
+<meta name="description" content="Dynamics 365 table RetailTransactionBankedTenderTrans: Tenders sent to the bank. Descriptions and types of its 28 fields: AmountCur, amountMST, AmountTendered, businessDate, CardorAccount, CardTypeId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionBankedTenderTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionBankedTenderTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionBankedTenderTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailTransactionBankedTenderTrans</code> table</h1>
 <p>Tenders sent to the bank. Part of the Retail and Commerce module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>amountCurPOS</code>, <code>amountMSTPOS</code>, <code>amountTenderedPOS</code>, <code>BankBagNo</code>, <code>CardorAccount</code>, <code>ChangeLine</code>, <code>ManagersKeyLive</code>, <code>MessageNum</code>, <code>Replicated</code>, <code>replicationCounterFromOrigin</code>, <code>statusType</code></p>
+<p class="not">Fields without a description: <code>amountCurPOS</code>, <code>amountMSTPOS</code>, <code>amountTenderedPOS</code>, <code>BankBagNo</code>, <code>ChangeLine</code>, <code>ManagersKeyLive</code>, <code>MessageNum</code>, <code>Replicated</code>, <code>replicationCounterFromOrigin</code>, <code>statusType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +26,7 @@
 <tr><td><code>amountMST</code></td><td>Amount in company currency</td><td>numeric</td></tr>
 <tr><td><code>AmountTendered</code></td><td>Amount tendered</td><td>numeric</td></tr>
 <tr><td><code>businessDate</code></td><td>Business date</td><td>datetime</td></tr>
+<tr><td><code>CardorAccount</code></td><td>Card or account number (masked)</td><td>nvarchar</td></tr>
 <tr><td><code>CardTypeId</code></td><td>Card type ID</td><td>nvarchar</td></tr>
 <tr><td><code>Channel</code></td><td>Channel</td><td>bigint</td></tr>
 <tr><td><code>Counter</code></td><td>Counter</td><td>numeric</td></tr>

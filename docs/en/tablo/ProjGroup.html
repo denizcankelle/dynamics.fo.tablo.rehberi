@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjGroup table: Project groups | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjGroup: Project groups. Descriptions and types of its 8 fields: CheckBudget, ControlId, Name, PeriodId, ProjGroupId, ProjLinePropertySearch.">
+<meta name="description" content="Dynamics 365 table ProjGroup: Project groups. Descriptions and types of its 9 fields: CheckBudget, ControlId, Name, PeriodId, ProjGroupId, ProjLinePropertySearch.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjGroup.html">
@@ -18,7 +18,7 @@
 <h1><code>ProjGroup</code> table</h1>
 <p>Project groups. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AccruedCostCategoryId</code>, <code>CompletePrincip</code>, <code>costTransCost</code>, <code>CostTransTurnover</code>, <code>EmplTransCost</code>, <code>EmplTransTurnover</code>, <code>ForeseablesLosses</code>, <code>InvoicePosting</code>, <code>ItemTransCost</code>, <code>ItemTransTurnover</code>, <code>LedgerPosting</code>, <code>MatchingPrincip</code>, <code>ProductionCategoryId</code>, <code>ProfitCategoryId</code>, <code>projType</code>, <code>RevenueTransTurnover</code>, <code>SalesPriceMatchingPrincip</code>, <code>SalesvalueCategoryId</code></p>
+<p class="not">Fields without a description: <code>AccruedCostCategoryId</code>, <code>CompletePrincip</code>, <code>costTransCost</code>, <code>CostTransTurnover</code>, <code>EmplTransCost</code>, <code>EmplTransTurnover</code>, <code>ForeseablesLosses</code>, <code>InvoicePosting</code>, <code>ItemTransCost</code>, <code>ItemTransTurnover</code>, <code>LedgerPosting</code>, <code>MatchingPrincip</code>, <code>ProductionCategoryId</code>, <code>ProfitCategoryId</code>, <code>RevenueTransTurnover</code>, <code>SalesPriceMatchingPrincip</code>, <code>SalesvalueCategoryId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +28,7 @@
 <tr><td><code>PeriodId</code></td><td>Period ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjGroupId</code></td><td>Project group ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjLinePropertySearch</code></td><td>Project line property search</td><td>int</td></tr>
+<tr><td><code>projType</code></td><td>Project type (time and material, fixed price, internal)</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

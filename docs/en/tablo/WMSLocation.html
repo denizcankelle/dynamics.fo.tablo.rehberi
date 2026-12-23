@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WMSLocation table: Warehouse locations | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WMSLocation: Warehouse locations. Descriptions and types of its 16 fields: aisleId, depth, height, inventLocationId, level, LocProfileId.">
+<meta name="description" content="Dynamics 365 table WMSLocation: Warehouse locations. Descriptions and types of its 18 fields: aisleId, depth, height, inventLocationId, level, locationType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WMSLocation.html">
@@ -18,7 +18,7 @@
 <h1><code>WMSLocation</code> table</h1>
 <p>Warehouse locations. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>absoluteHeight</code>, <code>checkText</code>, <code>inputBlockingCauseId</code>, <code>inputLocation</code>, <code>LastCountedUTCDateTime</code>, <code>locationType</code>, <code>manualName</code>, <code>manualSortCode</code>, <code>MCRReservationPriority</code>, <code>outputBlockingCauseId</code>, <code>rack</code>, <code>AdditionalZone1</code>, <code>AdditionalZone2</code>, <code>AdditionalZone3</code></p>
+<p class="not">Fields without a description: <code>absoluteHeight</code>, <code>checkText</code>, <code>inputBlockingCauseId</code>, <code>inputLocation</code>, <code>LastCountedUTCDateTime</code>, <code>manualName</code>, <code>manualSortCode</code>, <code>MCRReservationPriority</code>, <code>outputBlockingCauseId</code>, <code>AdditionalZone1</code>, <code>AdditionalZone2</code>, <code>AdditionalZone3</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,10 +27,12 @@
 <tr><td><code>height</code></td><td>Height</td><td>numeric</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
 <tr><td><code>level</code></td><td>Level</td><td>int</td></tr>
+<tr><td><code>locationType</code></td><td>Location type (picking, bulk, dock)</td><td>int</td></tr>
 <tr><td><code>LocProfileId</code></td><td>Location profile ID</td><td>nvarchar</td></tr>
 <tr><td><code>maxVolume</code></td><td>Max volume</td><td>numeric</td></tr>
 <tr><td><code>maxWeight</code></td><td>Max weight</td><td>numeric</td></tr>
 <tr><td><code>position</code></td><td>Position</td><td>int</td></tr>
+<tr><td><code>rack</code></td><td>Rack</td><td>int</td></tr>
 <tr><td><code>sortCode</code></td><td>Sort code</td><td>int</td></tr>
 <tr><td><code>volume</code></td><td>Volume</td><td>numeric</td></tr>
 <tr><td><code>width</code></td><td>Width</td><td>numeric</td></tr>

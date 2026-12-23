@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSLocationProfile table: Location profiles | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WHSLocationProfile: Location profiles. Descriptions and types of its 9 fields: AllowNegative, Depth, Height, LocProfileId, LocType, MaxWeight.">
+<meta name="description" content="Dynamics 365 table WHSLocationProfile: Location profiles. Descriptions and types of its 12 fields: AllowMixedBatches, AllowMixedItems, AllowNegative, Depth, Height, LocProfileId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLocationProfile.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLocationProfile.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLocationProfile.html">
@@ -18,14 +18,17 @@
 <h1><code>WHSLocationProfile</code> table</h1>
 <p>Location profiles. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AllowMixedBatches</code>, <code>AllowMixedItems</code>, <code>AllowMixedStatus</code>, <code>CycleCountable</code>, <code>DimensionFillPCT</code>, <code>DockMgmtProfileId</code>, <code>FillPercentage</code>, <code>GenCheckDigit</code>, <code>IgnoreBatchDates</code>, <code>LocFormatId</code>, <code>LocProfileName</code>, <code>LPControlled</code>, <code>StorageUnit</code>, <code>TotalVolume</code>, <code>UsableDepth</code>, <code>UsableHeight</code>, <code>UsableVolume</code>, <code>UsableWidth</code>, <code>AllowedContainerTypeGroup</code>, <code>EnableLocationActivityDateTimeUpdate</code>, <code>EnableItemInLocationUpdate</code>, <code>EnableLocationStatusUpdate</code>, <code>WorkAvailabilityThresholdType</code>, <code>ReplenishmentExceedLocationCapacity</code>, <code>ReplenishmentOverflowCapacityPercent</code>, <code>ReplenishmentOverflowCapacityQty</code>, <code>ReplenishmentOverflowCapacityUnit</code>, <code>EnableLocationLicensePlatePositioning</code>, <code>DisplayMobileDeviceLocationLicensePlatePositioning</code>, <code>ProductDimFixed</code>, <code>EnableLocationProductDimensionSpecificMixing</code></p>
+<p class="not">Fields without a description: <code>AllowMixedStatus</code>, <code>CycleCountable</code>, <code>DimensionFillPCT</code>, <code>DockMgmtProfileId</code>, <code>FillPercentage</code>, <code>GenCheckDigit</code>, <code>IgnoreBatchDates</code>, <code>LocFormatId</code>, <code>LPControlled</code>, <code>StorageUnit</code>, <code>TotalVolume</code>, <code>UsableDepth</code>, <code>UsableHeight</code>, <code>UsableVolume</code>, <code>UsableWidth</code>, <code>AllowedContainerTypeGroup</code>, <code>EnableLocationActivityDateTimeUpdate</code>, <code>EnableItemInLocationUpdate</code>, <code>EnableLocationStatusUpdate</code>, <code>WorkAvailabilityThresholdType</code>, <code>ReplenishmentExceedLocationCapacity</code>, <code>ReplenishmentOverflowCapacityPercent</code>, <code>ReplenishmentOverflowCapacityQty</code>, <code>ReplenishmentOverflowCapacityUnit</code>, <code>EnableLocationLicensePlatePositioning</code>, <code>DisplayMobileDeviceLocationLicensePlatePositioning</code>, <code>ProductDimFixed</code>, <code>EnableLocationProductDimensionSpecificMixing</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AllowMixedBatches</code></td><td>Are mixed batches allowed?</td><td>int</td></tr>
+<tr><td><code>AllowMixedItems</code></td><td>Are mixed items allowed?</td><td>int</td></tr>
 <tr><td><code>AllowNegative</code></td><td>Allow negative</td><td>int</td></tr>
 <tr><td><code>Depth</code></td><td>Depth</td><td>numeric</td></tr>
 <tr><td><code>Height</code></td><td>Height</td><td>numeric</td></tr>
 <tr><td><code>LocProfileId</code></td><td>Location profile ID</td><td>nvarchar</td></tr>
+<tr><td><code>LocProfileName</code></td><td>Location profile name</td><td>nvarchar</td></tr>
 <tr><td><code>LocType</code></td><td>Location type</td><td>nvarchar</td></tr>
 <tr><td><code>MaxWeight</code></td><td>Max weight</td><td>numeric</td></tr>
 <tr><td><code>Width</code></td><td>Width</td><td>numeric</td></tr>

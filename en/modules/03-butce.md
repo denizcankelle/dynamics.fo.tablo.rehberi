@@ -48,7 +48,7 @@ Budget register entry header
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BudgetSubModelId`, `BudgetTransactionCode`, `IsOneTimeAmendment`, `TransactionNumber`, `TransferSourceNumber`
+> Fields without a description: `IsOneTimeAmendment`, `TransferSourceNumber`
 
 **Primary key:** `RecId`
 
@@ -59,11 +59,14 @@ Budget register entry header
 | `BudgetModelDataAreaId` | nvarchar |  | Budget model data area ID |
 | `BudgetModelId` | nvarchar |  | Budget model ID |
 | `BudgetModelType` | int |  | Budget model type |
+| `BudgetSubModelId` | nvarchar |  | Budget submodel |
+| `BudgetTransactionCode` | bigint |  | Budget code |
 | `BudgetTransactionType` | int |  | Budget transaction type |
 | `Date` | datetime |  | Date |
 | `InUseBy` | nvarchar |  | In use by |
 | `PrimaryLedger` | bigint |  | Primary ledger |
 | `ReasonTableRef` | bigint |  | Reason table reference |
+| `TransactionNumber` | nvarchar |  | Entry number |
 | `TransactionStatus` | int |  | Transaction status |
 | `WorkflowStatus` | int |  | Workflow status |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -73,6 +76,7 @@ Budget register entry header
 | Field | Table | Condition |
 |---|---|---|
 | `BudgetModelId` | [`BudgetModel`](#budgetmodel) | matches ModelId |
+| `BudgetTransactionCode` | [`BudgetTransactionCode`](#budgettransactioncode) | matches RecId |
 | `ReasonTableRef` | [`ReasonTableRef`](01-genel-muhasebe.md#reasontableref) | matches RecId |
 
 ## BudgetTransactionLine
@@ -81,7 +85,7 @@ Budget register entry lines
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AssetBudget`, `BudgetTransactionHeader`, `BudgetType`, `IncludeInCashFlowForecast`, `ProjTransBudgetTransId`
+> Fields without a description: `AssetBudget`, `IncludeInCashFlowForecast`, `ProjTransBudgetTransId`
 
 **Primary key:** `RecId`
 
@@ -90,6 +94,8 @@ Budget register entry lines
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AccountingCurrencyAmount` | numeric |  | Amount in company currency |
+| `BudgetTransactionHeader` | bigint |  | Budget register entry header |
+| `BudgetType` | int |  | Budget type (expense, revenue) |
 | `Comment` | nvarchar |  | Comment |
 | `Date` | datetime |  | Date |
 | `GeneralJournalEntry` | bigint |  | General journal entry |
@@ -107,6 +113,7 @@ Budget register entry lines
 
 | Field | Table | Condition |
 |---|---|---|
+| `BudgetTransactionHeader` | [`BudgetTransactionHeader`](#budgettransactionheader) | matches RecId |
 | `GeneralJournalEntry` | [`GeneralJournalEntry`](01-genel-muhasebe.md#generaljournalentry) | matches RecId |
 | `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |
 | `TaxGroup` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | matches TaxGroup |
@@ -306,7 +313,7 @@ Budget plan header
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BudgetingOrganization`, `BudgetPlanningProcess`, `BudgetPlanningStage`, `BudgetPlanPreparer`, `BudgetPlanPriority`, `ParentBudgetPlanHeader`, `PlanningUserGroup`, `Layout`, `NeedsUpdate`
+> Fields without a description: `BudgetingOrganization`, `BudgetPlanPreparer`, `BudgetPlanPriority`, `ParentBudgetPlanHeader`, `PlanningUserGroup`, `Layout`, `NeedsUpdate`
 
 **Primary key:** `RecId`
 
@@ -314,6 +321,8 @@ Budget plan header
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BudgetPlanningProcess` | bigint |  | Budget planning process |
+| `BudgetPlanningStage` | bigint |  | Budget planning stage |
 | `DocumentNumber` | nvarchar |  | Document number |
 | `DocumentStatus` | int |  | Document status |
 | `IsHistorical` | int |  | Is historical? |
@@ -328,6 +337,7 @@ Budget plan header
 
 | Field | Table | Condition |
 |---|---|---|
+| `BudgetPlanningProcess` | [`BudgetPlanningProcess`](#budgetplanningprocess) | matches RecId |
 | `Currency` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
 
 ## BudgetPlanLine
@@ -336,7 +346,7 @@ Budget plan lines
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `BudgetPlanHeader`, `BudgetPlanScenario`, `LineReferenceId`, `EstimateType`, `BudgetClass`, `TransactionUnitPrice`, `IsNewRequest`, `IsRecurring`, `ProposedAsset`, `ProposedProject`, `ProjectId`, `PositionScenario`, `SourceDataAreaId`, `SourceBudgetPlanLine`, `PlanCurrencyCode`, `PlanCurrencyAmount`, `ScenarioLineNumber`
+> Fields without a description: `LineReferenceId`, `EstimateType`, `TransactionUnitPrice`, `IsNewRequest`, `IsRecurring`, `ProposedAsset`, `ProposedProject`, `ProjectId`, `PositionScenario`, `SourceDataAreaId`, `SourceBudgetPlanLine`, `PlanCurrencyCode`, `PlanCurrencyAmount`, `ScenarioLineNumber`
 
 **Primary key:** `RecId`
 
@@ -344,8 +354,11 @@ Budget plan lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BudgetPlanHeader` | bigint |  | Budget plan header |
+| `BudgetPlanScenario` | bigint |  | Budget plan scenario |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `EffectiveDate` | datetime |  | Effective date |
+| `BudgetClass` | int |  | Budget class (expense, revenue) |
 | `Quantity` | numeric |  | Quantity |
 | `UnitOfMeasure` | bigint |  | Unit of measure |
 | `AccountingCurrencyAmount` | numeric |  | Amount in company currency |
@@ -363,6 +376,8 @@ Budget plan lines
 
 | Field | Table | Condition |
 |---|---|---|
+| `BudgetPlanHeader` | [`BudgetPlanHeader`](#budgetplanheader) | matches RecId |
+| `BudgetPlanScenario` | [`BudgetPlanScenario`](#budgetplanscenario) | matches RecId |
 | `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | matches RecId |
 | `TransactionCurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
 | `AssetId` | [`AssetTable`](08-duran-varlik.md#assettable) | matches AssetId |

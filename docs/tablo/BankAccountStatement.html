@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankAccountStatement tablosu: Banka mutabakatı ekstreleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BankAccountStatement tablosu: Banka mutabakatı ekstreleri. 5 alanın Türkçe açıklaması ve tipi: AccountId, AccountStatementDate, CurrencyCode, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 BankAccountStatement tablosu: Banka mutabakatı ekstreleri. 8 alanın Türkçe açıklaması ve tipi: AccountId, AccountStatementDate, AccountStatementNum, CurrencyCode, EndingBalance, ReconcileDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountStatement.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankAccountStatement.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankAccountStatement.html">
@@ -18,13 +18,16 @@
 <h1><code>BankAccountStatement</code> tablosu</h1>
 <p>Banka mutabakatı ekstreleri. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AccountStatementNum</code>, <code>EndingBalance</code>, <code>ReconcileDate</code>, <code>CancelDate</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CancelDate</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Hesap kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>AccountStatementDate</code></td><td>Hesap ekstresi tarihi</td><td>datetime</td></tr>
+<tr><td><code>AccountStatementNum</code></td><td>Ekstre numarası</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>EndingBalance</code></td><td>Kapanış bakiyesi</td><td>numeric</td></tr>
+<tr><td><code>ReconcileDate</code></td><td>Mutabakat tarihi</td><td>datetime</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

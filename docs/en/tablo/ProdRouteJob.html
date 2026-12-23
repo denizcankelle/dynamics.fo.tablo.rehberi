@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdRouteJob table: Jobs of a production order | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProdRouteJob: Jobs of a production order. Descriptions and types of its 18 fields: ExecutedPct, FromDate, FromTime, JobFinished, JobId, JobPayType.">
+<meta name="description" content="Dynamics 365 table ProdRouteJob: Jobs of a production order. Descriptions and types of its 21 fields: ExecutedPct, FromDate, FromTime, JobFinished, JobId, JobPayType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteJob.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteJob.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteJob.html">
@@ -18,7 +18,7 @@
 <h1><code>ProdRouteJob</code> table</h1>
 <p>Jobs of a production order. Part of the Production module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CalcTimeHours</code>, <code>JobControl</code>, <code>JobStatus</code>, <code>Link</code>, <code>NumPrimary</code>, <code>NumSecondary</code>, <code>NumType</code>, <code>RealizedEndDate</code>, <code>RealizedEndTime</code>, <code>RealizedStartDate</code>, <code>RealizedStartTime</code>, <code>SchedCancelled</code></p>
+<p class="not">Fields without a description: <code>CalcTimeHours</code>, <code>JobControl</code>, <code>Link</code>, <code>NumPrimary</code>, <code>NumSecondary</code>, <code>NumType</code>, <code>RealizedEndTime</code>, <code>RealizedStartTime</code>, <code>SchedCancelled</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,12 +28,15 @@
 <tr><td><code>JobFinished</code></td><td>Job finished</td><td>int</td></tr>
 <tr><td><code>JobId</code></td><td>Job ID</td><td>nvarchar</td></tr>
 <tr><td><code>JobPayType</code></td><td>Job pay type</td><td>int</td></tr>
+<tr><td><code>JobStatus</code></td><td>Work status</td><td>int</td></tr>
 <tr><td><code>JobType</code></td><td>Job type</td><td>int</td></tr>
 <tr><td><code>LinkType</code></td><td>Link type</td><td>int</td></tr>
 <tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
 <tr><td><code>OprPriority</code></td><td>Operation priority</td><td>int</td></tr>
 <tr><td><code>ProdId</code></td><td>Production ID</td><td>nvarchar</td></tr>
 <tr><td><code>PropertyId</code></td><td>Property ID</td><td>nvarchar</td></tr>
+<tr><td><code>RealizedEndDate</code></td><td>Realized end date</td><td>datetime</td></tr>
+<tr><td><code>RealizedStartDate</code></td><td>Realized start date</td><td>datetime</td></tr>
 <tr><td><code>SchedTimeHours</code></td><td>Scheduled time hours</td><td>numeric</td></tr>
 <tr><td><code>ToDate</code></td><td>To date</td><td>datetime</td></tr>
 <tr><td><code>ToTime</code></td><td>To time</td><td>int</td></tr>

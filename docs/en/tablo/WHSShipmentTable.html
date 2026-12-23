@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSShipmentTable table: Shipments | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WHSShipmentTable: Shipments. Descriptions and types of its 27 fields: CarrierCode, AccountNum, Address, BillOfLadingId, BrokerCode, CarrierGroupCode.">
+<meta name="description" content="Dynamics 365 table WHSShipmentTable: Shipments. Descriptions and types of its 30 fields: CarrierCode, AccountNum, Address, BillOfLadingId, BrokerCode, CarrierGroupCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSShipmentTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSShipmentTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSShipmentTable.html">
@@ -18,7 +18,7 @@
 <h1><code>WHSShipmentTable</code> table</h1>
 <p>Shipments. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CountryRegionISOCode</code>, <code>CustomerReq</code>, <code>DropOffUTCDateTime</code>, <code>FreightTermCode</code>, <code>SCAC</code>, <code>ShipConfirmUTCDateTime</code>, <code>ShipmentArrivalUTCDateTime</code>, <code>ShipmentStatus</code>, <code>StopNum</code>, <code>WayBill</code>, <code>ManifestedWeight</code>, <code>ManifestedWeightUOM</code>, <code>WaveLabelsPrintedDateTime</code>, <code>WaveLabelsPrintedBy</code>, <code>WaveLabelsPrinted</code>, <code>HMIMMultimodalDGId</code>, <code>HMIMCarrOfMerchByRoadId</code>, <code>HMIMAirWaybillNum</code></p>
+<p class="not">Fields without a description: <code>CountryRegionISOCode</code>, <code>CustomerReq</code>, <code>DropOffUTCDateTime</code>, <code>FreightTermCode</code>, <code>SCAC</code>, <code>ShipmentArrivalUTCDateTime</code>, <code>StopNum</code>, <code>ManifestedWeight</code>, <code>ManifestedWeightUOM</code>, <code>WaveLabelsPrintedDateTime</code>, <code>WaveLabelsPrintedBy</code>, <code>WaveLabelsPrinted</code>, <code>HMIMMultimodalDGId</code>, <code>HMIMCarrOfMerchByRoadId</code>, <code>HMIMAirWaybillNum</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -43,8 +43,11 @@
 <tr><td><code>Reference</code></td><td>Reference</td><td>nvarchar</td></tr>
 <tr><td><code>RouteCode</code></td><td>Route code</td><td>nvarchar</td></tr>
 <tr><td><code>ShipCarrierAccount</code></td><td>Carrier account</td><td>nvarchar</td></tr>
+<tr><td><code>ShipConfirmUTCDateTime</code></td><td>Shipment confirm date and time (UTC)</td><td>datetime</td></tr>
 <tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
+<tr><td><code>ShipmentStatus</code></td><td>Shipment status</td><td>int</td></tr>
 <tr><td><code>WaveId</code></td><td>Wave ID</td><td>nvarchar</td></tr>
+<tr><td><code>WayBill</code></td><td>Transportation document</td><td>nvarchar</td></tr>
 <tr><td><code>WorkTransType</code></td><td>Work transaction type</td><td>int</td></tr>
 <tr><td><code>ShipConsolidationPolicy</code></td><td>Ship consolidation policy</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

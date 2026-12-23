@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxTable table: Sales tax codes | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table TaxTable: Sales tax codes. Descriptions and types of its 10 fields: TaxCode, NegativeTax, PrintCode, TaxAccountGroup, TaxJurisdictionCode, TaxPeriod.">
+<meta name="description" content="Dynamics 365 table TaxTable: Sales tax codes. Descriptions and types of its 16 fields: TaxCode, NegativeTax, PrintCode, TaxAccountGroup, TaxBase, TaxCalcMethod.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxTable.html">
@@ -18,7 +18,7 @@
 <h1><code>TaxTable</code> table</h1>
 <p>Sales tax codes. Part of the Tax module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ExcludeFromInvoice</code>, <code>NotEUSalesList</code>, <code>PaymentTaxCode</code>, <code>RepFieldBaseIncoming</code>, <code>RepFieldBaseIncomingCreditNote</code>, <code>RepFieldBaseOutgoing</code>, <code>RepFieldBaseOutgoingCreditNote</code>, <code>RepFieldBaseUseTax</code>, <code>RepFieldBaseUseTaxCreditNote</code>, <code>RepFieldBaseUseTaxOffset</code>, <code>RepFieldBaseUseTaxOffsetCreditNote</code>, <code>RepFieldTaxFreeBuy</code>, <code>RepFieldTaxFreeBuyCreditNote</code>, <code>RepFieldTaxFreeSales</code>, <code>RepFieldTaxFreeSalesCreditNote</code>, <code>RepFieldTaxIncoming</code>, <code>RepFieldTaxIncomingCreditNote</code>, <code>RepFieldTaxOutgoing</code>, <code>RepFieldTaxOutgoingCreditNote</code>, <code>RepFieldUseTax</code>, <code>RepFieldUseTaxCreditNote</code>, <code>RepFieldUseTaxOffset</code>, <code>RepFieldUseTaxOffsetCreditNote</code>, <code>TaxBase</code>, <code>TaxCalcMethod</code>, <code>TaxCountryRegionType</code>, <code>TaxCurrencyCode</code>, <code>TaxIncludeInTax</code>, <code>TaxLimitBase</code>, <code>TaxName</code>, <code>TaxOnTax</code>, <code>TaxPackagingSort</code>, <code>TaxPackagingTax</code>, <code>TaxPurchaseTax</code>, <code>TaxRoundOffType</code>, <code>TaxUnit</code>, <code>TaxWriteSelection</code>, <code>RetailSAFTStandardVATCode</code>, <code>RetailPrintCode</code></p>
+<p class="not">Fields without a description: <code>ExcludeFromInvoice</code>, <code>NotEUSalesList</code>, <code>PaymentTaxCode</code>, <code>RepFieldBaseIncoming</code>, <code>RepFieldBaseIncomingCreditNote</code>, <code>RepFieldBaseOutgoing</code>, <code>RepFieldBaseOutgoingCreditNote</code>, <code>RepFieldBaseUseTax</code>, <code>RepFieldBaseUseTaxCreditNote</code>, <code>RepFieldBaseUseTaxOffset</code>, <code>RepFieldBaseUseTaxOffsetCreditNote</code>, <code>RepFieldTaxFreeBuy</code>, <code>RepFieldTaxFreeBuyCreditNote</code>, <code>RepFieldTaxFreeSales</code>, <code>RepFieldTaxFreeSalesCreditNote</code>, <code>RepFieldTaxIncoming</code>, <code>RepFieldTaxIncomingCreditNote</code>, <code>RepFieldTaxOutgoing</code>, <code>RepFieldTaxOutgoingCreditNote</code>, <code>RepFieldUseTax</code>, <code>RepFieldUseTaxCreditNote</code>, <code>RepFieldUseTaxOffset</code>, <code>RepFieldUseTaxOffsetCreditNote</code>, <code>TaxCountryRegionType</code>, <code>TaxIncludeInTax</code>, <code>TaxLimitBase</code>, <code>TaxPackagingSort</code>, <code>TaxPackagingTax</code>, <code>TaxPurchaseTax</code>, <code>TaxRoundOffType</code>, <code>TaxWriteSelection</code>, <code>RetailSAFTStandardVATCode</code>, <code>RetailPrintCode</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,9 +26,15 @@
 <tr><td><code>NegativeTax</code></td><td>Negative tax</td><td>int</td></tr>
 <tr><td><code>PrintCode</code></td><td>Print code</td><td>nvarchar</td></tr>
 <tr><td><code>TaxAccountGroup</code></td><td>Tax account group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxBase</code></td><td>Tax base</td><td>int</td></tr>
+<tr><td><code>TaxCalcMethod</code></td><td>Tax calculation method</td><td>int</td></tr>
+<tr><td><code>TaxCurrencyCode</code></td><td>Tax currency code</td><td>nvarchar</td></tr>
 <tr><td><code>TaxJurisdictionCode</code></td><td>Tax jurisdiction code</td><td>nvarchar</td></tr>
+<tr><td><code>TaxName</code></td><td>Tax name</td><td>nvarchar</td></tr>
+<tr><td><code>TaxOnTax</code></td><td>Tax on tax</td><td>nvarchar</td></tr>
 <tr><td><code>TaxPeriod</code></td><td>Tax period</td><td>nvarchar</td></tr>
 <tr><td><code>TaxRoundOff</code></td><td>Tax round off</td><td>numeric</td></tr>
+<tr><td><code>TaxUnit</code></td><td>Tax unit</td><td>nvarchar</td></tr>
 <tr><td><code>UnrealizedTax</code></td><td>Unrealized tax</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

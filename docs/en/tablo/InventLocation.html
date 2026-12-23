@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventLocation table: Warehouses | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventLocation: Warehouses. Descriptions and types of its 13 fields: DefaultStatusId, InventLocationId, InventLocationIdReqMain, InventLocationIdTransit, InventSiteId, Manual.">
+<meta name="description" content="Dynamics 365 table InventLocation: Warehouses. Descriptions and types of its 17 fields: BranchNumber, DefaultStatusId, InventLocationId, InventLocationIdQuarantine, InventLocationIdReqMain, InventLocationIdTransit.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
@@ -18,18 +18,22 @@
 <h1><code>InventLocation</code> table</h1>
 <p>Warehouses. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AllowLaborStandards</code>, <code>AllowMarkingReservationRemoval</code>, <code>BranchNumber</code>, <code>ConsolidateShipAtRTW</code>, <code>CycleCountAllowPalletMove</code>, <code>DecrementLoadLine</code>, <code>DefaultKanbanFinishedGoodsLocation</code>, <code>DefaultProductionFinishGoodsLocation</code>, <code>DefaultShipMaintenanceLoc</code>, <code>FSHStore</code>, <code>InventLocationIdQuarantine</code>, <code>InventLocationLevel</code>, <code>InventLocationType</code>, <code>PrintBOLBeforeShipConfirm</code>, <code>ProdReserveOnlyWhse</code>, <code>RBODefaultWMSLocationId</code>, <code>RemoveInventBlockingOnStatusChange</code>, <code>ReqCalendarId</code>, <code>ReqRefill</code>, <code>ReserveAtLoadPost</code>, <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code>, <code>UniqueCheckDigits</code>, <code>WHSEnabled</code>, <code>WHSRawMaterialPolicy</code>, <code>WMSAisleNameActive</code>, <code>WMSLevelFormat</code>, <code>WMSLevelNameActive</code>, <code>WMSlocationIdDefaultIssue</code>, <code>WMSPositionFormat</code>, <code>WMSPositionNameActive</code>, <code>WMSRackFormat</code>, <code>WMSRackNameActive</code>, <code>WarehouseAutoReleaseReservation</code>, <code>DefaultProductionInputLocation</code>, <code>DefaultReturnCreditOnlyLocation</code>, <code>ReleaseToWarehouseRule</code>, <code>AutoUpdateShipment</code>, <code>DefaultQualityMaintenanceLocation</code>, <code>EnableQualityManagement</code>, <code>RejectOrderFulfillment</code></p>
+<p class="not">Fields without a description: <code>AllowLaborStandards</code>, <code>AllowMarkingReservationRemoval</code>, <code>ConsolidateShipAtRTW</code>, <code>CycleCountAllowPalletMove</code>, <code>DecrementLoadLine</code>, <code>DefaultKanbanFinishedGoodsLocation</code>, <code>DefaultProductionFinishGoodsLocation</code>, <code>DefaultShipMaintenanceLoc</code>, <code>FSHStore</code>, <code>InventLocationLevel</code>, <code>PrintBOLBeforeShipConfirm</code>, <code>ProdReserveOnlyWhse</code>, <code>RBODefaultWMSLocationId</code>, <code>RemoveInventBlockingOnStatusChange</code>, <code>ReqCalendarId</code>, <code>ReqRefill</code>, <code>ReserveAtLoadPost</code>, <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code>, <code>UniqueCheckDigits</code>, <code>WHSRawMaterialPolicy</code>, <code>WMSAisleNameActive</code>, <code>WMSLevelFormat</code>, <code>WMSLevelNameActive</code>, <code>WMSlocationIdDefaultIssue</code>, <code>WMSPositionFormat</code>, <code>WMSPositionNameActive</code>, <code>WMSRackFormat</code>, <code>WMSRackNameActive</code>, <code>WarehouseAutoReleaseReservation</code>, <code>DefaultProductionInputLocation</code>, <code>DefaultReturnCreditOnlyLocation</code>, <code>ReleaseToWarehouseRule</code>, <code>AutoUpdateShipment</code>, <code>DefaultQualityMaintenanceLocation</code>, <code>EnableQualityManagement</code>, <code>RejectOrderFulfillment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BranchNumber</code></td><td>Branch number</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultStatusId</code></td><td>Default status ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdQuarantine</code></td><td>Quarantine warehouse</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdReqMain</code></td><td>Warehouse ID requirement main</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdTransit</code></td><td>Warehouse ID transit</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationType</code></td><td>Warehouse type (default, quarantine, transit)</td><td>int</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
 <tr><td><code>Manual</code></td><td>Manual</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
 <tr><td><code>VendAccount</code></td><td>Vendor account</td><td>nvarchar</td></tr>
+<tr><td><code>WHSEnabled</code></td><td>Is advanced warehouse management enabled?</td><td>int</td></tr>
 <tr><td><code>WMSLocationIdDefaultReceipt</code></td><td>Location ID default receipt</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultContainerTypeCode</code></td><td>Default container type code</td><td>nvarchar</td></tr>
 <tr><td><code>WorkProcessingPolicyName</code></td><td>Work processing policy name</td><td>nvarchar</td></tr>

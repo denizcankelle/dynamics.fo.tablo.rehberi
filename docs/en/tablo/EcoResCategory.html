@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EcoResCategory table: Product categories | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table EcoResCategory: Product categories. Descriptions and types of its 8 fields: CategoryHierarchy, Code, InstanceRelationType, IsActive, Level, Name.">
+<meta name="description" content="Dynamics 365 table EcoResCategory: Product categories. Descriptions and types of its 10 fields: CategoryHierarchy, Code, DefaultProjectGlobalCategory, InstanceRelationType, IsActive, Level.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/EcoResCategory.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/EcoResCategory.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/EcoResCategory.html">
@@ -18,16 +18,18 @@
 <h1><code>EcoResCategory</code> table</h1>
 <p>Product categories. Part of the Product Information module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>ChangeStatus</code>, <code>DefaultProjectGlobalCategory</code>, <code>IsCategoryAttributesInherited</code>, <code>IsTangible</code>, <code>NestedSetLeft</code>, <code>NestedSetRight</code>, <code>ParentCategory</code>, <code>PKWiUCode</code></p>
+<p class="not">Fields without a description: <code>ChangeStatus</code>, <code>IsCategoryAttributesInherited</code>, <code>IsTangible</code>, <code>NestedSetLeft</code>, <code>NestedSetRight</code>, <code>PKWiUCode</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>CategoryHierarchy</code></td><td>Category hierarchy</td><td>bigint</td></tr>
 <tr><td><code>Code</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultProjectGlobalCategory</code></td><td>Default project category</td><td>bigint</td></tr>
 <tr><td><code>InstanceRelationType</code></td><td>Table number of the actual (derived) record</td><td>bigint</td></tr>
 <tr><td><code>IsActive</code></td><td>Is active?</td><td>int</td></tr>
 <tr><td><code>Level</code></td><td>Level</td><td>bigint</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>ParentCategory</code></td><td>Parent category</td><td>bigint</td></tr>
 <tr><td><code>DisplayOrder</code></td><td>Display order</td><td>numeric</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

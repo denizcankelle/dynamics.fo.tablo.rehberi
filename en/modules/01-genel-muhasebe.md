@@ -122,15 +122,15 @@ Main account categories
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountCategory`, `AccountCategoryDisplayOrder`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AccountCategory` | nvarchar |  | Account category reference |
 | `AccountCategoryRef` | int |  | Account category reference |
+| `AccountCategoryDisplayOrder` | int |  | Category display order |
 | `AccountType` | int |  | Account type |
 | `Closed` | int |  | Closed (date or flag) |
 | `Description` | nvarchar |  | Description |
@@ -216,7 +216,7 @@ Ledger of a company: chart of accounts, currency, fiscal calendar
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountingCurrency`, `BudgetExchangeRateType`, `ChartOfAccounts`, `DefaultExchangeRateType`, `IsBudgetControlEnabled`, `PrimaryForLegalEntity`, `ReportingCurrency`, `ReportingCurrencyExchangeRateType`, `MostRecentYearEndClose`
+> Fields without a description: `MostRecentYearEndClose`
 
 **Primary key:** `RecId`
 
@@ -224,16 +224,28 @@ Ledger of a company: chart of accounts, currency, fiscal calendar
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AccountingCurrency` | nvarchar |  | Accounting currency |
+| `BudgetExchangeRateType` | bigint |  | Budget exchange rate type |
+| `ChartOfAccounts` | bigint |  | Ledger chart of accounts |
+| `DefaultExchangeRateType` | bigint |  | Default exchange rate type |
 | `Description` | nvarchar |  | Description |
 | `FiscalCalendar` | bigint |  | Fiscal calendar |
+| `IsBudgetControlEnabled` | int |  | Is budget control enabled? |
 | `Name` | nvarchar |  | Name |
+| `PrimaryForLegalEntity` | bigint |  | Legal entity of the ledger |
+| `ReportingCurrency` | nvarchar |  | Reporting currency |
+| `ReportingCurrencyExchangeRateType` | bigint |  | Reporting currency exchange rate type |
 | `RecId` | bigint |  | Record ID (primary key) |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
+| `AccountingCurrency` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
+| `ChartOfAccounts` | [`LedgerChartOfAccounts`](#ledgerchartofaccounts) | matches RecId |
 | `FiscalCalendar` | [`FiscalCalendar`](#fiscalcalendar) | matches RecId |
+| `PrimaryForLegalEntity` | [`CompanyInfo`](22-kurulus-adres.md#companyinfo) | matches RecId |
+| `ReportingCurrency` | [`Currency`](22-kurulus-adres.md#currency) | matches CurrencyCode |
 
 ## GeneralJournalEntry
 
@@ -1032,7 +1044,7 @@ Accrual schemes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AllocateKeyId`, `CreditLedgerDimension`, `DebitLedgerDimension`, `Period`, `PeriodLength`, `PeriodType`, `PostingFreq`, `ValuePosted`, `PostingDate`
+> Fields without a description: `AllocateKeyId`, `Period`, `PeriodLength`, `PeriodType`, `PostingFreq`, `ValuePosted`, `PostingDate`
 
 **Primary key:** `RecId`
 
@@ -1040,6 +1052,8 @@ Accrual schemes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `CreditLedgerDimension` | bigint |  | Credit account |
+| `DebitLedgerDimension` | bigint |  | Debit account |
 | `Description` | nvarchar |  | Description |
 | `Id` | nvarchar |  | ID |
 | `NumberSequenceTable` | bigint |  | Number sequence table |
@@ -1460,7 +1474,7 @@ Subledger journal entry lines
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ExchangeRate1`, `ExchangeRate2`, `IsTransferredInDetail`, `OriginalTransferPolicy`, `ReportingExchangeRate1`, `ReportingExchangeRate2`, `Side`, `AccountEntryEventRole`
+> Fields without a description: `ExchangeRate1`, `ExchangeRate2`, `IsTransferredInDetail`, `OriginalTransferPolicy`, `ReportingExchangeRate1`, `ReportingExchangeRate2`, `AccountEntryEventRole`
 
 **Primary key:** `RecId`
 
@@ -1475,6 +1489,7 @@ Subledger journal entry lines
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `PostingType` | int |  | Posting type |
 | `ReportingCurrencyAmount` | numeric |  | Reporting currency amount |
+| `Side` | int |  | Debit or credit side |
 | `SubledgerJournalEntry` | bigint |  | Subledger journal entry |
 | `TransactionCurrency` | nvarchar |  | Transaction currency |
 | `TransactionCurrencyAmount` | numeric |  | Transaction currency amount |
@@ -1520,8 +1535,6 @@ Accounting distribution link of a subledger line
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountingDistribution`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1529,6 +1542,7 @@ Accounting distribution link of a subledger line
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AccountingCurrencyAmount` | numeric |  | Amount in company currency |
+| `AccountingDistribution` | bigint |  | Accounting distribution |
 | `ParentDistribution` | bigint |  | Parent distribution |
 | `ReportingCurrencyAmount` | numeric |  | Reporting currency amount |
 | `SubledgerJournalAccountEntry` | bigint |  | Subledger journal account entry |
@@ -1538,6 +1552,7 @@ Accounting distribution link of a subledger line
 
 | Field | Table | Condition |
 |---|---|---|
+| `AccountingDistribution` | [`AccountingDistribution`](#accountingdistribution) | matches RecId |
 | `SubledgerJournalAccountEntry` | [`SubledgerJournalAccountEntry`](#subledgerjournalaccountentry) | matches RecId |
 
 ## AccountingDistribution
@@ -1546,7 +1561,7 @@ Accounting distribution of a document line
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AccountingLegalEntity`, `AmountSource`, `FinalizeAccountingEvent`, `MonetaryAmount`, `Number`, `ReferenceDistribution`, `ReferenceRole`
+> Fields without a description: `FinalizeAccountingEvent`, `Number`, `ReferenceDistribution`, `ReferenceRole`
 
 **Primary key:** `RecId`
 
@@ -1556,8 +1571,11 @@ Accounting distribution of a document line
 |---|---|---|---|
 | `AccountingDate` | datetime |  | Accounting date |
 | `AccountingEvent` | bigint |  | Accounting event |
+| `AccountingLegalEntity` | bigint |  | Accounting legal entity |
 | `AllocationFactor` | numeric |  | Allocation factor |
+| `AmountSource` | int |  | Amount source |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `MonetaryAmount` | int |  | Monetary amount type |
 | `ParentDistribution` | bigint |  | Parent distribution |
 | `SourceDocumentHeader` | bigint |  | Source document header |
 | `SourceDocumentLine` | bigint |  | Source document line |
@@ -1625,7 +1643,7 @@ Source document line
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `IsFinal`, `ParentSourceDocumentLine`, `StateContainer`, `TermQuantity`, `DraftVersion`
+> Fields without a description: `IsFinal`, `StateContainer`, `TermQuantity`, `DraftVersion`
 
 **Primary key:** `RecId`
 
@@ -1635,6 +1653,7 @@ Source document line
 |---|---|---|---|
 | `AccountingStatus` | int |  | Accounting status |
 | `ExchangeRateDate` | datetime |  | Exchange rate date |
+| `ParentSourceDocumentLine` | bigint |  | Parent source document line |
 | `SourceDocumentHeader` | bigint |  | Source document header |
 | `SourceRelationType` | int |  | Source relation type |
 | `TypeEnumName` | nvarchar |  | Type enum name |
@@ -1710,8 +1729,6 @@ Fiscal periods
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `Month`, `Quarter`, `ShortName`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1722,7 +1739,10 @@ Fiscal periods
 | `EndDate` | datetime |  | End date |
 | `FiscalCalendar` | bigint |  | Fiscal calendar |
 | `FiscalCalendarYear` | bigint |  | Fiscal calendar year |
+| `Month` | int |  | Month |
 | `Name` | nvarchar |  | Name |
+| `Quarter` | int |  | Quarter |
+| `ShortName` | nvarchar |  | Short name |
 | `StartDate` | datetime |  | Start date |
 | `Type` | int |  | Type |
 | `RecId` | bigint |  | Record ID (primary key) |

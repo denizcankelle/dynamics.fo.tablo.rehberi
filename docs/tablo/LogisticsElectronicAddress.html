@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LogisticsElectronicAddress tablosu: Telefon, e-posta ve web adresleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 LogisticsElectronicAddress tablosu: Telefon, e-posta ve web adresleri. 7 alanın Türkçe açıklaması ve tipi: Description, IsPrimary, IsPrivate, Location, PrivateForParty, Type.">
+<meta name="description" content="Dynamics 365 LogisticsElectronicAddress tablosu: Telefon, e-posta ve web adresleri. 10 alanın Türkçe açıklaması ve tipi: Description, IsMobilePhone, IsPrimary, IsPrivate, Location, Locator.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsElectronicAddress.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsElectronicAddress.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsElectronicAddress.html">
@@ -18,14 +18,17 @@
 <h1><code>LogisticsElectronicAddress</code> tablosu</h1>
 <p>Telefon, e-posta ve web adresleri. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CountryRegionCode</code>, <code>IsInstantMessage</code>, <code>IsMobilePhone</code>, <code>Locator</code>, <code>LocatorExtension</code>, <code>ElectronicAddressRoles</code>, <code>RetailMarketingOptIn</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CountryRegionCode</code>, <code>IsInstantMessage</code>, <code>ElectronicAddressRoles</code>, <code>RetailMarketingOptIn</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>IsMobilePhone</code></td><td>Cep telefonu mu?</td><td>int</td></tr>
 <tr><td><code>IsPrimary</code></td><td>Birincil mi?</td><td>int</td></tr>
 <tr><td><code>IsPrivate</code></td><td>Özel mi?</td><td>int</td></tr>
 <tr><td><code>Location</code></td><td>Konum</td><td>bigint</td></tr>
+<tr><td><code>Locator</code></td><td>Telefon, e-posta veya web adresi</td><td>nvarchar</td></tr>
+<tr><td><code>LocatorExtension</code></td><td>Dahili numara</td><td>nvarchar</td></tr>
 <tr><td><code>PrivateForParty</code></td><td>Yalnızca bu taraf için</td><td>bigint</td></tr>
 <tr><td><code>Type</code></td><td>Tür</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

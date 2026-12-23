@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WrkCtrTable tablosu: Kaynaklar (makine, işçilik) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 WrkCtrTable tablosu: Kaynaklar (makine, işçilik). 25 alanın Türkçe açıklaması ve tipi: SetUpCategoryId, Created, DefaultDimension, ErrorPct, Name, ProcessCategoryId.">
+<meta name="description" content="Dynamics 365 WrkCtrTable tablosu: Kaynaklar (makine, işçilik). 33 alanın Türkçe açıklaması ve tipi: SetUpCategoryId, BottleneckResource, Capacity, CapUnit, Created, DefaultDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WrkCtrTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WrkCtrTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WrkCtrTable.html">
@@ -18,15 +18,22 @@
 <h1><code>WrkCtrTable</code> tablosu</h1>
 <p>Kaynaklar (makine, işçilik). Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BottleneckResource</code>, <code>Capacity</code>, <code>CapacityBatch</code>, <code>CapLimited</code>, <code>CapUnit</code>, <code>EffectivityPct</code>, <code>Exclusive</code>, <code>IsIndividualResource</code>, <code>OperationSchedPct</code>, <code>PMFSequenceGroupId</code>, <code>PropertyLimited</code>, <code>WrkCtrType</code>, <code>MachineNotRespondingThresholdMins</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CapacityBatch</code>, <code>CapLimited</code>, <code>PMFSequenceGroupId</code>, <code>PropertyLimited</code>, <code>MachineNotRespondingThresholdMins</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>SetUpCategoryId</code></td><td>Hazırlık maliyet kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>BottleneckResource</code></td><td>Darboğaz kaynağı mı?</td><td>int</td></tr>
+<tr><td><code>Capacity</code></td><td>Kapasite</td><td>numeric</td></tr>
+<tr><td><code>CapUnit</code></td><td>Kapasite birimi</td><td>int</td></tr>
 <tr><td><code>Created</code></td><td>Oluşturulma zamanı</td><td>datetime</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>EffectivityPct</code></td><td>Verim yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>ErrorPct</code></td><td>Hatalı üretim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>Exclusive</code></td><td>Aynı anda tek iş mi alır?</td><td>int</td></tr>
+<tr><td><code>IsIndividualResource</code></td><td>Tek kaynak mı?</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>OperationSchedPct</code></td><td>Operasyon çizelgeleme yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>ProcessCategoryId</code></td><td>İşlem kategorisi</td><td>nvarchar</td></tr>
 <tr><td><code>ProcessPerQty</code></td><td>İşlem başına miktar</td><td>numeric</td></tr>
 <tr><td><code>ProcessTime</code></td><td>İşlem süresi</td><td>numeric</td></tr>
@@ -45,6 +52,7 @@
 <tr><td><code>WIPValuationLedgerDimension</code></td><td>Yarı mamul değerleme hesabı</td><td>bigint</td></tr>
 <tr><td><code>Worker</code></td><td>Çalışan</td><td>bigint</td></tr>
 <tr><td><code>WrkCtrId</code></td><td>Kaynak (makine veya işçilik)</td><td>nvarchar</td></tr>
+<tr><td><code>WrkCtrType</code></td><td>Kaynak türü (makine, kişi, araç)</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

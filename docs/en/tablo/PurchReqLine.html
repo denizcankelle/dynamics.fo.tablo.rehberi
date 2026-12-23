@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqLine table: Purchase requisition lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchReqLine: Purchase requisition lines. Descriptions and types of its 49 fields: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
+<meta name="description" content="Dynamics 365 table PurchReqLine: Purchase requisition lines. Descriptions and types of its 54 fields: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchReqLine</code> table</h1>
 <p>Purchase requisition lines. Part of the Procurement module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>LineRefId</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchReqConsolidationStatus</code>, <code>PurchReqTable</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>PurchUnitOfMeasure</code>, <code>ReceivingOperatingUnit</code>, <code>Requisitioner</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
+<p class="not">Fields without a description: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>ReceivingOperatingUnit</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -42,6 +42,7 @@
 <tr><td><code>LineDisc</code></td><td>Line discount</td><td>numeric</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>LinePercent</code></td><td>Line percent</td><td>numeric</td></tr>
+<tr><td><code>LineRefId</code></td><td>Line reference ID</td><td>uniqueidentifier</td></tr>
 <tr><td><code>LineType</code></td><td>Line type</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Price unit</td><td>numeric</td></tr>
@@ -59,8 +60,12 @@
 <tr><td><code>PurchMarkup</code></td><td>Purchase markup</td><td>numeric</td></tr>
 <tr><td><code>PurchPrice</code></td><td>Purchase price</td><td>numeric</td></tr>
 <tr><td><code>PurchQty</code></td><td>Purchase quantity</td><td>numeric</td></tr>
+<tr><td><code>PurchReqConsolidationStatus</code></td><td>Requisition consolidation status</td><td>int</td></tr>
+<tr><td><code>PurchReqTable</code></td><td>Purchase requisition header</td><td>bigint</td></tr>
+<tr><td><code>PurchUnitOfMeasure</code></td><td>Purchase unit</td><td>bigint</td></tr>
 <tr><td><code>ReasonRefRecId</code></td><td>Reason record reference</td><td>bigint</td></tr>
 <tr><td><code>RequiredDate</code></td><td>Required date</td><td>datetime</td></tr>
+<tr><td><code>Requisitioner</code></td><td>Requester</td><td>bigint</td></tr>
 <tr><td><code>RequisitionPurpose</code></td><td>Requisition purpose</td><td>int</td></tr>
 <tr><td><code>RequisitionStatus</code></td><td>Requisition status</td><td>int</td></tr>
 <tr><td><code>SequenceNumber</code></td><td>Sequence number</td><td>int</td></tr>
@@ -87,6 +92,7 @@
 <tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
 <tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>
 <tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>matches PurchId</td></tr>
+<tr><td><code>PurchReqTable</code></td><td><a href="PurchReqTable.html"><code>PurchReqTable</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>matches TaxItemGroup</td></tr>

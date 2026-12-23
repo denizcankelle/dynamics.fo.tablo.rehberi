@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSLoadTable table: Load header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WHSLoadTable: Load header. Descriptions and types of its 30 fields: CarrierCode, OriginHubCode, AccountNum, BillOfLadingId, BookingNum, BrokerCode.">
+<meta name="description" content="Dynamics 365 table WHSLoadTable: Load header. Descriptions and types of its 35 fields: CarrierCode, OriginHubCode, AccountNum, BillOfLadingId, BookingNum, BrokerCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLoadTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLoadTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLoadTable.html">
@@ -18,7 +18,7 @@
 <h1><code>WHSLoadTable</code> table</h1>
 <p>Load header. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ActualGrossWeight</code>, <code>ActualNetWeight</code>, <code>ActualTareWeight</code>, <code>CarNumber</code>, <code>CustVendRef</code>, <code>CutOffUTCDateTime</code>, <code>ETA</code>, <code>ETD</code>, <code>FinalDestination</code>, <code>HouseBill</code>, <code>InspectionSeal</code>, <code>LastUpdateUTCDateTime</code>, <code>LateShipReasonCode</code>, <code>LoadArrivalUTCDateTime</code>, <code>LoadDepth</code>, <code>Loader</code>, <code>LoadFloorStack</code>, <code>LoadHeight</code>, <code>LoadNetWeight</code>, <code>LoadPaysFreight</code>, <code>LoadReferenceNum</code>, <code>LoadSchedShipUTCDateTime</code>, <code>LoadShipConfirmUTCDateTime</code>, <code>LoadStatus</code>, <code>LoadTipVolume</code>, <code>LoadTipWeight</code>, <code>LoadUserDef1</code>, <code>LoadUserDef2</code>, <code>LoadUserDef3</code>, <code>LoadWeight</code>, <code>LoadWidth</code>, <code>MaxFreightPieces</code>, <code>RequiredSailUTCDateTime</code>, <code>SealNum</code>, <code>SystemTareWeight</code>, <code>TransportationTemplateId</code>, <code>PackingSlipType</code>, <code>ActualVolume</code>, <code>LoadingStrategy</code>, <code>AllowLoadSplitShipConfirm</code>, <code>LoadBuildTemplateName</code>, <code>CredManInCreditControl</code></p>
+<p class="not">Fields without a description: <code>ActualGrossWeight</code>, <code>ActualNetWeight</code>, <code>ActualTareWeight</code>, <code>CarNumber</code>, <code>CustVendRef</code>, <code>CutOffUTCDateTime</code>, <code>ETA</code>, <code>ETD</code>, <code>FinalDestination</code>, <code>HouseBill</code>, <code>InspectionSeal</code>, <code>LastUpdateUTCDateTime</code>, <code>LateShipReasonCode</code>, <code>LoadArrivalUTCDateTime</code>, <code>LoadDepth</code>, <code>Loader</code>, <code>LoadFloorStack</code>, <code>LoadHeight</code>, <code>LoadPaysFreight</code>, <code>LoadReferenceNum</code>, <code>LoadTipVolume</code>, <code>LoadTipWeight</code>, <code>LoadUserDef1</code>, <code>LoadUserDef2</code>, <code>LoadUserDef3</code>, <code>LoadWidth</code>, <code>MaxFreightPieces</code>, <code>RequiredSailUTCDateTime</code>, <code>SealNum</code>, <code>SystemTareWeight</code>, <code>TransportationTemplateId</code>, <code>PackingSlipType</code>, <code>ActualVolume</code>, <code>LoadingStrategy</code>, <code>AllowLoadSplitShipConfirm</code>, <code>LoadBuildTemplateName</code>, <code>CredManInCreditControl</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -38,7 +38,12 @@
 <tr><td><code>InventSiteId</code></td><td>Site ID</td><td>nvarchar</td></tr>
 <tr><td><code>LoadDirection</code></td><td>Load direction</td><td>int</td></tr>
 <tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadNetWeight</code></td><td>Net load weight</td><td>numeric</td></tr>
+<tr><td><code>LoadSchedShipUTCDateTime</code></td><td>Scheduled ship date and time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>LoadShipConfirmUTCDateTime</code></td><td>Ship confirm date and time (UTC)</td><td>datetime</td></tr>
+<tr><td><code>LoadStatus</code></td><td>Load status</td><td>int</td></tr>
 <tr><td><code>LoadTemplateId</code></td><td>Load template ID</td><td>nvarchar</td></tr>
+<tr><td><code>LoadWeight</code></td><td>Load weight</td><td>numeric</td></tr>
 <tr><td><code>ModeCode</code></td><td>Mode code</td><td>nvarchar</td></tr>
 <tr><td><code>OrderNum</code></td><td>Order number</td><td>nvarchar</td></tr>
 <tr><td><code>OriginName</code></td><td>Origin name</td><td>nvarchar</td></tr>

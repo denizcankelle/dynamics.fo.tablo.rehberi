@@ -6,7 +6,7 @@
 |---|---|---|
 | [`AssetTable`](#assettable) | Duran varlık kartı | 61 |
 | [`AssetGroup`](#assetgroup) | Duran varlık grupları | 10 |
-| [`AssetBook`](#assetbook) | Varlığın defterleri ve amortisman bilgisi | 29 |
+| [`AssetBook`](#assetbook) | Varlığın defterleri ve amortisman bilgisi | 41 |
 | [`AssetBookTable`](#assetbooktable) | Duran varlık defteri tanımları | 12 |
 | [`AssetGroupBookSetup`](#assetgroupbooksetup) | Varlık grubunun defter ayarları | 11 |
 | [`AssetTrans`](#assettrans) | Duran varlık hareketleri (alım, amortisman, satış) | 32 |
@@ -138,7 +138,7 @@ Varlığın defterleri ve amortisman bilgisi
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AcquisitionMethod`, `AcquisitionPrice`, `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `DisposalDate`, `LastDepreciationDate`, `LastDepreciationDateExtraOrd`, `LifeTimeRest`, `MaxPercentRB`, `RBSLFactor`, `ReplacementDate`, `ReserveTypeId`, `RevaluationGroupId`, `SaleValue`, `ScrapValue`, `UsedFromDate`, `VendInvoiceId`, `AcquisitionPriceReportingCurrency`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
+> Açıklaması yazılmayan alanlar: `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `LastDepreciationDateExtraOrd`, `MaxPercentRB`, `RBSLFactor`, `ReserveTypeId`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
 
 **Birincil anahtar:** `RecId`
 
@@ -147,6 +147,8 @@ Varlığın defterleri ve amortisman bilgisi
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AcquisitionDate` | datetime |  | Edinme tarihi |
+| `AcquisitionMethod` | nvarchar |  | Edinme yöntemi |
+| `AcquisitionPrice` | numeric |  | Edinme bedeli |
 | `AssetGroup` | nvarchar |  | Varlık grubu |
 | `AssetId` | nvarchar |  | Varlık numarası |
 | `BookId` | nvarchar |  | Defter kodu |
@@ -157,22 +159,32 @@ Varlığın defterleri ve amortisman bilgisi
 | `Depreciation` | int |  | Amortismana tabi |
 | `DepreciationConvention` | int |  | Amortisman kuralı |
 | `DepreciationStartDate` | datetime |  | Amortisman başlangıç tarihi |
+| `DisposalDate` | datetime |  | Elden çıkarma tarihi |
 | `ExceedingNetBookValue` | int |  | Net defter değerini aşabilir |
 | `IsDisposalSameYear` | int |  | Aynı yıl elden çıkarıldı mı? |
 | `IsTrueUpDepreciation` | int |  | Düzeltme amortismanı mı? |
+| `LastDepreciationDate` | datetime |  | Son amortisman tarihi |
 | `LifeTime` | int |  | Ömür |
+| `LifeTimeRest` | numeric |  | Kalan ömür (dönem) |
 | `NegativeNetBookValue` | int |  | Eksi net defter değeri |
 | `PostingProfile` | nvarchar |  | Kayıt profili |
 | `PurchId` | nvarchar |  | Satınalma siparişi numarası |
+| `ReplacementDate` | datetime |  | Yenileme tarihi |
+| `RevaluationGroupId` | nvarchar |  | Yeniden değerleme grubu |
+| `SaleValue` | numeric |  | Satış değeri |
+| `ScrapValue` | numeric |  | Hurda değeri |
 | `ServiceLife` | numeric |  | Faydalı ömür (yıl) |
 | `SortingId` | nvarchar |  | Sıralama 1 |
 | `SortingId2` | nvarchar |  | Sıralama 2 |
 | `SortingId3` | nvarchar |  | Sıralama 3 |
 | `Status` | int |  | Durum |
+| `UsedFromDate` | datetime |  | Kullanılmaya başlandığı tarih |
 | `VendAccount` | nvarchar |  | Satıcı hesabı |
+| `VendInvoiceId` | nvarchar |  | Satıcı fatura numarası |
 | `DepreciationProfile` | nvarchar |  | Amortisman profili |
 | `DepreciationAltProfile` | nvarchar |  | Alternatif amortisman profili |
 | `DepreciationExtProfile` | nvarchar |  | Olağanüstü amortisman profili |
+| `AcquisitionPriceReportingCurrency` | numeric |  | Edinme bedeli (raporlama para birimi) |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 

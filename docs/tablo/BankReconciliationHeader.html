@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankReconciliationHeader tablosu: Gelişmiş banka mutabakatı başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BankReconciliationHeader tablosu: Gelişmiş banka mutabakatı başlığı. 9 alanın Türkçe açıklaması ve tipi: AccountId, Description, InUseBy, Log, SessionId, SessionLoginDateTime.">
+<meta name="description" content="Dynamics 365 BankReconciliationHeader tablosu: Gelişmiş banka mutabakatı başlığı. 13 alanın Türkçe açıklaması ve tipi: AccountId, CutOffDate, Description, InUseBy, IsReconciled, Log.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankReconciliationHeader.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankReconciliationHeader.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankReconciliationHeader.html">
@@ -18,14 +18,18 @@
 <h1><code>BankReconciliationHeader</code> tablosu</h1>
 <p>Gelişmiş banka mutabakatı başlığı. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BankReconciliationApprovalWFStatus</code>, <code>CutOffDate</code>, <code>IsReconciled</code>, <code>ReconciledDate</code>, <code>ReconciliationId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankReconciliationApprovalWFStatus</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Hesap kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>CutOffDate</code></td><td>Kesim tarihi</td><td>datetime</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>InUseBy</code></td><td>Kullanan</td><td>nvarchar</td></tr>
+<tr><td><code>IsReconciled</code></td><td>Mutabık mı?</td><td>int</td></tr>
 <tr><td><code>Log</code></td><td>Günlük kaydı</td><td>nvarchar</td></tr>
+<tr><td><code>ReconciledDate</code></td><td>Mutabakatın yapıldığı tarih</td><td>datetime</td></tr>
+<tr><td><code>ReconciliationId</code></td><td>Mutabakat numarası</td><td>nvarchar</td></tr>
 <tr><td><code>SessionId</code></td><td>Oturum</td><td>int</td></tr>
 <tr><td><code>SessionLoginDateTime</code></td><td>Oturum açma zamanı</td><td>datetime</td></tr>
 <tr><td><code>SystemBlocked</code></td><td>Sistem engelledi</td><td>int</td></tr>

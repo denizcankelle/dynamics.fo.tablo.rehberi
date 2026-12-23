@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ReqItemTable tablosu: Stokun karşılama ayarları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ReqItemTable tablosu: Stokun karşılama ayarları. 21 alanın Türkçe açıklaması ve tipi: AuthorizationTimeFence, CapacityTimeFence, CovInventDimId, CovPeriod, CovRule, CovTimeFence.">
+<meta name="description" content="Dynamics 365 ReqItemTable tablosu: Stokun karşılama ayarları. 26 alanın Türkçe açıklaması ve tipi: AuthorizationTimeFence, CapacityTimeFence, CovInventDimId, CovPeriod, CovRule, CovTimeFence.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqItemTable.html">
@@ -18,7 +18,7 @@
 <h1><code>ReqItemTable</code> tablosu</h1>
 <p>Stokun karşılama ayarları. Dynamics 365 veritabanında, Ana Planlama modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>MinSafetyKeyId</code>, <code>CalendarDaysProduction</code>, <code>CalendarDaysPurchase</code>, <code>CalendarDaysTransfer</code>, <code>CovFieldsActive</code>, <code>ItemCovFieldsActive</code>, <code>LeadTimeProduction</code>, <code>LeadTimeProductionActive</code>, <code>LeadTimePurchase</code>, <code>LeadTimePurchaseActive</code>, <code>LeadTimeTransfer</code>, <code>LeadTimeTransferActive</code>, <code>MaxInventOnhand</code>, <code>MaxSafetyKeyId</code>, <code>MinInventOnhand</code>, <code>MinSafetyPeriod</code>, <code>MinSatisfy</code>, <code>PmfPlanPriorityDateChanged</code>, <code>PmfPlanPriorityDefault</code>, <code>ReqPOTypeActive</code>, <code>TimeFenceFieldsActive</code>, <code>OnHandActive</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>MinSafetyKeyId</code>, <code>CalendarDaysProduction</code>, <code>CalendarDaysPurchase</code>, <code>CalendarDaysTransfer</code>, <code>CovFieldsActive</code>, <code>ItemCovFieldsActive</code>, <code>LeadTimeProductionActive</code>, <code>LeadTimePurchaseActive</code>, <code>LeadTimeTransferActive</code>, <code>MaxSafetyKeyId</code>, <code>MinSafetyPeriod</code>, <code>MinSatisfy</code>, <code>PmfPlanPriorityDateChanged</code>, <code>PmfPlanPriorityDefault</code>, <code>ReqPOTypeActive</code>, <code>TimeFenceFieldsActive</code>, <code>OnHandActive</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,9 +31,14 @@
 <tr><td><code>ExplosionTimeFence</code></td><td>Açılım süre sınırı</td><td>int</td></tr>
 <tr><td><code>InventLocationIdReqMain</code></td><td>Ana ikmal deposu</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>LeadTimeProduction</code></td><td>Üretim temin süresi</td><td>int</td></tr>
+<tr><td><code>LeadTimePurchase</code></td><td>Satınalma temin süresi</td><td>int</td></tr>
+<tr><td><code>LeadTimeTransfer</code></td><td>Transfer süresi</td><td>int</td></tr>
 <tr><td><code>LockingTimeFence</code></td><td>Dondurma süresi</td><td>int</td></tr>
+<tr><td><code>MaxInventOnhand</code></td><td>En çok stok</td><td>numeric</td></tr>
 <tr><td><code>MaxNegativeDays</code></td><td>En fazla eksi gün</td><td>int</td></tr>
 <tr><td><code>MaxPositiveDays</code></td><td>En fazla artı gün</td><td>int</td></tr>
+<tr><td><code>MinInventOnhand</code></td><td>En az stok</td><td>numeric</td></tr>
 <tr><td><code>PmfPlanningItemId</code></td><td>Planlama stoku</td><td>nvarchar</td></tr>
 <tr><td><code>PmfPlanPriorityCurrent</code></td><td>Geçerli plan önceliği</td><td>int</td></tr>
 <tr><td><code>ReqGroupId</code></td><td>Karşılama grubu</td><td>nvarchar</td></tr>

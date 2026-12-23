@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxData tablosu: Vergi oranları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TaxData tablosu: Vergi oranları. 8 alanın Türkçe açıklaması ve tipi: PrintCode, TaxCode, TaxFromDate, TaxToDate, TaxValue, VATExemptPct.">
+<meta name="description" content="Dynamics 365 TaxData tablosu: Vergi oranları. 10 alanın Türkçe açıklaması ve tipi: PrintCode, TaxCode, TaxFromDate, TaxLimitMax, TaxLimitMin, TaxToDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxData.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxData.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxData.html">
@@ -18,13 +18,15 @@
 <h1><code>TaxData</code> tablosu</h1>
 <p>Vergi oranları. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>TaxLimitMax</code>, <code>TaxLimitMin</code>, <code>TaxSubstitutionMarkupValue</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>TaxSubstitutionMarkupValue</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>PrintCode</code></td><td>Yazdırma kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxCode</code></td><td>Vergi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxFromDate</code></td><td>Verginin başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>TaxLimitMax</code></td><td>Vergi üst sınırı</td><td>numeric</td></tr>
+<tr><td><code>TaxLimitMin</code></td><td>Vergi alt sınırı</td><td>numeric</td></tr>
 <tr><td><code>TaxToDate</code></td><td>Verginin bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>TaxValue</code></td><td>Vergi oranı</td><td>numeric</td></tr>
 <tr><td><code>VATExemptPct</code></td><td>Vergi muafiyet yüzdesi</td><td>numeric</td></tr>

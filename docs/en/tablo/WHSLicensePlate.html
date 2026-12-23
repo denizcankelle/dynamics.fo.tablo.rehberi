@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSLicensePlate table: License plates | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WHSLicensePlate: License plates. Descriptions and types of its 5 fields: AgingDate, ContainerTypeCode, LicensePlateId, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table WHSLicensePlate: License plates. Descriptions and types of its 6 fields: AgingDate, ContainerTypeCode, LicensePlateId, LicensePlateParent, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLicensePlate.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLicensePlate.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLicensePlate.html">
@@ -18,13 +18,14 @@
 <h1><code>WHSLicensePlate</code> table</h1>
 <p>License plates. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>LicensePlateLevel</code>, <code>LicensePlateParent</code></p>
+<p class="not">Fields without a description: <code>LicensePlateLevel</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AgingDate</code></td><td>Aging date</td><td>datetime</td></tr>
 <tr><td><code>ContainerTypeCode</code></td><td>Container type code</td><td>nvarchar</td></tr>
 <tr><td><code>LicensePlateId</code></td><td>License plate ID</td><td>nvarchar</td></tr>
+<tr><td><code>LicensePlateParent</code></td><td>Parent license plate</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetTransactionHeader tablosu: Bütçe kaydı başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BudgetTransactionHeader tablosu: Bütçe kaydı başlığı. 11 alanın Türkçe açıklaması ve tipi: BudgetModelDataAreaId, BudgetModelId, BudgetModelType, BudgetTransactionType, Date, InUseBy.">
+<meta name="description" content="Dynamics 365 BudgetTransactionHeader tablosu: Bütçe kaydı başlığı. 14 alanın Türkçe açıklaması ve tipi: BudgetModelDataAreaId, BudgetModelId, BudgetModelType, BudgetSubModelId, BudgetTransactionCode, BudgetTransactionType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionHeader.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionHeader.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionHeader.html">
@@ -18,18 +18,21 @@
 <h1><code>BudgetTransactionHeader</code> tablosu</h1>
 <p>Bütçe kaydı başlığı. Dynamics 365 veritabanında, Bütçe modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BudgetSubModelId</code>, <code>BudgetTransactionCode</code>, <code>IsOneTimeAmendment</code>, <code>TransactionNumber</code>, <code>TransferSourceNumber</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>IsOneTimeAmendment</code>, <code>TransferSourceNumber</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BudgetModelDataAreaId</code></td><td>Bütçe modelinin şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>BudgetModelId</code></td><td>Bütçe modeli kodu</td><td>nvarchar</td></tr>
 <tr><td><code>BudgetModelType</code></td><td>Bütçe modeli türü</td><td>int</td></tr>
+<tr><td><code>BudgetSubModelId</code></td><td>Bütçe alt modeli</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetTransactionCode</code></td><td>Bütçe kodu</td><td>bigint</td></tr>
 <tr><td><code>BudgetTransactionType</code></td><td>Bütçe hareket türü</td><td>int</td></tr>
 <tr><td><code>Date</code></td><td>Tarih</td><td>datetime</td></tr>
 <tr><td><code>InUseBy</code></td><td>Kullanan</td><td>nvarchar</td></tr>
 <tr><td><code>PrimaryLedger</code></td><td>Birincil defter</td><td>bigint</td></tr>
 <tr><td><code>ReasonTableRef</code></td><td>Neden referans kaydı</td><td>bigint</td></tr>
+<tr><td><code>TransactionNumber</code></td><td>Kayıt numarası</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionStatus</code></td><td>İşlem durumu</td><td>int</td></tr>
 <tr><td><code>WorkflowStatus</code></td><td>İş akışının durumu</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
@@ -37,8 +40,11 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BudgetModelId</code></td><td><a href="BudgetModel.html"><code>BudgetModel</code></a></td><td>ModelId ile eşleşir</td></tr>
+<tr><td><code>BudgetTransactionCode</code></td><td><a href="BudgetTransactionCode.html"><code>BudgetTransactionCode</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>ReasonTableRef</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>RecId ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="BudgetTransactionLine.html"><code>BudgetTransactionLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/03-butce.md#budgettransactionheader">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

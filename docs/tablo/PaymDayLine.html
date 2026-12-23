@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymDayLine tablosu: Ödeme günleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PaymDayLine tablosu: Ödeme günleri. 4 alanın Türkçe açıklaması ve tipi: PaymDayId, LineNumber, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 PaymDayLine tablosu: Ödeme günleri. 6 alanın Türkçe açıklaması ve tipi: MonthDay, PaymDayId, WeekDay, LineNumber, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymDayLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymDayLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymDayLine.html">
@@ -18,11 +18,13 @@
 <h1><code>PaymDayLine</code> tablosu</h1>
 <p>Ödeme günleri. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>MonthDay</code>, <code>WeekDay</code>, <code>WeekMonth</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>WeekMonth</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>MonthDay</code></td><td>Ayın günü</td><td>int</td></tr>
 <tr><td><code>PaymDayId</code></td><td>Ödeme günü</td><td>nvarchar</td></tr>
+<tr><td><code>WeekDay</code></td><td>Haftanın günü</td><td>int</td></tr>
 <tr><td><code>LineNumber</code></td><td>Satır no</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

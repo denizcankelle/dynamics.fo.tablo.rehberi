@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxWithholdData table: Withholding tax rates | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table TaxWithholdData: Withholding tax rates. Descriptions and types of its 3 fields: TaxWithholdCode, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table TaxWithholdData: Withholding tax rates. Descriptions and types of its 6 fields: TaxWithholdCode, TaxWithholdFromDate, TaxWithholdToDate, TaxWithholdValue, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxWithholdData.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxWithholdData.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxWithholdData.html">
@@ -18,11 +18,14 @@
 <h1><code>TaxWithholdData</code> table</h1>
 <p>Withholding tax rates. Part of the Tax module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>TaxWithholdExclude</code>, <code>TaxWithholdFromDate</code>, <code>TaxWithholdLimitMax</code>, <code>TaxWithholdLimitMin</code>, <code>TaxWithholdToDate</code>, <code>TaxWithholdValue</code></p>
+<p class="not">Fields without a description: <code>TaxWithholdExclude</code>, <code>TaxWithholdLimitMax</code>, <code>TaxWithholdLimitMin</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>TaxWithholdCode</code></td><td>Tax withholding code</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdFromDate</code></td><td>Withholding tax from date</td><td>datetime</td></tr>
+<tr><td><code>TaxWithholdToDate</code></td><td>Withholding tax to date</td><td>datetime</td></tr>
+<tr><td><code>TaxWithholdValue</code></td><td>Withholding tax rate</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

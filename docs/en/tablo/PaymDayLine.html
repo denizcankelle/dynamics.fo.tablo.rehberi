@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymDayLine table: Payment day lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PaymDayLine: Payment day lines. Descriptions and types of its 4 fields: PaymDayId, LineNumber, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table PaymDayLine: Payment day lines. Descriptions and types of its 6 fields: MonthDay, PaymDayId, WeekDay, LineNumber, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymDayLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymDayLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymDayLine.html">
@@ -18,11 +18,13 @@
 <h1><code>PaymDayLine</code> table</h1>
 <p>Payment day lines. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>MonthDay</code>, <code>WeekDay</code>, <code>WeekMonth</code></p>
+<p class="not">Fields without a description: <code>WeekMonth</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MonthDay</code></td><td>Day of month</td><td>int</td></tr>
 <tr><td><code>PaymDayId</code></td><td>Payment day ID</td><td>nvarchar</td></tr>
+<tr><td><code>WeekDay</code></td><td>Day of week</td><td>int</td></tr>
 <tr><td><code>LineNumber</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

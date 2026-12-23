@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankChequePaymTrans tablosu: Çekin ödediği hareketler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BankChequePaymTrans tablosu: Çekin ödediği hareketler. 14 alanın Türkçe açıklaması ve tipi: AccountId, ChequeNum, CurrencyCode, InvoiceDate, InvoiceId, RecipientAccountNum.">
+<meta name="description" content="Dynamics 365 BankChequePaymTrans tablosu: Çekin ödediği hareketler. 16 alanın Türkçe açıklaması ve tipi: AccountId, ChequeNum, CurrencyCode, InvoiceAmountCur, InvoiceDate, InvoiceId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequePaymTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequePaymTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankChequePaymTrans.html">
@@ -18,15 +18,17 @@
 <h1><code>BankChequePaymTrans</code> tablosu</h1>
 <p>Çekin ödediği hareketler. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscAmountCur</code>, <code>InvoiceAccountNum</code>, <code>InvoiceAmountCur</code>, <code>InvoiceCompany</code>, <code>InvoiceTransDate</code>, <code>InvoiceVoucher</code>, <code>PaymentAmountCur</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscAmountCur</code>, <code>InvoiceAccountNum</code>, <code>InvoiceCompany</code>, <code>InvoiceTransDate</code>, <code>InvoiceVoucher</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Hesap kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>ChequeNum</code></td><td>Çekin numarası</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAmountCur</code></td><td>Fatura tutarı (işlem para birimi)</td><td>numeric</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
 <tr><td><code>InvoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentAmountCur</code></td><td>Ödeme tutarı (işlem para birimi)</td><td>numeric</td></tr>
 <tr><td><code>RecipientAccountNum</code></td><td>Alıcı hesap numarası</td><td>nvarchar</td></tr>
 <tr><td><code>RecipientCompany</code></td><td>Alıcının şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>RecipientType</code></td><td>Alıcı türü</td><td>int</td></tr>

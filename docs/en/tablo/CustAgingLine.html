@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustAgingLine table: Amounts by aging bucket | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustAgingLine: Amounts by aging bucket. Descriptions and types of its 3 fields: Position, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table CustAgingLine: Amounts by aging bucket. Descriptions and types of its 4 fields: OpenBalanceMst, Position, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustAgingLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustAgingLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustAgingLine.html">
@@ -18,10 +18,11 @@
 <h1><code>CustAgingLine</code> table</h1>
 <p>Amounts by aging bucket. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CustAgingLegalEntity</code>, <code>OpenBalanceMst</code>, <code>StatRepIntervalLineName</code>, <code>StatRepIntervalLineNum</code>, <code>OpenBalanceMstSecondary</code></p>
+<p class="not">Fields without a description: <code>CustAgingLegalEntity</code>, <code>StatRepIntervalLineName</code>, <code>StatRepIntervalLineNum</code>, <code>OpenBalanceMstSecondary</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>OpenBalanceMst</code></td><td>Open balance (company currency)</td><td>numeric</td></tr>
 <tr><td><code>Position</code></td><td>Position</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

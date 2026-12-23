@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Batch table: Batch tasks | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table Batch: Batch tasks. Descriptions and types of its 13 fields: BatchJobId, Caption, Company, DataPartition, EndDateTime, ExecutedBy.">
+<meta name="description" content="Dynamics 365 table Batch: Batch tasks. Descriptions and types of its 16 fields: BatchJobId, Caption, ClassNumber, Company, DataPartition, EndDateTime.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/Batch.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/Batch.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/Batch.html">
@@ -18,12 +18,13 @@
 <h1><code>Batch</code> table</h1>
 <p>Batch tasks. Part of the System, Security and Workflow module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AutomaticTransaction</code>, <code>ClassNumber</code>, <code>ConstraintType</code>, <code>ExceptionCode</code>, <code>IgnoreOnFail</code>, <code>Info</code>, <code>PrivateTask</code>, <code>retriesOnFailure</code>, <code>retryCount</code>, <code>RunTimeTask</code>, <code>RunType</code>, <code>ServerId</code>, <code>SessionIdx</code></p>
+<p class="not">Fields without a description: <code>AutomaticTransaction</code>, <code>ConstraintType</code>, <code>ExceptionCode</code>, <code>IgnoreOnFail</code>, <code>Info</code>, <code>PrivateTask</code>, <code>retriesOnFailure</code>, <code>RunTimeTask</code>, <code>RunType</code>, <code>SessionIdx</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BatchJobId</code></td><td>Batch job ID</td><td>bigint</td></tr>
 <tr><td><code>Caption</code></td><td>Caption</td><td>nvarchar</td></tr>
+<tr><td><code>ClassNumber</code></td><td>Class number</td><td>int</td></tr>
 <tr><td><code>Company</code></td><td>Company</td><td>nvarchar</td></tr>
 <tr><td><code>DataPartition</code></td><td>Data partition</td><td>nvarchar</td></tr>
 <tr><td><code>EndDateTime</code></td><td>End date time</td><td>datetime</td></tr>
@@ -31,6 +32,8 @@
 <tr><td><code>GroupId</code></td><td>Group ID</td><td>nvarchar</td></tr>
 <tr><td><code>Parameters</code></td><td>Parameters</td><td>varbinary</td></tr>
 <tr><td><code>Priority</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>retryCount</code></td><td>Retry count</td><td>int</td></tr>
+<tr><td><code>ServerId</code></td><td>Server ID</td><td>nvarchar</td></tr>
 <tr><td><code>SessionLoginDateTime</code></td><td>Session login date time</td><td>datetime</td></tr>
 <tr><td><code>StartDateTime</code></td><td>Start date time</td><td>datetime</td></tr>
 <tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>

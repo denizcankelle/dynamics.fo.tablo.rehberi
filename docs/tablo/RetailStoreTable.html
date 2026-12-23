@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailStoreTable tablosu: Mağazalar | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 RetailStoreTable tablosu: Mağazalar. 13 alanın Türkçe açıklaması ve tipi: taxGroup, closingMethod, cultureName, itemIdOnReceipt, oneStatementPerDay, phone.">
+<meta name="description" content="Dynamics 365 RetailStoreTable tablosu: Mağazalar. 17 alanın Türkçe açıklaması ve tipi: taxGroup, closingMethod, cultureName, itemIdOnReceipt, oneStatementPerDay, openFrom.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailStoreTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailStoreTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailStoreTable.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailStoreTable</code> tablosu</h1>
 <p>Mağazalar. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>createLabelsForZeroPrice</code>, <code>DatabaseName</code>, <code>functionalityProfile</code>, <code>generatesItemLabels</code>, <code>generatesShelfLabels</code>, <code>hideTrainingMode</code>, <code>InventLocationIdForCustomerOrder</code>, <code>inventoryLookup</code>, <code>maximumPostingDifference</code>, <code>maximumTextLengthOnReceipt</code>, <code>maxRoundingAmount</code>, <code>maxRoundingTaxAmount</code>, <code>maxShiftDifferenceAmount</code>, <code>maxTransactionDifferenceAmount</code>, <code>numberOfTopOrBottomLines</code>, <code>OfflineProfile</code>, <code>openFrom</code>, <code>openTo</code>, <code>Password</code>, <code>poItemFilter</code>, <code>removeAddTender</code>, <code>replicationCounter</code>, <code>RetailReqPlanIdSched</code>, <code>RoundingAccountLedgerDimension</code>, <code>roundingTaxAccount</code>, <code>separateStmtPerStaffTerminal</code>, <code>serviceChargePct</code>, <code>serviceChargePrompt</code>, <code>SQLServerName</code>, <code>stmtCalcBatchEndTime</code>, <code>stmtPostAsBusinessDay</code>, <code>StoreNumber</code>, <code>TaxGroupDataAreaId</code>, <code>TaxIdentificationNumber</code>, <code>TaxOverrideGroup</code>, <code>UseCustomerBasedTax</code>, <code>UseDefaultCustAccount</code>, <code>UseDestinationBasedTax</code>, <code>EFTStoreNumber</code>, <code>IsCallCenter</code>, <code>LinkedCallCenter</code>, <code>UseCustomerBasedTaxExemption</code>, <code>IsSpokeChannel</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>createLabelsForZeroPrice</code>, <code>DatabaseName</code>, <code>functionalityProfile</code>, <code>generatesItemLabels</code>, <code>generatesShelfLabels</code>, <code>hideTrainingMode</code>, <code>InventLocationIdForCustomerOrder</code>, <code>inventoryLookup</code>, <code>maximumPostingDifference</code>, <code>maximumTextLengthOnReceipt</code>, <code>maxRoundingAmount</code>, <code>maxRoundingTaxAmount</code>, <code>maxShiftDifferenceAmount</code>, <code>maxTransactionDifferenceAmount</code>, <code>numberOfTopOrBottomLines</code>, <code>OfflineProfile</code>, <code>Password</code>, <code>poItemFilter</code>, <code>removeAddTender</code>, <code>replicationCounter</code>, <code>RetailReqPlanIdSched</code>, <code>RoundingAccountLedgerDimension</code>, <code>roundingTaxAccount</code>, <code>separateStmtPerStaffTerminal</code>, <code>serviceChargePct</code>, <code>serviceChargePrompt</code>, <code>SQLServerName</code>, <code>stmtCalcBatchEndTime</code>, <code>stmtPostAsBusinessDay</code>, <code>TaxGroupDataAreaId</code>, <code>TaxOverrideGroup</code>, <code>UseCustomerBasedTax</code>, <code>UseDefaultCustAccount</code>, <code>UseDestinationBasedTax</code>, <code>EFTStoreNumber</code>, <code>IsCallCenter</code>, <code>LinkedCallCenter</code>, <code>UseCustomerBasedTaxExemption</code>, <code>IsSpokeChannel</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,8 +27,12 @@
 <tr><td><code>cultureName</code></td><td>Dil ve bölge ayarı</td><td>nvarchar</td></tr>
 <tr><td><code>itemIdOnReceipt</code></td><td>Fişteki stok kodu</td><td>int</td></tr>
 <tr><td><code>oneStatementPerDay</code></td><td>Günde tek hesap özeti</td><td>int</td></tr>
+<tr><td><code>openFrom</code></td><td>Açılış saati</td><td>int</td></tr>
+<tr><td><code>openTo</code></td><td>Kapanış saati</td><td>int</td></tr>
 <tr><td><code>phone</code></td><td>Telefon</td><td>nvarchar</td></tr>
 <tr><td><code>statementMethod</code></td><td>Hesap özeti yöntemi</td><td>int</td></tr>
+<tr><td><code>StoreNumber</code></td><td>Mağaza numarası</td><td>nvarchar</td></tr>
+<tr><td><code>TaxIdentificationNumber</code></td><td>Vergi kimlik numarası (mağaza)</td><td>nvarchar</td></tr>
 <tr><td><code>tenderDeclarationCalculation</code></td><td>Ödeme beyanı hesaplama</td><td>int</td></tr>
 <tr><td><code>UserName</code></td><td>Kullanıcı adı</td><td>nvarchar</td></tr>
 <tr><td><code>layoutId</code></td><td>Yerleşim kimliği</td><td>nvarchar</td></tr>

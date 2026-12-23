@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustAgingLegalEntity table: Aging totals by legal entity | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustAgingLegalEntity: Aging totals by legal entity. Descriptions and types of its 2 fields: DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table CustAgingLegalEntity: Aging totals by legal entity. Descriptions and types of its 10 fields: AmountDueMst, CreditLimitMst, CreditRemainingMst, OpenOrderBalanceMst, PackingSlipBalanceMst, NumOpenInvoices.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustAgingLegalEntity.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustAgingLegalEntity.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustAgingLegalEntity.html">
@@ -18,10 +18,18 @@
 <h1><code>CustAgingLegalEntity</code> table</h1>
 <p>Aging totals by legal entity. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AmountDueMst</code>, <code>CreditLimitMst</code>, <code>CreditRemainingMst</code>, <code>CustAging</code>, <code>DisputedTransactionBalanceMst</code>, <code>DisputedTransactionCount</code>, <code>OpenOrderBalanceMst</code>, <code>PackingSlipBalanceMst</code>, <code>SourceLegalEntity</code>, <code>NumOpenInvoices</code>, <code>LastPaymentDate</code>, <code>LastPaymentAmount</code>, <code>MSTCurrency</code>, <code>AmountDueMstSecondary</code>, <code>MSTSecondaryCurrency</code>, <code>CredManInCreditControl</code>, <code>CredManOldestDebt</code>, <code>CredManOverdueAmount</code></p>
+<p class="not">Fields without a description: <code>CustAging</code>, <code>DisputedTransactionBalanceMst</code>, <code>DisputedTransactionCount</code>, <code>SourceLegalEntity</code>, <code>MSTCurrency</code>, <code>AmountDueMstSecondary</code>, <code>MSTSecondaryCurrency</code>, <code>CredManInCreditControl</code>, <code>CredManOldestDebt</code>, <code>CredManOverdueAmount</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AmountDueMst</code></td><td>Amount due (company currency)</td><td>numeric</td></tr>
+<tr><td><code>CreditLimitMst</code></td><td>Credit limit (company currency)</td><td>numeric</td></tr>
+<tr><td><code>CreditRemainingMst</code></td><td>Remaining credit (company currency)</td><td>numeric</td></tr>
+<tr><td><code>OpenOrderBalanceMst</code></td><td>Open order balance (company currency)</td><td>numeric</td></tr>
+<tr><td><code>PackingSlipBalanceMst</code></td><td>Packing slip balance (company currency)</td><td>numeric</td></tr>
+<tr><td><code>NumOpenInvoices</code></td><td>Number of open invoices</td><td>int</td></tr>
+<tr><td><code>LastPaymentDate</code></td><td>Last payment date</td><td>datetime</td></tr>
+<tr><td><code>LastPaymentAmount</code></td><td>Last payment amount</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

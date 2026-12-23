@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSWaveTable tablosu: Dalgalar | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 WHSWaveTable tablosu: Dalgalar. 9 alanın Türkçe açıklaması ve tipi: Description, InventLocationId, InventSiteId, WaveAttributeCode, WaveId, WaveTemplateName.">
+<meta name="description" content="Dynamics 365 WHSWaveTable tablosu: Dalgalar. 11 alanın Türkçe açıklaması ve tipi: Description, InventLocationId, InventSiteId, ReleasedUTCDateTime, WaveAttributeCode, WaveId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWaveTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSWaveTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSWaveTable.html">
@@ -18,15 +18,17 @@
 <h1><code>WHSWaveTable</code> tablosu</h1>
 <p>Dalgalar. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>DemandWaveId</code>, <code>Execute</code>, <code>ExecutingUTCDateTime</code>, <code>HeldUTCDateTime</code>, <code>ReleasedUTCDateTime</code>, <code>WaveStatus</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>DemandWaveId</code>, <code>Execute</code>, <code>ExecutingUTCDateTime</code>, <code>HeldUTCDateTime</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
+<tr><td><code>ReleasedUTCDateTime</code></td><td>Serbest bırakılma zamanı</td><td>datetime</td></tr>
 <tr><td><code>WaveAttributeCode</code></td><td>Dalga niteliği kodu</td><td>nvarchar</td></tr>
 <tr><td><code>WaveId</code></td><td>Dalga numarası</td><td>nvarchar</td></tr>
+<tr><td><code>WaveStatus</code></td><td>Dalga durumu</td><td>int</td></tr>
 <tr><td><code>WaveTemplateName</code></td><td>Dalga şablonu adı</td><td>nvarchar</td></tr>
 <tr><td><code>WorkBuildId</code></td><td>İş oluşturma kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

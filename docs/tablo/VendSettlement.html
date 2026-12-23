@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendSettlement tablosu: Satıcı hareketlerinin kapatılması | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendSettlement tablosu: Satıcı hareketlerinin kapatılması. 31 alanın Türkçe açıklaması ve tipi: AccountNum, CanBeReversed, CashDiscountLedgerDimension, DefaultDimension, DueDate, EUSalesList.">
+<meta name="description" content="Dynamics 365 VendSettlement tablosu: Satıcı hareketlerinin kapatılması. 32 alanın Türkçe açıklaması ve tipi: AccountNum, CanBeReversed, CashDiscountLedgerDimension, DefaultDimension, DueDate, EUSalesList.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendSettlement.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendSettlement.html">
@@ -18,7 +18,7 @@
 <h1><code>VendSettlement</code> tablosu</h1>
 <p>Satıcı hareketlerinin kapatılması. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>StatusVoucher</code>, <code>VendCashDiscDate</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>SettleTax1099Amount</code>, <code>SettleTax1099StateAmount</code>, <code>StatusVoucher</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -47,6 +47,7 @@
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>TransRecId</code></td><td>Hareketin kaydı</td><td>bigint</td></tr>
 <tr><td><code>UtilizedCashDisc</code></td><td>Kullanılan nakit indirimi</td><td>numeric</td></tr>
+<tr><td><code>VendCashDiscDate</code></td><td>Satıcı iskonto tarihi</td><td>datetime</td></tr>
 <tr><td><code>VendPaymentGroup</code></td><td>Satıcı ödeme grubu</td><td>nvarchar</td></tr>
 <tr><td><code>ClosedDate</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
 <tr><td><code>TransOpen</code></td><td>Açık hareket</td><td>bigint</td></tr>

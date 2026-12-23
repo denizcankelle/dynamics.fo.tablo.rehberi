@@ -124,8 +124,6 @@ Origin of an inventory transaction (document and lot ID)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ItemInventDimId`, `ReferenceCategory`, `ReferenceId`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -134,7 +132,10 @@ Origin of an inventory transaction (document and lot ID)
 |---|---|---|---|
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `ItemId` | nvarchar |  | Item number |
+| `ItemInventDimId` | nvarchar |  | Default dimensions of the item |
 | `Party` | bigint |  | Party (person or organization record) |
+| `ReferenceCategory` | int |  | Reference category (0 sales order, 2 production, 3 purchase order, 4 inventory transaction, 5 inventory adjustment, 6 transfer journal, 7 weighted average closing, 8 production line, 9 BOM line, 10 BOM, 12 project, 13 counting, 15 quarantine order, 20 fixed assets, 21 transfer order shipment) |
+| `ReferenceId` | nvarchar |  | Reference number of the source document |
 | `IsExcludedFromInventoryValue` | int |  | Is excluded from inventory value? |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -335,7 +336,7 @@ Warehouses
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AllowLaborStandards`, `AllowMarkingReservationRemoval`, `BranchNumber`, `ConsolidateShipAtRTW`, `CycleCountAllowPalletMove`, `DecrementLoadLine`, `DefaultKanbanFinishedGoodsLocation`, `DefaultProductionFinishGoodsLocation`, `DefaultShipMaintenanceLoc`, `FSHStore`, `InventLocationIdQuarantine`, `InventLocationLevel`, `InventLocationType`, `PrintBOLBeforeShipConfirm`, `ProdReserveOnlyWhse`, `RBODefaultWMSLocationId`, `RemoveInventBlockingOnStatusChange`, `ReqCalendarId`, `ReqRefill`, `ReserveAtLoadPost`, `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`, `UniqueCheckDigits`, `WHSEnabled`, `WHSRawMaterialPolicy`, `WMSAisleNameActive`, `WMSLevelFormat`, `WMSLevelNameActive`, `WMSlocationIdDefaultIssue`, `WMSPositionFormat`, `WMSPositionNameActive`, `WMSRackFormat`, `WMSRackNameActive`, `WarehouseAutoReleaseReservation`, `DefaultProductionInputLocation`, `DefaultReturnCreditOnlyLocation`, `ReleaseToWarehouseRule`, `AutoUpdateShipment`, `DefaultQualityMaintenanceLocation`, `EnableQualityManagement`, `RejectOrderFulfillment`
+> Fields without a description: `AllowLaborStandards`, `AllowMarkingReservationRemoval`, `ConsolidateShipAtRTW`, `CycleCountAllowPalletMove`, `DecrementLoadLine`, `DefaultKanbanFinishedGoodsLocation`, `DefaultProductionFinishGoodsLocation`, `DefaultShipMaintenanceLoc`, `FSHStore`, `InventLocationLevel`, `PrintBOLBeforeShipConfirm`, `ProdReserveOnlyWhse`, `RBODefaultWMSLocationId`, `RemoveInventBlockingOnStatusChange`, `ReqCalendarId`, `ReqRefill`, `ReserveAtLoadPost`, `RetailInventNegFinancial`, `RetailInventNegPhysical`, `RetailWeightEx1`, `RetailWMSLocationIdDefaultReturn`, `UniqueCheckDigits`, `WHSRawMaterialPolicy`, `WMSAisleNameActive`, `WMSLevelFormat`, `WMSLevelNameActive`, `WMSlocationIdDefaultIssue`, `WMSPositionFormat`, `WMSPositionNameActive`, `WMSRackFormat`, `WMSRackNameActive`, `WarehouseAutoReleaseReservation`, `DefaultProductionInputLocation`, `DefaultReturnCreditOnlyLocation`, `ReleaseToWarehouseRule`, `AutoUpdateShipment`, `DefaultQualityMaintenanceLocation`, `EnableQualityManagement`, `RejectOrderFulfillment`
 
 **Primary key:** `RecId`
 
@@ -343,14 +344,18 @@ Warehouses
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BranchNumber` | nvarchar |  | Branch number |
 | `DefaultStatusId` | nvarchar |  | Default status ID |
 | `InventLocationId` | nvarchar |  | Warehouse ID |
+| `InventLocationIdQuarantine` | nvarchar |  | Quarantine warehouse |
 | `InventLocationIdReqMain` | nvarchar |  | Warehouse ID requirement main |
 | `InventLocationIdTransit` | nvarchar |  | Warehouse ID transit |
+| `InventLocationType` | int |  | Warehouse type (default, quarantine, transit) |
 | `InventSiteId` | nvarchar |  | Site ID |
 | `Manual` | int |  | Manual |
 | `Name` | nvarchar |  | Name |
 | `VendAccount` | nvarchar |  | Vendor account |
+| `WHSEnabled` | int |  | Is advanced warehouse management enabled? |
 | `WMSLocationIdDefaultReceipt` | nvarchar |  | Location ID default receipt |
 | `DefaultContainerTypeCode` | nvarchar |  | Default container type code |
 | `WorkProcessingPolicyName` | nvarchar |  | Work processing policy name |
@@ -431,7 +436,7 @@ Inventory closing and value adjustments
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BalanceSheetLedgerDimension`, `BalanceSheetPosting`, `OperationsLedgerDimension`, `OperationsPosting`, `SettleModel`, `SettleTransId`, `SettleType`
+> Fields without a description: `BalanceSheetLedgerDimension`, `BalanceSheetPosting`, `OperationsLedgerDimension`, `OperationsPosting`, `SettleModel`
 
 **Primary key:** `RecId`
 
@@ -449,6 +454,8 @@ Inventory closing and value adjustments
 | `PdsCWSettled` | numeric |  | Catch weight settled |
 | `Posted` | int |  | Posted |
 | `QtySettled` | numeric |  | Quantity settled |
+| `SettleTransId` | nvarchar |  | Settlement ID |
+| `SettleType` | int |  | Settle type |
 | `TransBeginTime` | datetime |  | Transaction begin time |
 | `TransDate` | datetime |  | Transaction date |
 | `TransRecId` | bigint |  | Transaction record reference |
@@ -578,7 +585,7 @@ Inventory journal lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AssetTransType`, `BOMLine`, `Counted`, `InventOnHand`, `InventTransIdFather`, `PdsCopyBatchAttrib`, `PdsCWInventOnHand`, `PdsCWInventQtyCounted`, `ProjUnitID`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `ToInventTransId`, `CountingReasonCode`, `UnitQty`, `EntAssetWorkOrderLine`
+> Fields without a description: `AssetTransType`, `BOMLine`, `InventTransIdFather`, `PdsCopyBatchAttrib`, `PdsCWInventOnHand`, `PdsCWInventQtyCounted`, `ProjUnitID`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `CountingReasonCode`, `UnitQty`, `EntAssetWorkOrderLine`
 
 **Primary key:** `RecId`
 
@@ -592,8 +599,10 @@ Inventory journal lines
 | `CostAmount` | numeric |  | Cost amount |
 | `CostMarkup` | numeric |  | Cost markup |
 | `CostPrice` | numeric |  | Cost price |
+| `Counted` | numeric |  | Counted quantity |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
+| `InventOnHand` | numeric |  | On-hand quantity |
 | `InventRefId` | nvarchar |  | Inventory reference ID |
 | `InventRefTransId` | nvarchar |  | Reference lot ID |
 | `InventRefType` | int |  | Inventory reference type |
@@ -621,6 +630,7 @@ Inventory journal lines
 | `ReqPOId` | nvarchar |  | Requirement PO ID |
 | `SalesAmount` | numeric |  | Sales amount |
 | `ToInventDimId` | nvarchar |  | To inventory dim ID |
+| `ToInventTransId` | nvarchar |  | To lot ID |
 | `TransDate` | datetime |  | Transaction date |
 | `Voucher` | nvarchar |  | Voucher number |
 | `Worker` | bigint |  | Worker |
@@ -687,7 +697,7 @@ Transfer order header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `TransferStatus`
+> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`
 
 **Primary key:** `RecId`
 
@@ -720,6 +730,7 @@ Transfer order header
 | `ToPostalAddress` | bigint |  | To postal address |
 | `TransactionCode` | nvarchar |  | Transaction code |
 | `TransferId` | nvarchar |  | Transfer ID |
+| `TransferStatus` | int |  | Transfer status (0 created, 1 shipped, 2 received) |
 | `Transport` | nvarchar |  | Transport |
 | `TransportationDocument` | bigint |  | Transportation document |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -741,7 +752,7 @@ Transfer order lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `IntrastatCommodity`, `InventTransIdReceive`, `InventTransIdScrap`, `InventTransIdTransitFrom`, `InventTransIdTransitTo`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `QtyReceiveNow`, `QtyRemainReceive`, `QtyRemainShip`, `QtyShipNow`, `QtyTransfer`, `RemainStatus`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`, `Intracode`
+> Fields without a description: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `CombinedTransferOrderLineDelivery`, `HHTHandheldUserId`, `HHTTransDate`, `HHTTransTime`, `IntrastatCommodity`, `InventTransIdScrap`, `PdsCWQtyReceiveNow`, `PdsCWQtyRemainReceive`, `PdsCWQtyRemainShip`, `PdsCWQtyShipNow`, `PdsCWQtyTransfer`, `RetailAreaId`, `RetailInfocodeIdEx2`, `RetailInformationSubcodeIdEx2`, `DimensionDefaultShipFrom`, `DimensionDefaultShipTo`, `Intracode`
 
 **Primary key:** `RecId`
 
@@ -754,6 +765,9 @@ Transfer order lines
 | `DeliveryDateControlType` | int |  | Delivery date control type |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
+| `InventTransIdReceive` | nvarchar |  | Receipt lot ID |
+| `InventTransIdTransitFrom` | nvarchar |  | Transit issue lot ID |
+| `InventTransIdTransitTo` | nvarchar |  | Transit receipt lot ID |
 | `ItemId` | nvarchar |  | Item number |
 | `LineNum` | numeric |  | Line number |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
@@ -766,9 +780,15 @@ Transfer order lines
 | `PdsOverrideFEFO` | int |  | Override FEFO |
 | `Port` | nvarchar |  | Port |
 | `QtyReceived` | numeric |  | Quantity received |
+| `QtyReceiveNow` | numeric |  | Quantity to receive now |
+| `QtyRemainReceive` | numeric |  | Quantity remaining to receive |
+| `QtyRemainShip` | numeric |  | Quantity remaining to ship |
 | `QtyScrapped` | numeric |  | Quantity scrapped |
+| `QtyShipNow` | numeric |  | Quantity to ship now |
 | `QtyShipped` | numeric |  | Quantity shipped |
+| `QtyTransfer` | numeric |  | Quantity transfer |
 | `ReceiveDate` | datetime |  | Receive date |
+| `RemainStatus` | int |  | Remaining status |
 | `RetailReplenishRefRecId` | bigint |  | Retail replenish record reference |
 | `RetailReplenishRefTableId` | int |  | Retail replenish reference table ID |
 | `ShipDate` | datetime |  | Ship date |
@@ -1158,7 +1178,7 @@ Nonconformance records
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InventNonConformanceApproval`, `InventNonConformanceType`, `InventTestInfoStat`, `InventTestInfoStatRef`, `InventTestProblemTypeId`, `InventTestQuarantineType`, `NonConformanceDate`, `PdsCWTestDefectQty`, `QuarantineZoneId`, `Rush`, `TestDefectQty`, `TestResponsibleWorker`
+> Fields without a description: `InventNonConformanceApproval`, `InventTestInfoStat`, `InventTestInfoStatRef`, `InventTestProblemTypeId`, `InventTestQuarantineType`, `PdsCWTestDefectQty`, `QuarantineZoneId`, `Rush`, `TestResponsibleWorker`
 
 **Primary key:** `RecId`
 
@@ -1171,10 +1191,13 @@ Nonconformance records
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventNonConformanceID` | nvarchar |  | Inventory non conformance ID |
+| `InventNonConformanceType` | int |  | Inventory non conformance type |
 | `InventRefId` | nvarchar |  | Inventory reference ID |
 | `InventTransIdRef` | nvarchar |  | Lot ID reference |
 | `InventTransType` | int |  | Inventory transaction type |
 | `ItemId` | nvarchar |  | Item number |
+| `NonConformanceDate` | datetime |  | Non conformance date |
+| `TestDefectQty` | numeric |  | Defect quantity |
 | `UnitId` | nvarchar |  | Unit ID |
 | `VendAccount` | nvarchar |  | Vendor account |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1196,7 +1219,7 @@ Quality order header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BlockingQty`, `CompleteBlocking`, `OrderStatus`, `PdsCWBlockingQty`, `ReferenceType`, `RouteOprId`, `ValidatedByWorker`, `ValidatedDateTime`
+> Fields without a description: `BlockingQty`, `CompleteBlocking`, `PdsCWBlockingQty`, `RouteOprId`
 
 **Primary key:** `RecId`
 
@@ -1216,6 +1239,7 @@ Quality order header
 | `ItemName` | nvarchar |  | Item name |
 | `ItemSamplingId` | nvarchar |  | Item sampling ID |
 | `OprNum` | int |  | Operation number |
+| `OrderStatus` | int |  | Quality order status |
 | `PassedInventStatusId` | nvarchar |  | Passed inventory status ID |
 | `PdsCWQty` | numeric |  | Catch weight quantity |
 | `PdsFailedQualityDispositionCode` | nvarchar |  | Failed quality disposition code |
@@ -1225,10 +1249,13 @@ Quality order header
 | `Qty` | numeric |  | Quantity |
 | `QualityOrderId` | nvarchar |  | Quality order ID |
 | `QuarantineOnFailure` | int |  | Quarantine on failure |
+| `ReferenceType` | int |  | Type of source document |
 | `RouteId` | nvarchar |  | Route ID |
 | `TestDestructive` | int |  | Test destructive |
 | `TestGroupId` | nvarchar |  | Test group ID |
 | `UpdateInventStatus` | int |  | Update inventory status |
+| `ValidatedByWorker` | bigint |  | Validated by |
+| `ValidatedDateTime` | datetime |  | Validated date and time |
 | `WrkCtrId` | nvarchar |  | Resource ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1291,7 +1318,7 @@ Results of quality tests
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TestResultQuantity`, `TestResultValueOutcome`, `TestResultValueReal`
+> Fields without a description: `TestResultValueOutcome`
 
 **Primary key:** `RecId`
 
@@ -1305,6 +1332,8 @@ Results of quality tests
 | `QualityOrderId` | nvarchar |  | Quality order ID |
 | `TestId` | nvarchar |  | Test ID |
 | `TestResult` | int |  | Test result |
+| `TestResultQuantity` | numeric |  | Test result quantity |
+| `TestResultValueReal` | numeric |  | Test result value |
 | `TestSequence` | int |  | Test sequence |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1321,8 +1350,6 @@ Quality tests
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TestType`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1332,6 +1359,7 @@ Quality tests
 | `Description` | nvarchar |  | Description |
 | `TestId` | nvarchar |  | Test ID |
 | `TestInstrumentId` | nvarchar |  | Test instrument ID |
+| `TestType` | int |  | Test type |
 | `TestUnitId` | nvarchar |  | Test unit ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

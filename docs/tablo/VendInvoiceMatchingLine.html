@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendInvoiceMatchingLine tablosu: Fatura eşleştirme sonucunun satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendInvoiceMatchingLine tablosu: Fatura eşleştirme sonucunun satırları. 8 alanın Türkçe açıklaması ve tipi: ExpectedMarkup, ExtendedPriceToleranceAmount, ExtendedPriceTolerancePercentage, MatchingPolicy, RefRecId, RefTableId.">
+<meta name="description" content="Dynamics 365 VendInvoiceMatchingLine tablosu: Fatura eşleştirme sonucunun satırları. 11 alanın Türkçe açıklaması ve tipi: ExpectedLineAmount, ExpectedMarkup, ExpectedPrice, ExpectedQty, ExtendedPriceToleranceAmount, ExtendedPriceTolerancePercentage.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceMatchingLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceMatchingLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceMatchingLine.html">
@@ -18,11 +18,14 @@
 <h1><code>VendInvoiceMatchingLine</code> tablosu</h1>
 <p>Fatura eşleştirme sonucunun satırları. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExpectedCurrencyCode</code>, <code>ExpectedLineAmount</code>, <code>ExpectedLineDisc</code>, <code>ExpectedLinePercent</code>, <code>ExpectedMultiLnDisc</code>, <code>ExpectedMultiLnPercent</code>, <code>ExpectedPrice</code>, <code>ExpectedPriceUnit</code>, <code>ExpectedQty</code>, <code>ExtendedPriceVarianceAmount</code>, <code>ExtendedPriceVarianceAmountMST</code>, <code>PriceTolerancePercentage</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ExpectedCurrencyCode</code>, <code>ExpectedLineDisc</code>, <code>ExpectedLinePercent</code>, <code>ExpectedMultiLnDisc</code>, <code>ExpectedMultiLnPercent</code>, <code>ExpectedPriceUnit</code>, <code>ExtendedPriceVarianceAmount</code>, <code>ExtendedPriceVarianceAmountMST</code>, <code>PriceTolerancePercentage</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ExpectedLineAmount</code></td><td>Beklenen satır tutarı</td><td>numeric</td></tr>
 <tr><td><code>ExpectedMarkup</code></td><td>Beklenen masraf</td><td>numeric</td></tr>
+<tr><td><code>ExpectedPrice</code></td><td>Beklenen fiyat</td><td>numeric</td></tr>
+<tr><td><code>ExpectedQty</code></td><td>Beklenen miktar</td><td>numeric</td></tr>
 <tr><td><code>ExtendedPriceToleranceAmount</code></td><td>Toplam fiyat toleransı tutarı</td><td>numeric</td></tr>
 <tr><td><code>ExtendedPriceTolerancePercentage</code></td><td>Toplam fiyat toleransı yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>MatchingPolicy</code></td><td>Eşleştirme ilkesi</td><td>int</td></tr>

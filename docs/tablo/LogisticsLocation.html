@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LogisticsLocation tablosu: Konum (adres ve iletişim) kayıtları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 LogisticsLocation tablosu: Konum (adres ve iletişim) kayıtları. 5 alanın Türkçe açıklaması ve tipi: Description, DunsNumberRecId, IsPostalAddress, LocationId, RecId.">
+<meta name="description" content="Dynamics 365 LogisticsLocation tablosu: Konum (adres ve iletişim) kayıtları. 6 alanın Türkçe açıklaması ve tipi: Description, DunsNumberRecId, IsPostalAddress, LocationId, ParentLocation, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsLocation.html">
@@ -18,7 +18,6 @@
 <h1><code>LogisticsLocation</code> tablosu</h1>
 <p>Konum (adres ve iletişim) kayıtları. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ParentLocation</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,6 +25,7 @@
 <tr><td><code>DunsNumberRecId</code></td><td>DUNS numarası kaydı</td><td>bigint</td></tr>
 <tr><td><code>IsPostalAddress</code></td><td>Posta adresi mi?</td><td>int</td></tr>
 <tr><td><code>LocationId</code></td><td>Konum kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ParentLocation</code></td><td>Üst konum</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>

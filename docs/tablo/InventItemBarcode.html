@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventItemBarcode tablosu: Stok barkodları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventItemBarcode tablosu: Stok barkodları. 10 alanın Türkçe açıklaması ve tipi: barcodeSetupId, Blocked, description, inventDimId, itemId, qty.">
+<meta name="description" content="Dynamics 365 InventItemBarcode tablosu: Stok barkodları. 13 alanın Türkçe açıklaması ve tipi: barcodeSetupId, Blocked, description, inventDimId, itemBarCode, itemId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventItemBarcode.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventItemBarcode.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventItemBarcode.html">
@@ -18,7 +18,7 @@
 <h1><code>InventItemBarcode</code> tablosu</h1>
 <p>Stok barkodları. Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>itemBarCode</code>, <code>RetailShowForItem</code>, <code>useForInput</code>, <code>useForPrinting</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>RetailShowForItem</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,10 +26,13 @@
 <tr><td><code>Blocked</code></td><td>Bloke durumu</td><td>int</td></tr>
 <tr><td><code>description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>inventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>itemBarCode</code></td><td>Barkod</td><td>nvarchar</td></tr>
 <tr><td><code>itemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>qty</code></td><td>Miktar</td><td>numeric</td></tr>
 <tr><td><code>RetailVariantId</code></td><td>Perakende varyant numarası</td><td>nvarchar</td></tr>
 <tr><td><code>UnitID</code></td><td>Birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>useForInput</code></td><td>Okutmada kullanılır mı?</td><td>int</td></tr>
+<tr><td><code>useForPrinting</code></td><td>Yazdırmada kullanılır mı?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

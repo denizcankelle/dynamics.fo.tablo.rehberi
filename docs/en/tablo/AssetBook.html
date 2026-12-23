@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AssetBook table: Books and depreciation data of an asset | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table AssetBook: Books and depreciation data of an asset. Descriptions and types of its 29 fields: AcquisitionDate, AssetGroup, AssetId, BookId, CheckMaxPercentRB, CustAccount.">
+<meta name="description" content="Dynamics 365 table AssetBook: Books and depreciation data of an asset. Descriptions and types of its 41 fields: AcquisitionDate, AcquisitionMethod, AcquisitionPrice, AssetGroup, AssetId, BookId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetBook.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetBook.html">
@@ -18,11 +18,13 @@
 <h1><code>AssetBook</code> table</h1>
 <p>Books and depreciation data of an asset. Part of the Fixed Assets module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AcquisitionMethod</code>, <code>AcquisitionPrice</code>, <code>AssetFairValue</code>, <code>ConsumptionFactorId</code>, <code>ConsumptionQtyEstimated</code>, <code>ConsumptionUnitId</code>, <code>DepreciationAmountUnit</code>, <code>DisposalDate</code>, <code>LastDepreciationDate</code>, <code>LastDepreciationDateExtraOrd</code>, <code>LifeTimeRest</code>, <code>MaxPercentRB</code>, <code>RBSLFactor</code>, <code>ReplacementDate</code>, <code>ReserveTypeId</code>, <code>RevaluationGroupId</code>, <code>SaleValue</code>, <code>ScrapValue</code>, <code>UsedFromDate</code>, <code>VendInvoiceId</code>, <code>AcquisitionPriceReportingCurrency</code>, <code>ScrapValueReportingCurrency</code>, <code>DepreciationAmountUnitReportingCurrency</code></p>
+<p class="not">Fields without a description: <code>AssetFairValue</code>, <code>ConsumptionFactorId</code>, <code>ConsumptionQtyEstimated</code>, <code>ConsumptionUnitId</code>, <code>DepreciationAmountUnit</code>, <code>LastDepreciationDateExtraOrd</code>, <code>MaxPercentRB</code>, <code>RBSLFactor</code>, <code>ReserveTypeId</code>, <code>ScrapValueReportingCurrency</code>, <code>DepreciationAmountUnitReportingCurrency</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AcquisitionDate</code></td><td>Acquisition date</td><td>datetime</td></tr>
+<tr><td><code>AcquisitionMethod</code></td><td>Acquisition method</td><td>nvarchar</td></tr>
+<tr><td><code>AcquisitionPrice</code></td><td>Acquisition price</td><td>numeric</td></tr>
 <tr><td><code>AssetGroup</code></td><td>Asset group</td><td>nvarchar</td></tr>
 <tr><td><code>AssetId</code></td><td>Asset ID</td><td>nvarchar</td></tr>
 <tr><td><code>BookId</code></td><td>Book ID</td><td>nvarchar</td></tr>
@@ -33,22 +35,32 @@
 <tr><td><code>Depreciation</code></td><td>Depreciation</td><td>int</td></tr>
 <tr><td><code>DepreciationConvention</code></td><td>Depreciation convention</td><td>int</td></tr>
 <tr><td><code>DepreciationStartDate</code></td><td>Depreciation start date</td><td>datetime</td></tr>
+<tr><td><code>DisposalDate</code></td><td>Disposal date</td><td>datetime</td></tr>
 <tr><td><code>ExceedingNetBookValue</code></td><td>Exceeding net book value</td><td>int</td></tr>
 <tr><td><code>IsDisposalSameYear</code></td><td>Is disposal same year?</td><td>int</td></tr>
 <tr><td><code>IsTrueUpDepreciation</code></td><td>Is true up depreciation?</td><td>int</td></tr>
+<tr><td><code>LastDepreciationDate</code></td><td>Last depreciation date</td><td>datetime</td></tr>
 <tr><td><code>LifeTime</code></td><td>Life time</td><td>int</td></tr>
+<tr><td><code>LifeTimeRest</code></td><td>Remaining lifetime (periods)</td><td>numeric</td></tr>
 <tr><td><code>NegativeNetBookValue</code></td><td>Negative net book value</td><td>int</td></tr>
 <tr><td><code>PostingProfile</code></td><td>Posting profile</td><td>nvarchar</td></tr>
 <tr><td><code>PurchId</code></td><td>Purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>ReplacementDate</code></td><td>Replacement date</td><td>datetime</td></tr>
+<tr><td><code>RevaluationGroupId</code></td><td>Revaluation group ID</td><td>nvarchar</td></tr>
+<tr><td><code>SaleValue</code></td><td>Sale value</td><td>numeric</td></tr>
+<tr><td><code>ScrapValue</code></td><td>Scrap value</td><td>numeric</td></tr>
 <tr><td><code>ServiceLife</code></td><td>Service life</td><td>numeric</td></tr>
 <tr><td><code>SortingId</code></td><td>Sorting ID</td><td>nvarchar</td></tr>
 <tr><td><code>SortingId2</code></td><td>Sorting ID 2</td><td>nvarchar</td></tr>
 <tr><td><code>SortingId3</code></td><td>Sorting ID 3</td><td>nvarchar</td></tr>
 <tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>
+<tr><td><code>UsedFromDate</code></td><td>Used from date</td><td>datetime</td></tr>
 <tr><td><code>VendAccount</code></td><td>Vendor account</td><td>nvarchar</td></tr>
+<tr><td><code>VendInvoiceId</code></td><td>Vendor invoice number</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationProfile</code></td><td>Depreciation profile</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationAltProfile</code></td><td>Depreciation alt profile</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationExtProfile</code></td><td>Depreciation ext profile</td><td>nvarchar</td></tr>
+<tr><td><code>AcquisitionPriceReportingCurrency</code></td><td>Acquisition price (reporting currency)</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

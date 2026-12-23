@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SourceDocumentLine table: Source document line | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SourceDocumentLine: Source document line. Descriptions and types of its 7 fields: AccountingStatus, ExchangeRateDate, SourceDocumentHeader, SourceRelationType, TypeEnumName, TypeEnumValue.">
+<meta name="description" content="Dynamics 365 table SourceDocumentLine: Source document line. Descriptions and types of its 8 fields: AccountingStatus, ExchangeRateDate, ParentSourceDocumentLine, SourceDocumentHeader, SourceRelationType, TypeEnumName.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SourceDocumentLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SourceDocumentLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SourceDocumentLine.html">
@@ -18,12 +18,13 @@
 <h1><code>SourceDocumentLine</code> table</h1>
 <p>Source document line. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>IsFinal</code>, <code>ParentSourceDocumentLine</code>, <code>StateContainer</code>, <code>TermQuantity</code>, <code>DraftVersion</code></p>
+<p class="not">Fields without a description: <code>IsFinal</code>, <code>StateContainer</code>, <code>TermQuantity</code>, <code>DraftVersion</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountingStatus</code></td><td>Accounting status</td><td>int</td></tr>
 <tr><td><code>ExchangeRateDate</code></td><td>Exchange rate date</td><td>datetime</td></tr>
+<tr><td><code>ParentSourceDocumentLine</code></td><td>Parent source document line</td><td>bigint</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Source document header</td><td>bigint</td></tr>
 <tr><td><code>SourceRelationType</code></td><td>Source relation type</td><td>int</td></tr>
 <tr><td><code>TypeEnumName</code></td><td>Type enum name</td><td>nvarchar</td></tr>

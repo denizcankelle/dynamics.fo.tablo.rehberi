@@ -710,7 +710,7 @@ Purchase requisition header
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `CompanyInfoDefault`, `HoldExplanation`, `OnHold`, `PurchReqName`, `PurchReqType`, `SubmittedBy`, `SubmittedDateTime`
+> Fields without a description: `CompanyInfoDefault`, `HoldExplanation`
 
 **Primary key:** `RecId`
 
@@ -721,14 +721,19 @@ Purchase requisition header
 | `BusinessJustification` | bigint |  | Business justification |
 | `IsModified` | int |  | Is modified? |
 | `IsWorkflowToBeResubmitted` | int |  | Is workflow to be resubmitted? |
+| `OnHold` | int |  | Is it on hold? |
 | `Originator` | bigint |  | Originator |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjIdDataArea` | nvarchar |  | Project ID data area |
 | `PurchReqId` | nvarchar |  | Purchase requirement ID |
+| `PurchReqName` | nvarchar |  | Purchase requisition name |
+| `PurchReqType` | int |  | Purchase requisition type |
 | `RequiredDate` | datetime |  | Required date |
 | `RequisitionPurpose` | int |  | Requisition purpose |
 | `RequisitionStatus` | int |  | Requisition status |
 | `SourceDocumentHeader` | bigint |  | Source document header |
+| `SubmittedBy` | nvarchar |  | Submitted by |
+| `SubmittedDateTime` | datetime |  | Submitted date and time |
 | `TransDate` | datetime |  | Transaction date |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -745,7 +750,7 @@ Purchase requisition lines
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ActivityNumberDataArea`, `AssetGroupDataArea`, `AssetRuleQualifierOption`, `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`, `Attention`, `InventDimIdDataArea`, `InventLocationIdDataArea`, `IsPreEncumbranceRequired`, `IsPrepayment`, `IsPurchaseOrderGenerationManual`, `IsSaved`, `ItemIdDataArea`, `ItemIdNonCatalog`, `LineComplete`, `LineRefId`, `PrePaymentDetails`, `PriceDiscountTransfer`, `ProjCategoryIdDataArea`, `ProjLinePropertyIdDataArea`, `ProjSalesUnitOfMeasure`, `ProjTaxGroupIdDataArea`, `ProjTaxItemGroupIdDataArea`, `ProjTransIdDataArea`, `PurchAgreement`, `PurchIdDataArea`, `PurchLineCreated`, `PurchReqConsolidationStatus`, `PurchReqTable`, `PurchRFQCaseId`, `PurchRFQCaseIdDataArea`, `PurchUnitOfMeasure`, `ReceivingOperatingUnit`, `Requisitioner`, `RFQRequirement`, `TaxGroupDataArea`, `TaxItemGroupDataArea`, `VendAccountDataArea`, `VendQuoteNumber`, `IsPriceDiscCalculated`, `PurchSupplierAuxId`
+> Fields without a description: `ActivityNumberDataArea`, `AssetGroupDataArea`, `AssetRuleQualifierOption`, `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`, `Attention`, `InventDimIdDataArea`, `InventLocationIdDataArea`, `IsPreEncumbranceRequired`, `IsPrepayment`, `IsPurchaseOrderGenerationManual`, `IsSaved`, `ItemIdDataArea`, `ItemIdNonCatalog`, `LineComplete`, `PrePaymentDetails`, `PriceDiscountTransfer`, `ProjCategoryIdDataArea`, `ProjLinePropertyIdDataArea`, `ProjSalesUnitOfMeasure`, `ProjTaxGroupIdDataArea`, `ProjTaxItemGroupIdDataArea`, `ProjTransIdDataArea`, `PurchAgreement`, `PurchIdDataArea`, `PurchLineCreated`, `PurchRFQCaseId`, `PurchRFQCaseIdDataArea`, `ReceivingOperatingUnit`, `RFQRequirement`, `TaxGroupDataArea`, `TaxItemGroupDataArea`, `VendAccountDataArea`, `VendQuoteNumber`, `IsPriceDiscCalculated`, `PurchSupplierAuxId`
 
 **Primary key:** `RecId`
 
@@ -773,6 +778,7 @@ Purchase requisition lines
 | `LineDisc` | numeric |  | Line discount |
 | `LineNum` | numeric |  | Line number |
 | `LinePercent` | numeric |  | Line percent |
+| `LineRefId` | uniqueidentifier |  | Line reference ID |
 | `LineType` | int |  | Line type |
 | `Name` | nvarchar |  | Name |
 | `PriceUnit` | numeric |  | Price unit |
@@ -790,8 +796,12 @@ Purchase requisition lines
 | `PurchMarkup` | numeric |  | Purchase markup |
 | `PurchPrice` | numeric |  | Purchase price |
 | `PurchQty` | numeric |  | Purchase quantity |
+| `PurchReqConsolidationStatus` | int |  | Requisition consolidation status |
+| `PurchReqTable` | bigint |  | Purchase requisition header |
+| `PurchUnitOfMeasure` | bigint |  | Purchase unit |
 | `ReasonRefRecId` | bigint |  | Reason record reference |
 | `RequiredDate` | datetime |  | Required date |
+| `Requisitioner` | bigint |  | Requester |
 | `RequisitionPurpose` | int |  | Requisition purpose |
 | `RequisitionStatus` | int |  | Requisition status |
 | `SequenceNumber` | int |  | Sequence number |
@@ -820,6 +830,7 @@ Purchase requisition lines
 | `ProjTaxGroupId` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | matches TaxGroup |
 | `ProjTaxItemGroupId` | [`TaxItemGroupHeading`](07-vergi.md#taxitemgroupheading) | matches TaxItemGroup |
 | `PurchId` | [`PurchTable`](#purchtable) | matches PurchId |
+| `PurchReqTable` | [`PurchReqTable`](#purchreqtable) | matches RecId |
 | `SourceDocumentLine` | [`SourceDocumentLine`](01-genel-muhasebe.md#sourcedocumentline) | matches RecId |
 | `TaxGroup` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | matches TaxGroup |
 | `TaxItemGroup` | [`TaxItemGroupHeading`](07-vergi.md#taxitemgroupheading) | matches TaxItemGroup |
@@ -1003,7 +1014,7 @@ Request for quotation sent to a vendor
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `VendPriceGroupId`, `RFQName`, `SitesPageURL`, `VendReplyDate`, `ReplySubmittedBy`, `IsBidInProgress`
+> Fields without a description: `VendPriceGroupId`, `SitesPageURL`, `ReplySubmittedBy`, `IsBidInProgress`
 
 **Primary key:** `RecId`
 
@@ -1054,6 +1065,7 @@ Request for quotation sent to a vendor
 | `ResponsibleWorkerId` | bigint |  | Responsible worker ID |
 | `RFQCaseId` | nvarchar |  | Request for quotation case ID |
 | `RFQId` | nvarchar |  | Request for quotation ID |
+| `RFQName` | nvarchar |  | Request for quotation name |
 | `RFQType` | int |  | Request for quotation type |
 | `SolicitationType` | bigint |  | Solicitation type |
 | `StatusHigh` | int |  | Status high |
@@ -1063,6 +1075,7 @@ Request for quotation sent to a vendor
 | `ValidityDateStart` | datetime |  | Validity date start |
 | `VATNum` | nvarchar |  | VAT number |
 | `VendAccount` | nvarchar |  | Vendor account |
+| `VendReplyDate` | datetime |  | Vendor reply date |
 | `RequestingDepartment` | nvarchar |  | Requesting department |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

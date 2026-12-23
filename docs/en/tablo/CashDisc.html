@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CashDisc table: Cash discount codes | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CashDisc: Cash discount codes. Descriptions and types of its 6 fields: CashDiscCode, Description, NumOfDays, NumOfMonths, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table CashDisc: Cash discount codes. Descriptions and types of its 10 fields: CashDiscCode, CashDiscCodeNext, Description, NumOfDays, NumOfMonths, PaidLedgerDimension.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CashDisc.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CashDisc.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CashDisc.html">
@@ -18,14 +18,18 @@
 <h1><code>CashDisc</code> table</h1>
 <p>Cash discount codes. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CashDiscCodeNext</code>, <code>DiscMethod</code>, <code>PaidLedgerDimension</code>, <code>Percent</code>, <code>ReceivedLedgerDimension</code></p>
+<p class="not">Fields without a description: <code>DiscMethod</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>CashDiscCode</code></td><td>Cash discount code</td><td>nvarchar</td></tr>
+<tr><td><code>CashDiscCodeNext</code></td><td>Next cash discount code</td><td>nvarchar</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Number of days</td><td>int</td></tr>
 <tr><td><code>NumOfMonths</code></td><td>Number of months</td><td>int</td></tr>
+<tr><td><code>PaidLedgerDimension</code></td><td>Account for discounts given</td><td>bigint</td></tr>
+<tr><td><code>Percent</code></td><td>Percentage</td><td>numeric</td></tr>
+<tr><td><code>ReceivedLedgerDimension</code></td><td>Account for discounts received</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPartyLocation tablosu: Tarafın adres ve iletişim bağlantıları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DirPartyLocation tablosu: Tarafın adres ve iletişim bağlantıları. 6 alanın Türkçe açıklaması ve tipi: IsPostalAddress, IsPrimary, IsPrivate, Location, Party, RecId.">
+<meta name="description" content="Dynamics 365 DirPartyLocation tablosu: Tarafın adres ve iletişim bağlantıları. 10 alanın Türkçe açıklaması ve tipi: IsPostalAddress, IsPrimary, IsPrivate, IsRoleBusiness, IsRoleDelivery, IsRoleHome.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyLocation.html">
@@ -18,13 +18,17 @@
 <h1><code>DirPartyLocation</code> tablosu</h1>
 <p>Tarafın adres ve iletişim bağlantıları. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AttentionToAddressLine</code>, <code>IsLocationOwner</code>, <code>IsPrimaryTaxRegistration</code>, <code>IsRoleBusiness</code>, <code>IsRoleDelivery</code>, <code>IsRoleHome</code>, <code>IsRoleInvoice</code>, <code>PostalAddressRoles</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AttentionToAddressLine</code>, <code>IsLocationOwner</code>, <code>IsPrimaryTaxRegistration</code>, <code>PostalAddressRoles</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>IsPostalAddress</code></td><td>Posta adresi mi?</td><td>int</td></tr>
 <tr><td><code>IsPrimary</code></td><td>Birincil mi?</td><td>int</td></tr>
 <tr><td><code>IsPrivate</code></td><td>Özel mi?</td><td>int</td></tr>
+<tr><td><code>IsRoleBusiness</code></td><td>İş adresi mi?</td><td>int</td></tr>
+<tr><td><code>IsRoleDelivery</code></td><td>Teslimat adresi mi?</td><td>int</td></tr>
+<tr><td><code>IsRoleHome</code></td><td>Ev adresi mi?</td><td>int</td></tr>
+<tr><td><code>IsRoleInvoice</code></td><td>Fatura adresi mi?</td><td>int</td></tr>
 <tr><td><code>Location</code></td><td>Konum</td><td>bigint</td></tr>
 <tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

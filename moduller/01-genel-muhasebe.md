@@ -5,11 +5,11 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`MainAccount`](#mainaccount) | Ana hesaplar (hesap planı) | 31 |
-| [`MainAccountCategory`](#mainaccountcategory) | Ana hesap kategorileri | 5 |
+| [`MainAccountCategory`](#mainaccountcategory) | Ana hesap kategorileri | 7 |
 | [`MainAccountTranslation`](#mainaccounttranslation) | Ana hesap adlarının çevirileri | 4 |
 | [`MainAccountLegalEntity`](#mainaccountlegalentity) | Ana hesabın şirkete özel ayarları | 11 |
 | [`LedgerChartOfAccounts`](#ledgerchartofaccounts) | Hesap planı tanımları | 3 |
-| [`Ledger`](#ledger) | Şirketin defteri: hesap planı, para birimi, mali takvim | 4 |
+| [`Ledger`](#ledger) | Şirketin defteri: hesap planı, para birimi, mali takvim | 12 |
 | [`GeneralJournalEntry`](#generaljournalentry) | Muhasebe fişi başlığı (kaydedilmiş) | 19 |
 | [`GeneralJournalAccountEntry`](#generaljournalaccountentry) | Muhasebe fişi satırları: hesap, tutar, borç veya alacak | 23 |
 | [`GeneralJournalAccountEntryDimension`](#generaljournalaccountentrydimension) | Muhasebe satırının boyut bilgisi | 7 |
@@ -31,7 +31,7 @@
 | [`LedgerClosingSheet`](#ledgerclosingsheet) | Kapanış tablosu başlığı | 10 |
 | [`LedgerClosingTable`](#ledgerclosingtable) | Kapanış tablosunun hesapları | 7 |
 | [`LedgerClosingTrans`](#ledgerclosingtrans) | Kapanış tablosunun hareketleri | 9 |
-| [`LedgerAccrualTable`](#ledgeraccrualtable) | Tahakkuk şemaları | 7 |
+| [`LedgerAccrualTable`](#ledgeraccrualtable) | Tahakkuk şemaları | 9 |
 | [`LedgerAllocationRule`](#ledgerallocationrule) | Muhasebe dağıtım kuralları | 11 |
 | [`LedgerAllocationRuleSource`](#ledgerallocationrulesource) | Dağıtım kuralının kaynağı | 4 |
 | [`LedgerAllocationRuleDestination`](#ledgerallocationruledestination) | Dağıtım kuralının hedefi | 4 |
@@ -49,17 +49,17 @@
 | [`ReasonTableRef`](#reasontableref) | Kayıtlara girilen nedenler | 3 |
 | [`TransactTxt`](#transacttxt) | Hareketlere yazılan varsayılan metinler | 5 |
 | [`SubledgerJournalEntry`](#subledgerjournalentry) | Alt defter fişi başlığı | 14 |
-| [`SubledgerJournalAccountEntry`](#subledgerjournalaccountentry) | Alt defter fişi satırları | 12 |
+| [`SubledgerJournalAccountEntry`](#subledgerjournalaccountentry) | Alt defter fişi satırları | 13 |
 | [`SubledgerVoucherGeneralJournalEntry`](#subledgervouchergeneraljournalentry) | Alt defter fişi ile muhasebe fişi bağlantısı | 5 |
-| [`SubledgerJournalAccountEntryDistribution`](#subledgerjournalaccountentrydistribution) | Alt defter satırının muhasebe dağılımı bağlantısı | 5 |
-| [`AccountingDistribution`](#accountingdistribution) | Belge satırının muhasebe dağılımı | 10 |
+| [`SubledgerJournalAccountEntryDistribution`](#subledgerjournalaccountentrydistribution) | Alt defter satırının muhasebe dağılımı bağlantısı | 6 |
+| [`AccountingDistribution`](#accountingdistribution) | Belge satırının muhasebe dağılımı | 13 |
 | [`AccountingEvent`](#accountingevent) | Muhasebe olayları | 5 |
 | [`SourceDocumentHeader`](#sourcedocumentheader) | Kaynak belge başlığı | 5 |
-| [`SourceDocumentLine`](#sourcedocumentline) | Kaynak belge satırı | 7 |
+| [`SourceDocumentLine`](#sourcedocumentline) | Kaynak belge satırı | 8 |
 | [`JournalizingDefinition`](#journalizingdefinition) | Muhasebeleştirme tanımları | 2 |
 | [`FiscalCalendar`](#fiscalcalendar) | Mali takvimler | 3 |
 | [`FiscalCalendarYear`](#fiscalcalendaryear) | Mali yıl tanımları | 5 |
-| [`FiscalCalendarPeriod`](#fiscalcalendarperiod) | Mali dönemler | 8 |
+| [`FiscalCalendarPeriod`](#fiscalcalendarperiod) | Mali dönemler | 11 |
 | [`LedgerFiscalCalendarPeriod`](#ledgerfiscalcalendarperiod) | Dönemin şirket bazında açık veya kapalı durumu | 4 |
 
 ## MainAccount
@@ -122,15 +122,15 @@ Ana hesap kategorileri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountCategory`, `AccountCategoryDisplayOrder`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AccountCategory` | nvarchar |  | Hesap kategorisi |
 | `AccountCategoryRef` | int |  | Hesap kategorisi |
+| `AccountCategoryDisplayOrder` | int |  | Kategori sırası |
 | `AccountType` | int |  | Hesap türü |
 | `Closed` | int |  | Kapalı |
 | `Description` | nvarchar |  | Açıklama |
@@ -216,7 +216,7 @@ Hesap planı tanımları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountingCurrency`, `BudgetExchangeRateType`, `ChartOfAccounts`, `DefaultExchangeRateType`, `IsBudgetControlEnabled`, `PrimaryForLegalEntity`, `ReportingCurrency`, `ReportingCurrencyExchangeRateType`, `MostRecentYearEndClose`
+> Açıklaması yazılmayan alanlar: `MostRecentYearEndClose`
 
 **Birincil anahtar:** `RecId`
 
@@ -224,16 +224,28 @@ Hesap planı tanımları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AccountingCurrency` | nvarchar |  | Şirket para birimi |
+| `BudgetExchangeRateType` | bigint |  | Bütçe kur türü |
+| `ChartOfAccounts` | bigint |  | Hesap planı |
+| `DefaultExchangeRateType` | bigint |  | Varsayılan kur türü |
 | `Description` | nvarchar |  | Açıklama |
 | `FiscalCalendar` | bigint |  | Mali takvim |
+| `IsBudgetControlEnabled` | int |  | Bütçe denetimi açık mı? |
 | `Name` | nvarchar |  | Ad |
+| `PrimaryForLegalEntity` | bigint |  | Defterin ait olduğu şirket |
+| `ReportingCurrency` | nvarchar |  | Raporlama para birimi |
+| `ReportingCurrencyExchangeRateType` | bigint |  | Raporlama para birimi kur türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 **İlişkiler**
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
+| `AccountingCurrency` | [`Currency`](22-kurulus-adres.md#currency) | CurrencyCode ile eşleşir |
+| `ChartOfAccounts` | [`LedgerChartOfAccounts`](#ledgerchartofaccounts) | RecId ile eşleşir |
 | `FiscalCalendar` | [`FiscalCalendar`](#fiscalcalendar) | RecId ile eşleşir |
+| `PrimaryForLegalEntity` | [`CompanyInfo`](22-kurulus-adres.md#companyinfo) | RecId ile eşleşir |
+| `ReportingCurrency` | [`Currency`](22-kurulus-adres.md#currency) | CurrencyCode ile eşleşir |
 
 ## GeneralJournalEntry
 
@@ -1032,7 +1044,7 @@ Tahakkuk şemaları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AllocateKeyId`, `CreditLedgerDimension`, `DebitLedgerDimension`, `Period`, `PeriodLength`, `PeriodType`, `PostingFreq`, `ValuePosted`, `PostingDate`
+> Açıklaması yazılmayan alanlar: `AllocateKeyId`, `Period`, `PeriodLength`, `PeriodType`, `PostingFreq`, `ValuePosted`, `PostingDate`
 
 **Birincil anahtar:** `RecId`
 
@@ -1040,6 +1052,8 @@ Tahakkuk şemaları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `CreditLedgerDimension` | bigint |  | Alacak hesabı (dağıtım) |
+| `DebitLedgerDimension` | bigint |  | Borç hesabı (dağıtım) |
 | `Description` | nvarchar |  | Açıklama |
 | `Id` | nvarchar |  | Kimlik |
 | `NumberSequenceTable` | bigint |  | Numara serisi |
@@ -1460,7 +1474,7 @@ Alt defter fişi satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ExchangeRate1`, `ExchangeRate2`, `IsTransferredInDetail`, `OriginalTransferPolicy`, `ReportingExchangeRate1`, `ReportingExchangeRate2`, `Side`, `AccountEntryEventRole`
+> Açıklaması yazılmayan alanlar: `ExchangeRate1`, `ExchangeRate2`, `IsTransferredInDetail`, `OriginalTransferPolicy`, `ReportingExchangeRate1`, `ReportingExchangeRate2`, `AccountEntryEventRole`
 
 **Birincil anahtar:** `RecId`
 
@@ -1475,6 +1489,7 @@ Alt defter fişi satırları
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `PostingType` | int |  | Kayıt türü |
 | `ReportingCurrencyAmount` | numeric |  | Raporlama para birimi tutarı |
+| `Side` | int |  | Borç mu alacak mı? (alt defter) |
 | `SubledgerJournalEntry` | bigint |  | Alt defter fişi |
 | `TransactionCurrency` | nvarchar |  | İşlem para birimi |
 | `TransactionCurrencyAmount` | numeric |  | İşlem para birimiyle tutarı |
@@ -1520,8 +1535,6 @@ Alt defter satırının muhasebe dağılımı bağlantısı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountingDistribution`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1529,6 +1542,7 @@ Alt defter satırının muhasebe dağılımı bağlantısı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AccountingCurrencyAmount` | numeric |  | Şirket para birimiyle tutar |
+| `AccountingDistribution` | bigint |  | Muhasebe dağıtımı |
 | `ParentDistribution` | bigint |  | Üst muhasebe dağılımı |
 | `ReportingCurrencyAmount` | numeric |  | Raporlama para birimi tutarı |
 | `SubledgerJournalAccountEntry` | bigint |  | Alt defter satırı |
@@ -1538,6 +1552,7 @@ Alt defter satırının muhasebe dağılımı bağlantısı
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
+| `AccountingDistribution` | [`AccountingDistribution`](#accountingdistribution) | RecId ile eşleşir |
 | `SubledgerJournalAccountEntry` | [`SubledgerJournalAccountEntry`](#subledgerjournalaccountentry) | RecId ile eşleşir |
 
 ## AccountingDistribution
@@ -1546,7 +1561,7 @@ Belge satırının muhasebe dağılımı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountingLegalEntity`, `AmountSource`, `FinalizeAccountingEvent`, `MonetaryAmount`, `Number`, `ReferenceDistribution`, `ReferenceRole`
+> Açıklaması yazılmayan alanlar: `FinalizeAccountingEvent`, `Number`, `ReferenceDistribution`, `ReferenceRole`
 
 **Birincil anahtar:** `RecId`
 
@@ -1556,8 +1571,11 @@ Belge satırının muhasebe dağılımı
 |---|---|---|---|
 | `AccountingDate` | datetime |  | Muhasebe tarihi |
 | `AccountingEvent` | bigint |  | Muhasebe olayı |
+| `AccountingLegalEntity` | bigint |  | Muhasebeleşen şirket |
 | `AllocationFactor` | numeric |  | Dağıtım katsayısı |
+| `AmountSource` | int |  | Tutarın kaynağı |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
+| `MonetaryAmount` | int |  | Dağıtım türü |
 | `ParentDistribution` | bigint |  | Üst muhasebe dağılımı |
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
@@ -1625,7 +1643,7 @@ Kaynak belge satırı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `IsFinal`, `ParentSourceDocumentLine`, `StateContainer`, `TermQuantity`, `DraftVersion`
+> Açıklaması yazılmayan alanlar: `IsFinal`, `StateContainer`, `TermQuantity`, `DraftVersion`
 
 **Birincil anahtar:** `RecId`
 
@@ -1635,6 +1653,7 @@ Kaynak belge satırı
 |---|---|---|---|
 | `AccountingStatus` | int |  | Muhasebe durumu |
 | `ExchangeRateDate` | datetime |  | Kur tarihi |
+| `ParentSourceDocumentLine` | bigint |  | Üst kaynak belge satırı |
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
 | `SourceRelationType` | int |  | Kaynak ilişki türü |
 | `TypeEnumName` | nvarchar |  | Seçenek listesi (enum) adı |
@@ -1710,8 +1729,6 @@ Mali dönemler
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `Month`, `Quarter`, `ShortName`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1722,7 +1739,10 @@ Mali dönemler
 | `EndDate` | datetime |  | Bitiş tarihi |
 | `FiscalCalendar` | bigint |  | Mali takvim |
 | `FiscalCalendarYear` | bigint |  | Mali yıl |
+| `Month` | int |  | Ay |
 | `Name` | nvarchar |  | Ad |
+| `Quarter` | int |  | Çeyrek |
+| `ShortName` | nvarchar |  | Kısa ad |
 | `StartDate` | datetime |  | Başlangıç tarihi |
 | `Type` | int |  | Tür |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
