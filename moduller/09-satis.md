@@ -4,22 +4,22 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`SalesTable`](#salestable) | Satış siparişi başlığı | 144 |
-| [`SalesLine`](#salesline) | Satış siparişi satırları | 164 |
-| [`SalesQuotationTable`](#salesquotationtable) | Satış teklifi başlığı | 88 |
-| [`SalesQuotationLine`](#salesquotationline) | Satış teklifi satırları | 98 |
+| [`SalesTable`](#salestable) | Satış siparişi başlığı | 159 |
+| [`SalesLine`](#salesline) | Satış siparişi satırları | 183 |
+| [`SalesQuotationTable`](#salesquotationtable) | Satış teklifi başlığı | 98 |
+| [`SalesQuotationLine`](#salesquotationline) | Satış teklifi satırları | 108 |
 | [`CustQuotationJour`](#custquotationjour) | Gönderilen teklif belgeleri | 49 |
-| [`CustQuotationTrans`](#custquotationtrans) | Gönderilen teklifin satırları | 57 |
+| [`CustQuotationTrans`](#custquotationtrans) | Gönderilen teklifin satırları | 58 |
 | [`CustConfirmJour`](#custconfirmjour) | Sipariş onay belgeleri | 39 |
 | [`CustConfirmTrans`](#custconfirmtrans) | Sipariş onayının satırları | 39 |
-| [`CustPackingSlipJour`](#custpackingslipjour) | Satış irsaliyesi başlığı | 53 |
-| [`CustPackingSlipTrans`](#custpackingsliptrans) | Satış irsaliyesi satırları | 50 |
+| [`CustPackingSlipJour`](#custpackingslipjour) | Satış irsaliyesi başlığı | 62 |
+| [`CustPackingSlipTrans`](#custpackingsliptrans) | Satış irsaliyesi satırları | 56 |
 | [`CustPackingSlipSalesLink`](#custpackingslipsaleslink) | İrsaliye ile satış siparişi bağlantısı | 13 |
 | [`SalesParmTable`](#salesparmtable) | Sipariş kaydetme işleminin başlıkları | 39 |
 | [`SalesParmLine`](#salesparmline) | Sipariş kaydetme işleminin satırları | 36 |
 | [`SalesPool`](#salespool) | Sipariş havuzları | 4 |
 | [`SalesOrigin`](#salesorigin) | Sipariş kaynakları | 3 |
-| [`SalesParameters`](#salesparameters) | Satış parametreleri | 32 |
+| [`SalesParameters`](#salesparameters) | Satış parametreleri | 39 |
 | [`SalesAgreementHeader`](#salesagreementheader) | Satış sözleşmesi başlığı | 2 |
 | [`SalesCarrier`](#salescarrier) | Taşıyıcılar | 3 |
 | [`SalesBasket`](#salesbasket) | Satış sepeti | 23 |
@@ -27,7 +27,7 @@
 | [`ReturnReasonCode`](#returnreasoncode) | İade nedeni kodları | 3 |
 | [`ReturnDispositionCode`](#returndispositioncode) | İade değerlendirme kodları | 3 |
 | [`DlvMode`](#dlvmode) | Teslimat şekilleri | 10 |
-| [`DlvTerm`](#dlvterm) | Teslim koşulları | 4 |
+| [`DlvTerm`](#dlvterm) | Teslim koşulları | 5 |
 | [`DlvReason`](#dlvreason) | Teslimat nedenleri | 4 |
 | [`CommissionSalesGroup`](#commissionsalesgroup) | Komisyon satış grupları | 4 |
 | [`CommissionSalesRep`](#commissionsalesrep) | Komisyon alan satış temsilcileri | 5 |
@@ -42,7 +42,7 @@ Satış siparişi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `PdsRebateProgramTMAGroup`, `ASOHOrderClass`, `CredManExcludeSalesOrder`, `CredManReleasedFromCreditControl`, `CredManRejected`, `CredManInCreditControl`, `DOMIterations`, `DOMProcessed`, `DOMProcessedDateTime`, `DOMIgnore`, `DOMExceptionType`, `RevRecFollowOriginalPricingMethod`, `RevRecLatestReverseJournal`, `RevRecMultipleSOReallocation`
+> Açıklaması yazılmayan alanlar: `EInvoiceLineSpec`
 
 **Birincil anahtar:** `RecId`
 
@@ -88,6 +88,7 @@ Satış siparişi başlığı
 | `DlvReason` | nvarchar |  | Teslim nedeni |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
 | `DocumentStatus` | int |  | Belge aşaması |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `Email` | nvarchar |  | E-posta |
 | `EndDisc` | nvarchar |  | Fatura altı indirim |
 | `EnterpriseNumber` | nvarchar |  | Kurum numarası |
@@ -128,6 +129,7 @@ Satış siparişi başlığı
 | `PaymSpec` | nvarchar |  | Ödeme belirtimi |
 | `PdsBatchAttribAutoRes` | int |  | Parti niteliğine göre otomatik rezervasyon |
 | `PdsCustRebateGroupId` | nvarchar |  | Müşteri ciro primi grubu |
+| `PdsRebateProgramTMAGroup` | nvarchar |  | Ciro primi programı grubu |
 | `Port` | nvarchar |  | Liman |
 | `PostingProfile` | nvarchar |  | Kayıt profili |
 | `PriceGroupId` | nvarchar |  | Fiyat grubu kodu |
@@ -188,9 +190,22 @@ Satış siparişi başlığı
 | `AccountingDistributionTemplate` | bigint |  | Muhasebe dağılımı şablonu |
 | `FundingSource` | bigint |  | Finansman kaynağı |
 | `ReportingCurrencyFixedExchRate` | numeric |  | Sabit raporlama kuru |
+| `ASOHOrderClass` | nvarchar |  | Sipariş sınıfı |
+| `CredManExcludeSalesOrder` | int |  | Sipariş kredi kontrolü dışında mı? |
+| `CredManReleasedFromCreditControl` | int |  | Sipariş kredi kontrolünden çıkarıldı mı? |
+| `CredManRejected` | int |  | Kredi nedeniyle reddedildi mi? |
 | `CredManId` | nvarchar |  | Kredi yönetimi kimliği |
+| `CredManInCreditControl` | int |  | Kredi kontrolünde bekliyor mu? |
+| `DOMIterations` | int |  | Dağıtık sipariş yönetimi: deneme sayısı |
+| `DOMProcessed` | int |  | Dağıtık sipariş yönetimi: işlendi mi? |
+| `DOMProcessedDateTime` | datetime |  | Dağıtık sipariş yönetimi: işlenme zamanı |
+| `DOMIgnore` | int |  | Dağıtık sipariş yönetimi dışında mı? |
+| `DOMExceptionType` | int |  | Dağıtık sipariş yönetimi: istisna türü |
+| `RevRecFollowOriginalPricingMethod` | int |  | Gelir dağıtımında ilk fiyatlama yöntemi mi kullanılsın? |
 | `RevRecContractEndDate` | datetime |  | Gelir sözleşmesi bitiş tarihi |
 | `RevRecContractStartDate` | datetime |  | Gelir sözleşmesi başlangıç tarihi |
+| `RevRecLatestReverseJournal` | bigint |  | Son gelir düzeltme günlüğü |
+| `RevRecMultipleSOReallocation` | int |  | Birden çok siparişte gelir yeniden dağıtımı |
 | `RevRecReallocationId` | nvarchar |  | Gelir yeniden dağıtım kimliği |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -235,8 +250,6 @@ Satış siparişi satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EInvoiceAccountCode`, `PSAContractLineNum`, `IntrastatCommodity`, `SkipDefaultingSourcingVendor`, `SkipIntercompanyPurchOrderAccountingDistribution`, `BillSchProrate`, `BillSchIsActualDate`, `BillSchPercent`, `BillSchFrequency`, `BillSchRenewable`, `BillSchRenewalDate`, `BillSchNumberOfInstallments`, `DOMIterations`, `DOMProcessed`, `DOMProcessedDateTime`, `DOMRecVersion`, `DOMIgnore`, `DOMExceptionType`, `BillSchRevRecArrears`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -267,6 +280,7 @@ Satış siparişi satırları
 | `DeliveryType` | int |  | Teslimat türü |
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
+| `EInvoiceAccountCode` | nvarchar |  | e-Fatura muhasebe hesap kodu |
 | `ExpectedRetQty` | numeric |  | Beklenen iade miktarı |
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
 | `InterCompanyInventTransId` | nvarchar |  | Karşı şirketteki lot kimliği |
@@ -314,6 +328,7 @@ Satış siparişi satırları
 | `ProjId` | nvarchar |  | Proje |
 | `ProjLinePropertyId` | nvarchar |  | Proje satır özelliği |
 | `ProjTransId` | nvarchar |  | Proje hareketi numarası |
+| `PSAContractLineNum` | nvarchar |  | Proje sözleşmesi satır numarası |
 | `PSAProjProposalInventQty` | numeric |  | Fatura teklifi stok miktarı |
 | `PSAProjProposalQty` | numeric |  | Fatura teklifi miktarı |
 | `PurchorderFormNum` | nvarchar |  | Satınalma sipariş formu numarası |
@@ -367,6 +382,7 @@ Satış siparişi satırları
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
 | `UnderDeliveryPct` | numeric |  | Eksik teslimat yüzdesi |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigStateId` | nvarchar |  | Çıkış ili kodu |
 | `QuantityErrorCorrectionMethods` | varbinary |  | Miktar hatası düzeltme yöntemleri |
@@ -376,6 +392,8 @@ Satış siparişi satırları
 | `SourcingInventLocationId` | nvarchar |  | Tedarik deposu |
 | `SourcingVendAccount` | nvarchar |  | Tedarik satıcısı |
 | `SourcingOrigin` | int |  | Tedarikin kaynağı |
+| `SkipDefaultingSourcingVendor` | int |  | Kaynak satıcı kendiliğinden atanmasın mı? |
+| `SkipIntercompanyPurchOrderAccountingDistribution` | int |  | Şirketler arası siparişte muhasebe dağıtımı atlansın mı? |
 | `LineCreationSequenceNumber` | int |  | Satır oluşturma sırası |
 | `SyncPurchLine` | int |  | Satınalma satırını eşitle |
 | `SyncIntercompanyPurchLine` | int |  | Karşı şirketteki satınalma satırını eşitle |
@@ -387,6 +405,19 @@ Satış siparişi satırları
 | `McrMarginPercent` | numeric |  | Marj yüzdesi |
 | `McrMarginUpdated` | int |  | Marj güncellendi |
 | `SalesSalesOrderCreationMethod` | int |  | Siparişin oluşturulma biçimi |
+| `BillSchProrate` | int |  | Faturalama planı gün bazında bölünsün mü? |
+| `BillSchIsActualDate` | int |  | Faturalama planında gerçek tarih mi kullanılsın? |
+| `BillSchPercent` | int |  | Faturalama planı yüzdesi |
+| `BillSchFrequency` | int |  | Faturalama sıklığı |
+| `BillSchRenewable` | int |  | Faturalama planı yenilenir mi? |
+| `BillSchRenewalDate` | datetime |  | Faturalama planının yenilenme tarihi |
+| `BillSchNumberOfInstallments` | int |  | Taksit sayısı |
+| `DOMIterations` | int |  | Dağıtık sipariş yönetimi: deneme sayısı |
+| `DOMProcessed` | int |  | Dağıtık sipariş yönetimi: işlendi mi? |
+| `DOMProcessedDateTime` | datetime |  | Dağıtık sipariş yönetimi: işlenme zamanı |
+| `DOMRecVersion` | int |  | Dağıtık sipariş yönetimi: kayıt sürümü |
+| `DOMIgnore` | int |  | Dağıtık sipariş yönetimi dışında mı? |
+| `DOMExceptionType` | int |  | Dağıtık sipariş yönetimi: istisna türü |
 | `RevRecRevenueScheduleID` | nvarchar |  | Gelir planı |
 | `RevRecOccurrences` | int |  | Gelir planı yinelenme sayısı |
 | `RevRecBundle` | int |  | Gelir paketi |
@@ -405,6 +436,7 @@ Satış siparişi satırları
 | `RevRecBundleSalesPrice` | numeric |  | Paket satış fiyatı |
 | `RevRecBundleSalesStatus` | int |  | Paket satış durumu |
 | `RevRecBundleMainParent` | nvarchar |  | Paketin ana satırı |
+| `BillSchRevRecArrears` | int |  | Gelir dönem sonunda mı tahakkuk etsin? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -443,7 +475,7 @@ Satış teklifi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationFollowupActivity`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
+> Açıklaması yazılmayan alanlar: `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `ServiceId`
 
 **Birincil anahtar:** `RecId`
 
@@ -457,6 +489,7 @@ Satış teklifi başlığı
 | `AddressRefTableId` | int |  | Adresin kaynak tablosu |
 | `BankDocumentType` | int |  | Banka belgesi türü |
 | `BusRelAccount` | nvarchar |  | İş ortağı hesabı |
+| `CallListID` | nvarchar |  | Arama listesi |
 | `CampaignId` | nvarchar |  | Kampanya |
 | `CashDisc` | nvarchar |  | Nakit indirimi |
 | `CashDiscPercent` | numeric |  | Nakit indirimi yüzdesi |
@@ -477,6 +510,9 @@ Satış teklifi başlığı
 | `DlvMode` | nvarchar |  | Teslim şekli |
 | `DlvReason` | nvarchar |  | Teslim nedeni |
 | `DlvTerm` | nvarchar |  | Teslim koşulu |
+| `DocuConclusion` | nvarchar |  | Belge kapanış metni |
+| `DocuIntro` | nvarchar |  | Belge giriş metni |
+| `DocuTitle` | nvarchar |  | Belge başlığı |
 | `Email` | nvarchar |  | E-posta |
 | `EndDisc` | nvarchar |  | Fatura altı indirim |
 | `EnterpriseNumber` | nvarchar |  | Kurum numarası |
@@ -499,6 +535,7 @@ Satış teklifi başlığı
 | `MultiLineDisc` | nvarchar |  | Çok satırlı indirim |
 | `NumberSequenceGroup` | nvarchar |  | Numara serisi grubu |
 | `OpportunityId` | nvarchar |  | Fırsat numarası |
+| `OrigQuotationId` | nvarchar |  | Kaynak teklif numarası |
 | `Payment` | nvarchar |  | Ödeme koşulu |
 | `PaymMode` | nvarchar |  | Ödeme yöntemi |
 | `PaymSpec` | nvarchar |  | Ödeme belirtimi |
@@ -509,7 +546,9 @@ Satış teklifi başlığı
 | `ProjInvoiceProjId` | nvarchar |  | Faturalanan proje sözleşmesi |
 | `PSASchedCalendarId` | nvarchar |  | Plan takvimi |
 | `PSASchedIgnoreCalendar` | int |  | Plan takvimini yok say |
+| `QuotationCategory` | nvarchar |  | Teklif kategorisi |
 | `QuotationExpiryDate` | datetime |  | Teklifin geçerlilik sonu |
+| `QuotationFollowupActivity` | nvarchar |  | Teklif takip aktivitesi |
 | `QuotationFollowUpDate` | datetime |  | Teklif takip tarihi |
 | `QuotationName` | nvarchar |  | Teklif adı |
 | `QuotationStatus` | int |  | Teklif durumu |
@@ -528,10 +567,13 @@ Satış teklifi başlığı
 | `SystemEntryChangePolicy` | bigint |  | Sistem kaydını değiştirme ilkesi |
 | `SystemEntrySource` | int |  | Kaydı oluşturan sistem kaynağı |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
+| `TemplateActive` | int |  | Şablon etkin mi? |
 | `TemplateGroupId` | nvarchar |  | Şablon grubu |
 | `TemplateName` | nvarchar |  | Şablon adı |
 | `Touched` | int |  | Elle değiştirildi (işaret) |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
+| `TransferredToForecast` | int |  | Tahmine aktarıldı mı? |
+| `TransferredToItemReq` | int |  | Malzeme ihtiyacına aktarıldı mı? |
 | `Transport` | nvarchar |  | Taşıma |
 | `URL` | nvarchar |  | Web adresi |
 | `VATNum` | nvarchar |  | Vergi numarası |
@@ -572,8 +614,6 @@ Satış teklifi başlığı
 Satış teklifi satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
-
-> Açıklaması yazılmayan alanlar: `NewSalesPrice`, `NewTotalContributionRatio`, `OrigCostPrice`, `ProjActivity`, `Transferred2Forecast`, `Transferred2ItemReq`, `Transferred2Journal`, `IntrastatCommodity`, `SkipDefaultingCostPrice`, `SkipDefaultingSalesPrice`
 
 **Birincil anahtar:** `RecId`
 
@@ -624,9 +664,12 @@ Satış teklifi satırları
 | `MultiLnDisc` | numeric |  | Çok satırlı indirim tutarı |
 | `MultiLnPercent` | numeric |  | Çok satırlı indirim yüzdesi |
 | `Name` | nvarchar |  | Ad |
+| `NewSalesPrice` | numeric |  | Yeni satış fiyatı |
+| `NewTotalContributionRatio` | numeric |  | Yeni toplam katkı oranı |
 | `OffsetAccountType` | int |  | Karşı hesap türü |
 | `OffsetLedgerDimension` | bigint |  | Karşı hesap ve boyut birleşimi |
 | `OffsetTxt` | nvarchar |  | Karşı hareket metni |
+| `OrigCostPrice` | numeric |  | İlk maliyet fiyatı |
 | `OverDeliveryPct` | numeric |  | Fazla teslimat yüzdesi |
 | `PackingUnit` | nvarchar |  | Paketleme birimi |
 | `PackingUnitQty` | numeric |  | Paketleme birimi miktarı |
@@ -636,6 +679,7 @@ Satış teklifi satırları
 | `Port` | nvarchar |  | Liman |
 | `PriceCalcId` | nvarchar |  | Fiyat hesaplama kimliği |
 | `PriceUnit` | numeric |  | Fiyat birimi |
+| `ProjActivity` | nvarchar |  | Proje aktivitesi |
 | `ProjCategoryId` | nvarchar |  | Proje kategorisi |
 | `ProjDescription` | nvarchar |  | Proje açıklaması |
 | `ProjectResource` | bigint |  | Proje kaynağı |
@@ -669,13 +713,19 @@ Satış teklifi satırları
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `TransDate` | datetime |  | Hareket tarihi |
+| `Transferred2Forecast` | int |  | Tahmine aktarıldı mı? |
+| `Transferred2ItemReq` | int |  | Malzeme ihtiyacına aktarıldı mı? |
+| `Transferred2Journal` | int |  | Günlüğe aktarıldı mı? |
 | `Transport` | nvarchar |  | Taşıma |
 | `UnderDeliveryPct` | numeric |  | Eksik teslimat yüzdesi |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
 | `OrigStateId` | nvarchar |  | Çıkış ili kodu |
 | `LineCreationSequenceNumber` | int |  | Satır oluşturma sırası |
 | `SkipDeliveryScheduleUpdate` | int |  | Teslimat planı güncellemesini atla |
 | `SkipAssignInventTransId` | int |  | Lot atamayı atla |
+| `SkipDefaultingCostPrice` | int |  | Maliyet fiyatı kendiliğinden gelmesin mi? |
+| `SkipDefaultingSalesPrice` | int |  | Satış fiyatı kendiliğinden gelmesin mi? |
 | `QuantityErrorCorrectionMethods` | varbinary |  | Miktar hatası düzeltme yöntemleri |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -790,8 +840,6 @@ Gönderilen teklifin satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `origQuotationId`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -829,6 +877,7 @@ Gönderilen teklifin satırları
 | `Name` | nvarchar |  | Ad |
 | `OffsetAccountType` | int |  | Karşı hesap türü |
 | `OffsetTxt` | nvarchar |  | Karşı hareket metni |
+| `origQuotationId` | nvarchar |  | Kaynak teklif numarası |
 | `OrigSalesId` | nvarchar |  | Asıl satış siparişi |
 | `PdsCWQty` | numeric |  | Miktar (değişken ağırlık) |
 | `PriceUnit` | numeric |  | Fiyat birimi |
@@ -1013,8 +1062,6 @@ Satış irsaliyesi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1023,8 +1070,11 @@ Satış irsaliyesi başlığı
 |---|---|---|---|
 | `OrderAccount` | nvarchar |  | Siparişi veren cari |
 | `BillOfLadingId` | nvarchar |  | Konşimento numarası |
+| `BOLAddress` | nvarchar |  | Taşıma belgesindeki adres |
 | `BOLCarrierName` | nvarchar |  | Konşimentodaki taşıyıcı |
 | `BOLFreightedBy` | int |  | Navlunu ödeyen |
+| `BOLPackageAppearance` | nvarchar |  | Taşıma belgesinde ambalajın görünüşü |
+| `Compiler` | bigint |  | Belgeyi hazırlayan |
 | `ContactPersonId` | nvarchar |  | İlgili kişi kodu |
 | `CustomerRef` | nvarchar |  | Müşteri referansı |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
@@ -1042,6 +1092,7 @@ Satış irsaliyesi başlığı
 | `InterCompanyPosted` | int |  | Şirketler arası kayıt yapıldı |
 | `InterCompanyPurchId` | nvarchar |  | Karşı şirketteki satınalma siparişi |
 | `InternalPackingSlipId` | nvarchar |  | İç irsaliye numarası |
+| `IntrastatDispatch` | nvarchar |  | Intrastat bildirim numarası |
 | `inventLocationId` | nvarchar |  | Depo |
 | `InvoiceAccount` | nvarchar |  | Fatura hesabı (faturanın kesildiği cari) |
 | `InvoicePostalAddress` | bigint |  | Fatura posta adresi |
@@ -1065,8 +1116,13 @@ Satış irsaliyesi başlığı
 | `ShipCarrierAccount` | nvarchar |  | Taşıyıcıdaki hesap |
 | `ShipCarrierBlindShipment` | int |  | Göndereni gizli sevkiyat |
 | `ShipCarrierDeliveryContact` | nvarchar |  | Taşıyıcı teslimat ilgilisi |
+| `ShipCarrierEmail` | nvarchar |  | Taşıyıcının e-postası |
 | `ShipCarrierId` | nvarchar |  | Taşıyıcı |
+| `ShipCarrierPhone` | nvarchar |  | Taşıyıcının telefonu |
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
+| `TransportationDeliveryContractor` | bigint |  | Taşıma işini veren |
+| `TransportationDeliveryLoader` | bigint |  | Yükleyen |
+| `TransportationDeliveryOwner` | bigint |  | Malın sahibi |
 | `TransportationDocument` | bigint |  | Taşıma belgesi |
 | `Volume` | numeric |  | Hacim |
 | `Weight` | numeric |  | Ağırlık |
@@ -1094,8 +1150,6 @@ Satış irsaliyesi satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatDispatchId`, `IntrastatCommodity`, `SalesLineShippingDateConfirmed`, `SalesLineShippingDateRequested`, `StatValueMST`, `ParmLine`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1113,6 +1167,7 @@ Satış irsaliyesi satırları
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
 | `FullyMatched` | int |  | Tamamen eşleşti |
 | `InterCompanyInventTransId` | nvarchar |  | Karşı şirketteki lot kimliği |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat bildirim numarası |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `inventQty` | numeric |  | Stok miktarı |
 | `InventRefId` | nvarchar |  | Referans belge numarası |
@@ -1120,6 +1175,7 @@ Satış irsaliyesi satırları
 | `InventRefType` | int |  | Referans türü |
 | `InventTransId` | nvarchar |  | Lot kimliği (stok hareketi bağlantısı) |
 | `InvoiceTransRefRecId` | bigint |  | Fatura satırının kaydı |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LineHeader` | nvarchar |  | Satır başlığı |
 | `LineNum` | numeric |  | Satır numarası |
@@ -1140,16 +1196,20 @@ Satış irsaliyesi satırları
 | `SalesCategory` | bigint |  | Satış kategorisi |
 | `SalesGroup` | nvarchar |  | Komisyon satış grubu |
 | `SalesId` | nvarchar |  | Satış siparişi numarası |
+| `SalesLineShippingDateConfirmed` | datetime |  | Sipariş satırının onaylanan sevk tarihi |
+| `SalesLineShippingDateRequested` | datetime |  | Sipariş satırının istenen sevk tarihi |
 | `SalesUnit` | nvarchar |  | Satış birimi |
 | `Scrap` | int |  | Fire |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `StatProcId` | nvarchar |  | İstatistik işlem kodu |
+| `StatValueMST` | numeric |  | İstatistiki değer, yerel para birimi |
 | `StockedProduct` | int |  | Stoklu ürün |
 | `TransactionCode` | nvarchar |  | İşlem kodu |
 | `Transport` | nvarchar |  | Taşıma |
 | `ValueMST` | numeric |  | Değer (şirket para birimi) |
 | `Weight` | numeric |  | Ağırlık |
 | `ItemCodeId` | nvarchar |  | Stok kapsamı kodu |
+| `ParmLine` | bigint |  | Kayıt parametresi satırı |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1370,7 +1430,7 @@ Satış parametreleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ApplySmartRoundingAfterConversion`, `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `BillOfLading`, `BOLfreightChargeTerms`, `BOLfreightCounted`, `BOLlanguageId`, `BOLtrailerLoaded`, `CancelSales`, `CustQuotationTypeId`, `DeleteHeading`, `DeleteLine`, `DeliveryDateUpdateInLines`, `EmplPhoneTypeId`, `EPSalesOriginId`, `LeadTimeSalesDefault`, `MCRAcceptableSalesMargin`, `MCRAllowOutOfBalance`, `MCRCheckHoldNumberOfDays`, `MCRCheckHoldThresholdAmt`, `MCRCopyNotes`, `MCRDefQuoteConvHoldCode`, `MCRHoldCodeNoteType`, `MCRHoldOrderDisplayColor`, `MCROverpaidReviewThreshold`, `MCROverUnderPaymentPrompt`, `MCRPickStagingUseReservation`, `MCRPromptForItemList`, `MCRQuestionableSalesMargin`, `MCRUnderpaidReviewThreshold`, `OrderBatchTaskSize`, `OrderEntryStatistics`, `PickinglistDefaultLanguage`, `PickRouteStatusOnUpdate`, `PrePrintLevelShippingLabel`, `QuotationNumOfDaysExpiryDate`, `QuotationNumOfDaysFollowUpDate`, `ReduceInvoice`, `ReducePackingSlip`, `ReducePickingList`, `ReturnPeriodOfValidity`, `ShippingStat`, `SplitDeliveryConfirmation`, `SplitDeliveryInvoice`, `SplitDeliveryPackingSlip`, `SplitDeliveryPickingList`, `SplitSiteInvoice`, `SplitSitePackingSlip`, `SplitSitePickingList`, `TransportationDocumentOnPackingSlip`, `UseSettleExchRate`, `ValidDays`, `DocumentTimezonePreference`, `InvoiceTimezonePreference`, `PackingSlipTimezonePreference`, `ERFormatMappingSalesInvoice`, `ERFormatMappingSalesCreditNote`, `ERFormatMappingProjectInvoice`, `ERFormatMappingProjectCreditNote`, `ERFormatMappingCollection`, `DeferDirectDeliveryCreation`, `CheckMultipleWareHouses`, `ASOHDefaultCheck`, `ASOHMandatoryCheck`, `ASOHMandatoryHold`, `ASOHHoldsControl`
+> Açıklaması yazılmayan alanlar: `ApplySmartRoundingAfterConversion`, `BillOfLading`, `BOLfreightChargeTerms`, `BOLfreightCounted`, `BOLlanguageId`, `BOLtrailerLoaded`, `CancelSales`, `CustQuotationTypeId`, `DeleteHeading`, `DeleteLine`, `DeliveryDateUpdateInLines`, `EmplPhoneTypeId`, `EPSalesOriginId`, `LeadTimeSalesDefault`, `MCRAcceptableSalesMargin`, `MCRAllowOutOfBalance`, `MCRCheckHoldNumberOfDays`, `MCRCheckHoldThresholdAmt`, `MCRCopyNotes`, `MCRDefQuoteConvHoldCode`, `MCRHoldCodeNoteType`, `MCRHoldOrderDisplayColor`, `MCROverpaidReviewThreshold`, `MCROverUnderPaymentPrompt`, `MCRPickStagingUseReservation`, `MCRPromptForItemList`, `MCRQuestionableSalesMargin`, `MCRUnderpaidReviewThreshold`, `OrderEntryStatistics`, `PickinglistDefaultLanguage`, `PickRouteStatusOnUpdate`, `PrePrintLevelShippingLabel`, `QuotationNumOfDaysExpiryDate`, `QuotationNumOfDaysFollowUpDate`, `ReduceInvoice`, `ReducePackingSlip`, `ReducePickingList`, `ReturnPeriodOfValidity`, `ShippingStat`, `SplitDeliveryConfirmation`, `SplitDeliveryInvoice`, `SplitDeliveryPackingSlip`, `SplitDeliveryPickingList`, `SplitSiteInvoice`, `SplitSitePackingSlip`, `SplitSitePickingList`, `TransportationDocumentOnPackingSlip`, `UseSettleExchRate`, `ValidDays`, `DocumentTimezonePreference`, `InvoiceTimezonePreference`, `PackingSlipTimezonePreference`, `ERFormatMappingSalesInvoice`, `ERFormatMappingSalesCreditNote`, `ERFormatMappingProjectInvoice`, `ERFormatMappingProjectCreditNote`, `ERFormatMappingCollection`, `DeferDirectDeliveryCreation`, `CheckMultipleWareHouses`, `ASOHDefaultCheck`, `ASOHMandatoryCheck`, `ASOHMandatoryHold`, `ASOHHoldsControl`
 
 **Birincil anahtar:** `RecId`
 
@@ -1379,6 +1439,12 @@ Satış parametreleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AccesLevelInvoiced` | int |  | Faturalanan erişim düzeyi |
+| `ATPApplyDemandTimeFence` | int |  | ATP: geciken çıkışın sayılacağı gün kayması |
+| `ATPApplySupplyTimeFence` | int |  | ATP: geciken girişin sayılacağı gün kayması |
+| `ATPBackwardDemandTimeFence` | int |  | ATP: geciken çıkışların geriye dönük süresi, gün |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP: geciken girişlerin geriye dönük süresi, gün |
+| `ATPInclPlannedOrders` | int |  | ATP hesabına planlı siparişler katılsın mı? |
+| `ATPTimeFence` | int |  | Taahhüt edilebilir miktar (ATP) hesap süresi, gün |
 | `BOLcarrierName` | nvarchar |  | Konşimentodaki taşıyıcı |
 | `BOLFreightedBy` | int |  | Navlunu ödeyen |
 | `Delivery2Invoice` | nvarchar |  | Teslimattan faturaya kadar geçen gün |
@@ -1391,6 +1457,7 @@ Satış parametreleri
 | `MarkupHeading` | int |  | Masrafı başlığa ekle |
 | `MarkupLine` | int |  | Masrafı satıra ekle |
 | `MCREnableMarginAlert` | int |  | Marj uyarısını aç |
+| `OrderBatchTaskSize` | int |  | Sipariş toplu iş boyutu |
 | `OrderType` | int |  | Sipariş türü |
 | `OverDelivery` | int |  | Fazla teslimat |
 | `PdsBatchAttribAutoRes` | int |  | Parti niteliğine göre otomatik rezervasyon |
@@ -1613,7 +1680,7 @@ Teslim koşulları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IntrastatCode`, `ShipCarrierApplyFreeMinimum`, `ShipCarrierFreeMinimum`, `ShipCarrierFreightApplied`, `TaxLocationRole`, `FreightChargeTerm`
+> Açıklaması yazılmayan alanlar: `ShipCarrierApplyFreeMinimum`, `ShipCarrierFreeMinimum`, `ShipCarrierFreightApplied`, `TaxLocationRole`, `FreightChargeTerm`
 
 **Birincil anahtar:** `RecId`
 
@@ -1622,6 +1689,7 @@ Teslim koşulları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Code` | nvarchar |  | Kod |
+| `IntrastatCode` | nvarchar |  | Intrastat kodu |
 | `Txt` | nvarchar |  | Açıklama metni |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

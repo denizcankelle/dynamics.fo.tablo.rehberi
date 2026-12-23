@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionAttributeValue tablosu: Finansal boyut değerleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DimensionAttributeValue tablosu: Finansal boyut değerleri. 12 alanın Türkçe açıklaması ve tipi: ActiveFrom, ActiveTo, CachedDisplayValue, DimensionAttribute, EntityInstance, IsDeleted.">
+<meta name="description" content="Dynamics 365 DimensionAttributeValue tablosu: Finansal boyut değerleri. 13 alanın Türkçe açıklaması ve tipi: ActiveFrom, ActiveTo, CachedDisplayValue, DimensionAttribute, EntityInstance, HashKey.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValue.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValue.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValue.html">
@@ -18,7 +18,7 @@
 <h1><code>DimensionAttributeValue</code> tablosu</h1>
 <p>Finansal boyut değerleri. Dynamics 365 veritabanında, Finansal Boyutlar modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>GroupDimension</code>, <code>HashKey</code>, <code>IsBlockedForManualEntry</code>, <code>CachedInvariantName</code>, <code>CachedName</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>GroupDimension</code>, <code>IsBlockedForManualEntry</code>, <code>CachedInvariantName</code>, <code>CachedName</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +27,7 @@
 <tr><td><code>CachedDisplayValue</code></td><td>Boyut değeri (görünen)</td><td>nvarchar</td></tr>
 <tr><td><code>DimensionAttribute</code></td><td>Finansal boyut</td><td>bigint</td></tr>
 <tr><td><code>EntityInstance</code></td><td>Boyutun bağlı olduğu kayıt</td><td>bigint</td></tr>
+<tr><td><code>HashKey</code></td><td>Özet anahtarı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>IsDeleted</code></td><td>Silindi mi?</td><td>int</td></tr>
 <tr><td><code>IsSuspended</code></td><td>Askıda mı?</td><td>int</td></tr>
 <tr><td><code>IsTotal</code></td><td>Toplam değeri mi?</td><td>int</td></tr>

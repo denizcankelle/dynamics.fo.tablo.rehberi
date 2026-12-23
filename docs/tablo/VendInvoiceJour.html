@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VendInvoiceJour tablosu: Satıcı faturası başlığı (kaydedilmiş) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 VendInvoiceJour tablosu: Satıcı faturası başlığı (kaydedilmiş). 82 alanın Türkçe açıklaması ve tipi: OrderAccount, BankLCImportLine, CashDisc, CashDiscCode, CashDiscDate, CashDiscPercent.">
+<meta name="description" content="Dynamics 365 VendInvoiceJour tablosu: Satıcı faturası başlığı (kaydedilmiş). 84 alanın Türkçe açıklaması ve tipi: OrderAccount, BankLCImportLine, CashDisc, CashDiscCode, CashDiscDate, CashDiscPercent.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/VendInvoiceJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/VendInvoiceJour.html">
@@ -18,7 +18,6 @@
 <h1><code>VendInvoiceJour</code> tablosu</h1>
 <p>Satıcı faturası başlığı (kaydedilmiş). Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>IntrastatDispatch</code>, <code>TaxInvoicePurchId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -54,6 +53,7 @@
 <tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
 <tr><td><code>InterCompanySalesId</code></td><td>Karşı şirketteki satış siparişi</td><td>nvarchar</td></tr>
 <tr><td><code>InternalInvoiceId</code></td><td>İç fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatch</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Fatura tutarı</td><td>numeric</td></tr>
 <tr><td><code>InvoiceAmountMST</code></td><td>Fatura tutarı (şirket para birimi)</td><td>numeric</td></tr>
@@ -89,6 +89,7 @@
 <tr><td><code>SumMarkupMST</code></td><td>Masraf toplamı (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>SumTax</code></td><td>Vergi toplamı</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxInvoicePurchId</code></td><td>Alış vergi faturası numarası</td><td>nvarchar</td></tr>
 <tr><td><code>TaxPrintOnInvoice</code></td><td>Vergiyi faturada yazdır</td><td>int</td></tr>
 <tr><td><code>TaxRoundOff</code></td><td>Vergi yuvarlaması</td><td>numeric</td></tr>
 <tr><td><code>TaxSpecifyByLine</code></td><td>Vergiyi satır bazında belirt</td><td>int</td></tr>

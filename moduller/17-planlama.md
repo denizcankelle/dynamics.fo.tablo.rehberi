@@ -10,7 +10,7 @@
 | [`ReqTrans`](#reqtrans) | İhtiyaç ve karşılama hareketleri | 57 |
 | [`ReqTransCov`](#reqtranscov) | İhtiyaç ile karşılamanın eşleşmesi | 7 |
 | [`ReqGroup`](#reqgroup) | Karşılama grupları | 16 |
-| [`ReqItemTable`](#reqitemtable) | Stokun karşılama ayarları | 26 |
+| [`ReqItemTable`](#reqitemtable) | Stokun karşılama ayarları | 43 |
 | [`ReqItemJournalTable`](#reqitemjournaltable) | Emniyet stoku günlüğü başlığı | 17 |
 | [`ReqItemJournalTrans`](#reqitemjournaltrans) | Emniyet stoku günlüğü satırları | 9 |
 | [`ReqSafetyKey`](#reqsafetykey) | Emniyet stoku anahtarları | 4 |
@@ -294,37 +294,52 @@ Stokun karşılama ayarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProductionActive`, `LeadTimePurchaseActive`, `LeadTimeTransferActive`, `MaxSafetyKeyId`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `MinSafetyKeyId` | nvarchar |  | En az stok anahtarı |
 | `AuthorizationTimeFence` | int |  | Onaylama süre sınırı |
+| `CalendarDaysProduction` | int |  | Üretim süresi takvim günü mü? |
+| `CalendarDaysPurchase` | int |  | Satınalma süresi takvim günü mü? |
+| `CalendarDaysTransfer` | int |  | Transfer süresi takvim günü mü? |
 | `CapacityTimeFence` | int |  | Kapasite planlama süresi |
+| `CovFieldsActive` | int |  | Karşılama alanları burada mı belirleniyor? |
 | `CovInventDimId` | nvarchar |  | Karşılama stok boyutu |
 | `CovPeriod` | int |  | Karşılama süresi |
 | `CovRule` | int |  | Karşılama yöntemi |
 | `CovTimeFence` | int |  | Karşılama süre sınırı |
 | `ExplosionTimeFence` | int |  | Açılım süre sınırı |
 | `InventLocationIdReqMain` | nvarchar |  | Ana ikmal deposu |
+| `ItemCovFieldsActive` | int |  | Ürün karşılama alanları burada mı belirleniyor? |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LeadTimeProduction` | int |  | Üretim temin süresi |
+| `LeadTimeProductionActive` | int |  | Üretim süresi burada mı belirleniyor? |
 | `LeadTimePurchase` | int |  | Satınalma temin süresi |
+| `LeadTimePurchaseActive` | int |  | Satınalma süresi burada mı belirleniyor? |
 | `LeadTimeTransfer` | int |  | Transfer süresi |
+| `LeadTimeTransferActive` | int |  | Transfer süresi burada mı belirleniyor? |
 | `LockingTimeFence` | int |  | Dondurma süresi |
 | `MaxInventOnhand` | numeric |  | En çok stok |
 | `MaxNegativeDays` | int |  | En fazla eksi gün |
 | `MaxPositiveDays` | int |  | En fazla artı gün |
+| `MaxSafetyKeyId` | nvarchar |  | En çok stok anahtarı |
 | `MinInventOnhand` | numeric |  | En az stok |
+| `MinSafetyPeriod` | int |  | En az stok dönemi |
+| `MinSatisfy` | int |  | En az stokun karşılanacağı tarih kuralı |
 | `PmfPlanningItemId` | nvarchar |  | Planlama stoku |
 | `PmfPlanPriorityCurrent` | int |  | Geçerli plan önceliği |
+| `PmfPlanPriorityDateChanged` | datetime |  | Plan önceliğinin değiştiği tarih |
+| `PmfPlanPriorityDefault` | int |  | Varsayılan plan önceliği |
 | `ReqGroupId` | nvarchar |  | Karşılama grubu |
 | `ReqPOType` | int |  | Planlı sipariş türü |
+| `ReqPOTypeActive` | int |  | Planlı sipariş türü burada mı belirleniyor? |
 | `TimeFenceBackRequisition` | int |  | Talep geriye dönük süre sınırı |
+| `TimeFenceFieldsActive` | int |  | Zaman sınırları burada mı belirleniyor? |
 | `VendId` | nvarchar |  | Satıcı |
+| `OnHandActive` | int |  | Eldeki stok ayarı burada mı belirleniyor? |
 | `OnHandConsumptionStrategy` | int |  | Eldeki stok tüketim yöntemi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

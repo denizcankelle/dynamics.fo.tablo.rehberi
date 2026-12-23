@@ -58,7 +58,7 @@ Warehouse locations
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
+> Fields without a description: `MCRReservationPriority`
 
 **Primary key:** `RecId`
 
@@ -66,15 +66,23 @@ Warehouse locations
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `absoluteHeight` | numeric |  | Absolute height |
 | `aisleId` | nvarchar |  | Aisle ID |
+| `checkText` | nvarchar |  | Check text of the location |
 | `depth` | numeric |  | Depth |
 | `height` | numeric |  | Height |
+| `inputBlockingCauseId` | nvarchar |  | Input blocking cause |
+| `inputLocation` | nvarchar |  | Input location |
 | `inventLocationId` | nvarchar |  | Warehouse ID |
+| `LastCountedUTCDateTime` | datetime |  | Last counted |
 | `level` | int |  | Level |
 | `locationType` | int |  | Location type (picking, bulk, dock) |
 | `LocProfileId` | nvarchar |  | Location profile ID |
+| `manualName` | int |  | Name entered manually |
+| `manualSortCode` | int |  | Sort code entered manually |
 | `maxVolume` | numeric |  | Max volume |
 | `maxWeight` | numeric |  | Max weight |
+| `outputBlockingCauseId` | nvarchar |  | Output blocking cause |
 | `position` | int |  | Position |
 | `rack` | int |  | Rack |
 | `sortCode` | int |  | Sort code |
@@ -82,6 +90,9 @@ Warehouse locations
 | `width` | numeric |  | Width |
 | `wMSLocationId` | nvarchar |  | Location ID |
 | `ZoneId` | nvarchar |  | Zone ID |
+| `AdditionalZone1` | nvarchar |  | Additional zone 1 |
+| `AdditionalZone2` | nvarchar |  | Additional zone 2 |
+| `AdditionalZone3` | nvarchar |  | Additional zone 3 |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -379,7 +390,7 @@ Load header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
+> Fields without a description: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`
 
 **Primary key:** `RecId`
 
@@ -420,6 +431,7 @@ Load header
 | `TrailerNumber` | nvarchar |  | Trailer number |
 | `VesselName` | nvarchar |  | Vessel name |
 | `VoyageNum` | nvarchar |  | Voyage number |
+| `CredManInCreditControl` | int |  | Held in credit control |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -480,7 +492,7 @@ Shipments
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
+> Fields without a description: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
 
 **Primary key:** `RecId`
 
@@ -508,6 +520,7 @@ Shipments
 | `ProNum` | nvarchar |  | Pro number |
 | `Reference` | nvarchar |  | Reference |
 | `RouteCode` | nvarchar |  | Route code |
+| `SCAC` | nvarchar |  | Standard carrier alpha code (US) |
 | `ShipCarrierAccount` | nvarchar |  | Carrier account |
 | `ShipConfirmUTCDateTime` | datetime |  | Shipment confirm date and time (UTC) |
 | `ShipmentId` | nvarchar |  | Shipment ID |
@@ -914,7 +927,7 @@ Containers
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CloseContainerUTCDateTime`, `ContainerBuildId`, `ContainerGroupId`, `ContainerLevel`, `ContainerNum`, `ContainerStatus`, `ErrorContainer`, `MasterTrackingNum`, `NMFCCode`, `ParentContainerId`, `ShipCarrierTrackingNum`, `STCCCode`, `WaveExecutionID`, `WeightUOM`, `ContainerReleased`, `ContainerGroupingLicensePlateId`, `ContainerizationTable`
+> Fields without a description: `CloseContainerUTCDateTime`, `ContainerBuildId`, `ContainerGroupId`, `ContainerLevel`, `ContainerNum`, `ContainerStatus`, `ErrorContainer`, `MasterTrackingNum`, `NMFCCode`, `ParentContainerId`, `ShipCarrierTrackingNum`, `WaveExecutionID`, `WeightUOM`, `ContainerReleased`, `ContainerGroupingLicensePlateId`, `ContainerizationTable`
 
 **Primary key:** `RecId`
 
@@ -929,6 +942,7 @@ Containers
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `Length` | numeric |  | Length |
 | `ShipmentId` | nvarchar |  | Shipment ID |
+| `STCCCode` | nvarchar |  | Standard transportation commodity code (US) |
 | `Weight` | numeric |  | Weight |
 | `Width` | numeric |  | Width |
 | `CloseContainerProfileId` | nvarchar |  | Close container profile ID |
@@ -1199,7 +1213,7 @@ Inventory reservations by hierarchy level
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `HierarchyLevel`, `ParentInventDimId`, `CWReservPhysical`, `CWAvailOrdered`, `CWAvailPhysical`, `CWReservOrdered`, `IsItemCatchWeightEnabled`, `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
+> Fields without a description: `HierarchyLevel`, `ParentInventDimId`, `CWReservPhysical`, `CWAvailOrdered`, `CWAvailPhysical`, `CWReservOrdered`, `IsItemCatchWeightEnabled`
 
 **Primary key:** `RecId`
 
@@ -1225,6 +1239,18 @@ Inventory reservations by hierarchy level
 | `InventVersionId` | nvarchar |  | Inventory version ID |
 | `LicensePlateId` | nvarchar |  | License plate ID |
 | `wMSLocationId` | nvarchar |  | Location ID |
+| `InventDimension1` | nvarchar |  | Flexible inventory dimension 1 |
+| `InventDimension2` | nvarchar |  | Flexible inventory dimension 2 |
+| `InventDimension3` | nvarchar |  | Flexible inventory dimension 3 |
+| `InventDimension4` | nvarchar |  | Flexible inventory dimension 4 |
+| `InventDimension5` | nvarchar |  | Flexible inventory dimension 5 |
+| `InventDimension6` | nvarchar |  | Flexible inventory dimension 6 |
+| `InventDimension7` | nvarchar |  | Flexible inventory dimension 7 |
+| `InventDimension8` | nvarchar |  | Flexible inventory dimension 8 |
+| `InventDimension9` | datetime |  | Flexible inventory dimension 9 (date and time) |
+| `InventDimension10` | numeric |  | Flexible inventory dimension 10 (number) |
+| `InventDimension11` | nvarchar |  | Flexible inventory dimension 11 |
+| `InventDimension12` | nvarchar |  | Flexible inventory dimension 12 |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1389,7 +1415,7 @@ Shipping carriers
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IsBroker`, `LoadTender`, `ProNumberCode`, `RatingEnabled`, `SCAC`, `TrackingURL`, `WebsiteURL`, `AverageContainerWeight`
+> Fields without a description: `IsBroker`, `LoadTender`, `ProNumberCode`, `RatingEnabled`, `TrackingURL`, `WebsiteURL`, `AverageContainerWeight`
 
 **Primary key:** `RecId`
 
@@ -1401,6 +1427,7 @@ Shipping carriers
 | `CarrierCode` | nvarchar |  | Carrier code |
 | `ModeCode` | nvarchar |  | Mode code |
 | `Name` | nvarchar |  | Name |
+| `SCAC` | nvarchar |  | Standard carrier alpha code (US) |
 | `VendorCode` | nvarchar |  | Vendor code |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1525,7 +1552,7 @@ Freight bill details
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `Dimension1`, `Dimension10`, `Dimension2`, `Dimension3`, `Dimension4`, `Dimension5`, `Dimension6`, `Dimension7`, `Dimension8`, `Dimension9`, `EquipmentCode`, `FBRate`, `FreightBillId`, `FreightBillMatchStatus`, `FreightBillTypeId`, `HubMasterCode`, `RateId`, `RateNote`, `RateUnit`, `RateUnitRate`, `RelatedAccountNum`, `RelatedOrderNum`, `STCCCode`
+> Fields without a description: `Dimension1`, `Dimension10`, `Dimension2`, `Dimension3`, `Dimension4`, `Dimension5`, `Dimension6`, `Dimension7`, `Dimension8`, `Dimension9`, `EquipmentCode`, `FBRate`, `FreightBillId`, `FreightBillMatchStatus`, `FreightBillTypeId`, `HubMasterCode`, `RateId`, `RateNote`, `RateUnit`, `RateUnitRate`, `RelatedAccountNum`, `RelatedOrderNum`
 
 **Primary key:** `RecId`
 
@@ -1556,6 +1583,7 @@ Freight bill details
 | `Sequence` | int |  | Sequence |
 | `ShipmentId` | nvarchar |  | Shipment ID |
 | `ShipUTCDateTime` | datetime |  | Ship date time (UTC) |
+| `STCCCode` | nvarchar |  | Standard transportation commodity code (US) |
 | `TractorNumber` | nvarchar |  | Tractor number |
 | `TrailerNumber` | nvarchar |  | Trailer number |
 | `Value` | nvarchar |  | Value |

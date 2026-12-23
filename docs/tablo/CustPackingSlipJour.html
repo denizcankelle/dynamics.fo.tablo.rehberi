@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustPackingSlipJour tablosu: Satış irsaliyesi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustPackingSlipJour tablosu: Satış irsaliyesi başlığı. 53 alanın Türkçe açıklaması ve tipi: OrderAccount, BillOfLadingId, BOLCarrierName, BOLFreightedBy, ContactPersonId, CustomerRef.">
+<meta name="description" content="Dynamics 365 CustPackingSlipJour tablosu: Satış irsaliyesi başlığı. 62 alanın Türkçe açıklaması ve tipi: OrderAccount, BillOfLadingId, BOLAddress, BOLCarrierName, BOLFreightedBy, BOLPackageAppearance.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPackingSlipJour.html">
@@ -18,14 +18,16 @@
 <h1><code>CustPackingSlipJour</code> tablosu</h1>
 <p>Satış irsaliyesi başlığı. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BOLAddress</code>, <code>BOLPackageAppearance</code>, <code>Compiler</code>, <code>IntrastatDispatch</code>, <code>ShipCarrierEmail</code>, <code>ShipCarrierPhone</code>, <code>TransportationDeliveryContractor</code>, <code>TransportationDeliveryLoader</code>, <code>TransportationDeliveryOwner</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>OrderAccount</code></td><td>Siparişi veren cari</td><td>nvarchar</td></tr>
 <tr><td><code>BillOfLadingId</code></td><td>Konşimento numarası</td><td>nvarchar</td></tr>
+<tr><td><code>BOLAddress</code></td><td>Taşıma belgesindeki adres</td><td>nvarchar</td></tr>
 <tr><td><code>BOLCarrierName</code></td><td>Konşimentodaki taşıyıcı</td><td>nvarchar</td></tr>
 <tr><td><code>BOLFreightedBy</code></td><td>Navlunu ödeyen</td><td>int</td></tr>
+<tr><td><code>BOLPackageAppearance</code></td><td>Taşıma belgesinde ambalajın görünüşü</td><td>nvarchar</td></tr>
+<tr><td><code>Compiler</code></td><td>Belgeyi hazırlayan</td><td>bigint</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>CustomerRef</code></td><td>Müşteri referansı</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
@@ -43,6 +45,7 @@
 <tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
 <tr><td><code>InterCompanyPurchId</code></td><td>Karşı şirketteki satınalma siparişi</td><td>nvarchar</td></tr>
 <tr><td><code>InternalPackingSlipId</code></td><td>İç irsaliye numarası</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatch</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoicePostalAddress</code></td><td>Fatura posta adresi</td><td>bigint</td></tr>
@@ -66,8 +69,13 @@
 <tr><td><code>ShipCarrierAccount</code></td><td>Taşıyıcıdaki hesap</td><td>nvarchar</td></tr>
 <tr><td><code>ShipCarrierBlindShipment</code></td><td>Göndereni gizli sevkiyat</td><td>int</td></tr>
 <tr><td><code>ShipCarrierDeliveryContact</code></td><td>Taşıyıcı teslimat ilgilisi</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierEmail</code></td><td>Taşıyıcının e-postası</td><td>nvarchar</td></tr>
 <tr><td><code>ShipCarrierId</code></td><td>Taşıyıcı</td><td>nvarchar</td></tr>
+<tr><td><code>ShipCarrierPhone</code></td><td>Taşıyıcının telefonu</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Kaynak belge</td><td>bigint</td></tr>
+<tr><td><code>TransportationDeliveryContractor</code></td><td>Taşıma işini veren</td><td>bigint</td></tr>
+<tr><td><code>TransportationDeliveryLoader</code></td><td>Yükleyen</td><td>bigint</td></tr>
+<tr><td><code>TransportationDeliveryOwner</code></td><td>Malın sahibi</td><td>bigint</td></tr>
 <tr><td><code>TransportationDocument</code></td><td>Taşıma belgesi</td><td>bigint</td></tr>
 <tr><td><code>Volume</code></td><td>Hacim</td><td>numeric</td></tr>
 <tr><td><code>Weight</code></td><td>Ağırlık</td><td>numeric</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationLine table: Sales quotation lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SalesQuotationLine: Sales quotation lines. Descriptions and types of its 98 fields: OffsetCompany, AccountType, AddressRefRecId, AddressRefTableId, BarCode, BarCodeType.">
+<meta name="description" content="Dynamics 365 table SalesQuotationLine: Sales quotation lines. Descriptions and types of its 108 fields: OffsetCompany, AccountType, AddressRefRecId, AddressRefTableId, BarCode, BarCodeType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationLine.html">
@@ -18,7 +18,6 @@
 <h1><code>SalesQuotationLine</code> table</h1>
 <p>Sales quotation lines. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>NewSalesPrice</code>, <code>NewTotalContributionRatio</code>, <code>OrigCostPrice</code>, <code>ProjActivity</code>, <code>Transferred2Forecast</code>, <code>Transferred2ItemReq</code>, <code>Transferred2Journal</code>, <code>IntrastatCommodity</code>, <code>SkipDefaultingCostPrice</code>, <code>SkipDefaultingSalesPrice</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -65,9 +64,12 @@
 <tr><td><code>MultiLnDisc</code></td><td>Multi line discount</td><td>numeric</td></tr>
 <tr><td><code>MultiLnPercent</code></td><td>Multi line percent</td><td>numeric</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>NewSalesPrice</code></td><td>New sales price</td><td>numeric</td></tr>
+<tr><td><code>NewTotalContributionRatio</code></td><td>New total contribution ratio</td><td>numeric</td></tr>
 <tr><td><code>OffsetAccountType</code></td><td>Offset account type</td><td>int</td></tr>
 <tr><td><code>OffsetLedgerDimension</code></td><td>Offset account</td><td>bigint</td></tr>
 <tr><td><code>OffsetTxt</code></td><td>Offset text</td><td>nvarchar</td></tr>
+<tr><td><code>OrigCostPrice</code></td><td>Original cost price</td><td>numeric</td></tr>
 <tr><td><code>OverDeliveryPct</code></td><td>Over delivery percent</td><td>numeric</td></tr>
 <tr><td><code>PackingUnit</code></td><td>Packing unit</td><td>nvarchar</td></tr>
 <tr><td><code>PackingUnitQty</code></td><td>Packing unit quantity</td><td>numeric</td></tr>
@@ -77,6 +79,7 @@
 <tr><td><code>Port</code></td><td>Port</td><td>nvarchar</td></tr>
 <tr><td><code>PriceCalcId</code></td><td>Price calculation ID</td><td>nvarchar</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Price unit</td><td>numeric</td></tr>
+<tr><td><code>ProjActivity</code></td><td>Project activity</td><td>nvarchar</td></tr>
 <tr><td><code>ProjCategoryId</code></td><td>Project category ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjDescription</code></td><td>Project description</td><td>nvarchar</td></tr>
 <tr><td><code>ProjectResource</code></td><td>Project resource</td><td>bigint</td></tr>
@@ -110,13 +113,19 @@
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>Transferred2Forecast</code></td><td>Transferred to the forecast</td><td>int</td></tr>
+<tr><td><code>Transferred2ItemReq</code></td><td>Transferred to item requirements</td><td>int</td></tr>
+<tr><td><code>Transferred2Journal</code></td><td>Transferred to a journal</td><td>int</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Under delivery percent</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat commodity code record</td><td>bigint</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Original country/region ID</td><td>nvarchar</td></tr>
 <tr><td><code>OrigStateId</code></td><td>Original state ID</td><td>nvarchar</td></tr>
 <tr><td><code>LineCreationSequenceNumber</code></td><td>Line creation sequence number</td><td>int</td></tr>
 <tr><td><code>SkipDeliveryScheduleUpdate</code></td><td>Skip delivery schedule update</td><td>int</td></tr>
 <tr><td><code>SkipAssignInventTransId</code></td><td>Skip assign lot ID</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingCostPrice</code></td><td>Do not default the cost price</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingSalesPrice</code></td><td>Do not default the sales price</td><td>int</td></tr>
 <tr><td><code>QuantityErrorCorrectionMethods</code></td><td>Quantity error correction methods</td><td>varbinary</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

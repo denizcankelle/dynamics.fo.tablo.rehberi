@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CompanyInfo`](#companyinfo) | Şirket (tüzel kişi) bilgileri | 21 |
-| [`DirPartyTable`](#dirpartytable) | Taraflar: kişi ve kuruluşların ortak kaydı | 17 |
+| [`CompanyInfo`](#companyinfo) | Şirket (tüzel kişi) bilgileri | 54 |
+| [`DirPartyTable`](#dirpartytable) | Taraflar: kişi ve kuruluşların ortak kaydı | 18 |
 | [`DirPerson`](#dirperson) | Kişiler | 9 |
 | [`DirPersonName`](#dirpersonname) | Kişi adları | 7 |
 | [`DirOrganizationBase`](#dirorganizationbase) | Kuruluşların temel kaydı | 2 |
@@ -15,11 +15,11 @@
 | [`DirPartyRelationship`](#dirpartyrelationship) | Taraflar arası ilişkiler | 3 |
 | [`DirAddressBook`](#diraddressbook) | Adres defterleri | 3 |
 | [`LogisticsLocation`](#logisticslocation) | Konum (adres ve iletişim) kayıtları | 6 |
-| [`LogisticsPostalAddress`](#logisticspostaladdress) | Posta adresleri | 21 |
+| [`LogisticsPostalAddress`](#logisticspostaladdress) | Posta adresleri | 23 |
 | [`LogisticsElectronicAddress`](#logisticselectronicaddress) | Telefon, e-posta ve web adresleri | 10 |
 | [`LogisticsLocationRole`](#logisticslocationrole) | Adres amaçları (fatura, teslimat) | 4 |
 | [`LogisticsAddressCountryRegion`](#logisticsaddresscountryregion) | Ülkeler ve bölgeler | 6 |
-| [`LogisticsAddressState`](#logisticsaddressstate) | İller (eyaletler) | 5 |
+| [`LogisticsAddressState`](#logisticsaddressstate) | İller (eyaletler) | 6 |
 | [`LogisticsAddressCounty`](#logisticsaddresscounty) | İlçeler | 5 |
 | [`LogisticsAddresssCity`](#logisticsaddressscity) | Şehirler | 6 |
 | [`LogisticsAddressZipCode`](#logisticsaddresszipcode) | Posta kodları | 10 |
@@ -44,7 +44,7 @@
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountOfficeRefNum`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
+> Açıklaması yazılmayan alanlar: `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `Tax1099RegNum`, `validate1099OnEntry`, `BankAcctUsedFor1099`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
 
 **Birincil anahtar:** `RecId`
 
@@ -52,26 +52,59 @@
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AccountOfficeRefNum` | nvarchar |  | Vergi dairesi referans numarası (Birleşik Krallık) |
 | `ActivityCode` | nvarchar |  | Faaliyet kodu |
 | `AddrFormat` | nvarchar |  | Adres biçimi |
+| `BranchId` | nvarchar |  | Şube numarası |
+| `CombinedFedStateFiler` | int |  | Federal ve eyalet bildirimi birlikte mi? (ABD) |
+| `CompanyRegComFR` | nvarchar |  | Ticaret sicil bilgisi (Fransa) |
+| `ConversionDate` | datetime |  | Dönüşüm tarihi |
 | `CoRegNum` | nvarchar |  | Ticaret sicil numarası |
 | `DataArea` | nvarchar |  | Şirket kodu |
 | `DBA` | nvarchar |  | Ticari unvan |
+| `DVRid` | nvarchar |  | DVR numarası (Avusturya) |
 | `EnterpriseCode` | nvarchar |  | Kurum kodu |
+| `ForeignEntityIndicator` | int |  | Yabancı kuruluş mu? |
+| `Giro` | nvarchar |  | Giro hesap numarası |
+| `GiroContract` | nvarchar |  | Giro sözleşme numarası |
+| `GiroContractAccount` | nvarchar |  | Giro sözleşme hesabı |
+| `ImportVATNum` | nvarchar |  | İthalat KDV numarası |
+| `ImportVATNumBranchId` | nvarchar |  | İthalat KDV numarasının şube kodu |
+| `IntrastatCode` | nvarchar |  | Intrastat kodu |
 | `IsConsolidationCompany` | int |  | Birleştirme şirketi mi? |
 | `IsEliminationCompany` | int |  | Eleme şirketi mi? |
+| `IssuingSignature` | nvarchar |  | Düzenleyenin imzası |
 | `Key` | int |  | Anahtar |
+| `LastFilingIndicator` | int |  | Son bildirim mi? |
+| `LegalFormFR` | nvarchar |  | Hukuki yapı (Fransa) |
+| `NameControl` | nvarchar |  | Vergi idaresi ad denetim kodu (ABD) |
 | `OrgId` | nvarchar |  | Kuruluş kimliği |
+| `PaymRoutingDNB` | nvarchar |  | DNB yönlendirme numarası |
+| `PaymTraderNumber` | nvarchar |  | Ticaret işletmesi numarası |
 | `PlanningCompany` | int |  | Planlama şirketi mi? |
 | `RegNum` | nvarchar |  | Şirket banka yönlendirme numarası |
+| `SiaCode` | nvarchar |  | SIA kodu (İtalya) |
+| `TaxRepresentative` | nvarchar |  | Vergi temsilcisi |
+| `TCC` | nvarchar |  | Elektronik bildirim gönderen kodu (ABD) |
+| `UPSNum` | nvarchar |  | UPS müşteri numarası |
 | `VATNum` | nvarchar |  | Vergi numarası |
+| `VATNumBranchId` | nvarchar |  | KDV numarasının şube kodu |
+| `SubordinateCode` | nvarchar |  | Bağlı kuruluş kodu |
+| `LocalizationCountryRegionCode` | int |  | Yerelleştirme ülke kodu |
+| `DashboardImageType` | int |  | Pano resminin türü |
+| `NAICS` | nvarchar |  | NAICS sektör kodu |
 | `Bank` | nvarchar |  | Banka |
 | `BankCentralBankPurposeText` | nvarchar |  | Merkez bankası amaç metni |
 | `BankCentralBankPurposeCode` | nvarchar |  | Merkez bankası amaç kodu |
+| `CompanyNAFCode` | bigint |  | Faaliyet kodu, NAF (Fransa) |
 | `PaymInstruction1` | bigint |  | Ödeme yönergesi 1 |
 | `PaymInstruction2` | bigint |  | Ödeme yönergesi 2 |
 | `PaymInstruction3` | bigint |  | Ödeme yönergesi 3 |
 | `PaymInstruction4` | bigint |  | Ödeme yönergesi 4 |
+| `ShippingCalendarId` | nvarchar |  | Sevkiyat takvimi |
+| `PackMaterialFeeLicenseNum` | nvarchar |  | Ambalaj bedeli lisans numarası |
+| `EeEnablePersonalDataReadLog` | int |  | Kişisel veri okuma kaydı tutulsun mu? |
+| `EeEnableRoleChangeLog` | int |  | Rol değişikliği kaydı tutulsun mu? |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## DirPartyTable
@@ -79,8 +112,6 @@
 Taraflar: kişi ve kuruluşların ortak kaydı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
-
-> Açıklaması yazılmayan alanlar: `LegacyInstanceRelationType`
 
 **Birincil anahtar:** `RecId`
 
@@ -104,6 +135,7 @@ Taraflar: kişi ve kuruluşların ortak kaydı
 | `PrimaryContactTwitter` | bigint |  | Twitter adresi |
 | `PrimaryContactLinkedIn` | bigint |  | LinkedIn adresi |
 | `AddressBookNames` | nvarchar |  | Adres defterleri |
+| `LegacyInstanceRelationType` | bigint |  | Eski sürümden kalan kayıt türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## DirPerson
@@ -293,8 +325,6 @@ Posta adresleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BuildingCompliment`, `ZipCodeRecId`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -302,6 +332,7 @@ Posta adresleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Address` | nvarchar |  | Adres |
+| `BuildingCompliment` | nvarchar |  | Adres ek bilgisi (kat, daire) |
 | `City` | nvarchar |  | Şehir |
 | `CityRecId` | bigint |  | Şehir kaydı |
 | `CountryRegionId` | nvarchar |  | Ülke veya bölge |
@@ -321,6 +352,7 @@ Posta adresleri
 | `ValidFrom` | datetime |  | Geçerlilik başlangıcı |
 | `ValidTo` | datetime |  | Geçerlilik sonu |
 | `ZipCode` | nvarchar |  | Posta kodu |
+| `ZipCodeRecId` | bigint |  | Posta kodu kaydı |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 **İlişkiler**
@@ -406,7 +438,7 @@ Adres amaçları (fatura, teslimat)
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `GNISLocation`, `IntrastatCode`
+> Açıklaması yazılmayan alanlar: `GNISLocation`
 
 **Birincil anahtar:** `RecId`
 
@@ -415,6 +447,7 @@ Adres amaçları (fatura, teslimat)
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `CountryRegionId` | nvarchar |  | Ülke veya bölge |
+| `IntrastatCode` | nvarchar |  | Intrastat kodu |
 | `Name` | nvarchar |  | Ad |
 | `StateId` | nvarchar |  | İl kodu |
 | `TimeZone` | int |  | Saat dilimi |

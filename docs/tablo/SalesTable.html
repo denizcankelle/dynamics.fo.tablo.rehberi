@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesTable tablosu: Satış siparişi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SalesTable tablosu: Satış siparişi başlığı. 144 alanın Türkçe açıklaması ve tipi: LineDisc, SalesId, AddressRefRecId, AddressRefTableId, AutoSummaryModuleType, BankCentralBankPurposeCode.">
+<meta name="description" content="Dynamics 365 SalesTable tablosu: Satış siparişi başlığı. 159 alanın Türkçe açıklaması ve tipi: LineDisc, SalesId, AddressRefRecId, AddressRefTableId, AutoSummaryModuleType, BankCentralBankPurposeCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesTable</code> tablosu</h1>
 <p>Satış siparişi başlığı. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>PdsRebateProgramTMAGroup</code>, <code>ASOHOrderClass</code>, <code>CredManExcludeSalesOrder</code>, <code>CredManReleasedFromCreditControl</code>, <code>CredManRejected</code>, <code>CredManInCreditControl</code>, <code>DOMIterations</code>, <code>DOMProcessed</code>, <code>DOMProcessedDateTime</code>, <code>DOMIgnore</code>, <code>DOMExceptionType</code>, <code>RevRecFollowOriginalPricingMethod</code>, <code>RevRecLatestReverseJournal</code>, <code>RevRecMultipleSOReallocation</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceLineSpec</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -60,6 +60,7 @@
 <tr><td><code>DlvReason</code></td><td>Teslim nedeni</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
 <tr><td><code>DocumentStatus</code></td><td>Belge aşaması</td><td>int</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>E-posta</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Kurum numarası</td><td>nvarchar</td></tr>
@@ -100,6 +101,7 @@
 <tr><td><code>PaymSpec</code></td><td>Ödeme belirtimi</td><td>nvarchar</td></tr>
 <tr><td><code>PdsBatchAttribAutoRes</code></td><td>Parti niteliğine göre otomatik rezervasyon</td><td>int</td></tr>
 <tr><td><code>PdsCustRebateGroupId</code></td><td>Müşteri ciro primi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>PdsRebateProgramTMAGroup</code></td><td>Ciro primi programı grubu</td><td>nvarchar</td></tr>
 <tr><td><code>Port</code></td><td>Liman</td><td>nvarchar</td></tr>
 <tr><td><code>PostingProfile</code></td><td>Kayıt profili</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroupId</code></td><td>Fiyat grubu kodu</td><td>nvarchar</td></tr>
@@ -160,9 +162,22 @@
 <tr><td><code>AccountingDistributionTemplate</code></td><td>Muhasebe dağılımı şablonu</td><td>bigint</td></tr>
 <tr><td><code>FundingSource</code></td><td>Finansman kaynağı</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Sabit raporlama kuru</td><td>numeric</td></tr>
+<tr><td><code>ASOHOrderClass</code></td><td>Sipariş sınıfı</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExcludeSalesOrder</code></td><td>Sipariş kredi kontrolü dışında mı?</td><td>int</td></tr>
+<tr><td><code>CredManReleasedFromCreditControl</code></td><td>Sipariş kredi kontrolünden çıkarıldı mı?</td><td>int</td></tr>
+<tr><td><code>CredManRejected</code></td><td>Kredi nedeniyle reddedildi mi?</td><td>int</td></tr>
 <tr><td><code>CredManId</code></td><td>Kredi yönetimi kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>CredManInCreditControl</code></td><td>Kredi kontrolünde bekliyor mu?</td><td>int</td></tr>
+<tr><td><code>DOMIterations</code></td><td>Dağıtık sipariş yönetimi: deneme sayısı</td><td>int</td></tr>
+<tr><td><code>DOMProcessed</code></td><td>Dağıtık sipariş yönetimi: işlendi mi?</td><td>int</td></tr>
+<tr><td><code>DOMProcessedDateTime</code></td><td>Dağıtık sipariş yönetimi: işlenme zamanı</td><td>datetime</td></tr>
+<tr><td><code>DOMIgnore</code></td><td>Dağıtık sipariş yönetimi dışında mı?</td><td>int</td></tr>
+<tr><td><code>DOMExceptionType</code></td><td>Dağıtık sipariş yönetimi: istisna türü</td><td>int</td></tr>
+<tr><td><code>RevRecFollowOriginalPricingMethod</code></td><td>Gelir dağıtımında ilk fiyatlama yöntemi mi kullanılsın?</td><td>int</td></tr>
 <tr><td><code>RevRecContractEndDate</code></td><td>Gelir sözleşmesi bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>RevRecContractStartDate</code></td><td>Gelir sözleşmesi başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>RevRecLatestReverseJournal</code></td><td>Son gelir düzeltme günlüğü</td><td>bigint</td></tr>
+<tr><td><code>RevRecMultipleSOReallocation</code></td><td>Birden çok siparişte gelir yeniden dağıtımı</td><td>int</td></tr>
 <tr><td><code>RevRecReallocationId</code></td><td>Gelir yeniden dağıtım kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

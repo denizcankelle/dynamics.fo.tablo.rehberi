@@ -113,7 +113,7 @@ Prospects
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CompanyChain`, `CompanyIdSiret`, `CompanyNAFCode`, `MCRPackedExtensions`, `OneTimeRelation`, `SalesDistrict`, `Segment`, `Subsegment`
+> Fields without a description: `CompanyChain`, `OneTimeRelation`, `SalesDistrict`, `Segment`, `Subsegment`
 
 **Primary key:** `RecId`
 
@@ -124,6 +124,8 @@ Prospects
 | `Blocked` | int |  | Blocked |
 | `BusRelAccount` | nvarchar |  | Bus rel account |
 | `BusRelTypeId` | nvarchar |  | Bus rel type ID |
+| `CompanyIdSiret` | nvarchar |  | SIRET establishment number (France) |
+| `CompanyNAFCode` | bigint |  | Company NAF activity code (France) |
 | `CreditMax` | numeric |  | Credit max |
 | `CreditRating` | nvarchar |  | Credit rating |
 | `Currency` | nvarchar |  | Currency |
@@ -140,6 +142,7 @@ Prospects
 | `LineOfBusinessId` | nvarchar |  | Line of business ID |
 | `MainContactWorker` | bigint |  | Main contact worker |
 | `MandatoryCreditLimit` | int |  | Mandatory credit limit |
+| `MCRPackedExtensions` | varbinary |  | Call center extension data (packed) |
 | `Memo` | nvarchar |  | Memo |
 | `OpenFromTime` | int |  | Open from time |
 | `OpenToTime` | int |  | Open to time |

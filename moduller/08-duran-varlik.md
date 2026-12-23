@@ -4,10 +4,10 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`AssetTable`](#assettable) | Duran varlık kartı | 61 |
+| [`AssetTable`](#assettable) | Duran varlık kartı | 63 |
 | [`AssetGroup`](#assetgroup) | Duran varlık grupları | 10 |
-| [`AssetBook`](#assetbook) | Varlığın defterleri ve amortisman bilgisi | 41 |
-| [`AssetBookTable`](#assetbooktable) | Duran varlık defteri tanımları | 12 |
+| [`AssetBook`](#assetbook) | Varlığın defterleri ve amortisman bilgisi | 52 |
+| [`AssetBookTable`](#assetbooktable) | Duran varlık defteri tanımları | 13 |
 | [`AssetGroupBookSetup`](#assetgroupbooksetup) | Varlık grubunun defter ayarları | 11 |
 | [`AssetTrans`](#assettrans) | Duran varlık hareketleri (alım, amortisman, satış) | 32 |
 | [`AssetDepreciationProfile`](#assetdepreciationprofile) | Amortisman profilleri | 6 |
@@ -30,7 +30,7 @@ Duran varlık kartı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AcquisitionValueNO`, `AssessmentNO`, `AssessmentTaxNO`, `GISReferenceNumber`, `ReturnOnInvestmentsNO`, `SubventionNO`, `SubventionTaxFreeNO`, `TaxCountyNO`, `ValueAt19840101NO`
+> Açıklaması yazılmayan alanlar: `AssessmentNO`, `AssessmentTaxNO`, `ReturnOnInvestmentsNO`, `SubventionNO`, `SubventionTaxFreeNO`, `TaxCountyNO`, `ValueAt19840101NO`
 
 **Birincil anahtar:** `RecId`
 
@@ -38,6 +38,7 @@ Duran varlık kartı
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AcquisitionValueNO` | numeric |  | Edinme değeri (Norveç) |
 | `AssetActivityCode` | bigint |  | Varlık aktivite kodu |
 | `AssetGroup` | nvarchar |  | Varlık grubu |
 | `AssetId` | nvarchar |  | Varlık numarası |
@@ -50,6 +51,7 @@ Duran varlık kartı
 | `Department` | bigint |  | Departman |
 | `DisposalRestriction` | nvarchar |  | Elden çıkarma kısıtı |
 | `Documents` | nvarchar |  | Belgeler |
+| `GISReferenceNumber` | nvarchar |  | Coğrafi bilgi sistemi referansı |
 | `GuaranteeDate` | datetime |  | Teminat tarihi |
 | `InsuranceAgent` | nvarchar |  | Sigorta acentesi |
 | `InsuranceDate1` | datetime |  | Sigorta tarihi 1 |
@@ -138,8 +140,6 @@ Varlığın defterleri ve amortisman bilgisi
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `LastDepreciationDateExtraOrd`, `MaxPercentRB`, `RBSLFactor`, `ReserveTypeId`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -149,14 +149,19 @@ Varlığın defterleri ve amortisman bilgisi
 | `AcquisitionDate` | datetime |  | Edinme tarihi |
 | `AcquisitionMethod` | nvarchar |  | Edinme yöntemi |
 | `AcquisitionPrice` | numeric |  | Edinme bedeli |
+| `AssetFairValue` | numeric |  | Varlığın gerçeğe uygun değeri |
 | `AssetGroup` | nvarchar |  | Varlık grubu |
 | `AssetId` | nvarchar |  | Varlık numarası |
 | `BookId` | nvarchar |  | Defter kodu |
 | `CheckMaxPercentRB` | int |  | En yüksek yüzde denetimi |
+| `ConsumptionFactorId` | nvarchar |  | Kullanım katsayısı kodu |
+| `ConsumptionQtyEstimated` | numeric |  | Tahmini toplam kullanım miktarı |
+| `ConsumptionUnitId` | nvarchar |  | Kullanım birimi |
 | `CustAccount` | nvarchar |  | Müşteri hesabı |
 | `CustInvoiceId` | nvarchar |  | Müşteri faturası numarası |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Depreciation` | int |  | Amortismana tabi |
+| `DepreciationAmountUnit` | numeric |  | Birim başına amortisman |
 | `DepreciationConvention` | int |  | Amortisman kuralı |
 | `DepreciationStartDate` | datetime |  | Amortisman başlangıç tarihi |
 | `DisposalDate` | datetime |  | Elden çıkarma tarihi |
@@ -164,12 +169,16 @@ Varlığın defterleri ve amortisman bilgisi
 | `IsDisposalSameYear` | int |  | Aynı yıl elden çıkarıldı mı? |
 | `IsTrueUpDepreciation` | int |  | Düzeltme amortismanı mı? |
 | `LastDepreciationDate` | datetime |  | Son amortisman tarihi |
+| `LastDepreciationDateExtraOrd` | datetime |  | Son olağanüstü amortisman tarihi |
 | `LifeTime` | int |  | Ömür |
 | `LifeTimeRest` | numeric |  | Kalan ömür (dönem) |
+| `MaxPercentRB` | numeric |  | Azalan bakiyeler için en yüksek yüzde |
 | `NegativeNetBookValue` | int |  | Eksi net defter değeri |
 | `PostingProfile` | nvarchar |  | Kayıt profili |
 | `PurchId` | nvarchar |  | Satınalma siparişi numarası |
+| `RBSLFactor` | numeric |  | Doğrusal orana göre azalan bakiyeler katsayısı |
 | `ReplacementDate` | datetime |  | Yenileme tarihi |
+| `ReserveTypeId` | nvarchar |  | Yedek akçe türü |
 | `RevaluationGroupId` | nvarchar |  | Yeniden değerleme grubu |
 | `SaleValue` | numeric |  | Satış değeri |
 | `ScrapValue` | numeric |  | Hurda değeri |
@@ -185,6 +194,8 @@ Varlığın defterleri ve amortisman bilgisi
 | `DepreciationAltProfile` | nvarchar |  | Alternatif amortisman profili |
 | `DepreciationExtProfile` | nvarchar |  | Olağanüstü amortisman profili |
 | `AcquisitionPriceReportingCurrency` | numeric |  | Edinme bedeli (raporlama para birimi) |
+| `ScrapValueReportingCurrency` | numeric |  | Hurda değeri, raporlama para birimi |
+| `DepreciationAmountUnitReportingCurrency` | numeric |  | Birim başına amortisman, raporlama para birimi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -207,7 +218,7 @@ Duran varlık defteri tanımları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CurrentOperationsTax`, `NetBookValueRest`, `RoundOffDepreciation`, `RoundOffDepreciationReportingCurrency`, `NetBookValueRestReportingCurrency`
+> Açıklaması yazılmayan alanlar: `NetBookValueRest`, `RoundOffDepreciation`, `RoundOffDepreciationReportingCurrency`, `NetBookValueRestReportingCurrency`
 
 **Birincil anahtar:** `RecId`
 
@@ -216,6 +227,7 @@ Duran varlık defteri tanımları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BookId` | nvarchar |  | Defter kodu |
+| `CurrentOperationsTax` | int |  | Günlüğün kayıt katmanı (cari, işlem, vergi) |
 | `Depreciation` | int |  | Amortismana tabi |
 | `DepreciationProfile` | nvarchar |  | Amortisman profili |
 | `DepreciationAltProfile` | nvarchar |  | Alternatif amortisman profili |

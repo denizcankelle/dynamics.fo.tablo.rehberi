@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymTerm tablosu: Ödeme koşulları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PaymTerm tablosu: Ödeme koşulları. 13 alanın Türkçe açıklaması ve tipi: AdditionalMonths, Cash, CashLedgerDimension, CutOffDay, Description, NumOfDays.">
+<meta name="description" content="Dynamics 365 PaymTerm tablosu: Ödeme koşulları. 22 alanın Türkçe açıklaması ve tipi: AdditionalMonths, Cash, CashLedgerDimension, CreditCardCreditCheck, CreditCardPaymentType, CustomerUpdateDueDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
@@ -18,13 +18,15 @@
 <h1><code>PaymTerm</code> tablosu</h1>
 <p>Ödeme koşulları. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AdditionalMonths</code></td><td>Eklenen ay</td><td>int</td></tr>
 <tr><td><code>Cash</code></td><td>Peşin mi?</td><td>int</td></tr>
 <tr><td><code>CashLedgerDimension</code></td><td>Kasa hesabı</td><td>bigint</td></tr>
+<tr><td><code>CreditCardCreditCheck</code></td><td>Kredi kartı limit denetimi türü</td><td>int</td></tr>
+<tr><td><code>CreditCardPaymentType</code></td><td>Kredi kartıyla ödeme türü</td><td>int</td></tr>
+<tr><td><code>CustomerUpdateDueDate</code></td><td>Müşteri vadesi yeniden hesaplansın mı?</td><td>int</td></tr>
 <tr><td><code>CutOffDay</code></td><td>Kesim günü</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Gün sayısı</td><td>int</td></tr>
@@ -33,6 +35,12 @@
 <tr><td><code>PaymMethod</code></td><td>Vade hesaplama yöntemi</td><td>int</td></tr>
 <tr><td><code>PaymSched</code></td><td>Ödeme planı kodu</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Ödeme koşulu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PostOffsettingAR</code></td><td>Karşı kayıt müşteri hesabına yazılsın mı?</td><td>int</td></tr>
+<tr><td><code>ShipCarrierAncillaryCharge</code></td><td>Taşıyıcının ek ücreti</td><td>int</td></tr>
+<tr><td><code>ShipCarrierCertifiedCheck</code></td><td>Taşıyıcı bloke çek istesin mi?</td><td>int</td></tr>
+<tr><td><code>VendorUpdateDueDate</code></td><td>Satıcı vadesi yeniden hesaplansın mı?</td><td>int</td></tr>
+<tr><td><code>CFMPaymentRequestTypePayment</code></td><td>Ödeme talebi türü: ödeme</td><td>bigint</td></tr>
+<tr><td><code>CFMPaymentRequestTypePrepayment</code></td><td>Ödeme talebi türü: avans</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

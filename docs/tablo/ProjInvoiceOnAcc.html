@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjInvoiceOnAcc tablosu: Proje faturasındaki hakedişler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProjInvoiceOnAcc tablosu: Proje faturasındaki hakedişler. 21 alanın Türkçe açıklaması ve tipi: Amount, AmountMST, CurrencyId, DefaultDimension, InvoiceDate, ProjId.">
+<meta name="description" content="Dynamics 365 ProjInvoiceOnAcc tablosu: Proje faturasındaki hakedişler. 23 alanın Türkçe açıklaması ve tipi: Amount, AmountMST, CurrencyId, DefaultDimension, EInvoiceAccountCode, InvoiceDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceOnAcc.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceOnAcc.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceOnAcc.html">
@@ -18,7 +18,6 @@
 <h1><code>ProjInvoiceOnAcc</code> tablosu</h1>
 <p>Proje faturasındaki hakedişler. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -26,9 +25,11 @@
 <tr><td><code>AmountMST</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
 <tr><td><code>CurrencyId</code></td><td>Para birimi (kod)</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjInvoiceId</code></td><td>Proje faturası numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Proje sözleşmesi satır numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PSAIsOnAccount</code></td><td>Hakediş mi?</td><td>int</td></tr>
 <tr><td><code>PSARefRecIdBudgetTrans</code></td><td>Bütçe hareketi kaydı</td><td>bigint</td></tr>
 <tr><td><code>PSARefTableIdBudgetTrans</code></td><td>Bütçe hareketi tablosu</td><td>int</td></tr>

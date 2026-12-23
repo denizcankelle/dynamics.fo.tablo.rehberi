@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventPosting tablosu: Stok muhasebe hesapları tanımı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventPosting tablosu: Stok muhasebe hesapları tanımı. 7 alanın Türkçe açıklaması ve tipi: CustVendRelation, ItemCode, ItemRelation, LedgerDimension, TaxGroupId, DataAreaId.">
+<meta name="description" content="Dynamics 365 InventPosting tablosu: Stok muhasebe hesapları tanımı. 8 alanın Türkçe açıklaması ve tipi: CustVendRelation, ItemCode, ItemRelation, LedgerDimension, TaxGroupId, SHA256Hash.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventPosting.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventPosting.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventPosting.html">
@@ -18,7 +18,7 @@
 <h1><code>InventPosting</code> tablosu</h1>
 <p>Stok muhasebe hesapları tanımı. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CategoryRelation</code>, <code>CostCode</code>, <code>CostRelation</code>, <code>CustVendCode</code>, <code>InventAccountType</code>, <code>SHA256Hash</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CategoryRelation</code>, <code>CostCode</code>, <code>CostRelation</code>, <code>CustVendCode</code>, <code>InventAccountType</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,6 +27,7 @@
 <tr><td><code>ItemRelation</code></td><td>Stok ilişkisi (stok veya grup)</td><td>nvarchar</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Hesap ve boyut birleşimi (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>TaxGroupId</code></td><td>Vergi grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>SHA256Hash</code></td><td>Kaydı hızlı bulmak için SHA-256 özeti</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

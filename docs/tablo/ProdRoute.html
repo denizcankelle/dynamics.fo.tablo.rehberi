@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdRoute tablosu: Üretim emrinin operasyonları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProdRoute tablosu: Üretim emrinin operasyonları. 40 alanın Türkçe açıklaması ve tipi: SetUpCategoryId, AccError, BackorderStatus, CalcProc, CalcQty, CalcSetUp.">
+<meta name="description" content="Dynamics 365 ProdRoute tablosu: Üretim emrinin operasyonları. 49 alanın Türkçe açıklaması ve tipi: SetUpCategoryId, AccError, BackorderStatus, CalcProc, CalcQty, CalcSetUp.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRoute.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRoute.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRoute.html">
@@ -18,7 +18,6 @@
 <h1><code>ProdRoute</code> tablosu</h1>
 <p>Üretim emrinin operasyonları. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExecutedProcess</code>, <code>ExecutedSetup</code>, <code>JobIdProcess</code>, <code>JobIdSetup</code>, <code>OprStartedUp</code>, <code>OverlapQty</code>, <code>PhantomBOMFactor</code>, <code>RouteOprRefRecId</code>, <code>SkipJobCreation</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,10 +30,14 @@
 <tr><td><code>ConstantReleased</code></td><td>Serbest bırakılan sabit miktar</td><td>int</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>ErrorPct</code></td><td>Hatalı üretim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>ExecutedProcess</code></td><td>İşlem süresinin gerçekleşen yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>ExecutedSetup</code></td><td>Hazırlık süresinin gerçekleşen yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>Formula</code></td><td>Formül</td><td>int</td></tr>
 <tr><td><code>FormulaFactor1</code></td><td>Formül katsayısı 1</td><td>numeric</td></tr>
 <tr><td><code>FromDate</code></td><td>Başlangıç günü</td><td>datetime</td></tr>
 <tr><td><code>FromTime</code></td><td>Başlangıç saati</td><td>int</td></tr>
+<tr><td><code>JobIdProcess</code></td><td>İşlem işi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>JobIdSetup</code></td><td>Hazırlık işi numarası</td><td>nvarchar</td></tr>
 <tr><td><code>JobPayType</code></td><td>İş ödeme türü</td><td>int</td></tr>
 <tr><td><code>Level</code></td><td>Düzey</td><td>int</td></tr>
 <tr><td><code>LinkType</code></td><td>Bağlantı türü</td><td>int</td></tr>
@@ -43,6 +46,9 @@
 <tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
 <tr><td><code>OprNumNext</code></td><td>Sonraki operasyon numarası</td><td>int</td></tr>
 <tr><td><code>OprPriority</code></td><td>Operasyon önceliği</td><td>int</td></tr>
+<tr><td><code>OprStartedUp</code></td><td>Operasyon başladı mı?</td><td>int</td></tr>
+<tr><td><code>OverlapQty</code></td><td>Örtüşme miktarı</td><td>numeric</td></tr>
+<tr><td><code>PhantomBOMFactor</code></td><td>Hayali reçete katsayısı</td><td>numeric</td></tr>
 <tr><td><code>ProcessCategoryId</code></td><td>İşlem kategorisi</td><td>nvarchar</td></tr>
 <tr><td><code>ProcessPerQty</code></td><td>İşlem başına miktar</td><td>numeric</td></tr>
 <tr><td><code>ProcessTime</code></td><td>İşlem süresi</td><td>numeric</td></tr>
@@ -52,6 +58,7 @@
 <tr><td><code>QueueTimeAfter</code></td><td>Sonraki kuyruk süresi</td><td>numeric</td></tr>
 <tr><td><code>QueueTimeBefore</code></td><td>Önceki kuyruk süresi</td><td>numeric</td></tr>
 <tr><td><code>RouteGroupId</code></td><td>Rota grubu</td><td>nvarchar</td></tr>
+<tr><td><code>RouteOprRefRecId</code></td><td>Kaynak rota operasyonu</td><td>bigint</td></tr>
 <tr><td><code>RouteType</code></td><td>Rota türü</td><td>int</td></tr>
 <tr><td><code>SetupTime</code></td><td>Hazırlık süresi</td><td>numeric</td></tr>
 <tr><td><code>ToDate</code></td><td>Bitiş günü</td><td>datetime</td></tr>
@@ -60,6 +67,7 @@
 <tr><td><code>TransferBatch</code></td><td>Aktarım toplu işi</td><td>numeric</td></tr>
 <tr><td><code>TranspTime</code></td><td>Taşıma süresi</td><td>numeric</td></tr>
 <tr><td><code>WrkCtrIdCost</code></td><td>Maliyet kaynağı</td><td>nvarchar</td></tr>
+<tr><td><code>SkipJobCreation</code></td><td>İş oluşturulmasın mı?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

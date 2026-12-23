@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationTable tablosu: Satış teklifi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SalesQuotationTable tablosu: Satış teklifi başlığı. 88 alanın Türkçe açıklaması ve tipi: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
+<meta name="description" content="Dynamics 365 SalesQuotationTable tablosu: Satış teklifi başlığı. 98 alanın Türkçe açıklaması ve tipi: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesQuotationTable</code> tablosu</h1>
 <p>Satış teklifi başlığı. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationFollowupActivity</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>ServiceId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,6 +28,7 @@
 <tr><td><code>AddressRefTableId</code></td><td>Adresin kaynak tablosu</td><td>int</td></tr>
 <tr><td><code>BankDocumentType</code></td><td>Banka belgesi türü</td><td>int</td></tr>
 <tr><td><code>BusRelAccount</code></td><td>İş ortağı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>CallListID</code></td><td>Arama listesi</td><td>nvarchar</td></tr>
 <tr><td><code>CampaignId</code></td><td>Kampanya</td><td>nvarchar</td></tr>
 <tr><td><code>CashDisc</code></td><td>Nakit indirimi</td><td>nvarchar</td></tr>
 <tr><td><code>CashDiscPercent</code></td><td>Nakit indirimi yüzdesi</td><td>numeric</td></tr>
@@ -48,6 +49,9 @@
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
 <tr><td><code>DlvReason</code></td><td>Teslim nedeni</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
+<tr><td><code>DocuConclusion</code></td><td>Belge kapanış metni</td><td>nvarchar</td></tr>
+<tr><td><code>DocuIntro</code></td><td>Belge giriş metni</td><td>nvarchar</td></tr>
+<tr><td><code>DocuTitle</code></td><td>Belge başlığı</td><td>nvarchar</td></tr>
 <tr><td><code>Email</code></td><td>E-posta</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Kurum numarası</td><td>nvarchar</td></tr>
@@ -70,6 +74,7 @@
 <tr><td><code>MultiLineDisc</code></td><td>Çok satırlı indirim</td><td>nvarchar</td></tr>
 <tr><td><code>NumberSequenceGroup</code></td><td>Numara serisi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>OpportunityId</code></td><td>Fırsat numarası</td><td>nvarchar</td></tr>
+<tr><td><code>OrigQuotationId</code></td><td>Kaynak teklif numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Payment</code></td><td>Ödeme koşulu</td><td>nvarchar</td></tr>
 <tr><td><code>PaymMode</code></td><td>Ödeme yöntemi</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSpec</code></td><td>Ödeme belirtimi</td><td>nvarchar</td></tr>
@@ -80,7 +85,9 @@
 <tr><td><code>ProjInvoiceProjId</code></td><td>Faturalanan proje sözleşmesi</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedCalendarId</code></td><td>Plan takvimi</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedIgnoreCalendar</code></td><td>Plan takvimini yok say</td><td>int</td></tr>
+<tr><td><code>QuotationCategory</code></td><td>Teklif kategorisi</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationExpiryDate</code></td><td>Teklifin geçerlilik sonu</td><td>datetime</td></tr>
+<tr><td><code>QuotationFollowupActivity</code></td><td>Teklif takip aktivitesi</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationFollowUpDate</code></td><td>Teklif takip tarihi</td><td>datetime</td></tr>
 <tr><td><code>QuotationName</code></td><td>Teklif adı</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationStatus</code></td><td>Teklif durumu</td><td>int</td></tr>
@@ -99,10 +106,13 @@
 <tr><td><code>SystemEntryChangePolicy</code></td><td>Sistem kaydını değiştirme ilkesi</td><td>bigint</td></tr>
 <tr><td><code>SystemEntrySource</code></td><td>Kaydı oluşturan sistem kaynağı</td><td>int</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TemplateActive</code></td><td>Şablon etkin mi?</td><td>int</td></tr>
 <tr><td><code>TemplateGroupId</code></td><td>Şablon grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TemplateName</code></td><td>Şablon adı</td><td>nvarchar</td></tr>
 <tr><td><code>Touched</code></td><td>Elle değiştirildi (işaret)</td><td>int</td></tr>
 <tr><td><code>TransactionCode</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TransferredToForecast</code></td><td>Tahmine aktarıldı mı?</td><td>int</td></tr>
+<tr><td><code>TransferredToItemReq</code></td><td>Malzeme ihtiyacına aktarıldı mı?</td><td>int</td></tr>
 <tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
 <tr><td><code>URL</code></td><td>Web adresi</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>

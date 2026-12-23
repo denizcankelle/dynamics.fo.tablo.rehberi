@@ -6,7 +6,7 @@
 |---|---|---|
 | [`smmLeadTable`](#smmleadtable) | Aday müşteriler | 23 |
 | [`smmOpportunityTable`](#smmopportunitytable) | Satış fırsatları | 22 |
-| [`smmBusRelTable`](#smmbusreltable) | Potansiyel müşteriler | 29 |
+| [`smmBusRelTable`](#smmbusreltable) | Potansiyel müşteriler | 32 |
 | [`smmCampaignTable`](#smmcampaigntable) | Kampanyalar | 11 |
 | [`smmCampaignGroup`](#smmcampaigngroup) | Kampanya grupları | 3 |
 | [`smmBusRelSegmentGroup`](#smmbusrelsegmentgroup) | Müşteri bölümleri | 4 |
@@ -113,7 +113,7 @@ Potansiyel müşteriler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CompanyChain`, `CompanyIdSiret`, `CompanyNAFCode`, `MCRPackedExtensions`, `OneTimeRelation`, `SalesDistrict`, `Segment`, `Subsegment`
+> Açıklaması yazılmayan alanlar: `CompanyChain`, `OneTimeRelation`, `SalesDistrict`, `Segment`, `Subsegment`
 
 **Birincil anahtar:** `RecId`
 
@@ -124,6 +124,8 @@ Potansiyel müşteriler
 | `Blocked` | int |  | Bloke durumu |
 | `BusRelAccount` | nvarchar |  | İş ortağı hesabı |
 | `BusRelTypeId` | nvarchar |  | İş ortağı türü |
+| `CompanyIdSiret` | nvarchar |  | SIRET işyeri numarası (Fransa) |
+| `CompanyNAFCode` | bigint |  | Faaliyet kodu, NAF (Fransa) |
 | `CreditMax` | numeric |  | Kredi limiti |
 | `CreditRating` | nvarchar |  | Kredi derecesi |
 | `Currency` | nvarchar |  | Para birimi |
@@ -140,6 +142,7 @@ Potansiyel müşteriler
 | `LineOfBusinessId` | nvarchar |  | İş kolu |
 | `MainContactWorker` | bigint |  | Ana ilgili çalışan |
 | `MandatoryCreditLimit` | int |  | Kredi limiti zorunlu mu? |
+| `MCRPackedExtensions` | varbinary |  | Çağrı merkezi ek alanları (paketlenmiş) |
 | `Memo` | nvarchar |  | Not alanı |
 | `OpenFromTime` | int |  | Açılış saati |
 | `OpenToTime` | int |  | Kapanış saati |

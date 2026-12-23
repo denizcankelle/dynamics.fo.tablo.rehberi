@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustTable table: Customer master | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustTable: Customer master. Descriptions and types of its 116 fields: PaymTermId, LineDisc, PartyCountry, AccountNum, AccountStatement, BankAccount.">
+<meta name="description" content="Dynamics 365 table CustTable: Customer master. Descriptions and types of its 135 fields: PaymTermId, LineDisc, PartyCountry, AccountNum, AccountStatement, AgencyLocationCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html">
@@ -18,7 +18,7 @@
 <h1><code>CustTable</code> table</h1>
 <p>Customer master. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AgencyLocationCode</code>, <code>BankCustPaymIdTable</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>EInvoice</code>, <code>EInvoiceAttachment</code>, <code>EinvoiceEANNum</code>, <code>FederalComments</code>, <code>FedNonFedIndicator</code>, <code>IRS1099CIndicator</code>, <code>LvPaymTransCodes</code>, <code>PackMaterialFeeLicenseNum</code>, <code>PdsRebateTMAGroup</code>, <code>BlockFloorLimitUseInChannel</code>, <code>CredManExclude</code>, <code>CredManBusinessStarted</code>, <code>CredManTitleHeld</code>, <code>CredManCustCreditMaxAlt</code>, <code>CredManCustomerSince</code>, <code>CredManWithAgency</code>, <code>CredManLastReviewDate</code>, <code>CredManNextSchedReviewDate</code>, <code>CredManCustUnlimitedCredit</code>, <code>RevRecDisableIntercompany</code></p>
+<p class="not">Fields without a description: <code>EInvoice</code>, <code>EInvoiceAttachment</code>, <code>IRS1099CIndicator</code>, <code>LvPaymTransCodes</code>, <code>BlockFloorLimitUseInChannel</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,15 +27,19 @@
 <tr><td><code>PartyCountry</code></td><td>Party country</td><td>nvarchar</td></tr>
 <tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
 <tr><td><code>AccountStatement</code></td><td>Account statement</td><td>int</td></tr>
+<tr><td><code>AgencyLocationCode</code></td><td>Agency location code (US)</td><td>nvarchar</td></tr>
 <tr><td><code>BankAccount</code></td><td>Bank account</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
+<tr><td><code>BankCustPaymIdTable</code></td><td>Customer payment ID setup</td><td>bigint</td></tr>
 <tr><td><code>Blocked</code></td><td>Blocked</td><td>int</td></tr>
 <tr><td><code>CashDisc</code></td><td>Cash discount</td><td>nvarchar</td></tr>
 <tr><td><code>CashDiscBaseDays</code></td><td>Cash discount base days</td><td>int</td></tr>
 <tr><td><code>ClearingPeriod</code></td><td>Clearing period</td><td>nvarchar</td></tr>
 <tr><td><code>CommissionGroup</code></td><td>Commission group</td><td>nvarchar</td></tr>
 <tr><td><code>CompanyChainId</code></td><td>Company chain ID</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyIdSiret</code></td><td>SIRET establishment number (France)</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Company NAF activity code (France)</td><td>bigint</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
 <tr><td><code>CreditCardAddressVerification</code></td><td>Credit card address verification</td><td>int</td></tr>
 <tr><td><code>CreditCardAddressVerificationLevel</code></td><td>Credit card address verification level</td><td>int</td></tr>
@@ -57,9 +61,12 @@
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
 <tr><td><code>DlvReason</code></td><td>Delivery reason</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
+<tr><td><code>EinvoiceEANNum</code></td><td>E-invoice EAN number</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>nvarchar</td></tr>
 <tr><td><code>ExpressBillOfLading</code></td><td>Express bill of lading</td><td>int</td></tr>
 <tr><td><code>FactoringAccount</code></td><td>Factoring account</td><td>nvarchar</td></tr>
+<tr><td><code>FederalComments</code></td><td>Federal comments (US)</td><td>nvarchar</td></tr>
+<tr><td><code>FedNonFedIndicator</code></td><td>Federal or non-federal (US)</td><td>int</td></tr>
 <tr><td><code>FiscalCode</code></td><td>Fiscal code</td><td>nvarchar</td></tr>
 <tr><td><code>ForecastDMPInclude</code></td><td>Forecast DMP include</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Freight zone</td><td>nvarchar</td></tr>
@@ -91,6 +98,7 @@
 <tr><td><code>OrderEntryDeadlineGroupId</code></td><td>Order entry deadline group ID</td><td>nvarchar</td></tr>
 <tr><td><code>OrgId</code></td><td>Org ID</td><td>nvarchar</td></tr>
 <tr><td><code>OurAccountNum</code></td><td>Our account number</td><td>nvarchar</td></tr>
+<tr><td><code>PackMaterialFeeLicenseNum</code></td><td>-</td><td>nvarchar</td></tr>
 <tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
 <tr><td><code>PartyState</code></td><td>Party state</td><td>nvarchar</td></tr>
 <tr><td><code>PaymDayId</code></td><td>Payment day ID</td><td>nvarchar</td></tr>
@@ -100,6 +108,7 @@
 <tr><td><code>PaymSpec</code></td><td>Payment spec</td><td>nvarchar</td></tr>
 <tr><td><code>PdsCustRebateGroupId</code></td><td>Customer rebate group ID</td><td>nvarchar</td></tr>
 <tr><td><code>PdsFreightAccrued</code></td><td>Freight accrued</td><td>int</td></tr>
+<tr><td><code>PdsRebateTMAGroup</code></td><td>Rebate customer group</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroup</code></td><td>Price group</td><td>nvarchar</td></tr>
 <tr><td><code>SalesCalendarId</code></td><td>Sales calendar ID</td><td>nvarchar</td></tr>
 <tr><td><code>SalesDistrictId</code></td><td>Sales district ID</td><td>nvarchar</td></tr>
@@ -128,14 +137,24 @@
 <tr><td><code>CollectionLetterCode</code></td><td>Collection letter code</td><td>int</td></tr>
 <tr><td><code>CredManEligibleCreditLimitDate</code></td><td>Credit management eligible credit limit date</td><td>datetime</td></tr>
 <tr><td><code>CredManGroupId</code></td><td>Credit management group ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExclude</code></td><td>Exclude the customer from credit management</td><td>int</td></tr>
 <tr><td><code>CredManNotes</code></td><td>Credit management notes</td><td>nvarchar</td></tr>
 <tr><td><code>CredManAccountStatusId</code></td><td>Credit management account status ID</td><td>nvarchar</td></tr>
 <tr><td><code>CredManEligibleCreditMax</code></td><td>Credit management eligible credit max</td><td>numeric</td></tr>
+<tr><td><code>CredManBusinessStarted</code></td><td>Date the business started</td><td>datetime</td></tr>
+<tr><td><code>CredManTitleHeld</code></td><td>Property title held</td><td>int</td></tr>
+<tr><td><code>CredManCustCreditMaxAlt</code></td><td>Credit limit in another currency</td><td>numeric</td></tr>
 <tr><td><code>CredManEligibleCreditLimitCurrency</code></td><td>Credit management eligible credit limit currency</td><td>nvarchar</td></tr>
+<tr><td><code>CredManCustomerSince</code></td><td>Customer since</td><td>datetime</td></tr>
+<tr><td><code>CredManWithAgency</code></td><td>Handed over to a collection agency</td><td>int</td></tr>
 <tr><td><code>CredManStatusReasonId</code></td><td>Credit management status reason ID</td><td>nvarchar</td></tr>
 <tr><td><code>CredManCollectionGroupId</code></td><td>Credit management collection group ID</td><td>nvarchar</td></tr>
 <tr><td><code>CredManCreditLimitExpiryDate</code></td><td>Credit management credit limit expiry date</td><td>datetime</td></tr>
 <tr><td><code>CredManCreditLimitDate</code></td><td>Credit management credit limit date</td><td>datetime</td></tr>
+<tr><td><code>CredManLastReviewDate</code></td><td>Last credit review date</td><td>datetime</td></tr>
+<tr><td><code>CredManNextSchedReviewDate</code></td><td>Next scheduled credit review date</td><td>datetime</td></tr>
+<tr><td><code>CredManCustUnlimitedCredit</code></td><td>Unlimited credit</td><td>int</td></tr>
+<tr><td><code>RevRecDisableIntercompany</code></td><td>Disable intercompany revenue recognition</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

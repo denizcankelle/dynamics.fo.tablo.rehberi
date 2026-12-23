@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TMSCarrier table: Shipping carriers | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table TMSCarrier: Shipping carriers. Descriptions and types of its 7 fields: Active, CarrierCode, ModeCode, Name, VendorCode, DataAreaId.">
+<meta name="description" content="Dynamics 365 table TMSCarrier: Shipping carriers. Descriptions and types of its 8 fields: Active, CarrierCode, ModeCode, Name, SCAC, VendorCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TMSCarrier.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TMSCarrier.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TMSCarrier.html">
@@ -18,7 +18,7 @@
 <h1><code>TMSCarrier</code> table</h1>
 <p>Shipping carriers. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>IsBroker</code>, <code>LoadTender</code>, <code>ProNumberCode</code>, <code>RatingEnabled</code>, <code>SCAC</code>, <code>TrackingURL</code>, <code>WebsiteURL</code>, <code>AverageContainerWeight</code></p>
+<p class="not">Fields without a description: <code>IsBroker</code>, <code>LoadTender</code>, <code>ProNumberCode</code>, <code>RatingEnabled</code>, <code>TrackingURL</code>, <code>WebsiteURL</code>, <code>AverageContainerWeight</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +26,7 @@
 <tr><td><code>CarrierCode</code></td><td>Carrier code</td><td>nvarchar</td></tr>
 <tr><td><code>ModeCode</code></td><td>Mode code</td><td>nvarchar</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>SCAC</code></td><td>Standard carrier alpha code (US)</td><td>nvarchar</td></tr>
 <tr><td><code>VendorCode</code></td><td>Vendor code</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

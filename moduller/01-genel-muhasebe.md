@@ -16,9 +16,9 @@
 | [`LedgerEntryJournal`](#ledgerentryjournal) | Muhasebe fişinin günlük bağlantısı | 2 |
 | [`LedgerEntryJournalizing`](#ledgerentryjournalizing) | Muhasebe satırının yevmiye numaralama kaydı | 3 |
 | [`LedgerEntry`](#ledgerentry) | Muhasebe satırının ek bilgileri (banka, varlık, ödeme) | 4 |
-| [`LedgerJournalTable`](#ledgerjournaltable) | Günlük başlığı (yevmiye, ödeme, fatura günlükleri) | 60 |
-| [`LedgerJournalTrans`](#ledgerjournaltrans) | Günlük satırları | 143 |
-| [`LedgerJournalName`](#ledgerjournalname) | Günlük adları ve türleri | 23 |
+| [`LedgerJournalTable`](#ledgerjournaltable) | Günlük başlığı (yevmiye, ödeme, fatura günlükleri) | 61 |
+| [`LedgerJournalTrans`](#ledgerjournaltrans) | Günlük satırları | 152 |
+| [`LedgerJournalName`](#ledgerjournalname) | Günlük adları ve türleri | 24 |
 | [`LedgerJournalTrans_Asset`](#ledgerjournaltrans_asset) | Günlük satırının duran varlık bilgisi | 14 |
 | [`LedgerJournalTransTaxExtensionIN`](#ledgerjournaltranstaxextensionin) | Günlük satırının ek vergi bilgisi | 5 |
 | [`LedgerJournalTxt`](#ledgerjournaltxt) | Günlüklerde kullanılan hazır metinler | 4 |
@@ -28,7 +28,7 @@
 | [`LedgerInterCompany`](#ledgerintercompany) | Şirketler arası muhasebe tanımları | 3 |
 | [`LedgerTransSettlement`](#ledgertranssettlement) | Muhasebe satırlarının kapatılması | 3 |
 | [`LedgerTransVoucherLink`](#ledgertransvoucherlink) | Birbirine bağlı fişler | 4 |
-| [`LedgerClosingSheet`](#ledgerclosingsheet) | Kapanış tablosu başlığı | 10 |
+| [`LedgerClosingSheet`](#ledgerclosingsheet) | Kapanış tablosu başlığı | 11 |
 | [`LedgerClosingTable`](#ledgerclosingtable) | Kapanış tablosunun hesapları | 7 |
 | [`LedgerClosingTrans`](#ledgerclosingtrans) | Kapanış tablosunun hareketleri | 9 |
 | [`LedgerAccrualTable`](#ledgeraccrualtable) | Tahakkuk şemaları | 9 |
@@ -434,8 +434,6 @@ Günlük başlığı (yevmiye, ödeme, fatura günlükleri)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CurrentOperationsTax`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -447,6 +445,7 @@ Günlük başlığı (yevmiye, ödeme, fatura günlükleri)
 | `BankAccountId` | nvarchar |  | Banka hesabı kodu |
 | `BankRemittanceType` | int |  | Banka gönderi türü |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
+| `CurrentOperationsTax` | int |  | Günlüğün kayıt katmanı (cari, işlem, vergi) |
 | `CustVendNegInstProtestProcess` | int |  | Senet protesto süreci |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DetailSummaryPosting` | int |  | Kaydın ayrıntılı veya özet olması |
@@ -520,7 +519,7 @@ Günlük satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankReconcileAccountAtPost`, `CustEinvoicePaymDeliveryNum`, `CustEinvoicePaymSectionNum`, `CustEinvoicePaymTransNum`, `MCRCCGeneralLedgerId`, `RCashDocRepresPersonId`, `RCashDocRepresType`, `RCashPayTransType`, `Tax1099Amount`, `Tax1099Fields`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `RevRecNewValuesFromReallocation`
+> Açıklaması yazılmayan alanlar: `CustEinvoicePaymDeliveryNum`, `CustEinvoicePaymSectionNum`, `CustEinvoicePaymTransNum`, `MCRCCGeneralLedgerId`, `RCashPayTransType`
 
 **Birincil anahtar:** `RecId`
 
@@ -549,6 +548,7 @@ Günlük satırları
 | `BankDepositVoucher` | int |  | Banka yatırma fişi |
 | `BankNegInstRecipientName` | nvarchar |  | Senedin alıcısı |
 | `BankPromissoryNoteNum` | nvarchar |  | Borç senedi numarası |
+| `BankReconcileAccountAtPost` | int |  | Kaydedilince banka mutabakatı yapılsın mı? |
 | `BankRemittanceFileId` | nvarchar |  | Banka gönderi dosyası |
 | `BankRemittanceType` | int |  | Banka gönderi türü |
 | `BankTransType` | nvarchar |  | Banka hareket türü |
@@ -623,6 +623,8 @@ Günlük satırları
 | `PurchIdRange` | nvarchar |  | Satınalma numara aralığı |
 | `PurchLedgerPosting` | int |  | Satınalmanın muhasebe kaydı |
 | `Qty` | numeric |  | Miktar |
+| `RCashDocRepresPersonId` | nvarchar |  | Kasa belgesindeki temsilci |
+| `RCashDocRepresType` | int |  | Kasa belgesindeki temsilcinin türü |
 | `ReasonRefRecID` | bigint |  | Neden kaydı |
 | `ReleaseDate` | datetime |  | Serbest bırakma tarihi |
 | `ReleaseDateComment` | nvarchar |  | Serbest bırakma tarihi açıklaması |
@@ -635,6 +637,11 @@ Günlük satırları
 | `RevRecId` | bigint |  | Gelir tanıma kimliği |
 | `SettleVoucher` | int |  | Kapatma fişi |
 | `SkipBlockedForManualEntryCheck` | int |  | Elle giriş engelini atla |
+| `Tax1099Amount` | numeric |  | 1099 formunda bildirilecek tutar (ABD) |
+| `Tax1099Fields` | bigint |  | 1099 formundaki kutu (ABD) |
+| `Tax1099RecId` | bigint |  | 1099 kutu tanımının kaydı (ABD) |
+| `Tax1099State` | nvarchar |  | 1099 eyaleti (ABD) |
+| `Tax1099StateAmount` | numeric |  | 1099 eyalet tutarı (ABD) |
 | `TaxCode` | nvarchar |  | Vergi kodu |
 | `TaxDirectionControl` | int |  | Vergi yönü denetimi |
 | `TaxGroup` | nvarchar |  | Vergi grubu |
@@ -668,6 +675,7 @@ Günlük satırları
 | `RevRecDeferredRecognizedQty` | numeric |  | Gelir yazılan miktar |
 | `RevRecDeferredType` | int |  | Ertelenmiş gelir türü |
 | `RevRecLedgerPostingType` | int |  | Gelir tanıma kayıt türü |
+| `RevRecNewValuesFromReallocation` | int |  | Gelir yeniden dağıtımından gelen tutar mı? |
 | `RevRecSalesId` | nvarchar |  | Gelir tanımanın satış siparişi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -699,7 +707,7 @@ Günlük adları ve türleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CurrentOperationsTax`, `EndBalanceControl`, `LedgerJournalFeePosting`, `NewVoucher`, `TaxBookTypeJournal`, `TaxHideAmountFields`
+> Açıklaması yazılmayan alanlar: `EndBalanceControl`, `LedgerJournalFeePosting`, `NewVoucher`, `TaxBookTypeJournal`, `TaxHideAmountFields`
 
 **Birincil anahtar:** `RecId`
 
@@ -712,6 +720,7 @@ Günlük adları ve türleri
 | `BlockUserGroupId` | nvarchar |  | Bloke eden kullanıcı grubu |
 | `Configuration` | nvarchar |  | Yapılandırma |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
+| `CurrentOperationsTax` | int |  | Günlüğün kayıt katmanı (cari, işlem, vergi) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DetailSummary` | int |  | Ayrıntı veya özet |
 | `DocumentNum` | nvarchar |  | Belge numarası |
@@ -954,7 +963,7 @@ Kapanış tablosu başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CurrentOperationsTax`, `PostDate`, `SumBalanceSheet`, `SumCapital`, `SumResult`, `SumTransfer`, `SumTrialBalanceSheet`
+> Açıklaması yazılmayan alanlar: `PostDate`, `SumBalanceSheet`, `SumCapital`, `SumResult`, `SumTransfer`, `SumTrialBalanceSheet`
 
 **Birincil anahtar:** `RecId`
 
@@ -963,6 +972,7 @@ Kapanış tablosu başlığı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AcknowledgementDate` | datetime |  | Onay bildirimi tarihi |
+| `CurrentOperationsTax` | int |  | Günlüğün kayıt katmanı (cari, işlem, vergi) |
 | `FiscalCalendarPeriod` | bigint |  | Mali dönem |
 | `FromDate` | datetime |  | Başlangıç günü |
 | `Name` | nvarchar |  | Ad |

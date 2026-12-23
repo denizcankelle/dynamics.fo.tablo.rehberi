@@ -29,7 +29,7 @@ Company bank accounts
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCIN`, `BankConstantSymbol`, `BankReconAllowedPennyDifference`, `BankReconciliationEnabled`, `BankReconciliationMatchRuleSet`, `BankReconciliationStmtAsPaymConfirm`, `BankReconMatchAutoAfterImport`, `BankReconMatchRuleManualMatch`, `BankReconMatchRuleManualReversal`, `DivisionPaymId`, `GiroContract`, `GiroContractAccount`, `isBankPrenote`, `LvDefaultBank`, `LvPayOrderType`, `PrenoteResponseDays`, `SpecificSymbol`, `IsNACHAFileBlocked`, `CFMBankBalanceMinimum`
+> Fields without a description: `BankCIN`, `LvDefaultBank`, `LvPayOrderType`
 
 **Primary key:** `RecId`
 
@@ -46,12 +46,20 @@ Company bank accounts
 | `BankClearingCode` | nvarchar |  | Bank clearing code |
 | `BankCodeType` | int |  | Bank code type |
 | `BankCompanyStatementName` | nvarchar |  | Bank company statement name |
+| `BankConstantSymbol` | bigint |  | Constant symbol (Czech Republic) |
 | `BankContractAccount` | nvarchar |  | Bank contract account |
 | `BankDestinationName` | nvarchar |  | Bank destination name |
 | `BankGroupId` | nvarchar |  | Bank group ID |
 | `BankMultiCurrency` | int |  | Bank multi currency |
 | `BankPositivePayFormatName` | nvarchar |  | Bank positive pay format name |
 | `BankPositivePayStartDate` | datetime |  | Bank positive pay start date |
+| `BankReconAllowedPennyDifference` | numeric |  | Penny difference allowed in bank reconciliation |
+| `BankReconciliationEnabled` | int |  | Advanced bank reconciliation enabled |
+| `BankReconciliationMatchRuleSet` | bigint |  | Reconciliation matching rule set |
+| `BankReconciliationStmtAsPaymConfirm` | int |  | Use the bank statement as payment confirmation |
+| `BankReconMatchAutoAfterImport` | int |  | Match automatically after the statement import |
+| `BankReconMatchRuleManualMatch` | bigint |  | Rule used for manual matching |
+| `BankReconMatchRuleManualReversal` | bigint |  | Rule used for manual reversal |
 | `BankSortCode` | nvarchar |  | Bank sort code |
 | `BankStatementFormat` | bigint |  | Bank statement format |
 | `BankStatementName` | nvarchar |  | Bank statement name |
@@ -66,11 +74,15 @@ Company bank accounts
 | `DebitDirectId` | nvarchar |  | Debit direct ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DiscCreditMaxMST` | numeric |  | Discount credit max (company currency) |
+| `DivisionPaymId` | nvarchar |  | Division payment ID |
 | `Email` | nvarchar |  | Email |
 | `FeeContractAccount` | nvarchar |  | Fee contract account |
+| `GiroContract` | nvarchar |  | Giro contract number |
+| `GiroContractAccount` | nvarchar |  | Giro contract account |
 | `IBAN` | nvarchar |  | IBAN |
 | `InvoiceRemitAmount` | numeric |  | Invoice remit amount |
 | `InvoiceRemittanceLedgerDimension` | bigint |  | Invoice remittance account |
+| `isBankPrenote` | int |  | Validate the account with a prenote |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `LedgerJournalNameId` | nvarchar |  | Ledger journal name ID |
 | `Location` | bigint |  | Location |
@@ -81,17 +93,21 @@ Company bank accounts
 | `Pager` | nvarchar |  | Pager |
 | `Phone` | nvarchar |  | Phone |
 | `PhoneLocal` | nvarchar |  | Phone local |
+| `PrenoteResponseDays` | int |  | Prenote response days |
 | `RegistrationNum` | nvarchar |  | Registration number |
 | `RemitCollectionAmount` | numeric |  | Remit collection amount |
 | `RemitDiscountAmount` | numeric |  | Remit discount amount |
 | `RemittanceCollectionLedgerDimension` | bigint |  | Remittance collection account |
 | `RemittanceDiscountLedgerDimension` | bigint |  | Remittance discount account |
 | `SMS` | nvarchar |  | SMS |
+| `SpecificSymbol` | nvarchar |  | Specific symbol (Czech Republic) |
 | `SWIFTNo` | nvarchar |  | SWIFT no |
 | `TeleFax` | nvarchar |  | Fax |
 | `Telex` | nvarchar |  | Telex |
 | `URL` | nvarchar |  | URL |
 | `BankPositivePayFormat` | bigint |  | Bank positive pay format |
+| `IsNACHAFileBlocked` | int |  | Block the NACHA file (US) |
+| `CFMBankBalanceMinimum` | numeric |  | Minimum bank balance |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

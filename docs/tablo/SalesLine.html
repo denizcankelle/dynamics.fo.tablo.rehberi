@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesLine tablosu: Satış siparişi satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SalesLine tablosu: Satış siparişi satırları. 164 alanın Türkçe açıklaması ve tipi: ActivityNumber, AddressRefRecId, AddressRefTableId, AgreementSkipAutoLink, BarCode, BarCodeType.">
+<meta name="description" content="Dynamics 365 SalesLine tablosu: Satış siparişi satırları. 183 alanın Türkçe açıklaması ve tipi: ActivityNumber, AddressRefRecId, AddressRefTableId, AgreementSkipAutoLink, BarCode, BarCodeType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesLine.html">
@@ -18,7 +18,6 @@
 <h1><code>SalesLine</code> tablosu</h1>
 <p>Satış siparişi satırları. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code>, <code>IntrastatCommodity</code>, <code>SkipDefaultingSourcingVendor</code>, <code>SkipIntercompanyPurchOrderAccountingDistribution</code>, <code>BillSchProrate</code>, <code>BillSchIsActualDate</code>, <code>BillSchPercent</code>, <code>BillSchFrequency</code>, <code>BillSchRenewable</code>, <code>BillSchRenewalDate</code>, <code>BillSchNumberOfInstallments</code>, <code>DOMIterations</code>, <code>DOMProcessed</code>, <code>DOMProcessedDateTime</code>, <code>DOMRecVersion</code>, <code>DOMIgnore</code>, <code>DOMExceptionType</code>, <code>BillSchRevRecArrears</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -46,6 +45,7 @@
 <tr><td><code>DeliveryType</code></td><td>Teslimat türü</td><td>int</td></tr>
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ExpectedRetQty</code></td><td>Beklenen iade miktarı</td><td>numeric</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>InterCompanyInventTransId</code></td><td>Karşı şirketteki lot kimliği</td><td>nvarchar</td></tr>
@@ -93,6 +93,7 @@
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjLinePropertyId</code></td><td>Proje satır özelliği</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Proje sözleşmesi satır numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PSAProjProposalInventQty</code></td><td>Fatura teklifi stok miktarı</td><td>numeric</td></tr>
 <tr><td><code>PSAProjProposalQty</code></td><td>Fatura teklifi miktarı</td><td>numeric</td></tr>
 <tr><td><code>PurchorderFormNum</code></td><td>Satınalma sipariş formu numarası</td><td>nvarchar</td></tr>
@@ -146,6 +147,7 @@
 <tr><td><code>TransactionCode</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Eksik teslimat yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
 <tr><td><code>OrigCountryRegionId</code></td><td>Menşe ülkesi</td><td>nvarchar</td></tr>
 <tr><td><code>OrigStateId</code></td><td>Çıkış ili kodu</td><td>nvarchar</td></tr>
 <tr><td><code>QuantityErrorCorrectionMethods</code></td><td>Miktar hatası düzeltme yöntemleri</td><td>varbinary</td></tr>
@@ -155,6 +157,8 @@
 <tr><td><code>SourcingInventLocationId</code></td><td>Tedarik deposu</td><td>nvarchar</td></tr>
 <tr><td><code>SourcingVendAccount</code></td><td>Tedarik satıcısı</td><td>nvarchar</td></tr>
 <tr><td><code>SourcingOrigin</code></td><td>Tedarikin kaynağı</td><td>int</td></tr>
+<tr><td><code>SkipDefaultingSourcingVendor</code></td><td>Kaynak satıcı kendiliğinden atanmasın mı?</td><td>int</td></tr>
+<tr><td><code>SkipIntercompanyPurchOrderAccountingDistribution</code></td><td>Şirketler arası siparişte muhasebe dağıtımı atlansın mı?</td><td>int</td></tr>
 <tr><td><code>LineCreationSequenceNumber</code></td><td>Satır oluşturma sırası</td><td>int</td></tr>
 <tr><td><code>SyncPurchLine</code></td><td>Satınalma satırını eşitle</td><td>int</td></tr>
 <tr><td><code>SyncIntercompanyPurchLine</code></td><td>Karşı şirketteki satınalma satırını eşitle</td><td>int</td></tr>
@@ -166,6 +170,19 @@
 <tr><td><code>McrMarginPercent</code></td><td>Marj yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>McrMarginUpdated</code></td><td>Marj güncellendi</td><td>int</td></tr>
 <tr><td><code>SalesSalesOrderCreationMethod</code></td><td>Siparişin oluşturulma biçimi</td><td>int</td></tr>
+<tr><td><code>BillSchProrate</code></td><td>Faturalama planı gün bazında bölünsün mü?</td><td>int</td></tr>
+<tr><td><code>BillSchIsActualDate</code></td><td>Faturalama planında gerçek tarih mi kullanılsın?</td><td>int</td></tr>
+<tr><td><code>BillSchPercent</code></td><td>Faturalama planı yüzdesi</td><td>int</td></tr>
+<tr><td><code>BillSchFrequency</code></td><td>Faturalama sıklığı</td><td>int</td></tr>
+<tr><td><code>BillSchRenewable</code></td><td>Faturalama planı yenilenir mi?</td><td>int</td></tr>
+<tr><td><code>BillSchRenewalDate</code></td><td>Faturalama planının yenilenme tarihi</td><td>datetime</td></tr>
+<tr><td><code>BillSchNumberOfInstallments</code></td><td>Taksit sayısı</td><td>int</td></tr>
+<tr><td><code>DOMIterations</code></td><td>Dağıtık sipariş yönetimi: deneme sayısı</td><td>int</td></tr>
+<tr><td><code>DOMProcessed</code></td><td>Dağıtık sipariş yönetimi: işlendi mi?</td><td>int</td></tr>
+<tr><td><code>DOMProcessedDateTime</code></td><td>Dağıtık sipariş yönetimi: işlenme zamanı</td><td>datetime</td></tr>
+<tr><td><code>DOMRecVersion</code></td><td>Dağıtık sipariş yönetimi: kayıt sürümü</td><td>int</td></tr>
+<tr><td><code>DOMIgnore</code></td><td>Dağıtık sipariş yönetimi dışında mı?</td><td>int</td></tr>
+<tr><td><code>DOMExceptionType</code></td><td>Dağıtık sipariş yönetimi: istisna türü</td><td>int</td></tr>
 <tr><td><code>RevRecRevenueScheduleID</code></td><td>Gelir planı</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecOccurrences</code></td><td>Gelir planı yinelenme sayısı</td><td>int</td></tr>
 <tr><td><code>RevRecBundle</code></td><td>Gelir paketi</td><td>int</td></tr>
@@ -184,6 +201,7 @@
 <tr><td><code>RevRecBundleSalesPrice</code></td><td>Paket satış fiyatı</td><td>numeric</td></tr>
 <tr><td><code>RevRecBundleSalesStatus</code></td><td>Paket satış durumu</td><td>int</td></tr>
 <tr><td><code>RevRecBundleMainParent</code></td><td>Paketin ana satırı</td><td>nvarchar</td></tr>
+<tr><td><code>BillSchRevRecArrears</code></td><td>Gelir dönem sonunda mı tahakkuk etsin?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

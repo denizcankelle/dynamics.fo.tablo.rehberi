@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqLine table: Purchase requisition lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchReqLine: Purchase requisition lines. Descriptions and types of its 54 fields: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
+<meta name="description" content="Dynamics 365 table PurchReqLine: Purchase requisition lines. Descriptions and types of its 88 fields: AccountingDistributionTemplate, ActivityNumber, ActivityNumberDataArea, AddressRefRecId, AddressRefTableId, AssetGroup.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
@@ -18,15 +18,19 @@
 <h1><code>PurchReqLine</code> table</h1>
 <p>Purchase requisition lines. Part of the Procurement module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>ReceivingOperatingUnit</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
+<p class="not">Fields without a description: <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountingDistributionTemplate</code></td><td>Accounting distribution template</td><td>bigint</td></tr>
 <tr><td><code>ActivityNumber</code></td><td>Activity number</td><td>nvarchar</td></tr>
+<tr><td><code>ActivityNumberDataArea</code></td><td>Company of the activity</td><td>nvarchar</td></tr>
 <tr><td><code>AddressRefRecId</code></td><td>Address record reference</td><td>bigint</td></tr>
 <tr><td><code>AddressRefTableId</code></td><td>Address reference table ID</td><td>int</td></tr>
 <tr><td><code>AssetGroup</code></td><td>Asset group</td><td>nvarchar</td></tr>
+<tr><td><code>AssetGroupDataArea</code></td><td>Company of the asset group</td><td>nvarchar</td></tr>
+<tr><td><code>AssetRuleQualifierOption</code></td><td>Asset rule qualifier option</td><td>bigint</td></tr>
+<tr><td><code>Attention</code></td><td>Attention</td><td>nvarchar</td></tr>
 <tr><td><code>BusinessJustification</code></td><td>Business justification</td><td>bigint</td></tr>
 <tr><td><code>BuyingLegalEntity</code></td><td>Buying legal entity</td><td>bigint</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
@@ -35,46 +39,76 @@
 <tr><td><code>DeliveryPostalAddress</code></td><td>Delivery postal address</td><td>bigint</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>External item ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimIdDataArea</code></td><td>Inventory dim data area ID</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdDataArea</code></td><td>Company of the warehouse</td><td>nvarchar</td></tr>
 <tr><td><code>IsModified</code></td><td>Is modified?</td><td>int</td></tr>
+<tr><td><code>IsPreEncumbranceRequired</code></td><td>Pre-encumbrance required</td><td>int</td></tr>
+<tr><td><code>IsPrepayment</code></td><td>Prepayment</td><td>int</td></tr>
+<tr><td><code>IsPurchaseOrderGenerationManual</code></td><td>Create the purchase order manually</td><td>int</td></tr>
+<tr><td><code>IsSaved</code></td><td>Saved</td><td>int</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>ItemIdDataArea</code></td><td>Company of the item</td><td>nvarchar</td></tr>
+<tr><td><code>ItemIdNonCatalog</code></td><td>Non-catalog item ID</td><td>nvarchar</td></tr>
 <tr><td><code>LineAmount</code></td><td>Line amount</td><td>numeric</td></tr>
+<tr><td><code>LineComplete</code></td><td>Line complete</td><td>int</td></tr>
 <tr><td><code>LineDisc</code></td><td>Line discount</td><td>numeric</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
 <tr><td><code>LinePercent</code></td><td>Line percent</td><td>numeric</td></tr>
 <tr><td><code>LineRefId</code></td><td>Line reference ID</td><td>uniqueidentifier</td></tr>
 <tr><td><code>LineType</code></td><td>Line type</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>PrePaymentDetails</code></td><td>Prepayment details</td><td>nvarchar</td></tr>
+<tr><td><code>PriceDiscountTransfer</code></td><td>Transfer price and discount to the order</td><td>int</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Price unit</td><td>numeric</td></tr>
 <tr><td><code>ProcurementCategory</code></td><td>Procurement category</td><td>bigint</td></tr>
 <tr><td><code>ProjCategoryId</code></td><td>Project category ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjCategoryIdDataArea</code></td><td>Company of the project category</td><td>nvarchar</td></tr>
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjIdDataArea</code></td><td>Project ID data area</td><td>nvarchar</td></tr>
 <tr><td><code>ProjLinePropertyId</code></td><td>Project line property ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyIdDataArea</code></td><td>Company of the project line property</td><td>nvarchar</td></tr>
 <tr><td><code>ProjSalesCurrencyId</code></td><td>Project sales currency ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjSalesPrice</code></td><td>Project sales price</td><td>numeric</td></tr>
+<tr><td><code>ProjSalesUnitOfMeasure</code></td><td>Project sales unit ID</td><td>bigint</td></tr>
 <tr><td><code>ProjTaxGroupId</code></td><td>Project tax group ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxGroupIdDataArea</code></td><td>Company of the project tax group</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTaxItemGroupId</code></td><td>Project tax item group ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupIdDataArea</code></td><td>Company of the project item tax group</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransId</code></td><td>Project transaction ID</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransIdDataArea</code></td><td>Company of the project transaction</td><td>nvarchar</td></tr>
+<tr><td><code>PurchAgreement</code></td><td>Purchase agreement</td><td>bigint</td></tr>
 <tr><td><code>PurchId</code></td><td>Purchase ID</td><td>nvarchar</td></tr>
+<tr><td><code>PurchIdDataArea</code></td><td>Company of the purchase order</td><td>nvarchar</td></tr>
+<tr><td><code>PurchLineCreated</code></td><td>Purchase line created</td><td>int</td></tr>
 <tr><td><code>PurchMarkup</code></td><td>Purchase markup</td><td>numeric</td></tr>
 <tr><td><code>PurchPrice</code></td><td>Purchase price</td><td>numeric</td></tr>
 <tr><td><code>PurchQty</code></td><td>Purchase quantity</td><td>numeric</td></tr>
 <tr><td><code>PurchReqConsolidationStatus</code></td><td>Requisition consolidation status</td><td>int</td></tr>
 <tr><td><code>PurchReqTable</code></td><td>Purchase requisition header</td><td>bigint</td></tr>
+<tr><td><code>PurchRFQCaseId</code></td><td>Request for quotation case</td><td>nvarchar</td></tr>
+<tr><td><code>PurchRFQCaseIdDataArea</code></td><td>Company of the request for quotation case</td><td>nvarchar</td></tr>
 <tr><td><code>PurchUnitOfMeasure</code></td><td>Purchase unit</td><td>bigint</td></tr>
 <tr><td><code>ReasonRefRecId</code></td><td>Reason record reference</td><td>bigint</td></tr>
+<tr><td><code>ReceivingOperatingUnit</code></td><td>Receiving operating unit</td><td>bigint</td></tr>
 <tr><td><code>RequiredDate</code></td><td>Required date</td><td>datetime</td></tr>
 <tr><td><code>Requisitioner</code></td><td>Requester</td><td>bigint</td></tr>
 <tr><td><code>RequisitionPurpose</code></td><td>Requisition purpose</td><td>int</td></tr>
 <tr><td><code>RequisitionStatus</code></td><td>Requisition status</td><td>int</td></tr>
+<tr><td><code>RFQRequirement</code></td><td>Request for quotation required</td><td>int</td></tr>
 <tr><td><code>SequenceNumber</code></td><td>Sequence number</td><td>int</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroupDataArea</code></td><td>Company of the tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupDataArea</code></td><td>Company of the item tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
 <tr><td><code>URL</code></td><td>URL</td><td>nvarchar</td></tr>
 <tr><td><code>VendAccount</code></td><td>Vendor account</td><td>nvarchar</td></tr>
+<tr><td><code>VendAccountDataArea</code></td><td>Company of the vendor</td><td>nvarchar</td></tr>
+<tr><td><code>VendQuoteNumber</code></td><td>Vendor quote number</td><td>nvarchar</td></tr>
+<tr><td><code>IsPriceDiscCalculated</code></td><td>Price and discount calculated</td><td>int</td></tr>
+<tr><td><code>PurchSupplierAuxId</code></td><td>Supplier auxiliary part ID</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>

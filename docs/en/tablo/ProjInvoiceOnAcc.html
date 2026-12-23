@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjInvoiceOnAcc table: On-account amounts on a project invoice | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjInvoiceOnAcc: On-account amounts on a project invoice. Descriptions and types of its 21 fields: Amount, AmountMST, CurrencyId, DefaultDimension, InvoiceDate, ProjId.">
+<meta name="description" content="Dynamics 365 table ProjInvoiceOnAcc: On-account amounts on a project invoice. Descriptions and types of its 23 fields: Amount, AmountMST, CurrencyId, DefaultDimension, EInvoiceAccountCode, InvoiceDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceOnAcc.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceOnAcc.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceOnAcc.html">
@@ -18,7 +18,6 @@
 <h1><code>ProjInvoiceOnAcc</code> table</h1>
 <p>On-account amounts on a project invoice. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>EInvoiceAccountCode</code>, <code>PSAContractLineNum</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,9 +25,11 @@
 <tr><td><code>AmountMST</code></td><td>Amount in company currency</td><td>numeric</td></tr>
 <tr><td><code>CurrencyId</code></td><td>Currency ID</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>E-invoice account code</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Invoice date</td><td>datetime</td></tr>
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
 <tr><td><code>ProjInvoiceId</code></td><td>Project invoice ID</td><td>nvarchar</td></tr>
+<tr><td><code>PSAContractLineNum</code></td><td>Project contract line number</td><td>nvarchar</td></tr>
 <tr><td><code>PSAIsOnAccount</code></td><td>Is on account?</td><td>int</td></tr>
 <tr><td><code>PSARefRecIdBudgetTrans</code></td><td>Reference record ID budget transaction</td><td>bigint</td></tr>
 <tr><td><code>PSARefTableIdBudgetTrans</code></td><td>Reference table ID budget transaction</td><td>int</td></tr>

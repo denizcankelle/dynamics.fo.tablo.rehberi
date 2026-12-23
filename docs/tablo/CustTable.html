@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustTable tablosu: Müşteri kartı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustTable tablosu: Müşteri kartı. 116 alanın Türkçe açıklaması ve tipi: PaymTermId, LineDisc, PartyCountry, AccountNum, AccountStatement, BankAccount.">
+<meta name="description" content="Dynamics 365 CustTable tablosu: Müşteri kartı. 135 alanın Türkçe açıklaması ve tipi: PaymTermId, LineDisc, PartyCountry, AccountNum, AccountStatement, AgencyLocationCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTable.html">
@@ -18,7 +18,7 @@
 <h1><code>CustTable</code> tablosu</h1>
 <p>Müşteri kartı. Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AgencyLocationCode</code>, <code>BankCustPaymIdTable</code>, <code>CompanyIdSiret</code>, <code>CompanyNAFCode</code>, <code>EInvoice</code>, <code>EInvoiceAttachment</code>, <code>EinvoiceEANNum</code>, <code>FederalComments</code>, <code>FedNonFedIndicator</code>, <code>IRS1099CIndicator</code>, <code>LvPaymTransCodes</code>, <code>PackMaterialFeeLicenseNum</code>, <code>PdsRebateTMAGroup</code>, <code>BlockFloorLimitUseInChannel</code>, <code>CredManExclude</code>, <code>CredManBusinessStarted</code>, <code>CredManTitleHeld</code>, <code>CredManCustCreditMaxAlt</code>, <code>CredManCustomerSince</code>, <code>CredManWithAgency</code>, <code>CredManLastReviewDate</code>, <code>CredManNextSchedReviewDate</code>, <code>CredManCustUnlimitedCredit</code>, <code>RevRecDisableIntercompany</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoice</code>, <code>EInvoiceAttachment</code>, <code>IRS1099CIndicator</code>, <code>LvPaymTransCodes</code>, <code>BlockFloorLimitUseInChannel</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,15 +27,19 @@
 <tr><td><code>PartyCountry</code></td><td>Tarafın ülkesi</td><td>nvarchar</td></tr>
 <tr><td><code>AccountNum</code></td><td>Hesap numarası (cari veya hesap kodu)</td><td>nvarchar</td></tr>
 <tr><td><code>AccountStatement</code></td><td>Hesap ekstresi</td><td>int</td></tr>
+<tr><td><code>AgencyLocationCode</code></td><td>Kamu kurumu yer kodu (ABD)</td><td>nvarchar</td></tr>
 <tr><td><code>BankAccount</code></td><td>Banka hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeCode</code></td><td>Merkez bankası amaç kodu</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Merkez bankası amaç metni</td><td>nvarchar</td></tr>
+<tr><td><code>BankCustPaymIdTable</code></td><td>Müşteri ödeme numarası tanımı</td><td>bigint</td></tr>
 <tr><td><code>Blocked</code></td><td>Bloke durumu</td><td>int</td></tr>
 <tr><td><code>CashDisc</code></td><td>Nakit indirimi</td><td>nvarchar</td></tr>
 <tr><td><code>CashDiscBaseDays</code></td><td>Nakit indirimi gün esası</td><td>int</td></tr>
 <tr><td><code>ClearingPeriod</code></td><td>Takas süresi</td><td>nvarchar</td></tr>
 <tr><td><code>CommissionGroup</code></td><td>Komisyon grubu</td><td>nvarchar</td></tr>
 <tr><td><code>CompanyChainId</code></td><td>Şirket zinciri</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyIdSiret</code></td><td>SIRET işyeri numarası (Fransa)</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Faaliyet kodu, NAF (Fransa)</td><td>bigint</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>İlgili kişi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>CreditCardAddressVerification</code></td><td>Kredi kartı adres doğrulaması</td><td>int</td></tr>
 <tr><td><code>CreditCardAddressVerificationLevel</code></td><td>Kredi kartı adres doğrulama düzeyi</td><td>int</td></tr>
@@ -57,9 +61,12 @@
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
 <tr><td><code>DlvReason</code></td><td>Teslim nedeni</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
+<tr><td><code>EinvoiceEANNum</code></td><td>e-Fatura EAN numarası</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>nvarchar</td></tr>
 <tr><td><code>ExpressBillOfLading</code></td><td>Hızlı konşimento</td><td>int</td></tr>
 <tr><td><code>FactoringAccount</code></td><td>Faktoring hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FederalComments</code></td><td>Federal kurum notu (ABD)</td><td>nvarchar</td></tr>
+<tr><td><code>FedNonFedIndicator</code></td><td>Federal kurum mu? (ABD)</td><td>int</td></tr>
 <tr><td><code>FiscalCode</code></td><td>Mali kod</td><td>nvarchar</td></tr>
 <tr><td><code>ForecastDMPInclude</code></td><td>Tahmine dahil et</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Navlun bölgesi</td><td>nvarchar</td></tr>
@@ -91,6 +98,7 @@
 <tr><td><code>OrderEntryDeadlineGroupId</code></td><td>Sipariş son saati grubu</td><td>nvarchar</td></tr>
 <tr><td><code>OrgId</code></td><td>Kuruluş kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>OurAccountNum</code></td><td>Bizim hesap numaramız</td><td>nvarchar</td></tr>
+<tr><td><code>PackMaterialFeeLicenseNum</code></td><td>Ambalaj bedeli lisans numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
 <tr><td><code>PartyState</code></td><td>Tarafın ili</td><td>nvarchar</td></tr>
 <tr><td><code>PaymDayId</code></td><td>Ödeme günü</td><td>nvarchar</td></tr>
@@ -100,6 +108,7 @@
 <tr><td><code>PaymSpec</code></td><td>Ödeme belirtimi</td><td>nvarchar</td></tr>
 <tr><td><code>PdsCustRebateGroupId</code></td><td>Müşteri ciro primi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>PdsFreightAccrued</code></td><td>Tahakkuk eden navlun</td><td>int</td></tr>
+<tr><td><code>PdsRebateTMAGroup</code></td><td>Ciro primi müşteri grubu</td><td>nvarchar</td></tr>
 <tr><td><code>PriceGroup</code></td><td>Fiyat grubu</td><td>nvarchar</td></tr>
 <tr><td><code>SalesCalendarId</code></td><td>Satış takvimi</td><td>nvarchar</td></tr>
 <tr><td><code>SalesDistrictId</code></td><td>Satış bölgesi</td><td>nvarchar</td></tr>
@@ -128,14 +137,24 @@
 <tr><td><code>CollectionLetterCode</code></td><td>İhtar mektubu aşaması</td><td>int</td></tr>
 <tr><td><code>CredManEligibleCreditLimitDate</code></td><td>Uygun kredi limitinin tarihi</td><td>datetime</td></tr>
 <tr><td><code>CredManGroupId</code></td><td>Kredi yönetimi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExclude</code></td><td>Müşteri kredi yönetimi dışında mı?</td><td>int</td></tr>
 <tr><td><code>CredManNotes</code></td><td>Kredi yönetimi notları</td><td>nvarchar</td></tr>
 <tr><td><code>CredManAccountStatusId</code></td><td>Kredi yönetimi hesap durumu</td><td>nvarchar</td></tr>
 <tr><td><code>CredManEligibleCreditMax</code></td><td>Uygun kredi limiti</td><td>numeric</td></tr>
+<tr><td><code>CredManBusinessStarted</code></td><td>Müşterinin işe başladığı tarih</td><td>datetime</td></tr>
+<tr><td><code>CredManTitleHeld</code></td><td>Taşınmazın mülkiyet durumu</td><td>int</td></tr>
+<tr><td><code>CredManCustCreditMaxAlt</code></td><td>Farklı para biriminde kredi limiti</td><td>numeric</td></tr>
 <tr><td><code>CredManEligibleCreditLimitCurrency</code></td><td>Uygun kredi limitinin para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>CredManCustomerSince</code></td><td>Müşteri olduğu tarih</td><td>datetime</td></tr>
+<tr><td><code>CredManWithAgency</code></td><td>Tahsilat kuruluşuna devredildi mi?</td><td>int</td></tr>
 <tr><td><code>CredManStatusReasonId</code></td><td>Kredi durumu nedeni</td><td>nvarchar</td></tr>
 <tr><td><code>CredManCollectionGroupId</code></td><td>Kredi tahsilat grubu</td><td>nvarchar</td></tr>
 <tr><td><code>CredManCreditLimitExpiryDate</code></td><td>Kredi limitinin bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>CredManCreditLimitDate</code></td><td>Kredi limitinin tarihi</td><td>datetime</td></tr>
+<tr><td><code>CredManLastReviewDate</code></td><td>Son kredi inceleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>CredManNextSchedReviewDate</code></td><td>Sonraki kredi inceleme tarihi</td><td>datetime</td></tr>
+<tr><td><code>CredManCustUnlimitedCredit</code></td><td>Kredi limiti sınırsız mı?</td><td>int</td></tr>
+<tr><td><code>RevRecDisableIntercompany</code></td><td>Gelir tahakkukunda şirketler arası işlem kapalı mı?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

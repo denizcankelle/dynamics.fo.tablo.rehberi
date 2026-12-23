@@ -24,7 +24,7 @@ Active trade agreements (prices and discounts)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MCRFixedAmountCur`, `MCRMerchandisingEventID`, `OriginalPriceDiscAdmTransRecId`
+> Fields without a description: `MCRFixedAmountCur`, `MCRMerchandisingEventID`
 
 **Primary key:** `RecId`
 
@@ -49,6 +49,7 @@ Active trade agreements (prices and discounts)
 | `Markup` | numeric |  | Markup |
 | `MCRPriceDiscGroupType` | int |  | Price discount group type |
 | `Module` | int |  | Module |
+| `OriginalPriceDiscAdmTransRecId` | bigint |  | Trade agreement journal line it came from |
 | `PDSCalculationId` | nvarchar |  | Calculation ID |
 | `Percent1` | numeric |  | Percent 1 |
 | `Percent2` | numeric |  | Percent 2 |

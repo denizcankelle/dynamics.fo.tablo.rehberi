@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`WMSLocation`](#wmslocation) | Depo konumları (raf) | 18 |
+| [`WMSLocation`](#wmslocation) | Depo konumları (raf) | 29 |
 | [`WMSAisle`](#wmsaisle) | Koridorlar | 6 |
 | [`WMSOrder`](#wmsorder) | Çıkış emirleri | 21 |
 | [`WMSOrderTrans`](#wmsordertrans) | Çıkış emrinin toplama satırları | 24 |
@@ -12,9 +12,9 @@
 | [`WMSShipment`](#wmsshipment) | Eski depo yapısındaki sevkiyatlar | 8 |
 | [`WMSJournalTable`](#wmsjournaltable) | Varış günlüğü başlığı | 25 |
 | [`WMSJournalTrans`](#wmsjournaltrans) | Varış günlüğü satırları | 17 |
-| [`WHSLoadTable`](#whsloadtable) | Yük başlığı | 35 |
+| [`WHSLoadTable`](#whsloadtable) | Yük başlığı | 36 |
 | [`WHSLoadLine`](#whsloadline) | Yük satırları | 19 |
-| [`WHSShipmentTable`](#whsshipmenttable) | Sevkiyatlar | 30 |
+| [`WHSShipmentTable`](#whsshipmenttable) | Sevkiyatlar | 31 |
 | [`WHSWaveTable`](#whswavetable) | Dalgalar | 11 |
 | [`WHSWaveLine`](#whswaveline) | Dalga satırları | 7 |
 | [`WHSWaveTemplateTable`](#whswavetemplatetable) | Dalga şablonları | 6 |
@@ -26,7 +26,7 @@
 | [`WHSWorkInventTrans`](#whsworkinventtrans) | Depo işinin stok hareketleri | 13 |
 | [`WHSWorker`](#whsworker) | Depo çalışanları | 4 |
 | [`WHSLicensePlate`](#whslicenseplate) | Taşıma birimleri (palet plakası) | 6 |
-| [`WHSContainerTable`](#whscontainertable) | Koliler | 12 |
+| [`WHSContainerTable`](#whscontainertable) | Koliler | 13 |
 | [`WHSContainerLine`](#whscontainerline) | Koli içeriği | 9 |
 | [`WHSContainerType`](#whscontainertype) | Koli türleri | 11 |
 | [`WHSLocationProfile`](#whslocationprofile) | Konum profilleri | 12 |
@@ -38,18 +38,18 @@
 | [`WHSLocDirAction`](#whslocdiraction) | Konum yönergesinin işlemleri | 7 |
 | [`WHSReplenishmentTemplate`](#whsreplenishmenttemplate) | İkmal şablonları | 5 |
 | [`WHSReservationHierarchy`](#whsreservationhierarchy) | Rezervasyon hiyerarşileri | 3 |
-| [`WHSInventReserve`](#whsinventreserve) | Hiyerarşi düzeyinde stok rezervasyonu | 20 |
+| [`WHSInventReserve`](#whsinventreserve) | Hiyerarşi düzeyinde stok rezervasyonu | 32 |
 | [`WHSInventTable`](#whsinventtable) | Stokun depo yönetimi ayarları | 4 |
 | [`WHSUOMSeqGroupTable`](#whsuomseqgrouptable) | Birim sıra grupları | 3 |
 | [`WHSUOMSeqGroupLine`](#whsuomseqgroupline) | Birim sıra grubunun satırları | 6 |
 | [`WHSRFMenuItemTable`](#whsrfmenuitemtable) | Mobil cihaz menü öğeleri | 6 |
 | [`WHSASNItem`](#whsasnitem) | Ön sevk bildirimi (ASN) satırları | 16 |
 | [`WHSParameters`](#whsparameters) | Depo yönetimi parametreleri | 7 |
-| [`TMSCarrier`](#tmscarrier) | Nakliye firmaları | 7 |
+| [`TMSCarrier`](#tmscarrier) | Nakliye firmaları | 8 |
 | [`TMSCarrierService`](#tmscarrierservice) | Nakliyecinin hizmetleri | 9 |
 | [`TMSRouteTable`](#tmsroutetable) | Nakliye rotaları | 14 |
 | [`TMSRouteSegment`](#tmsroutesegment) | Rota bölümleri | 24 |
-| [`TMSFreightBillDetail`](#tmsfreightbilldetail) | Navlun faturası ayrıntıları | 33 |
+| [`TMSFreightBillDetail`](#tmsfreightbilldetail) | Navlun faturası ayrıntıları | 34 |
 | [`TMSAppointment`](#tmsappointment) | Rampa randevuları | 12 |
 
 ## WMSLocation
@@ -58,7 +58,7 @@ Depo konumları (raf)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
+> Açıklaması yazılmayan alanlar: `MCRReservationPriority`
 
 **Birincil anahtar:** `RecId`
 
@@ -66,15 +66,23 @@ Depo konumları (raf)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `absoluteHeight` | numeric |  | Yerden yükseklik |
 | `aisleId` | nvarchar |  | Koridor |
+| `checkText` | nvarchar |  | Yer denetim metni |
 | `depth` | numeric |  | Derinlik |
 | `height` | numeric |  | Yükseklik |
+| `inputBlockingCauseId` | nvarchar |  | Girişe kapatma nedeni |
+| `inputLocation` | nvarchar |  | Giriş yeri |
 | `inventLocationId` | nvarchar |  | Depo |
+| `LastCountedUTCDateTime` | datetime |  | Son sayım zamanı |
 | `level` | int |  | Düzey |
 | `locationType` | int |  | Konum türü (toplama, dökme, rampa) |
 | `LocProfileId` | nvarchar |  | Konum profili |
+| `manualName` | int |  | Yer adı elle mi verildi? |
+| `manualSortCode` | int |  | Sıra kodu elle mi verildi? |
 | `maxVolume` | numeric |  | En yüksek hacim |
 | `maxWeight` | numeric |  | En yüksek ağırlık |
+| `outputBlockingCauseId` | nvarchar |  | Çıkışa kapatma nedeni |
 | `position` | int |  | Pozisyon |
 | `rack` | int |  | Raf |
 | `sortCode` | int |  | Banka sıralama kodu |
@@ -82,6 +90,9 @@ Depo konumları (raf)
 | `width` | numeric |  | Genişlik |
 | `wMSLocationId` | nvarchar |  | Depo konumu |
 | `ZoneId` | nvarchar |  | Depo bölgesi |
+| `AdditionalZone1` | nvarchar |  | Ek bölge 1 |
+| `AdditionalZone2` | nvarchar |  | Ek bölge 2 |
+| `AdditionalZone3` | nvarchar |  | Ek bölge 3 |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -379,7 +390,7 @@ Yük başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
+> Açıklaması yazılmayan alanlar: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`
 
 **Birincil anahtar:** `RecId`
 
@@ -420,6 +431,7 @@ Yük başlığı
 | `TrailerNumber` | nvarchar |  | Dorse plakası |
 | `VesselName` | nvarchar |  | Gemi adı |
 | `VoyageNum` | nvarchar |  | Sefer numarası |
+| `CredManInCreditControl` | int |  | Kredi kontrolünde bekliyor mu? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -480,7 +492,7 @@ Sevkiyatlar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
+> Açıklaması yazılmayan alanlar: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
 
 **Birincil anahtar:** `RecId`
 
@@ -508,6 +520,7 @@ Sevkiyatlar
 | `ProNum` | nvarchar |  | Taşıyıcı takip numarası |
 | `Reference` | nvarchar |  | Referans |
 | `RouteCode` | nvarchar |  | Rota kodu |
+| `SCAC` | nvarchar |  | Taşıyıcı alfa kodu (ABD) |
 | `ShipCarrierAccount` | nvarchar |  | Taşıyıcıdaki hesap |
 | `ShipConfirmUTCDateTime` | datetime |  | Sevkiyat onay zamanı |
 | `ShipmentId` | nvarchar |  | Sevkiyat numarası |
@@ -914,7 +927,7 @@ Koliler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CloseContainerUTCDateTime`, `ContainerBuildId`, `ContainerGroupId`, `ContainerLevel`, `ContainerNum`, `ContainerStatus`, `ErrorContainer`, `MasterTrackingNum`, `NMFCCode`, `ParentContainerId`, `ShipCarrierTrackingNum`, `STCCCode`, `WaveExecutionID`, `WeightUOM`, `ContainerReleased`, `ContainerGroupingLicensePlateId`, `ContainerizationTable`
+> Açıklaması yazılmayan alanlar: `CloseContainerUTCDateTime`, `ContainerBuildId`, `ContainerGroupId`, `ContainerLevel`, `ContainerNum`, `ContainerStatus`, `ErrorContainer`, `MasterTrackingNum`, `NMFCCode`, `ParentContainerId`, `ShipCarrierTrackingNum`, `WaveExecutionID`, `WeightUOM`, `ContainerReleased`, `ContainerGroupingLicensePlateId`, `ContainerizationTable`
 
 **Birincil anahtar:** `RecId`
 
@@ -929,6 +942,7 @@ Koliler
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `Length` | numeric |  | Uzunluk |
 | `ShipmentId` | nvarchar |  | Sevkiyat numarası |
+| `STCCCode` | nvarchar |  | Standart taşıma mal kodu (ABD) |
 | `Weight` | numeric |  | Ağırlık |
 | `Width` | numeric |  | Genişlik |
 | `CloseContainerProfileId` | nvarchar |  | Koli kapatma profili |
@@ -1199,7 +1213,7 @@ Hiyerarşi düzeyinde stok rezervasyonu
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `HierarchyLevel`, `ParentInventDimId`, `CWReservPhysical`, `CWAvailOrdered`, `CWAvailPhysical`, `CWReservOrdered`, `IsItemCatchWeightEnabled`, `InventDimension1`, `InventDimension2`, `InventDimension3`, `InventDimension4`, `InventDimension5`, `InventDimension6`, `InventDimension7`, `InventDimension8`, `InventDimension9`, `InventDimension10`, `InventDimension11`, `InventDimension12`
+> Açıklaması yazılmayan alanlar: `HierarchyLevel`, `ParentInventDimId`, `CWReservPhysical`, `CWAvailOrdered`, `CWAvailPhysical`, `CWReservOrdered`, `IsItemCatchWeightEnabled`
 
 **Birincil anahtar:** `RecId`
 
@@ -1225,6 +1239,18 @@ Hiyerarşi düzeyinde stok rezervasyonu
 | `InventVersionId` | nvarchar |  | Ürün sürümü |
 | `LicensePlateId` | nvarchar |  | Palet plakası |
 | `wMSLocationId` | nvarchar |  | Depo konumu |
+| `InventDimension1` | nvarchar |  | Serbest stok boyutu 1 |
+| `InventDimension2` | nvarchar |  | Serbest stok boyutu 2 |
+| `InventDimension3` | nvarchar |  | Serbest stok boyutu 3 |
+| `InventDimension4` | nvarchar |  | Serbest stok boyutu 4 |
+| `InventDimension5` | nvarchar |  | Serbest stok boyutu 5 |
+| `InventDimension6` | nvarchar |  | Serbest stok boyutu 6 |
+| `InventDimension7` | nvarchar |  | Serbest stok boyutu 7 |
+| `InventDimension8` | nvarchar |  | Serbest stok boyutu 8 |
+| `InventDimension9` | datetime |  | Serbest stok boyutu 9 (tarih ve saat) |
+| `InventDimension10` | numeric |  | Serbest stok boyutu 10 (sayı) |
+| `InventDimension11` | nvarchar |  | Serbest stok boyutu 11 |
+| `InventDimension12` | nvarchar |  | Serbest stok boyutu 12 |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1389,7 +1415,7 @@ Nakliye firmaları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `IsBroker`, `LoadTender`, `ProNumberCode`, `RatingEnabled`, `SCAC`, `TrackingURL`, `WebsiteURL`, `AverageContainerWeight`
+> Açıklaması yazılmayan alanlar: `IsBroker`, `LoadTender`, `ProNumberCode`, `RatingEnabled`, `TrackingURL`, `WebsiteURL`, `AverageContainerWeight`
 
 **Birincil anahtar:** `RecId`
 
@@ -1401,6 +1427,7 @@ Nakliye firmaları
 | `CarrierCode` | nvarchar |  | Taşıyıcı kodu |
 | `ModeCode` | nvarchar |  | Taşıma şekli kodu |
 | `Name` | nvarchar |  | Ad |
+| `SCAC` | nvarchar |  | Taşıyıcı alfa kodu (ABD) |
 | `VendorCode` | nvarchar |  | Satıcı kodu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1525,7 +1552,7 @@ Navlun faturası ayrıntıları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `Dimension1`, `Dimension10`, `Dimension2`, `Dimension3`, `Dimension4`, `Dimension5`, `Dimension6`, `Dimension7`, `Dimension8`, `Dimension9`, `EquipmentCode`, `FBRate`, `FreightBillId`, `FreightBillMatchStatus`, `FreightBillTypeId`, `HubMasterCode`, `RateId`, `RateNote`, `RateUnit`, `RateUnitRate`, `RelatedAccountNum`, `RelatedOrderNum`, `STCCCode`
+> Açıklaması yazılmayan alanlar: `Dimension1`, `Dimension10`, `Dimension2`, `Dimension3`, `Dimension4`, `Dimension5`, `Dimension6`, `Dimension7`, `Dimension8`, `Dimension9`, `EquipmentCode`, `FBRate`, `FreightBillId`, `FreightBillMatchStatus`, `FreightBillTypeId`, `HubMasterCode`, `RateId`, `RateNote`, `RateUnit`, `RateUnitRate`, `RelatedAccountNum`, `RelatedOrderNum`
 
 **Birincil anahtar:** `RecId`
 
@@ -1556,6 +1583,7 @@ Navlun faturası ayrıntıları
 | `Sequence` | int |  | Sıra |
 | `ShipmentId` | nvarchar |  | Sevkiyat numarası |
 | `ShipUTCDateTime` | datetime |  | Sevk zamanı (UTC) |
+| `STCCCode` | nvarchar |  | Standart taşıma mal kodu (ABD) |
 | `TractorNumber` | nvarchar |  | Çekici plakası |
 | `TrailerNumber` | nvarchar |  | Dorse plakası |
 | `Value` | nvarchar |  | Değer |

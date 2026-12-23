@@ -20,6 +20,10 @@
 | [Duran varlık net değeri](14-duran-varlik-degeri.sql) | Varlık ve defter bazında hareketlerin toplamı |
 | [Banka bakiyeleri](15-banka-bakiyeleri.sql) | Banka hesaplarının seçilen tarihteki bakiyesi |
 | [Müşteri iletişim listesi](16-musteri-iletisim.sql) | Müşterilerin ana adresi, telefonu ve e-postası |
+| [Ürün kârlılığı](17-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](18-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](19-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](20-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 

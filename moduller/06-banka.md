@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`BankAccountTable`](#bankaccounttable) | Şirketin banka hesapları | 57 |
+| [`BankAccountTable`](#bankaccounttable) | Şirketin banka hesapları | 73 |
 | [`BankAccountTrans`](#bankaccounttrans) | Banka hareketleri | 34 |
 | [`BankAccountStatement`](#bankaccountstatement) | Banka mutabakatı ekstreleri | 8 |
 | [`BankGroup`](#bankgroup) | Banka grupları | 24 |
@@ -29,7 +29,7 @@
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCIN`, `BankConstantSymbol`, `BankReconAllowedPennyDifference`, `BankReconciliationEnabled`, `BankReconciliationMatchRuleSet`, `BankReconciliationStmtAsPaymConfirm`, `BankReconMatchAutoAfterImport`, `BankReconMatchRuleManualMatch`, `BankReconMatchRuleManualReversal`, `DivisionPaymId`, `GiroContract`, `GiroContractAccount`, `isBankPrenote`, `LvDefaultBank`, `LvPayOrderType`, `PrenoteResponseDays`, `SpecificSymbol`, `IsNACHAFileBlocked`, `CFMBankBalanceMinimum`
+> Açıklaması yazılmayan alanlar: `BankCIN`, `LvDefaultBank`, `LvPayOrderType`
 
 **Birincil anahtar:** `RecId`
 
@@ -46,12 +46,20 @@
 | `BankClearingCode` | nvarchar |  | Banka takas kodu |
 | `BankCodeType` | int |  | Banka kodu türü |
 | `BankCompanyStatementName` | nvarchar |  | Ekstrede görünen şirket adı |
+| `BankConstantSymbol` | bigint |  | Sabit sembol (Çekya) |
 | `BankContractAccount` | nvarchar |  | Banka sözleşme hesabı |
 | `BankDestinationName` | nvarchar |  | Hedef banka adı |
 | `BankGroupId` | nvarchar |  | Banka grubu |
 | `BankMultiCurrency` | int |  | Çok para birimli |
 | `BankPositivePayFormatName` | nvarchar |  | Çek bildirim dosyası biçiminin adı |
 | `BankPositivePayStartDate` | datetime |  | Çek bildiriminin başlangıç tarihi |
+| `BankReconAllowedPennyDifference` | numeric |  | Banka mutabakatında izin verilen küçük fark |
+| `BankReconciliationEnabled` | int |  | Gelişmiş banka mutabakatı açık mı? |
+| `BankReconciliationMatchRuleSet` | bigint |  | Mutabakat eşleştirme kuralları takımı |
+| `BankReconciliationStmtAsPaymConfirm` | int |  | Banka ekstresi ödeme onayı sayılsın mı? |
+| `BankReconMatchAutoAfterImport` | int |  | Ekstre alındıktan sonra otomatik eşleştirilsin mi? |
+| `BankReconMatchRuleManualMatch` | bigint |  | Elle eşleştirmede kullanılan kural |
+| `BankReconMatchRuleManualReversal` | bigint |  | Elle iptalde kullanılan kural |
 | `BankSortCode` | nvarchar |  | Banka şube kodu |
 | `BankStatementFormat` | bigint |  | Banka ekstresi biçimi |
 | `BankStatementName` | nvarchar |  | Banka ekstresi adı |
@@ -66,11 +74,15 @@
 | `DebitDirectId` | nvarchar |  | Doğrudan borçlandırma kimliği |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DiscCreditMaxMST` | numeric |  | En yüksek nakit indirimi (şirket para birimi) |
+| `DivisionPaymId` | nvarchar |  | Bölüm ödeme numarası |
 | `Email` | nvarchar |  | E-posta |
 | `FeeContractAccount` | nvarchar |  | Masraf sözleşme hesabı |
+| `GiroContract` | nvarchar |  | Giro sözleşme numarası |
+| `GiroContractAccount` | nvarchar |  | Giro sözleşme hesabı |
 | `IBAN` | nvarchar |  | IBAN numarası |
 | `InvoiceRemitAmount` | numeric |  | Gönderilen fatura tutarı |
 | `InvoiceRemittanceLedgerDimension` | bigint |  | Fatura gönderme hesabı |
+| `isBankPrenote` | int |  | Hesap önce deneme ödemesiyle doğrulansın mı? |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `LedgerJournalNameId` | nvarchar |  | Günlük adının kodu |
 | `Location` | bigint |  | Konum |
@@ -81,17 +93,21 @@
 | `Pager` | nvarchar |  | Çağrı cihazı |
 | `Phone` | nvarchar |  | Telefon |
 | `PhoneLocal` | nvarchar |  | Dahili telefon |
+| `PrenoteResponseDays` | int |  | Deneme ödemesine yanıt süresi, gün |
 | `RegistrationNum` | nvarchar |  | Sicil numarası |
 | `RemitCollectionAmount` | numeric |  | Tahsile verilen tutar |
 | `RemitDiscountAmount` | numeric |  | İskontoya verilen tutar |
 | `RemittanceCollectionLedgerDimension` | bigint |  | Tahsile verme hesabı |
 | `RemittanceDiscountLedgerDimension` | bigint |  | İskontoya verme hesabı |
 | `SMS` | nvarchar |  | SMS numarası |
+| `SpecificSymbol` | nvarchar |  | Özel sembol (Çekya) |
 | `SWIFTNo` | nvarchar |  | SWIFT kodu |
 | `TeleFax` | nvarchar |  | Faks |
 | `Telex` | nvarchar |  | Teleks |
 | `URL` | nvarchar |  | Web adresi |
 | `BankPositivePayFormat` | bigint |  | Çek bildirim dosyası biçimi |
+| `IsNACHAFileBlocked` | int |  | NACHA dosyası bloklara bölünsün mü? (ABD) |
+| `CFMBankBalanceMinimum` | numeric |  | En düşük banka bakiyesi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 

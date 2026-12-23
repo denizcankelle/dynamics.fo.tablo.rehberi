@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxTable tablosu: Vergi kodları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TaxTable tablosu: Vergi kodları. 16 alanın Türkçe açıklaması ve tipi: TaxCode, NegativeTax, PrintCode, TaxAccountGroup, TaxBase, TaxCalcMethod.">
+<meta name="description" content="Dynamics 365 TaxTable tablosu: Vergi kodları. 46 alanın Türkçe açıklaması ve tipi: TaxCode, ExcludeFromInvoice, NegativeTax, NotEUSalesList, PaymentTaxCode, PrintCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxTable.html">
@@ -18,23 +18,53 @@
 <h1><code>TaxTable</code> tablosu</h1>
 <p>Vergi kodları. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExcludeFromInvoice</code>, <code>NotEUSalesList</code>, <code>PaymentTaxCode</code>, <code>RepFieldBaseIncoming</code>, <code>RepFieldBaseIncomingCreditNote</code>, <code>RepFieldBaseOutgoing</code>, <code>RepFieldBaseOutgoingCreditNote</code>, <code>RepFieldBaseUseTax</code>, <code>RepFieldBaseUseTaxCreditNote</code>, <code>RepFieldBaseUseTaxOffset</code>, <code>RepFieldBaseUseTaxOffsetCreditNote</code>, <code>RepFieldTaxFreeBuy</code>, <code>RepFieldTaxFreeBuyCreditNote</code>, <code>RepFieldTaxFreeSales</code>, <code>RepFieldTaxFreeSalesCreditNote</code>, <code>RepFieldTaxIncoming</code>, <code>RepFieldTaxIncomingCreditNote</code>, <code>RepFieldTaxOutgoing</code>, <code>RepFieldTaxOutgoingCreditNote</code>, <code>RepFieldUseTax</code>, <code>RepFieldUseTaxCreditNote</code>, <code>RepFieldUseTaxOffset</code>, <code>RepFieldUseTaxOffsetCreditNote</code>, <code>TaxCountryRegionType</code>, <code>TaxIncludeInTax</code>, <code>TaxLimitBase</code>, <code>TaxPackagingSort</code>, <code>TaxPackagingTax</code>, <code>TaxPurchaseTax</code>, <code>TaxRoundOffType</code>, <code>TaxWriteSelection</code>, <code>RetailSAFTStandardVATCode</code>, <code>RetailPrintCode</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>TaxPackagingSort</code>, <code>RetailSAFTStandardVATCode</code>, <code>RetailPrintCode</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>TaxCode</code></td><td>Vergi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ExcludeFromInvoice</code></td><td>Faturada gösterilmesin mi?</td><td>int</td></tr>
 <tr><td><code>NegativeTax</code></td><td>Eksi vergi</td><td>int</td></tr>
+<tr><td><code>NotEUSalesList</code></td><td>AB satış listesine girmesin mi?</td><td>int</td></tr>
+<tr><td><code>PaymentTaxCode</code></td><td>Ödemede kullanılacak vergi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>PrintCode</code></td><td>Yazdırma kodu</td><td>nvarchar</td></tr>
+<tr><td><code>RepFieldBaseIncoming</code></td><td>Rapor kodu: vergili alış matrahı</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseIncomingCreditNote</code></td><td>Rapor kodu: vergili alış matrahı, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseOutgoing</code></td><td>Rapor kodu: vergili satış matrahı</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseOutgoingCreditNote</code></td><td>Rapor kodu: vergili satış matrahı, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseUseTax</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV matrahı</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseUseTaxCreditNote</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV matrahı, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseUseTaxOffset</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV matrahı karşılığı</td><td>int</td></tr>
+<tr><td><code>RepFieldBaseUseTaxOffsetCreditNote</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV matrahı karşılığı, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxFreeBuy</code></td><td>Rapor kodu: vergisiz alış</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxFreeBuyCreditNote</code></td><td>Rapor kodu: vergisiz alış, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxFreeSales</code></td><td>Rapor kodu: vergisiz satış</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxFreeSalesCreditNote</code></td><td>Rapor kodu: vergisiz satış, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxIncoming</code></td><td>Rapor kodu: indirilecek KDV</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxIncomingCreditNote</code></td><td>Rapor kodu: indirilecek KDV, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxOutgoing</code></td><td>Rapor kodu: hesaplanan KDV</td><td>int</td></tr>
+<tr><td><code>RepFieldTaxOutgoingCreditNote</code></td><td>Rapor kodu: hesaplanan KDV, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldUseTax</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV</td><td>int</td></tr>
+<tr><td><code>RepFieldUseTaxCreditNote</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV, iade</td><td>int</td></tr>
+<tr><td><code>RepFieldUseTaxOffset</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV karşılığı</td><td>int</td></tr>
+<tr><td><code>RepFieldUseTaxOffsetCreditNote</code></td><td>Rapor kodu: sorumlu sıfatıyla KDV karşılığı, iade</td><td>int</td></tr>
 <tr><td><code>TaxAccountGroup</code></td><td>Vergi hesap grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxBase</code></td><td>Vergi esası</td><td>int</td></tr>
 <tr><td><code>TaxCalcMethod</code></td><td>Vergi hesaplama yöntemi</td><td>int</td></tr>
+<tr><td><code>TaxCountryRegionType</code></td><td>Ülke türü (yurt içi, AB, diğer)</td><td>int</td></tr>
 <tr><td><code>TaxCurrencyCode</code></td><td>Vergi para birimi</td><td>nvarchar</td></tr>
+<tr><td><code>TaxIncludeInTax</code></td><td>Başka verginin matrahına girsin mi?</td><td>int</td></tr>
 <tr><td><code>TaxJurisdictionCode</code></td><td>Vergi yetki alanı</td><td>nvarchar</td></tr>
+<tr><td><code>TaxLimitBase</code></td><td>Vergi sınırının hangi tutara göre uygulanacağı</td><td>int</td></tr>
 <tr><td><code>TaxName</code></td><td>Vergi adı</td><td>nvarchar</td></tr>
 <tr><td><code>TaxOnTax</code></td><td>Vergi üzerinden vergi</td><td>nvarchar</td></tr>
+<tr><td><code>TaxPackagingTax</code></td><td>Ambalaj vergisi mi?</td><td>int</td></tr>
 <tr><td><code>TaxPeriod</code></td><td>Vergi dönemi</td><td>nvarchar</td></tr>
+<tr><td><code>TaxPurchaseTax</code></td><td>Satınalma vergisi mi?</td><td>int</td></tr>
 <tr><td><code>TaxRoundOff</code></td><td>Vergi yuvarlaması</td><td>numeric</td></tr>
+<tr><td><code>TaxRoundOffType</code></td><td>Yuvarlama yöntemi</td><td>int</td></tr>
 <tr><td><code>TaxUnit</code></td><td>Vergi birimi</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWriteSelection</code></td><td>Belgelerde nasıl yazılacağı</td><td>int</td></tr>
 <tr><td><code>UnrealizedTax</code></td><td>Gerçekleşmemiş vergi</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

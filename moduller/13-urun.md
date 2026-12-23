@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`EcoResProduct`](#ecoresproduct) | Ürün ana kaydı (bütün şirketlerde ortak) | 6 |
+| [`EcoResProduct`](#ecoresproduct) | Ürün ana kaydı (bütün şirketlerde ortak) | 9 |
 | [`EcoResProductTranslation`](#ecoresproducttranslation) | Ürün adı ve açıklaması (dile göre) | 5 |
 | [`EcoResDistinctProductVariant`](#ecoresdistinctproductvariant) | Ürün varyantları | 1 |
 | [`EcoResProductMaster`](#ecoresproductmaster) | Varyantlı ürünlerin ana kaydı | 1 |
@@ -29,9 +29,9 @@
 | [`EcoResProductImage`](#ecoresproductimage) | Ürün resimleri | 3 |
 | [`EcoResProductLifecycleState`](#ecoresproductlifecyclestate) | Ürün yaşam döngüsü durumları | 3 |
 | [`EcoResProductRelationTable`](#ecoresproductrelationtable) | İlişkili ürünler | 2 |
-| [`InventTable`](#inventtable) | Şirkete açılmış stok kartı | 99 |
-| [`InventTableModule`](#inventtablemodule) | Stokun satınalma, stok ve satış fiyat ve birimleri | 19 |
-| [`InventItemGroup`](#inventitemgroup) | Stok grupları | 14 |
+| [`InventTable`](#inventtable) | Şirkete açılmış stok kartı | 110 |
+| [`InventTableModule`](#inventtablemodule) | Stokun satınalma, stok ve satış fiyat ve birimleri | 21 |
+| [`InventItemGroup`](#inventitemgroup) | Stok grupları | 15 |
 | [`InventItemGroupItem`](#inventitemgroupitem) | Stokun stok grubu | 4 |
 | [`InventModelGroup`](#inventmodelgroup) | Stok model (değerleme) grupları | 13 |
 | [`InventModelGroupItem`](#inventmodelgroupitem) | Stokun model grubu | 4 |
@@ -39,10 +39,10 @@
 | [`InventItemGTIN`](#inventitemgtin) | Stok GTIN kodları | 6 |
 | [`InventItemPrice`](#inventitemprice) | Etkin stok maliyetleri ve fiyatları | 14 |
 | [`InventItemPriceSim`](#inventitempricesim) | Bekleyen stok maliyetleri ve fiyatları | 14 |
-| [`InventItemSalesSetup`](#inventitemsalessetup) | Stokun satış sipariş ayarları | 17 |
+| [`InventItemSalesSetup`](#inventitemsalessetup) | Stokun satış sipariş ayarları | 23 |
 | [`InventItemPurchSetup`](#inventitempurchsetup) | Stokun satınalma sipariş ayarları | 17 |
-| [`InventItemInventSetup`](#inventiteminventsetup) | Stokun stok sipariş ayarları | 18 |
-| [`InventItemLocation`](#inventitemlocation) | Stokun depo ayarları | 6 |
+| [`InventItemInventSetup`](#inventiteminventsetup) | Stokun stok sipariş ayarları | 24 |
+| [`InventItemLocation`](#inventitemlocation) | Stokun depo ayarları | 7 |
 | [`InventBuyerGroup`](#inventbuyergroup) | Alıcı grupları | 4 |
 | [`BarcodeSetup`](#barcodesetup) | Barkod ayarları | 7 |
 | [`UnitOfMeasure`](#unitofmeasure) | Ölçü birimleri | 2 |
@@ -54,8 +54,6 @@
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `PdsCWProduct`, `EngChgProductOwnerId`, `EngChgProductType`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -64,9 +62,12 @@
 |---|---|---|---|
 | `DisplayProductNumber` | nvarchar |  | Ürün numarası |
 | `InstanceRelationType` | bigint |  | Kaydın gerçek (alt) tablo numarası |
+| `PdsCWProduct` | int |  | Değişken ağırlıklı ürün mü? |
 | `ProductType` | int |  | Ürün türü |
 | `SearchName` | nvarchar |  | Arama adı |
 | `ServiceType` | int |  | Hizmet türü |
+| `EngChgProductOwnerId` | nvarchar |  | Ürünün mühendislik sorumlusu |
+| `EngChgProductType` | bigint |  | Mühendislik ürün türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## EcoResProductTranslation
@@ -523,7 +524,7 @@ Stokun izleme boyutu grubu
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `FiscalLIFOAvoidCalc`, `FiscalLIFONormalValue`, `FiscalLIFONormalValueCalc`, `IntrastatCommodity`, `IntrastatExclude`, `MCRPackedExtensions`, `TaxPackagingQty`, `Intracode`, `IntrastatChargePerKg`, `HMIMIndicator`, `COODualUseProduct`, `COODualUseCode`, `PreventPhysicalDimensionSync`
+> Açıklaması yazılmayan alanlar: `IntrastatExclude`, `IntrastatChargePerKg`
 
 **Birincil anahtar:** `RecId`
 
@@ -555,17 +556,22 @@ Stokun izleme boyutu grubu
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Density` | numeric |  | Yoğunluk |
 | `Depth` | numeric |  | Derinlik |
+| `FiscalLIFOAvoidCalc` | int |  | Mali LIFO hesabına girmesin mi? |
+| `FiscalLIFONormalValue` | numeric |  | Mali LIFO normal değeri |
+| `FiscalLIFONormalValueCalc` | int |  | Mali LIFO normal değer hesabı |
 | `ForecastDMPInclude` | int |  | Tahmine dahil et |
 | `grossDepth` | numeric |  | Brüt derinlik |
 | `grossHeight` | numeric |  | Brüt yükseklik |
 | `grossWidth` | numeric |  | Brüt genişlik |
 | `Height` | numeric |  | Yükseklik |
+| `IntrastatCommodity` | bigint |  | Intrastat mal kodu kaydı |
 | `InventFiscalLIFOGroup` | bigint |  | Mali LIFO grubu |
 | `ItemBuyerGroupId` | nvarchar |  | Alıcı grubu kodu |
 | `ItemDimCostPrice` | int |  | Boyuta göre birim maliyet |
 | `ItemPriceToleranceGroupId` | nvarchar |  | Stok fiyat tolerans grubu |
 | `ItemType` | int |  | Stok türü |
 | `MatchingPolicy` | int |  | Eşleştirme ilkesi |
+| `MCRPackedExtensions` | varbinary |  | Çağrı merkezi ek alanları (paketlenmiş) |
 | `NameAlias` | nvarchar |  | Arama adı |
 | `NetWeight` | numeric |  | Net ağırlık |
 | `OrigCountryRegionId` | nvarchar |  | Menşe ülkesi |
@@ -609,12 +615,18 @@ Stokun izleme boyutu grubu
 | `StandardInventVersionId` | nvarchar |  | Standart sürüm |
 | `StatisticsFactor` | numeric |  | İstatistik katsayısı |
 | `TaraWeight` | numeric |  | Dara ağırlığı |
+| `TaxPackagingQty` | numeric |  | Vergiye esas ambalaj miktarı |
 | `UnitVolume` | numeric |  | Birim hacim |
 | `UseAltItemId` | int |  | Alternatif stoku kullan |
 | `Width` | numeric |  | Genişlik |
 | `WMSArrivalHandlingTime` | int |  | Varış işleme süresi |
+| `Intracode` | nvarchar |  | AB içi mal kodu |
 | `ProductLifecycleStateId` | nvarchar |  | Ürün yaşam döngüsü durumu |
 | `TaxRateType` | bigint |  | Vergi oranı türü |
+| `HMIMIndicator` | int |  | Tehlikeli madde mi? |
+| `COODualUseProduct` | int |  | Çift kullanımlı ürün mü? |
+| `COODualUseCode` | nvarchar |  | Çift kullanımlı ürün kodu |
+| `PreventPhysicalDimensionSync` | int |  | Ölçü ve ağırlık eşitlemesi engellensin mi? |
 | `CostBOMLevel` | int |  | Maliyetin ürün ağacı düzeyi |
 | `EngChgStandardVersionId` | nvarchar |  | Mühendislik standart sürümü |
 | `EngChgAltVersionId` | nvarchar |  | Mühendislik alternatif sürümü |
@@ -649,7 +661,7 @@ Stokun satınalma, stok ve satış fiyat ve birimleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `InterCompanyBlocked`, `PDSPricingPrecision`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
+> Açıklaması yazılmayan alanlar: `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
 
 **Birincil anahtar:** `RecId`
 
@@ -659,6 +671,7 @@ Stokun satınalma, stok ve satış fiyat ve birimleri
 |---|---|---|---|
 | `AllocateMarkup` | int |  | Masrafı dağıt |
 | `EndDisc` | int |  | Fatura altı indirim |
+| `InterCompanyBlocked` | int |  | Şirketler arası işleme kapalı mı? |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LineDisc` | nvarchar |  | Satır indirimi |
 | `Markup` | numeric |  | Masraf |
@@ -666,6 +679,7 @@ Stokun satınalma, stok ve satış fiyat ve birimleri
 | `ModuleType` | int |  | Modül türü |
 | `MultiLineDisc` | nvarchar |  | Çok satırlı indirim |
 | `OverDeliveryPct` | numeric |  | Fazla teslimat yüzdesi |
+| `PDSPricingPrecision` | int |  | Fiyatın ondalık basamak sayısı |
 | `Price` | numeric |  | Fiyat |
 | `PriceDate` | datetime |  | Fiyat tarihi |
 | `PriceQty` | numeric |  | Fiyatın geçerli olduğu miktar |
@@ -690,7 +704,7 @@ Stok grupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `StandardItemAllocateId`, `RetailSAFTStandardVATCode`
+> Açıklaması yazılmayan alanlar: `RetailSAFTStandardVATCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -702,6 +716,7 @@ Stok grupları
 | `ItemGroupId` | nvarchar |  | Stok grubu |
 | `LoadTemplateId` | nvarchar |  | Yük şablonu |
 | `Name` | nvarchar |  | Ad |
+| `StandardItemAllocateId` | nvarchar |  | Varsayılan dağıtım anahtarı |
 | `TaxItemGroupIdPurch` | nvarchar |  | Satınalma stok vergi grubu |
 | `RevRecDefaultRevenueRecognitionSchedule` | nvarchar |  | Varsayılan gelir tanıma planı |
 | `RevRecExcludeFromCarveOut` | int |  | Gelir dağıtımından hariç |
@@ -931,7 +946,7 @@ Stokun satış sipariş ayarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`, `OverrideSalesLeadTime`
+> Açıklaması yazılmayan alanlar: `OverrideSalesLeadTime`
 
 **Birincil anahtar:** `RecId`
 
@@ -939,6 +954,12 @@ Stokun satış sipariş ayarları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP: geciken çıkışın sayılacağı gün kayması |
+| `ATPApplySupplyTimeFence` | int |  | ATP: geciken girişin sayılacağı gün kayması |
+| `ATPBackwardDemandTimeFence` | int |  | ATP: geciken çıkışların geriye dönük süresi, gün |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP: geciken girişlerin geriye dönük süresi, gün |
+| `ATPInclPlannedOrders` | int |  | ATP hesabına planlı siparişler katılsın mı? |
+| `ATPTimeFence` | int |  | Taahhüt edilebilir miktar (ATP) hesap süresi, gün |
 | `DeliveryDateControlType` | int |  | Teslimat tarihi denetimi |
 | `HighestQty` | numeric |  | En yüksek miktar |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
@@ -1009,14 +1030,18 @@ Stokun stok sipariş ayarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ATPApplyDemandTimeFence`, `ATPApplySupplyTimeFence`, `ATPBackwardDemandTimeFence`, `ATPBackwardSupplyTimeFence`, `ATPInclPlannedOrders`, `ATPTimeFence`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ATPApplyDemandTimeFence` | int |  | ATP: geciken çıkışın sayılacağı gün kayması |
+| `ATPApplySupplyTimeFence` | int |  | ATP: geciken girişin sayılacağı gün kayması |
+| `ATPBackwardDemandTimeFence` | int |  | ATP: geciken çıkışların geriye dönük süresi, gün |
+| `ATPBackwardSupplyTimeFence` | int |  | ATP: geciken girişlerin geriye dönük süresi, gün |
+| `ATPInclPlannedOrders` | int |  | ATP hesabına planlı siparişler katılsın mı? |
+| `ATPTimeFence` | int |  | Taahhüt edilebilir miktar (ATP) hesap süresi, gün |
 | `CalendarDays` | int |  | Takvim günü olarak süre |
 | `DeliveryDateControlType` | int |  | Teslimat tarihi denetimi |
 | `HighestQty` | numeric |  | En yüksek miktar |
@@ -1050,7 +1075,7 @@ Stokun depo ayarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `WMSLocationIdDefaultIssue`, `wMSPickingLocation`
+> Açıklaması yazılmayan alanlar: `wMSPickingLocation`
 
 **Birincil anahtar:** `RecId`
 
@@ -1061,6 +1086,7 @@ Stokun depo ayarları
 | `CountGroupId` | nvarchar |  | Sayım grubu |
 | `inventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `ItemId` | nvarchar |  | Stok kodu |
+| `WMSLocationIdDefaultIssue` | nvarchar |  | Varsayılan çıkış yeri |
 | `WMSLocationIdDefaultReceipt` | nvarchar |  | Varsayılan kabul konumu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

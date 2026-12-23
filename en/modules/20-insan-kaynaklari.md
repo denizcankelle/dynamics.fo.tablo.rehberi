@@ -108,7 +108,7 @@ Expense report lines
 | `MerchantId` | nvarchar |  | Merchant ID |
 | `ParentRecId` | bigint |  | Parent record reference |
 | `PayMethod` | nvarchar |  | Pay method |
-| `ProjActivityNumber` | nvarchar |  | Project activity number |
+| `ProjActivityNumber` | nvarchar |  | Project activity |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjPolicyStatus` | int |  | Project policy status |
 | `ProjPolicyText` | nvarchar |  | Project policy text |
@@ -247,7 +247,7 @@ Travel requisition lines
 | `IsBudgetCheckPending` | int |  | Is budget check pending? |
 | `LegalEntity` | bigint |  | Legal entity |
 | `Mileage` | numeric |  | Mileage |
-| `ProjActivityNumber` | nvarchar |  | Project activity number |
+| `ProjActivityNumber` | nvarchar |  | Project activity |
 | `ProjLinePropertyId` | nvarchar |  | Project line property ID |
 | `ReconciliationStatus` | int |  | Reconciliation status |
 | `ReferenceDataAreaId` | nvarchar |  | Reference data area ID |

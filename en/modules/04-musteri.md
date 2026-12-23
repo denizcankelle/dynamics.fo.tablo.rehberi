@@ -58,7 +58,7 @@ Customer master
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AgencyLocationCode`, `BankCustPaymIdTable`, `CompanyIdSiret`, `CompanyNAFCode`, `EInvoice`, `EInvoiceAttachment`, `EinvoiceEANNum`, `FederalComments`, `FedNonFedIndicator`, `IRS1099CIndicator`, `LvPaymTransCodes`, `PackMaterialFeeLicenseNum`, `PdsRebateTMAGroup`, `BlockFloorLimitUseInChannel`, `CredManExclude`, `CredManBusinessStarted`, `CredManTitleHeld`, `CredManCustCreditMaxAlt`, `CredManCustomerSince`, `CredManWithAgency`, `CredManLastReviewDate`, `CredManNextSchedReviewDate`, `CredManCustUnlimitedCredit`, `RevRecDisableIntercompany`
+> Fields without a description: `EInvoice`, `EInvoiceAttachment`, `IRS1099CIndicator`, `LvPaymTransCodes`, `BlockFloorLimitUseInChannel`
 
 **Primary key:** `RecId`
 
@@ -71,15 +71,19 @@ Customer master
 | `PartyCountry` | nvarchar |  | Party country |
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `AccountStatement` | int |  | Account statement |
+| `AgencyLocationCode` | nvarchar |  | Agency location code (US) |
 | `BankAccount` | nvarchar |  | Bank account |
 | `BankCentralBankPurposeCode` | nvarchar |  | Bank central bank purpose code |
 | `BankCentralBankPurposeText` | nvarchar |  | Bank central bank purpose text |
+| `BankCustPaymIdTable` | bigint |  | Customer payment ID setup |
 | `Blocked` | int |  | Blocked |
 | `CashDisc` | nvarchar |  | Cash discount |
 | `CashDiscBaseDays` | int |  | Cash discount base days |
 | `ClearingPeriod` | nvarchar |  | Clearing period |
 | `CommissionGroup` | nvarchar |  | Commission group |
 | `CompanyChainId` | nvarchar |  | Company chain ID |
+| `CompanyIdSiret` | nvarchar |  | SIRET establishment number (France) |
+| `CompanyNAFCode` | bigint |  | Company NAF activity code (France) |
 | `ContactPersonId` | nvarchar |  | Contact person ID |
 | `CreditCardAddressVerification` | int |  | Credit card address verification |
 | `CreditCardAddressVerificationLevel` | int |  | Credit card address verification level |
@@ -101,9 +105,12 @@ Customer master
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvReason` | nvarchar |  | Delivery reason |
 | `DlvTerm` | nvarchar |  | Delivery terms |
+| `EinvoiceEANNum` | nvarchar |  | E-invoice EAN number |
 | `EndDisc` | nvarchar |  | End discount |
 | `ExpressBillOfLading` | int |  | Express bill of lading |
 | `FactoringAccount` | nvarchar |  | Factoring account |
+| `FederalComments` | nvarchar |  | Federal comments (US) |
+| `FedNonFedIndicator` | int |  | Federal or non-federal (US) |
 | `FiscalCode` | nvarchar |  | Fiscal code |
 | `ForecastDMPInclude` | int |  | Forecast DMP include |
 | `FreightZone` | nvarchar |  | Freight zone |
@@ -135,6 +142,7 @@ Customer master
 | `OrderEntryDeadlineGroupId` | nvarchar |  | Order entry deadline group ID |
 | `OrgId` | nvarchar |  | Org ID |
 | `OurAccountNum` | nvarchar |  | Our account number |
+| `PackMaterialFeeLicenseNum` | nvarchar |  | - |
 | `Party` | bigint |  | Party (person or organization record) |
 | `PartyState` | nvarchar |  | Party state |
 | `PaymDayId` | nvarchar |  | Payment day ID |
@@ -144,6 +152,7 @@ Customer master
 | `PaymSpec` | nvarchar |  | Payment spec |
 | `PdsCustRebateGroupId` | nvarchar |  | Customer rebate group ID |
 | `PdsFreightAccrued` | int |  | Freight accrued |
+| `PdsRebateTMAGroup` | nvarchar |  | Rebate customer group |
 | `PriceGroup` | nvarchar |  | Price group |
 | `SalesCalendarId` | nvarchar |  | Sales calendar ID |
 | `SalesDistrictId` | nvarchar |  | Sales district ID |
@@ -172,14 +181,24 @@ Customer master
 | `CollectionLetterCode` | int |  | Collection letter code |
 | `CredManEligibleCreditLimitDate` | datetime |  | Credit management eligible credit limit date |
 | `CredManGroupId` | nvarchar |  | Credit management group ID |
+| `CredManExclude` | int |  | Exclude the customer from credit management |
 | `CredManNotes` | nvarchar |  | Credit management notes |
 | `CredManAccountStatusId` | nvarchar |  | Credit management account status ID |
 | `CredManEligibleCreditMax` | numeric |  | Credit management eligible credit max |
+| `CredManBusinessStarted` | datetime |  | Date the business started |
+| `CredManTitleHeld` | int |  | Property title held |
+| `CredManCustCreditMaxAlt` | numeric |  | Credit limit in another currency |
 | `CredManEligibleCreditLimitCurrency` | nvarchar |  | Credit management eligible credit limit currency |
+| `CredManCustomerSince` | datetime |  | Customer since |
+| `CredManWithAgency` | int |  | Handed over to a collection agency |
 | `CredManStatusReasonId` | nvarchar |  | Credit management status reason ID |
 | `CredManCollectionGroupId` | nvarchar |  | Credit management collection group ID |
 | `CredManCreditLimitExpiryDate` | datetime |  | Credit management credit limit expiry date |
 | `CredManCreditLimitDate` | datetime |  | Credit management credit limit date |
+| `CredManLastReviewDate` | datetime |  | Last credit review date |
+| `CredManNextSchedReviewDate` | datetime |  | Next scheduled credit review date |
+| `CredManCustUnlimitedCredit` | int |  | Unlimited credit |
+| `RevRecDisableIntercompany` | int |  | Disable intercompany revenue recognition |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -213,14 +232,13 @@ Customer groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCustPaymIdTable`
-
 **Primary key:** `RecId`
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BankCustPaymIdTable` | bigint |  | Customer payment ID setup |
 | `ClearingPeriod` | nvarchar |  | Clearing period |
 | `CustGroup` | nvarchar |  | Customer group |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
@@ -246,8 +264,6 @@ Customer groups
 Customer transactions
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `TaxInvoiceSalesId`, `CredManExcludeFromCreditControl`
 
 **Primary key:** `RecId`
 
@@ -331,6 +347,7 @@ Customer transactions
 | `SettleAmountMST` | numeric |  | Settle amount (company currency) |
 | `SettleAmountReporting` | numeric |  | Settle amount reporting |
 | `Settlement` | int |  | Settlement |
+| `TaxInvoiceSalesId` | nvarchar |  | Tax invoice number |
 | `ThirdPartyBankAccountId` | nvarchar |  | Third party bank account ID |
 | `TransDate` | datetime |  | Transaction date |
 | `TransType` | int |  | Transaction type (1 transfer, 2 sales order, 3 purchase order, 4 inventory, 5 production, 6 project, 7 interest, 8 customer, 9 currency revaluation, 12 fixed assets, 13 collection letter, 14 vendor, 15 payment, 16 sales tax, 17 bank) |
@@ -338,6 +355,7 @@ Customer transactions
 | `Voucher` | nvarchar |  | Voucher number |
 | `PaymSchedId` | nvarchar |  | Payment scheduled ID |
 | `PaymTermId` | nvarchar |  | Payment term ID |
+| `CredManExcludeFromCreditControl` | int |  | Exclude from credit control |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -405,8 +423,6 @@ Settlement of customer transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `SettleTax1099Amount`, `SettleTax1099StateAmount`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -434,6 +450,8 @@ Settlement of customer transactions
 | `SettleAmountReporting` | numeric |  | Settle amount reporting |
 | `SettlementGroup` | bigint |  | Settlement group |
 | `SettlementVoucher` | nvarchar |  | Settlement voucher |
+| `SettleTax1099Amount` | numeric |  | 1099 amount of the settlement (US) |
+| `SettleTax1099StateAmount` | numeric |  | 1099 state amount of the settlement (US) |
 | `TransCompany` | nvarchar |  | Transaction company |
 | `TransDate` | datetime |  | Transaction date |
 | `UtilizedCashDisc` | numeric |  | Utilized cash discount |
@@ -538,7 +556,7 @@ Customer invoice header (posted)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatch`, `OLAPCostValue`, `TaxInvoiceSalesId`
+> Fields without a description: `EInvoiceLineSpecific`
 
 **Primary key:** `RecId`
 
@@ -570,6 +588,7 @@ Customer invoice header (posted)
 | `DocumentDate` | datetime |  | Document date |
 | `DocumentNum` | nvarchar |  | Document number |
 | `DueDate` | datetime |  | Due date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `EndDisc` | numeric |  | End discount |
 | `EndDiscMST` | numeric |  | End discount (company currency) |
 | `EnterpriseNumber` | nvarchar |  | Enterprise number |
@@ -582,6 +601,7 @@ Customer invoice header (posted)
 | `InterCompanyCompanyId` | nvarchar |  | Intercompany company ID |
 | `InterCompanyPosted` | int |  | Intercompany posted |
 | `InterCompanyPurchId` | nvarchar |  | Intercompany purchase ID |
+| `IntrastatDispatch` | nvarchar |  | Intrastat dispatch number |
 | `inventLocationId` | nvarchar |  | Warehouse ID |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoiceAmount` | numeric |  | Invoice amount |
@@ -600,6 +620,7 @@ Customer invoice header (posted)
 | `MCREmail` | nvarchar |  | Email |
 | `MCRPaymAmount` | numeric |  | Payment amount |
 | `numberSequenceGroup` | nvarchar |  | Number sequence group |
+| `OLAPCostValue` | numeric |  | Cost value for analysis |
 | `OnAccountAmount` | numeric |  | On account amount |
 | `OneTimeCustomer` | int |  | One time customer |
 | `ParmId` | nvarchar |  | Parm ID |
@@ -636,6 +657,7 @@ Customer invoice header (posted)
 | `SumTax` | numeric |  | Sum tax |
 | `SumTaxMST` | numeric |  | Sum tax (company currency) |
 | `TaxGroup` | nvarchar |  | Tax group |
+| `TaxInvoiceSalesId` | nvarchar |  | Tax invoice number |
 | `TaxItemGroup` | nvarchar |  | Tax item group |
 | `TaxPrintOnInvoice` | int |  | Tax print on invoice |
 | `TaxSpecifyByLine` | int |  | Tax specify by line |
@@ -684,8 +706,6 @@ Customer invoice lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `IntrastatDispatchId`, `IntrastatCommodity`, `OLAPCostValue`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -711,7 +731,9 @@ Customer invoice lines
 | `DiscAmount` | numeric |  | Discount amount |
 | `DiscPercent` | numeric |  | Discount percent |
 | `DlvDate` | datetime |  | Delivery date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `ExternalItemId` | nvarchar |  | External item ID |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventQty` | numeric |  | Inventory quantity |
 | `InventRefId` | nvarchar |  | Inventory reference ID |
@@ -720,6 +742,7 @@ Customer invoice lines
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `InvoiceId` | nvarchar |  | Invoice ID |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `ItemId` | nvarchar |  | Item number |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `LineAmount` | numeric |  | Line amount |
@@ -736,6 +759,7 @@ Customer invoice lines
 | `MultiLnPercent` | numeric |  | Multi line percent |
 | `Name` | nvarchar |  | Name |
 | `numberSequenceGroup` | nvarchar |  | Number sequence group |
+| `OLAPCostValue` | numeric |  | Cost value for analysis |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
 | `OrigSalesId` | nvarchar |  | Original sales ID |
 | `OrigState` | nvarchar |  | Original state |
@@ -845,7 +869,7 @@ Free text invoice header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
+> Fields without a description: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
 
 **Primary key:** `RecId`
 
@@ -876,6 +900,7 @@ Free text invoice header
 | `DlvTerm` | nvarchar |  | Delivery terms |
 | `DocumentDate` | datetime |  | Document date |
 | `DueDate` | datetime |  | Due date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `EnterpriseNumber` | nvarchar |  | Enterprise number |
 | `GiroType` | int |  | Giro type |
 | `InclTax` | int |  | Incl tax |
@@ -947,7 +972,7 @@ Free text invoice lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AmountDetails`, `CustBillingCode`, `EInvoiceAccountCode`, `IntrastatCommodity`
+> Fields without a description: `AmountDetails`, `CustBillingCode`
 
 **Primary key:** `RecId`
 
@@ -967,7 +992,9 @@ Free text invoice lines
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DeliveryLocation` | bigint |  | Delivery location |
 | `Description` | nvarchar |  | Description |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `InvoiceTxt` | nvarchar |  | Invoice text |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `LineNum` | numeric |  | Line number |
 | `OrigState` | nvarchar |  | Original state |
@@ -1070,7 +1097,7 @@ Bank accounts of a customer
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCIN`, `BankConstantSymbol`, `CustPaymentTextCode`, `LvDefaultBank`, `SpecificSymbol`
+> Fields without a description: `BankCIN`, `CustPaymentTextCode`, `LvDefaultBank`
 
 **Primary key:** `RecId`
 
@@ -1082,6 +1109,7 @@ Bank accounts of a customer
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `BankAccountType` | int |  | Bank account type |
 | `BankCodeType` | int |  | Bank code type |
+| `BankConstantSymbol` | bigint |  | Constant symbol (Czech Republic) |
 | `BankContractAccount` | nvarchar |  | Bank contract account |
 | `BankGroupId` | nvarchar |  | Bank group ID |
 | `BankIBAN` | nvarchar |  | Bank IBAN |
@@ -1100,6 +1128,7 @@ Bank accounts of a customer
 | `PhoneLocal` | nvarchar |  | Phone local |
 | `RegistrationNum` | nvarchar |  | Registration number |
 | `SMS` | nvarchar |  | SMS |
+| `SpecificSymbol` | nvarchar |  | Specific symbol (Czech Republic) |
 | `SWIFTNo` | nvarchar |  | SWIFT no |
 | `TeleFax` | nvarchar |  | Fax |
 | `Telex` | nvarchar |  | Telex |
@@ -1138,7 +1167,7 @@ Customer methods of payment
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCustPaymIdTable`, `ClassIdIn`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
+> Fields without a description: `ClassIdIn`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
 
 **Primary key:** `RecId`
 
@@ -1147,6 +1176,7 @@ Customer methods of payment
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AccountType` | int |  | Account type |
+| `BankCustPaymIdTable` | bigint |  | Customer payment ID setup |
 | `BankTransType` | nvarchar |  | Bank transaction type |
 | `ClassId` | int |  | Class ID |
 | `ClassIdFileAnalyze` | int |  | Class ID file analyze |
@@ -1171,6 +1201,7 @@ Customer methods of payment
 | `PaymOnInvoice` | int |  | Payment on invoice |
 | `PaymStatus` | int |  | Payment status |
 | `PaymSumBy` | int |  | Payment sum by |
+| `PDCClearingPosting` | int |  | Postdated check clearing posting |
 | `TypeOfDraft` | int |  | Type of draft |
 | `DirectDebit` | int |  | Direct debit |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1262,7 +1293,7 @@ Aging totals by legal entity
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
+> Fields without a description: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManOldestDebt`, `CredManOverdueAmount`
 
 **Primary key:** `RecId`
 
@@ -1278,6 +1309,7 @@ Aging totals by legal entity
 | `NumOpenInvoices` | int |  | Number of open invoices |
 | `LastPaymentDate` | datetime |  | Last payment date |
 | `LastPaymentAmount` | numeric |  | Last payment amount |
+| `CredManInCreditControl` | int |  | Held in credit control |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1778,7 +1810,7 @@ Item numbers used by customers and vendors
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ABCCategory`, `SHA256Hash`
+> Fields without a description: `ABCCategory`
 
 **Primary key:** `RecId`
 
@@ -1793,6 +1825,7 @@ Item numbers used by customers and vendors
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `ItemId` | nvarchar |  | Item number |
 | `ModuleType` | int |  | Module type |
+| `SHA256Hash` | nvarchar |  | SHA-256 hash used to find the record quickly |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1827,7 +1860,7 @@ Accounts receivable parameters
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AccountConsumption`, `AccountPositions`, `AccountRevenue`, `AdjustmentDateToUse`, `B2BSchemeBankSubmissionDaysFirst`, `B2BSchemeBankSubmissionDaysRecurring`, `BankCustPaymIdTable`, `BillsJournalsValidations`, `CancelPaymentReasonReq`, `CollectionLetterCodeUpdate`, `CollectionLetterIgnoreCreditTransactionCodes`, `CollectionLetterGenerationLevel`, `CollectionsExcludeDisputedTransactions`, `CollectionsGeneralSysEmailId`, `CollectionsOMTeam`, `CollectionsSalespersonSysEmailId`, `CollectionsStatementSysEmailId`, `CollectionsStatRepInterval`, `CollectionsWriteOffLedgerJournalName`, `CollectionsWriteOffReasonTable`, `CollectionsWriteOffSeparateSalesTax`, `Cor1SchemeBankSubmissionDaysFirst`, `Cor1SchemeBankSubmissionDaysRecurring`, `CoreSchemeBankSubmissionDaysFirst`, `CoreSchemeBankSubmissionDaysRecurring`, `CreditCardCostCenterDimensionAttribute`, `CreditCardEstShippingChargeMax`, `CreditCardEstShippingChargeType`, `CreditCardEstShippingChargeValue`, `CreditCardNotes`, `CreditCardPostingAccountType`, `CreditCardPostingBankTransactionType`, `CreditCardPostingLedgerDimension`, `CreditCardPreapprovalLastNoOfDays`, `CreditCardPreAuthorization`, `CreditLimitCheckFreeInvoice`, `CreditLimitCheckSales`, `CreditNoteReasonReq`, `CustInterestCalc`, `CustNameFromVATNum`, `DefaultCust`, `EnableProject`, `InvoiceLinePriority`, `InvoiceReferenceNumberSequenceTable`, `MandateDefaultExpirationMonths`, `MarkOpenInvoiceLine`, `MaximumWaiveDays`, `MCRDefaultDimensionHierarchy`, `MinimumWaiveDays`, `MinRefund`, `PackagingWeightOnInvoice`, `PKWiUCodeRequirement`, `PostingProfileBills`, `PostingProfileBillsEndorsed`, `PostingProfileBillsProtested`, `PostingProfileBillsRemitCollection`, `PostingProfileBillsRemitDiscount`, `ProjLedgerAllowEdit`, `ProrationType`, `ReturnOrdersReasonReq`, `RTax25BadDebtReserveLedgerDimension`, `RTax25ProfitTable`, `RTax25ReceiptPct`, `RTax25UnrealisedExpenseLedgerDimension`, `SalesCycle`, `SpanBillingCodeAcrossInvoices`, `TAMDeductionRequireFullSettle`, `TAMDeductionType`, `TAMRebatePosting`, `TransReversalReasonReq`, `UseFiscalInvoiceAccount`, `UsePriorityOnAutoSettlement`, `UseSettlementPriority`, `FreeTextInvoiceTimezonePreference`, `EnableReturnPostingProfiles`, `CustAgingSnapshotBatchLimit`, `CustTableChangeProposalIsEnabled`, `CustTableChangeProposalDataEntityBehavior`, `DefaultFilterForCustomerTransactions`, `SalesBookFormatMappingID`, `SalesBookAdditionalListFormatMappingID`, `RTax25DebtModel`, `RTax25DebtModelTax`, `EnableSingleLineTaxAdjustment`, `SuppressDepreciationOfPaymentSection`, `CheckForOverlapsAndGaps`, `CustCollectionManagerEnablePerfImprove`
+> Fields without a description: `AccountConsumption`, `AccountPositions`, `AccountRevenue`, `AdjustmentDateToUse`, `B2BSchemeBankSubmissionDaysFirst`, `B2BSchemeBankSubmissionDaysRecurring`, `BillsJournalsValidations`, `CancelPaymentReasonReq`, `CollectionLetterCodeUpdate`, `CollectionLetterIgnoreCreditTransactionCodes`, `CollectionLetterGenerationLevel`, `CollectionsExcludeDisputedTransactions`, `CollectionsGeneralSysEmailId`, `CollectionsOMTeam`, `CollectionsSalespersonSysEmailId`, `CollectionsStatementSysEmailId`, `CollectionsStatRepInterval`, `CollectionsWriteOffLedgerJournalName`, `CollectionsWriteOffReasonTable`, `CollectionsWriteOffSeparateSalesTax`, `Cor1SchemeBankSubmissionDaysFirst`, `Cor1SchemeBankSubmissionDaysRecurring`, `CoreSchemeBankSubmissionDaysFirst`, `CoreSchemeBankSubmissionDaysRecurring`, `CreditCardCostCenterDimensionAttribute`, `CreditCardEstShippingChargeMax`, `CreditCardEstShippingChargeType`, `CreditCardEstShippingChargeValue`, `CreditCardNotes`, `CreditCardPostingAccountType`, `CreditCardPostingBankTransactionType`, `CreditCardPostingLedgerDimension`, `CreditCardPreapprovalLastNoOfDays`, `CreditCardPreAuthorization`, `CreditLimitCheckFreeInvoice`, `CreditLimitCheckSales`, `CreditNoteReasonReq`, `CustInterestCalc`, `CustNameFromVATNum`, `DefaultCust`, `EnableProject`, `InvoiceLinePriority`, `InvoiceReferenceNumberSequenceTable`, `MandateDefaultExpirationMonths`, `MarkOpenInvoiceLine`, `MaximumWaiveDays`, `MCRDefaultDimensionHierarchy`, `MinimumWaiveDays`, `MinRefund`, `PackagingWeightOnInvoice`, `PKWiUCodeRequirement`, `PostingProfileBills`, `PostingProfileBillsEndorsed`, `PostingProfileBillsProtested`, `PostingProfileBillsRemitCollection`, `PostingProfileBillsRemitDiscount`, `ProjLedgerAllowEdit`, `ProrationType`, `ReturnOrdersReasonReq`, `RTax25BadDebtReserveLedgerDimension`, `RTax25ProfitTable`, `RTax25ReceiptPct`, `RTax25UnrealisedExpenseLedgerDimension`, `SalesCycle`, `SpanBillingCodeAcrossInvoices`, `TAMDeductionRequireFullSettle`, `TAMDeductionType`, `TAMRebatePosting`, `TransReversalReasonReq`, `UsePriorityOnAutoSettlement`, `UseSettlementPriority`, `FreeTextInvoiceTimezonePreference`, `EnableReturnPostingProfiles`, `CustAgingSnapshotBatchLimit`, `CustTableChangeProposalIsEnabled`, `CustTableChangeProposalDataEntityBehavior`, `DefaultFilterForCustomerTransactions`, `SalesBookFormatMappingID`, `SalesBookAdditionalListFormatMappingID`, `RTax25DebtModel`, `RTax25DebtModelTax`, `EnableSingleLineTaxAdjustment`, `SuppressDepreciationOfPaymentSection`, `CheckForOverlapsAndGaps`, `CustCollectionManagerEnablePerfImprove`
 
 **Primary key:** `RecId`
 
@@ -1840,6 +1873,7 @@ Accounts receivable parameters
 | `AccountDisc` | int |  | Account discount |
 | `AutomaticTotalDiscount` | int |  | Automatic total discount |
 | `AutoSettle` | int |  | Auto settle |
+| `BankCustPaymIdTable` | bigint |  | Customer payment ID setup |
 | `BudgetSettle` | nvarchar |  | Budget settle |
 | `CashDisc` | int |  | Cash discount |
 | `CashDiscForCreditNote` | int |  | Cash discount for credit note |
@@ -1867,6 +1901,7 @@ Accounts receivable parameters
 | `PrenotificationDaysRecurring` | int |  | Prenotification days recurring |
 | `PrepaymentPostingProfile` | nvarchar |  | Prepayment posting profile |
 | `TaxOnPrepayment` | int |  | Tax on prepayment |
+| `UseFiscalInvoiceAccount` | int |  | Use the fiscal invoice account |
 | `MCREnablePriceDetails` | int |  | Enable price details |
 | `EnableCancelPostingProfiles` | int |  | Enable cancel posting profiles |
 | `EditCashDiscountsWhenDueDateChanged` | int |  | Edit cash discounts when due date changed |

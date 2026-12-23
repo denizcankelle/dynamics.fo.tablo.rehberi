@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MarkupAutoTable table: Automatic charges rules | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table MarkupAutoTable: Automatic charges rules. Descriptions and types of its 9 fields: AccountCode, AccountRelation, ItemCode, ItemRelation, ModuleCategory, ModuleType.">
+<meta name="description" content="Dynamics 365 table MarkupAutoTable: Automatic charges rules. Descriptions and types of its 10 fields: AccountCode, AccountRelation, ItemCode, ItemRelation, ModuleCategory, ModuleType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MarkupAutoTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MarkupAutoTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MarkupAutoTable.html">
@@ -18,7 +18,7 @@
 <h1><code>MarkupAutoTable</code> table</h1>
 <p>Automatic charges rules. Part of the Accounts Payable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>DlvModeCode</code>, <code>DlvModeRelation</code>, <code>MarkupReturn</code>, <code>ReturnRelation</code>, <code>RetailConcessionFeeLegacy</code>, <code>RetailConcessionFee</code>, <code>SHA256Hash</code>, <code>RetailAdvancedChargesDeliveryProrate</code>, <code>RetailChannelCode</code>, <code>RetailChannelRelation</code></p>
+<p class="not">Fields without a description: <code>DlvModeCode</code>, <code>DlvModeRelation</code>, <code>MarkupReturn</code>, <code>ReturnRelation</code>, <code>RetailConcessionFeeLegacy</code>, <code>RetailConcessionFee</code>, <code>RetailAdvancedChargesDeliveryProrate</code>, <code>RetailChannelCode</code>, <code>RetailChannelRelation</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,6 +28,7 @@
 <tr><td><code>ItemRelation</code></td><td>Item relation</td><td>nvarchar</td></tr>
 <tr><td><code>ModuleCategory</code></td><td>Module category</td><td>int</td></tr>
 <tr><td><code>ModuleType</code></td><td>Module type</td><td>int</td></tr>
+<tr><td><code>SHA256Hash</code></td><td>SHA-256 hash used to find the record quickly</td><td>nvarchar</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

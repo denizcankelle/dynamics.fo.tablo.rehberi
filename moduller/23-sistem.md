@@ -10,7 +10,7 @@
 | [`UserGroupList`](#usergrouplist) | Kullanıcı grubunun üyeleri | 3 |
 | [`NumberSequenceTable`](#numbersequencetable) | Numara serileri | 13 |
 | [`NumberSequenceReference`](#numbersequencereference) | Numara serisinin kullanıldığı alanlar | 3 |
-| [`NumberSequenceScope`](#numbersequencescope) | Numara serisinin kapsamı | 5 |
+| [`NumberSequenceScope`](#numbersequencescope) | Numara serisinin kapsamı | 6 |
 | [`NumberSequenceList`](#numbersequencelist) | Numara serisinde bekleyen numaralar | 8 |
 | [`BatchJob`](#batchjob) | Toplu işler | 14 |
 | [`Batch`](#batch) | Toplu iş görevleri | 16 |
@@ -172,7 +172,7 @@ Numara serisinin kapsamı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `OperatingUnitType`, `SHA256Hash`
+> Açıklaması yazılmayan alanlar: `OperatingUnitType`
 
 **Birincil anahtar:** `RecId`
 
@@ -184,6 +184,7 @@ Numara serisinin kapsamı
 | `FiscalCalendarPeriod` | bigint |  | Mali dönem |
 | `LegalEntity` | bigint |  | Şirket (tüzel kişi) |
 | `OperatingUnit` | bigint |  | İşletme birimi |
+| `SHA256Hash` | nvarchar |  | Kaydı hızlı bulmak için SHA-256 özeti |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 **İlişkiler**

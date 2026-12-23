@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjProposalJour table: Invoice proposal header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjProposalJour: Invoice proposal header. Descriptions and types of its 56 fields: OrderAccount, BOLCarrierName, CanceledBy, CashDisc, CashDiscCode, CashDiscDate.">
+<meta name="description" content="Dynamics 365 table ProjProposalJour: Invoice proposal header. Descriptions and types of its 58 fields: OrderAccount, BOLCarrierName, CanceledBy, CashDisc, CashDiscCode, CashDiscDate.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjProposalJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjProposalJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjProposalJour.html">
@@ -18,7 +18,7 @@
 <h1><code>ProjProposalJour</code> table</h1>
 <p>Invoice proposal header. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpecific</code>, <code>IntrastatDispatchId</code>, <code>LineProperty</code>, <code>PSAEndDate</code>, <code>PSAInvoiceTxtPost</code>, <code>PSAInvoiceTxtPre</code>, <code>PSAnfRefProjId</code>, <code>PSAWorkerSubmittedBy</code>, <code>VATInvoiceDescTable</code>, <code>WorkerApprovedBy</code>, <code>HashedListOfBillableSalesActualIds</code></p>
+<p class="not">Fields without a description: <code>EInvoiceLineSpecific</code>, <code>LineProperty</code>, <code>PSAEndDate</code>, <code>PSAInvoiceTxtPost</code>, <code>PSAInvoiceTxtPre</code>, <code>PSAnfRefProjId</code>, <code>PSAWorkerSubmittedBy</code>, <code>VATInvoiceDescTable</code>, <code>WorkerApprovedBy</code>, <code>HashedListOfBillableSalesActualIds</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -39,12 +39,14 @@
 <tr><td><code>DlvMode</code></td><td>Mode of delivery</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Delivery terms</td><td>nvarchar</td></tr>
 <tr><td><code>DueDate</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>E-invoice account code</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>End discount</td><td>numeric</td></tr>
 <tr><td><code>exchRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
 <tr><td><code>ExchrateSecondary</code></td><td>Exchange rate secondary</td><td>numeric</td></tr>
 <tr><td><code>FundingSource</code></td><td>Funding source</td><td>bigint</td></tr>
 <tr><td><code>GiroType</code></td><td>Giro type</td><td>int</td></tr>
 <tr><td><code>InterCompanyPosted</code></td><td>Intercompany posted</td><td>int</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat dispatch number</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Invoice account (the party being invoiced)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Invoice amount</td><td>numeric</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Invoice date</td><td>datetime</td></tr>

@@ -48,7 +48,7 @@ Projects
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `OCIP`, `OCIPGL`, `PSADoInvoiceCost`
+> Fields without a description: `PSADoInvoiceCost`
 
 **Primary key:** `RecId`
 
@@ -77,6 +77,8 @@ Projects
 | `JobPayType` | int |  | Job pay type |
 | `MinTimeIncrement` | numeric |  | Min time increment |
 | `Name` | nvarchar |  | Name |
+| `OCIP` | int |  | Owner controlled insurance program |
+| `OCIPGL` | int |  | Owner controlled insurance covers general liability |
 | `ParentId` | nvarchar |  | Parent ID |
 | `ProjBudgetaryControlOn` | int |  | Project budgetary control on |
 | `ProjBudgetInterval` | int |  | Project budget interval |
@@ -175,7 +177,7 @@ Project contracts
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `TransactionCodeId`
+> Fields without a description: `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `TransactionCodeId`
 
 **Primary key:** `RecId`
 
@@ -192,6 +194,7 @@ Project contracts
 | `CustRef` | nvarchar |  | Customer reference |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Description` | nvarchar |  | Description |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `GiroType` | int |  | Giro type |
 | `IndividualBuffer` | nvarchar |  | Individual buffer |
 | `InvoiceLocation` | bigint |  | Invoice location |
@@ -228,7 +231,7 @@ Project funding sources
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CashDiscountId`, `ContractId`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
+> Fields without a description: `CashDiscountId`, `ContractId`, `EInvoiceLineSpec`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
 
 **Primary key:** `RecId`
 
@@ -241,6 +244,7 @@ Project funding sources
 | `CustPurchaseOrder` | nvarchar |  | Customer purchase order |
 | `CustRef` | nvarchar |  | Customer reference |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `FundingSourceId` | nvarchar |  | Funding source |
 | `FundingType` | int |  | Funding type |
 | `GiroType` | int |  | Giro type |
@@ -432,8 +436,6 @@ Hour transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PSAContractLineNum`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -450,6 +452,7 @@ Hour transactions
 | `IsCorrection` | int |  | Is correction? |
 | `LinePropertyId` | nvarchar |  | Line property ID |
 | `ProjId` | nvarchar |  | Project ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAIndirectComponentGroup` | nvarchar |  | Indirect component group |
 | `PSAPercentCompl` | numeric |  | Percent compl |
 | `PSAProjOrigTransId` | nvarchar |  | Project original transaction ID |
@@ -491,7 +494,7 @@ Expense transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `InvestmentTaxAmountMST`, `PSAContractLineNum`
+> Fields without a description: `InvestmentTaxAmountMST`
 
 **Primary key:** `RecId`
 
@@ -509,6 +512,7 @@ Expense transactions
 | `IsCorrection` | int |  | Is correction? |
 | `LinePropertyId` | nvarchar |  | Line property ID |
 | `ProjId` | nvarchar |  | Project ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAProjOrigTransId` | nvarchar |  | Project original transaction ID |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
@@ -551,7 +555,7 @@ Item transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ProjTransIdRef`, `PSAContractLineNum`, `VendInvoiceTransRecId`
+> Fields without a description: `ProjTransIdRef`, `VendInvoiceTransRecId`
 
 **Primary key:** `RecId`
 
@@ -574,6 +578,7 @@ Item transactions
 | `PackingSlipId` | nvarchar |  | Packing slip ID |
 | `ProjAdjustRefId` | nvarchar |  | Project adjust reference ID |
 | `ProjId` | nvarchar |  | Project ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAProjOrigTransId` | nvarchar |  | Project original transaction ID |
 | `Qty` | numeric |  | Quantity |
 | `SalesUnit` | nvarchar |  | Sales unit |
@@ -612,7 +617,7 @@ Fee transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PSAContractLineNum`, `SMASubscriptionPeriodType`
+> Fields without a description: `SMASubscriptionPeriodType`
 
 **Primary key:** `RecId`
 
@@ -631,6 +636,7 @@ Fee transactions
 | `LinePropertyId` | nvarchar |  | Line property ID |
 | `Price` | numeric |  | Price |
 | `ProjId` | nvarchar |  | Project ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAProjOrigTransId` | nvarchar |  | Project original transaction ID |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
@@ -670,7 +676,7 @@ On-account transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PSAContractLineNum`, `PSAProjProgressInvoice`
+> Fields without a description: `PSAProjProgressInvoice`
 
 **Primary key:** `RecId`
 
@@ -684,6 +690,7 @@ On-account transactions
 | `Description` | nvarchar |  | Description |
 | `IsMilestoneComplete` | int |  | Is the milestone complete? |
 | `ProjID` | nvarchar |  | Project ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAIsOnAccount` | int |  | Is on account? |
 | `PSARefRecId` | bigint |  | Record reference |
 | `PSARefRecIdBudgetTrans` | bigint |  | Reference record ID budget transaction |
@@ -836,7 +843,7 @@ Project invoice header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatchId`, `PostingJournalId`, `ProjInvoiceType`, `PSAEndDateMaxInvoiceId`, `SMASpecIndexCalc`, `IsProforma`
+> Fields without a description: `EInvoiceLineSpecific`, `PostingJournalId`, `ProjInvoiceType`, `PSAEndDateMaxInvoiceId`, `SMASpecIndexCalc`, `IsProforma`
 
 **Primary key:** `RecId`
 
@@ -859,6 +866,7 @@ Project invoice header
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvTerm` | nvarchar |  | Delivery terms |
 | `DueDate` | datetime |  | Due date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `EndDisc` | numeric |  | End discount |
 | `EnterpriseNumber` | nvarchar |  | Enterprise number |
 | `EUSalesList` | nvarchar |  | EU sales list |
@@ -866,6 +874,7 @@ Project invoice header
 | `ExchrateSecondary` | numeric |  | Exchange rate secondary |
 | `GiroType` | int |  | Giro type |
 | `InterCompanyPosted` | int |  | Intercompany posted |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoiceAmount` | numeric |  | Invoice amount |
 | `InvoiceDate` | datetime |  | Invoice date |
@@ -934,8 +943,6 @@ Hours on a project invoice
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -946,10 +953,12 @@ Hours on a project invoice
 | `CategoryId` | nvarchar |  | Category ID |
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `LineAmount` | numeric |  | Line amount |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjInvoiceId` | nvarchar |  | Project invoice ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
 | `ResourceCategory` | bigint |  | Resource category |
@@ -981,8 +990,6 @@ Expenses on a project invoice
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -993,10 +1000,12 @@ Expenses on a project invoice
 | `CategoryId` | nvarchar |  | Category ID |
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `LineAmount` | numeric |  | Line amount |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjInvoiceId` | nvarchar |  | Project invoice ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
 | `ResourceCategory` | bigint |  | Resource category |
@@ -1028,7 +1037,7 @@ Items on a project invoice
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `IntrastatDispatchId`, `IntrastatCommodity`, `LedgerStatusCost`, `PSAContractLineNum`
+> Fields without a description: `LedgerStatusCost`
 
 **Primary key:** `RecId`
 
@@ -1044,10 +1053,13 @@ Items on a project invoice
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DlvDate` | datetime |  | Delivery date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `ExternalItemId` | nvarchar |  | External item ID |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `inventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `InvoiceDate` | datetime |  | Invoice date |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `ItemId` | nvarchar |  | Item number |
 | `ItemType` | int |  | Item type |
 | `LineAmount` | numeric |  | Line amount |
@@ -1062,6 +1074,7 @@ Items on a project invoice
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjInvoiceId` | nvarchar |  | Project invoice ID |
 | `ProjTransId` | nvarchar |  | Project transaction ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `Qty` | numeric |  | Quantity |
 | `QtyPhysical` | numeric |  | Quantity physical |
 | `Remain` | numeric |  | Remaining |
@@ -1105,8 +1118,6 @@ Fees on a project invoice
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1116,12 +1127,14 @@ Fees on a project invoice
 | `CategoryId` | nvarchar |  | Category ID |
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `IsReleased` | int |  | Is released? |
 | `IsRetained` | int |  | Is retained? |
 | `LineAmount` | numeric |  | Line amount |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjInvoiceId` | nvarchar |  | Project invoice ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
 | `ResourceCategory` | bigint |  | Resource category |
@@ -1157,8 +1170,6 @@ On-account amounts on a project invoice
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `PSAContractLineNum`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1169,9 +1180,11 @@ On-account amounts on a project invoice
 | `AmountMST` | numeric |  | Amount in company currency |
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjInvoiceId` | nvarchar |  | Project invoice ID |
+| `PSAContractLineNum` | nvarchar |  | Project contract line number |
 | `PSAIsOnAccount` | int |  | Is on account? |
 | `PSARefRecIdBudgetTrans` | bigint |  | Reference record ID budget transaction |
 | `PSARefTableIdBudgetTrans` | int |  | Reference table ID budget transaction |
@@ -1202,7 +1215,7 @@ Invoice proposal header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpecific`, `IntrastatDispatchId`, `LineProperty`, `PSAEndDate`, `PSAInvoiceTxtPost`, `PSAInvoiceTxtPre`, `PSAnfRefProjId`, `PSAWorkerSubmittedBy`, `VATInvoiceDescTable`, `WorkerApprovedBy`, `HashedListOfBillableSalesActualIds`
+> Fields without a description: `EInvoiceLineSpecific`, `LineProperty`, `PSAEndDate`, `PSAInvoiceTxtPost`, `PSAInvoiceTxtPre`, `PSAnfRefProjId`, `PSAWorkerSubmittedBy`, `VATInvoiceDescTable`, `WorkerApprovedBy`, `HashedListOfBillableSalesActualIds`
 
 **Primary key:** `RecId`
 
@@ -1227,12 +1240,14 @@ Invoice proposal header
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvTerm` | nvarchar |  | Delivery terms |
 | `DueDate` | datetime |  | Due date |
+| `EInvoiceAccountCode` | nvarchar |  | E-invoice account code |
 | `EndDisc` | numeric |  | End discount |
 | `exchRate` | numeric |  | Exchange rate |
 | `ExchrateSecondary` | numeric |  | Exchange rate secondary |
 | `FundingSource` | bigint |  | Funding source |
 | `GiroType` | int |  | Giro type |
 | `InterCompanyPosted` | int |  | Intercompany posted |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoiceAmount` | numeric |  | Invoice amount |
 | `InvoiceDate` | datetime |  | Invoice date |

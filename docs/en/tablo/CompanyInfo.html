@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CompanyInfo table: Company (legal entity) information | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CompanyInfo: Company (legal entity) information. Descriptions and types of its 21 fields: ActivityCode, AddrFormat, CoRegNum, DataArea, DBA, EnterpriseCode.">
+<meta name="description" content="Dynamics 365 table CompanyInfo: Company (legal entity) information. Descriptions and types of its 54 fields: AccountOfficeRefNum, ActivityCode, AddrFormat, BranchId, CombinedFedStateFiler, CompanyRegComFR.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
@@ -18,30 +18,63 @@
 <h1><code>CompanyInfo</code> table</h1>
 <p>Company (legal entity) information. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AccountOfficeRefNum</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
+<p class="not">Fields without a description: <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>Tax1099RegNum</code>, <code>validate1099OnEntry</code>, <code>BankAcctUsedFor1099</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccountOfficeRefNum</code></td><td>Accounts office reference (United Kingdom)</td><td>nvarchar</td></tr>
 <tr><td><code>ActivityCode</code></td><td>Activity code</td><td>nvarchar</td></tr>
 <tr><td><code>AddrFormat</code></td><td>Address format</td><td>nvarchar</td></tr>
+<tr><td><code>BranchId</code></td><td>Branch number</td><td>nvarchar</td></tr>
+<tr><td><code>CombinedFedStateFiler</code></td><td>Combined federal and state filer (US)</td><td>int</td></tr>
+<tr><td><code>CompanyRegComFR</code></td><td>Commercial register entry (France)</td><td>nvarchar</td></tr>
+<tr><td><code>ConversionDate</code></td><td>Conversion date</td><td>datetime</td></tr>
 <tr><td><code>CoRegNum</code></td><td>Company registration number</td><td>nvarchar</td></tr>
 <tr><td><code>DataArea</code></td><td>Company code</td><td>nvarchar</td></tr>
 <tr><td><code>DBA</code></td><td>Trading name (DBA)</td><td>nvarchar</td></tr>
+<tr><td><code>DVRid</code></td><td>DVR number (Austria)</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Enterprise code</td><td>nvarchar</td></tr>
+<tr><td><code>ForeignEntityIndicator</code></td><td>Foreign entity</td><td>int</td></tr>
+<tr><td><code>Giro</code></td><td>Giro account number</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContract</code></td><td>Giro contract number</td><td>nvarchar</td></tr>
+<tr><td><code>GiroContractAccount</code></td><td>Giro contract account</td><td>nvarchar</td></tr>
+<tr><td><code>ImportVATNum</code></td><td>Import VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>ImportVATNumBranchId</code></td><td>Branch of the import VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatCode</code></td><td>Intrastat code</td><td>nvarchar</td></tr>
 <tr><td><code>IsConsolidationCompany</code></td><td>Is it a consolidation company?</td><td>int</td></tr>
 <tr><td><code>IsEliminationCompany</code></td><td>Is it an elimination company?</td><td>int</td></tr>
+<tr><td><code>IssuingSignature</code></td><td>Issuing signature</td><td>nvarchar</td></tr>
 <tr><td><code>Key</code></td><td>Key</td><td>int</td></tr>
+<tr><td><code>LastFilingIndicator</code></td><td>Last filing</td><td>int</td></tr>
+<tr><td><code>LegalFormFR</code></td><td>Legal form (France)</td><td>nvarchar</td></tr>
+<tr><td><code>NameControl</code></td><td>IRS name control (US)</td><td>nvarchar</td></tr>
 <tr><td><code>OrgId</code></td><td>Org ID</td><td>nvarchar</td></tr>
+<tr><td><code>PaymRoutingDNB</code></td><td>DNB routing number</td><td>nvarchar</td></tr>
+<tr><td><code>PaymTraderNumber</code></td><td>Trader number</td><td>nvarchar</td></tr>
 <tr><td><code>PlanningCompany</code></td><td>Is it a planning company?</td><td>int</td></tr>
 <tr><td><code>RegNum</code></td><td>Routing number of the company</td><td>nvarchar</td></tr>
+<tr><td><code>SiaCode</code></td><td>SIA code (Italy)</td><td>nvarchar</td></tr>
+<tr><td><code>TaxRepresentative</code></td><td>Tax representative</td><td>nvarchar</td></tr>
+<tr><td><code>TCC</code></td><td>Transmitter control code (US)</td><td>nvarchar</td></tr>
+<tr><td><code>UPSNum</code></td><td>UPS number</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>VATNumBranchId</code></td><td>Branch of the VAT number</td><td>nvarchar</td></tr>
+<tr><td><code>SubordinateCode</code></td><td>Subordinate code</td><td>nvarchar</td></tr>
+<tr><td><code>LocalizationCountryRegionCode</code></td><td>Localization country code</td><td>int</td></tr>
+<tr><td><code>DashboardImageType</code></td><td>Dashboard image type</td><td>int</td></tr>
+<tr><td><code>NAICS</code></td><td>NAICS industry code</td><td>nvarchar</td></tr>
 <tr><td><code>Bank</code></td><td>Bank</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeCode</code></td><td>Bank central bank purpose code</td><td>nvarchar</td></tr>
+<tr><td><code>CompanyNAFCode</code></td><td>Company NAF activity code (France)</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction1</code></td><td>Payment instruction 1</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction2</code></td><td>Payment instruction 2</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction3</code></td><td>Payment instruction 3</td><td>bigint</td></tr>
 <tr><td><code>PaymInstruction4</code></td><td>Payment instruction 4</td><td>bigint</td></tr>
+<tr><td><code>ShippingCalendarId</code></td><td>Shipping calendar</td><td>nvarchar</td></tr>
+<tr><td><code>PackMaterialFeeLicenseNum</code></td><td>-</td><td>nvarchar</td></tr>
+<tr><td><code>EeEnablePersonalDataReadLog</code></td><td>Log reads of personal data</td><td>int</td></tr>
+<tr><td><code>EeEnableRoleChangeLog</code></td><td>Log role changes</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqLine tablosu: Satınalma talebi satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchReqLine tablosu: Satınalma talebi satırları. 54 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
+<meta name="description" content="Dynamics 365 PurchReqLine tablosu: Satınalma talebi satırları. 88 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, ActivityNumber, ActivityNumberDataArea, AddressRefRecId, AddressRefTableId, AssetGroup.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
@@ -18,15 +18,19 @@
 <h1><code>PurchReqLine</code> tablosu</h1>
 <p>Satınalma talebi satırları. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>ReceivingOperatingUnit</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountingDistributionTemplate</code></td><td>Muhasebe dağılımı şablonu</td><td>bigint</td></tr>
 <tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ActivityNumberDataArea</code></td><td>Aktivitenin şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>AddressRefRecId</code></td><td>Adresin kaynak kaydı</td><td>bigint</td></tr>
 <tr><td><code>AddressRefTableId</code></td><td>Adresin kaynak tablosu</td><td>int</td></tr>
 <tr><td><code>AssetGroup</code></td><td>Varlık grubu</td><td>nvarchar</td></tr>
+<tr><td><code>AssetGroupDataArea</code></td><td>Varlık grubunun şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>AssetRuleQualifierOption</code></td><td>Varlık seçim kuralı seçeneği</td><td>bigint</td></tr>
+<tr><td><code>Attention</code></td><td>Dikkatine</td><td>nvarchar</td></tr>
 <tr><td><code>BusinessJustification</code></td><td>İş gerekçesi</td><td>bigint</td></tr>
 <tr><td><code>BuyingLegalEntity</code></td><td>Alıcı şirket</td><td>bigint</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Para birimi kodu</td><td>nvarchar</td></tr>
@@ -35,46 +39,76 @@
 <tr><td><code>DeliveryPostalAddress</code></td><td>Teslimat posta adresi</td><td>bigint</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>Karşı tarafın stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventDimIdDataArea</code></td><td>Stok boyutunun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationIdDataArea</code></td><td>Deponun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>IsModified</code></td><td>Değiştirildi mi?</td><td>int</td></tr>
+<tr><td><code>IsPreEncumbranceRequired</code></td><td>Ön ödenek ayırma gerekli mi?</td><td>int</td></tr>
+<tr><td><code>IsPrepayment</code></td><td>Avans mı?</td><td>int</td></tr>
+<tr><td><code>IsPurchaseOrderGenerationManual</code></td><td>Satınalma siparişi elle mi oluşturulacak?</td><td>int</td></tr>
+<tr><td><code>IsSaved</code></td><td>Kaydedildi mi?</td><td>int</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ItemIdDataArea</code></td><td>Stok kodunun şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>ItemIdNonCatalog</code></td><td>Katalog dışı ürün kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineAmount</code></td><td>Satır tutarı</td><td>numeric</td></tr>
+<tr><td><code>LineComplete</code></td><td>Satır tamamlandı mı?</td><td>int</td></tr>
 <tr><td><code>LineDisc</code></td><td>Satır indirimi</td><td>numeric</td></tr>
 <tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>LinePercent</code></td><td>Satır indirim yüzdesi</td><td>numeric</td></tr>
 <tr><td><code>LineRefId</code></td><td>Satır referansı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>LineType</code></td><td>Satır türü</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PrePaymentDetails</code></td><td>Avans açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>PriceDiscountTransfer</code></td><td>Fiyat ve indirim siparişe aktarılsın mı?</td><td>int</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Fiyat birimi</td><td>numeric</td></tr>
 <tr><td><code>ProcurementCategory</code></td><td>Tedarik kategorisi</td><td>bigint</td></tr>
 <tr><td><code>ProjCategoryId</code></td><td>Proje kategorisi</td><td>nvarchar</td></tr>
+<tr><td><code>ProjCategoryIdDataArea</code></td><td>Proje kategorisinin şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjIdDataArea</code></td><td>Proje numarasının şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjLinePropertyId</code></td><td>Proje satır özelliği</td><td>nvarchar</td></tr>
+<tr><td><code>ProjLinePropertyIdDataArea</code></td><td>Proje satır özelliğinin şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjSalesCurrencyId</code></td><td>Proje satış para birimi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjSalesPrice</code></td><td>Proje satış fiyatı</td><td>numeric</td></tr>
+<tr><td><code>ProjSalesUnitOfMeasure</code></td><td>Proje satış birimi</td><td>bigint</td></tr>
 <tr><td><code>ProjTaxGroupId</code></td><td>Proje vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxGroupIdDataArea</code></td><td>Proje vergi grubunun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTaxItemGroupId</code></td><td>Proje stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTaxItemGroupIdDataArea</code></td><td>Proje ürün vergi grubunun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>ProjTransId</code></td><td>Proje hareketi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ProjTransIdDataArea</code></td><td>Proje hareketinin şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>PurchAgreement</code></td><td>Satınalma anlaşması</td><td>bigint</td></tr>
 <tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchIdDataArea</code></td><td>Satınalma siparişinin şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>PurchLineCreated</code></td><td>Satınalma satırı oluşturuldu mu?</td><td>int</td></tr>
 <tr><td><code>PurchMarkup</code></td><td>Satınalma masrafı</td><td>numeric</td></tr>
 <tr><td><code>PurchPrice</code></td><td>Satınalma fiyatı</td><td>numeric</td></tr>
 <tr><td><code>PurchQty</code></td><td>Satınalma miktarı</td><td>numeric</td></tr>
 <tr><td><code>PurchReqConsolidationStatus</code></td><td>Talep birleştirme durumu</td><td>int</td></tr>
 <tr><td><code>PurchReqTable</code></td><td>Satınalma talebi başlığı</td><td>bigint</td></tr>
+<tr><td><code>PurchRFQCaseId</code></td><td>Teklif talebi dosyası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchRFQCaseIdDataArea</code></td><td>Teklif talebi dosyasının şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>PurchUnitOfMeasure</code></td><td>Satınalma birimi</td><td>bigint</td></tr>
 <tr><td><code>ReasonRefRecId</code></td><td>Neden kaydı</td><td>bigint</td></tr>
+<tr><td><code>ReceivingOperatingUnit</code></td><td>Teslim alan birim</td><td>bigint</td></tr>
 <tr><td><code>RequiredDate</code></td><td>Gereken tarih</td><td>datetime</td></tr>
 <tr><td><code>Requisitioner</code></td><td>Talep eden çalışan</td><td>bigint</td></tr>
 <tr><td><code>RequisitionPurpose</code></td><td>Talep amacı</td><td>int</td></tr>
 <tr><td><code>RequisitionStatus</code></td><td>Talebin durumu</td><td>int</td></tr>
+<tr><td><code>RFQRequirement</code></td><td>Teklif istenmesi gerekli mi?</td><td>int</td></tr>
 <tr><td><code>SequenceNumber</code></td><td>Sıra numarası</td><td>int</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Kaynak belge satırı kaydı</td><td>bigint</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxGroupDataArea</code></td><td>Vergi grubunun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupDataArea</code></td><td>Ürün vergi grubunun şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>URL</code></td><td>Web adresi</td><td>nvarchar</td></tr>
 <tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>VendAccountDataArea</code></td><td>Satıcının şirketi</td><td>nvarchar</td></tr>
+<tr><td><code>VendQuoteNumber</code></td><td>Satıcının teklif numarası</td><td>nvarchar</td></tr>
+<tr><td><code>IsPriceDiscCalculated</code></td><td>Fiyat ve indirim hesaplandı mı?</td><td>int</td></tr>
+<tr><td><code>PurchSupplierAuxId</code></td><td>Satıcının yardımcı parça kodu</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>

@@ -6,7 +6,7 @@
 |---|---|---|
 | [`ProdTable`](#prodtable) | Üretim emirleri | 86 |
 | [`ProdBOM`](#prodbom) | Üretim emrinin malzemeleri | 81 |
-| [`ProdRoute`](#prodroute) | Üretim emrinin operasyonları | 40 |
+| [`ProdRoute`](#prodroute) | Üretim emrinin operasyonları | 49 |
 | [`ProdRouteJob`](#prodroutejob) | Üretim emrinin işleri | 21 |
 | [`ProdJournalTable`](#prodjournaltable) | Üretim günlüğü başlığı | 32 |
 | [`ProdJournalBOM`](#prodjournalbom) | Malzeme tüketim günlüğü satırları | 35 |
@@ -18,7 +18,7 @@
 | [`ProdIndirectTrans`](#prodindirecttrans) | Üretimin dolaylı maliyet hareketleri | 19 |
 | [`ProdGroup`](#prodgroup) | Üretim grupları | 12 |
 | [`ProdPool`](#prodpool) | Üretim havuzları | 4 |
-| [`ProdParameters`](#prodparameters) | Üretim parametreleri | 10 |
+| [`ProdParameters`](#prodparameters) | Üretim parametreleri | 11 |
 | [`ProdTableJour`](#prodtablejour) | Üretim emri durum geçmişi | 14 |
 | [`BOMTable`](#bomtable) | Ürün ağacı (reçete) başlığı | 12 |
 | [`BOM`](#bom) | Ürün ağacı satırları | 49 |
@@ -30,11 +30,11 @@
 | [`Route`](#route) | Rotanın operasyon sırası | 13 |
 | [`RouteVersion`](#routeversion) | Rota sürümleri | 13 |
 | [`RouteOprTable`](#routeoprtable) | Operasyon tanımları | 4 |
-| [`RouteOpr`](#routeopr) | Operasyonun süre ve kaynak ilişkileri | 27 |
+| [`RouteOpr`](#routeopr) | Operasyonun süre ve kaynak ilişkileri | 29 |
 | [`RouteGroup`](#routegroup) | Rota grupları | 7 |
 | [`RouteCostCategory`](#routecostcategory) | Rota maliyet kategorileri | 10 |
 | [`RouteCostCategoryPrice`](#routecostcategoryprice) | Maliyet kategorisi fiyatları | 7 |
-| [`WrkCtrTable`](#wrkctrtable) | Kaynaklar (makine, işçilik) | 33 |
+| [`WrkCtrTable`](#wrkctrtable) | Kaynaklar (makine, işçilik) | 38 |
 | [`WrkCtrResourceGroup`](#wrkctrresourcegroup) | Kaynak grupları | 9 |
 | [`WrkCtrResourceGroupResource`](#wrkctrresourcegroupresource) | Kaynak grubundaki kaynaklar | 11 |
 | [`WrkCtrCapRes`](#wrkctrcapres) | Kapasite rezervasyonları | 17 |
@@ -283,8 +283,6 @@
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ExecutedProcess`, `ExecutedSetup`, `JobIdProcess`, `JobIdSetup`, `OprStartedUp`, `OverlapQty`, `PhantomBOMFactor`, `RouteOprRefRecId`, `SkipJobCreation`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -300,10 +298,14 @@
 | `ConstantReleased` | int |  | Serbest bırakılan sabit miktar |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `ErrorPct` | numeric |  | Hatalı üretim yüzdesi |
+| `ExecutedProcess` | numeric |  | İşlem süresinin gerçekleşen yüzdesi |
+| `ExecutedSetup` | numeric |  | Hazırlık süresinin gerçekleşen yüzdesi |
 | `Formula` | int |  | Formül |
 | `FormulaFactor1` | numeric |  | Formül katsayısı 1 |
 | `FromDate` | datetime |  | Başlangıç günü |
 | `FromTime` | int |  | Başlangıç saati |
+| `JobIdProcess` | nvarchar |  | İşlem işi numarası |
+| `JobIdSetup` | nvarchar |  | Hazırlık işi numarası |
 | `JobPayType` | int |  | İş ödeme türü |
 | `Level` | int |  | Düzey |
 | `LinkType` | int |  | Bağlantı türü |
@@ -312,6 +314,9 @@
 | `OprNum` | int |  | Operasyon numarası |
 | `OprNumNext` | int |  | Sonraki operasyon numarası |
 | `OprPriority` | int |  | Operasyon önceliği |
+| `OprStartedUp` | int |  | Operasyon başladı mı? |
+| `OverlapQty` | numeric |  | Örtüşme miktarı |
+| `PhantomBOMFactor` | numeric |  | Hayali reçete katsayısı |
 | `ProcessCategoryId` | nvarchar |  | İşlem kategorisi |
 | `ProcessPerQty` | numeric |  | İşlem başına miktar |
 | `ProcessTime` | numeric |  | İşlem süresi |
@@ -321,6 +326,7 @@
 | `QueueTimeAfter` | numeric |  | Sonraki kuyruk süresi |
 | `QueueTimeBefore` | numeric |  | Önceki kuyruk süresi |
 | `RouteGroupId` | nvarchar |  | Rota grubu |
+| `RouteOprRefRecId` | bigint |  | Kaynak rota operasyonu |
 | `RouteType` | int |  | Rota türü |
 | `SetupTime` | numeric |  | Hazırlık süresi |
 | `ToDate` | datetime |  | Bitiş günü |
@@ -329,6 +335,7 @@
 | `TransferBatch` | numeric |  | Aktarım toplu işi |
 | `TranspTime` | numeric |  | Taşıma süresi |
 | `WrkCtrIdCost` | nvarchar |  | Maliyet kaynağı |
+| `SkipJobCreation` | int |  | İş oluşturulmasın mı? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -853,7 +860,7 @@ Operasyon günlüğü satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BOMJournalDrawNegative`, `BOMJournalReducePhysical`, `InventCostProdRecalcMultiBundleSize`, `ItemReservation`, `JournalAcceptError`, `LeanCostEnableFullBatchParallelization`, `LeanCostingTimeBucketPeriod`, `LeanCostingTimeBucketPeriodUnit`, `LeanCostSplitLedgerVoucherTransactions`, `PmfAlertNonStdVersionUsage`, `PmfBurdenCostCategory`, `ProdAutoPurchCollectPerBuyer`, `ProdAutoPurchCollectPerPurchAgreement`, `ProdAutoPurchCollectPerVendor`, `ProdAutoPurchSearchPurchAgreement`, `ProdParamInventDimLookup`, `ProductionFlowDefaultQuantityUnit`, `ProductionFlowDefaultTimeUnit`, `ProductionInstructionDocumentType`, `SkipUpdateOfProdCalcTransWhenPosting`, `MachineNotRespondingThresholdMins`
+> Açıklaması yazılmayan alanlar: `BOMJournalDrawNegative`, `BOMJournalReducePhysical`, `InventCostProdRecalcMultiBundleSize`, `ItemReservation`, `JournalAcceptError`, `LeanCostEnableFullBatchParallelization`, `LeanCostingTimeBucketPeriod`, `LeanCostingTimeBucketPeriodUnit`, `LeanCostSplitLedgerVoucherTransactions`, `PmfAlertNonStdVersionUsage`, `PmfBurdenCostCategory`, `ProdAutoPurchCollectPerBuyer`, `ProdAutoPurchCollectPerPurchAgreement`, `ProdAutoPurchCollectPerVendor`, `ProdAutoPurchSearchPurchAgreement`, `ProdParamInventDimLookup`, `ProductionFlowDefaultQuantityUnit`, `ProductionFlowDefaultTimeUnit`, `ProductionInstructionDocumentType`, `SkipUpdateOfProdCalcTransWhenPosting`
 
 **Birincil anahtar:** `RecId`
 
@@ -869,6 +876,7 @@ Operasyon günlüğü satırları
 | `ProdWHSReleasePolicy` | int |  | Depoya serbest bırakma ilkesi |
 | `ProfitSet` | int |  | Kâr ayarı |
 | `RouteAutoPickList` | int |  | Rotayı otomatik kaydet |
+| `MachineNotRespondingThresholdMins` | int |  | Makine yanıt vermiyor eşiği, dakika |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1287,8 +1295,6 @@ Operasyonun süre ve kaynak ilişkileri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EngChgEngineeringRouteOprRecId`, `DelayNotificationThresholdPercent`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1320,6 +1326,8 @@ Operasyonun süre ve kaynak ilişkileri
 | `TranspTime` | numeric |  | Taşıma süresi |
 | `WrkCtrIdCost` | nvarchar |  | Maliyet kaynağı |
 | `EngChgEngineeringReferenceId` | nvarchar |  | Mühendislik referansı |
+| `EngChgEngineeringRouteOprRecId` | bigint |  | Mühendislik rotasındaki operasyon |
+| `DelayNotificationThresholdPercent` | numeric |  | Gecikme bildirimi eşiği, yüzde |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1419,8 +1427,6 @@ Kaynaklar (makine, işçilik)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CapacityBatch`, `CapLimited`, `PMFSequenceGroupId`, `PropertyLimited`, `MachineNotRespondingThresholdMins`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1430,6 +1436,8 @@ Kaynaklar (makine, işçilik)
 | `SetUpCategoryId` | nvarchar |  | Hazırlık maliyet kategorisi |
 | `BottleneckResource` | int |  | Darboğaz kaynağı mı? |
 | `Capacity` | numeric |  | Kapasite |
+| `CapacityBatch` | numeric |  | Parti kapasitesi |
+| `CapLimited` | int |  | Kapasite sınırlı mı? |
 | `CapUnit` | int |  | Kapasite birimi |
 | `Created` | datetime |  | Oluşturulma zamanı |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
@@ -1439,9 +1447,11 @@ Kaynaklar (makine, işçilik)
 | `IsIndividualResource` | int |  | Tek kaynak mı? |
 | `Name` | nvarchar |  | Ad |
 | `OperationSchedPct` | numeric |  | Operasyon çizelgeleme yüzdesi |
+| `PMFSequenceGroupId` | nvarchar |  | Sıralama grubu |
 | `ProcessCategoryId` | nvarchar |  | İşlem kategorisi |
 | `ProcessPerQty` | numeric |  | İşlem başına miktar |
 | `ProcessTime` | numeric |  | İşlem süresi |
+| `PropertyLimited` | int |  | Özellik sınırlı mı? |
 | `QtyCategoryId` | nvarchar |  | Miktar maliyet kategorisi |
 | `QueueTimeAfter` | numeric |  | Sonraki kuyruk süresi |
 | `QueueTimeBefore` | numeric |  | Önceki kuyruk süresi |
@@ -1458,6 +1468,7 @@ Kaynaklar (makine, işçilik)
 | `Worker` | bigint |  | Çalışan |
 | `WrkCtrId` | nvarchar |  | Kaynak (makine veya işçilik) |
 | `WrkCtrType` | int |  | Kaynak türü (makine, kişi, araç) |
+| `MachineNotRespondingThresholdMins` | int |  | Makine yanıt vermiyor eşiği, dakika |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 

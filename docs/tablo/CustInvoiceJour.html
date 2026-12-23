@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInvoiceJour tablosu: Müşteri faturası başlığı (kaydedilmiş) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustInvoiceJour tablosu: Müşteri faturası başlığı (kaydedilmiş). 103 alanın Türkçe açıklaması ve tipi: OrderAccount, InvoiceId, Backorder, BankLCExportLine, BillOfLadingId, CashDisc.">
+<meta name="description" content="Dynamics 365 CustInvoiceJour tablosu: Müşteri faturası başlığı (kaydedilmiş). 107 alanın Türkçe açıklaması ve tipi: OrderAccount, InvoiceId, Backorder, BankLCExportLine, BillOfLadingId, CashDisc.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceJour.html">
@@ -18,7 +18,7 @@
 <h1><code>CustInvoiceJour</code> tablosu</h1>
 <p>Müşteri faturası başlığı (kaydedilmiş). Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpecific</code>, <code>IntrastatDispatch</code>, <code>OLAPCostValue</code>, <code>TaxInvoiceSalesId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceLineSpecific</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -46,6 +46,7 @@
 <tr><td><code>DocumentDate</code></td><td>Belge tarihi</td><td>datetime</td></tr>
 <tr><td><code>DocumentNum</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
 <tr><td><code>DueDate</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>numeric</td></tr>
 <tr><td><code>EndDiscMST</code></td><td>Fatura altı indirim (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Kurum numarası</td><td>nvarchar</td></tr>
@@ -58,6 +59,7 @@
 <tr><td><code>InterCompanyCompanyId</code></td><td>Karşı şirketin kodu</td><td>nvarchar</td></tr>
 <tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
 <tr><td><code>InterCompanyPurchId</code></td><td>Karşı şirketteki satınalma siparişi</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatch</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Fatura tutarı</td><td>numeric</td></tr>
@@ -76,6 +78,7 @@
 <tr><td><code>MCREmail</code></td><td>E-posta (çağrı merkezi)</td><td>nvarchar</td></tr>
 <tr><td><code>MCRPaymAmount</code></td><td>Ödeme tutarı (çağrı merkezi)</td><td>numeric</td></tr>
 <tr><td><code>numberSequenceGroup</code></td><td>Numara serisi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>OLAPCostValue</code></td><td>Analiz için hesaplanan maliyet</td><td>numeric</td></tr>
 <tr><td><code>OnAccountAmount</code></td><td>Hakediş (ara ödeme) tutarı</td><td>numeric</td></tr>
 <tr><td><code>OneTimeCustomer</code></td><td>Tek seferlik müşteri</td><td>int</td></tr>
 <tr><td><code>ParmId</code></td><td>Kaydetme işlemi numarası</td><td>nvarchar</td></tr>
@@ -112,6 +115,7 @@
 <tr><td><code>SumTax</code></td><td>Vergi toplamı</td><td>numeric</td></tr>
 <tr><td><code>SumTaxMST</code></td><td>Vergi toplamı (şirket para birimi)</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxInvoiceSalesId</code></td><td>Vergi faturası numarası</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Stok vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxPrintOnInvoice</code></td><td>Vergiyi faturada yazdır</td><td>int</td></tr>
 <tr><td><code>TaxSpecifyByLine</code></td><td>Vergiyi satır bazında belirt</td><td>int</td></tr>

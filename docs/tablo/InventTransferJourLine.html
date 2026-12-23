@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransferJourLine tablosu: Sevk ve kabul kaydının satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventTransferJourLine tablosu: Sevk ve kabul kaydının satırları. 26 alanın Türkçe açıklaması ve tipi: AmountValue, InventDimId, InventTransId, ItemId, LineNum, OrigCountryRegionId.">
+<meta name="description" content="Dynamics 365 InventTransferJourLine tablosu: Sevk ve kabul kaydının satırları. 28 alanın Türkçe açıklaması ve tipi: AmountValue, IntrastatCommodity, IntrastatDispatch, InventDimId, InventTransId, ItemId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJourLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransferJourLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransferJourLine.html">
@@ -18,11 +18,13 @@
 <h1><code>InventTransferJourLine</code> tablosu</h1>
 <p>Sevk ve kabul kaydının satırları. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>IntrastatCommodity</code>, <code>IntrastatDispatch</code>, <code>InventTransIdTransit</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>InventTransIdTransit</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AmountValue</code></td><td>Tutar değeri</td><td>numeric</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat mal kodu kaydı</td><td>bigint</td></tr>
+<tr><td><code>IntrastatDispatch</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot kimliği (stok hareketi bağlantısı)</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>

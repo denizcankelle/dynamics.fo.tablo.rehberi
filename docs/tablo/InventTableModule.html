@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTableModule tablosu: Stokun satınalma, stok ve satış fiyat ve birimleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventTableModule tablosu: Stokun satınalma, stok ve satış fiyat ve birimleri. 19 alanın Türkçe açıklaması ve tipi: AllocateMarkup, EndDisc, ItemId, LineDisc, Markup, MarkupGroupId.">
+<meta name="description" content="Dynamics 365 InventTableModule tablosu: Stokun satınalma, stok ve satış fiyat ve birimleri. 21 alanın Türkçe açıklaması ve tipi: AllocateMarkup, EndDisc, InterCompanyBlocked, ItemId, LineDisc, Markup.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTableModule.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTableModule.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTableModule.html">
@@ -18,12 +18,13 @@
 <h1><code>InventTableModule</code> tablosu</h1>
 <p>Stokun satınalma, stok ve satış fiyat ve birimleri. Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>InterCompanyBlocked</code>, <code>PDSPricingPrecision</code>, <code>EmptyString</code>, <code>RetailInventoryAvailabilityBuffer</code>, <code>RetailInventoryAvailabilityLevelProfile</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EmptyString</code>, <code>RetailInventoryAvailabilityBuffer</code>, <code>RetailInventoryAvailabilityLevelProfile</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AllocateMarkup</code></td><td>Masrafı dağıt</td><td>int</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>int</td></tr>
+<tr><td><code>InterCompanyBlocked</code></td><td>Şirketler arası işleme kapalı mı?</td><td>int</td></tr>
 <tr><td><code>ItemId</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>LineDisc</code></td><td>Satır indirimi</td><td>nvarchar</td></tr>
 <tr><td><code>Markup</code></td><td>Masraf</td><td>numeric</td></tr>
@@ -31,6 +32,7 @@
 <tr><td><code>ModuleType</code></td><td>Modül türü</td><td>int</td></tr>
 <tr><td><code>MultiLineDisc</code></td><td>Çok satırlı indirim</td><td>nvarchar</td></tr>
 <tr><td><code>OverDeliveryPct</code></td><td>Fazla teslimat yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>PDSPricingPrecision</code></td><td>Fiyatın ondalık basamak sayısı</td><td>int</td></tr>
 <tr><td><code>Price</code></td><td>Fiyat</td><td>numeric</td></tr>
 <tr><td><code>PriceDate</code></td><td>Fiyat tarihi</td><td>datetime</td></tr>
 <tr><td><code>PriceQty</code></td><td>Fiyatın geçerli olduğu miktar</td><td>numeric</td></tr>

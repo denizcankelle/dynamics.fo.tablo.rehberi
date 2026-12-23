@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustBankAccount table: Bank accounts of a customer | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustBankAccount: Bank accounts of a customer. Descriptions and types of its 28 fields: AccountID, AccountNum, BankAccountType, BankCodeType, BankContractAccount, BankGroupId.">
+<meta name="description" content="Dynamics 365 table CustBankAccount: Bank accounts of a customer. Descriptions and types of its 30 fields: AccountID, AccountNum, BankAccountType, BankCodeType, BankConstantSymbol, BankContractAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustBankAccount.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustBankAccount.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustBankAccount.html">
@@ -18,7 +18,7 @@
 <h1><code>CustBankAccount</code> table</h1>
 <p>Bank accounts of a customer. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankCIN</code>, <code>BankConstantSymbol</code>, <code>CustPaymentTextCode</code>, <code>LvDefaultBank</code>, <code>SpecificSymbol</code></p>
+<p class="not">Fields without a description: <code>BankCIN</code>, <code>CustPaymentTextCode</code>, <code>LvDefaultBank</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,6 +26,7 @@
 <tr><td><code>AccountNum</code></td><td>Account number (customer, vendor or account code)</td><td>nvarchar</td></tr>
 <tr><td><code>BankAccountType</code></td><td>Bank account type</td><td>int</td></tr>
 <tr><td><code>BankCodeType</code></td><td>Bank code type</td><td>int</td></tr>
+<tr><td><code>BankConstantSymbol</code></td><td>Constant symbol (Czech Republic)</td><td>bigint</td></tr>
 <tr><td><code>BankContractAccount</code></td><td>Bank contract account</td><td>nvarchar</td></tr>
 <tr><td><code>BankGroupId</code></td><td>Bank group ID</td><td>nvarchar</td></tr>
 <tr><td><code>BankIBAN</code></td><td>Bank IBAN</td><td>nvarchar</td></tr>
@@ -44,6 +45,7 @@
 <tr><td><code>PhoneLocal</code></td><td>Phone local</td><td>nvarchar</td></tr>
 <tr><td><code>RegistrationNum</code></td><td>Registration number</td><td>nvarchar</td></tr>
 <tr><td><code>SMS</code></td><td>SMS</td><td>nvarchar</td></tr>
+<tr><td><code>SpecificSymbol</code></td><td>Specific symbol (Czech Republic)</td><td>nvarchar</td></tr>
 <tr><td><code>SWIFTNo</code></td><td>SWIFT no</td><td>nvarchar</td></tr>
 <tr><td><code>TeleFax</code></td><td>Fax</td><td>nvarchar</td></tr>
 <tr><td><code>Telex</code></td><td>Telex</td><td>nvarchar</td></tr>

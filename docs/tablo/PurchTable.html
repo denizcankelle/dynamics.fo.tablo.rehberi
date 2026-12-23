@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchTable tablosu: Satınalma siparişi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchTable tablosu: Satınalma siparişi başlığı. 121 alanın Türkçe açıklaması ve tipi: OrderAccount, LineDisc, AccountingDate, AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId.">
+<meta name="description" content="Dynamics 365 PurchTable tablosu: Satınalma siparişi başlığı. 124 alanın Türkçe açıklaması ve tipi: OrderAccount, LineDisc, AccountingDate, AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchTable.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchTable</code> tablosu</h1>
 <p>Satınalma siparişi başlığı. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>FSHAutoCreated</code>, <code>RetailDriverDetails</code>, <code>TAMVendRebateGroupId</code>, <code>CXMLOrderEnable</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>RetailDriverDetails</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -63,6 +63,7 @@
 <tr><td><code>FixedExchRate</code></td><td>Sabit kur</td><td>numeric</td></tr>
 <tr><td><code>FreightSlipType</code></td><td>Navlun fişi türü</td><td>int</td></tr>
 <tr><td><code>FreightZone</code></td><td>Navlun bölgesi</td><td>nvarchar</td></tr>
+<tr><td><code>FSHAutoCreated</code></td><td>Kendiliğinden mi oluşturuldu?</td><td>int</td></tr>
 <tr><td><code>InclTax</code></td><td>Vergi dahil</td><td>int</td></tr>
 <tr><td><code>InterCompanyAllowIndirectCreation</code></td><td>Şirketler arası dolaylı oluşturmaya izin ver</td><td>int</td></tr>
 <tr><td><code>InterCompanyCompanyId</code></td><td>Karşı şirketin kodu</td><td>nvarchar</td></tr>
@@ -125,6 +126,7 @@
 <tr><td><code>StatProcId</code></td><td>İstatistik işlem kodu</td><td>nvarchar</td></tr>
 <tr><td><code>SystemEntryChangePolicy</code></td><td>Sistem kaydını değiştirme ilkesi</td><td>bigint</td></tr>
 <tr><td><code>SystemEntrySource</code></td><td>Kaydı oluşturan sistem kaynağı</td><td>int</td></tr>
+<tr><td><code>TAMVendRebateGroupId</code></td><td>Satıcı ciro primi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionCode</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Taşıma</td><td>nvarchar</td></tr>
@@ -140,6 +142,7 @@
 <tr><td><code>PurchOrderFormNum</code></td><td>Satınalma sipariş formu numarası</td><td>nvarchar</td></tr>
 <tr><td><code>BillToAddress</code></td><td>Fatura adresi</td><td>bigint</td></tr>
 <tr><td><code>ReportingCurrencyFixedExchRate</code></td><td>Sabit raporlama kuru</td><td>numeric</td></tr>
+<tr><td><code>CXMLOrderEnable</code></td><td>Siparişler cXML ile gönderilsin mi?</td><td>int</td></tr>
 <tr><td><code>ExtensionQuantity</code></td><td>Uzatma miktarı</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

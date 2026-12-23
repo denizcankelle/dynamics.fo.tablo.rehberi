@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ReqItemTable table: Item coverage settings | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ReqItemTable: Item coverage settings. Descriptions and types of its 26 fields: AuthorizationTimeFence, CapacityTimeFence, CovInventDimId, CovPeriod, CovRule, CovTimeFence.">
+<meta name="description" content="Dynamics 365 table ReqItemTable: Item coverage settings. Descriptions and types of its 43 fields: MinSafetyKeyId, AuthorizationTimeFence, CalendarDaysProduction, CalendarDaysPurchase, CalendarDaysTransfer, CapacityTimeFence.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqItemTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqItemTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqItemTable.html">
@@ -18,33 +18,49 @@
 <h1><code>ReqItemTable</code> table</h1>
 <p>Item coverage settings. Part of the Master Planning module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>MinSafetyKeyId</code>, <code>CalendarDaysProduction</code>, <code>CalendarDaysPurchase</code>, <code>CalendarDaysTransfer</code>, <code>CovFieldsActive</code>, <code>ItemCovFieldsActive</code>, <code>LeadTimeProductionActive</code>, <code>LeadTimePurchaseActive</code>, <code>LeadTimeTransferActive</code>, <code>MaxSafetyKeyId</code>, <code>MinSafetyPeriod</code>, <code>MinSatisfy</code>, <code>PmfPlanPriorityDateChanged</code>, <code>PmfPlanPriorityDefault</code>, <code>ReqPOTypeActive</code>, <code>TimeFenceFieldsActive</code>, <code>OnHandActive</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>MinSafetyKeyId</code></td><td>Minimum key</td><td>nvarchar</td></tr>
 <tr><td><code>AuthorizationTimeFence</code></td><td>Authorization time fence</td><td>int</td></tr>
+<tr><td><code>CalendarDaysProduction</code></td><td>Production lead time in calendar days</td><td>int</td></tr>
+<tr><td><code>CalendarDaysPurchase</code></td><td>Purchase lead time in calendar days</td><td>int</td></tr>
+<tr><td><code>CalendarDaysTransfer</code></td><td>Transfer lead time in calendar days</td><td>int</td></tr>
 <tr><td><code>CapacityTimeFence</code></td><td>Capacity time fence</td><td>int</td></tr>
+<tr><td><code>CovFieldsActive</code></td><td>Coverage fields set here</td><td>int</td></tr>
 <tr><td><code>CovInventDimId</code></td><td>Coverage inventory dim ID</td><td>nvarchar</td></tr>
 <tr><td><code>CovPeriod</code></td><td>Coverage period</td><td>int</td></tr>
 <tr><td><code>CovRule</code></td><td>Coverage rule</td><td>int</td></tr>
 <tr><td><code>CovTimeFence</code></td><td>Coverage time fence</td><td>int</td></tr>
 <tr><td><code>ExplosionTimeFence</code></td><td>Explosion time fence</td><td>int</td></tr>
 <tr><td><code>InventLocationIdReqMain</code></td><td>Warehouse ID requirement main</td><td>nvarchar</td></tr>
+<tr><td><code>ItemCovFieldsActive</code></td><td>Item coverage fields set here</td><td>int</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
 <tr><td><code>LeadTimeProduction</code></td><td>Production lead time</td><td>int</td></tr>
+<tr><td><code>LeadTimeProductionActive</code></td><td>Production lead time set here</td><td>int</td></tr>
 <tr><td><code>LeadTimePurchase</code></td><td>Purchase lead time</td><td>int</td></tr>
+<tr><td><code>LeadTimePurchaseActive</code></td><td>Purchase lead time set here</td><td>int</td></tr>
 <tr><td><code>LeadTimeTransfer</code></td><td>Transfer lead time</td><td>int</td></tr>
+<tr><td><code>LeadTimeTransferActive</code></td><td>Transfer lead time set here</td><td>int</td></tr>
 <tr><td><code>LockingTimeFence</code></td><td>Locking time fence</td><td>int</td></tr>
 <tr><td><code>MaxInventOnhand</code></td><td>Maximum on-hand inventory</td><td>numeric</td></tr>
 <tr><td><code>MaxNegativeDays</code></td><td>Max negative days</td><td>int</td></tr>
 <tr><td><code>MaxPositiveDays</code></td><td>Max positive days</td><td>int</td></tr>
+<tr><td><code>MaxSafetyKeyId</code></td><td>Maximum key</td><td>nvarchar</td></tr>
 <tr><td><code>MinInventOnhand</code></td><td>Minimum on-hand inventory</td><td>numeric</td></tr>
+<tr><td><code>MinSafetyPeriod</code></td><td>Minimum period</td><td>int</td></tr>
+<tr><td><code>MinSatisfy</code></td><td>Rule for when to fulfill the minimum</td><td>int</td></tr>
 <tr><td><code>PmfPlanningItemId</code></td><td>Planning item ID</td><td>nvarchar</td></tr>
 <tr><td><code>PmfPlanPriorityCurrent</code></td><td>Plan priority current</td><td>int</td></tr>
+<tr><td><code>PmfPlanPriorityDateChanged</code></td><td>Date the planning priority changed</td><td>datetime</td></tr>
+<tr><td><code>PmfPlanPriorityDefault</code></td><td>Default planning priority</td><td>int</td></tr>
 <tr><td><code>ReqGroupId</code></td><td>Requirement group ID</td><td>nvarchar</td></tr>
 <tr><td><code>ReqPOType</code></td><td>Requirement PO type</td><td>int</td></tr>
+<tr><td><code>ReqPOTypeActive</code></td><td>Planned order type set here</td><td>int</td></tr>
 <tr><td><code>TimeFenceBackRequisition</code></td><td>Time fence back requisition</td><td>int</td></tr>
+<tr><td><code>TimeFenceFieldsActive</code></td><td>Time fences set here</td><td>int</td></tr>
 <tr><td><code>VendId</code></td><td>Vendor ID</td><td>nvarchar</td></tr>
+<tr><td><code>OnHandActive</code></td><td>On-hand settings set here</td><td>int</td></tr>
 <tr><td><code>OnHandConsumptionStrategy</code></td><td>On hand consumption strategy</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

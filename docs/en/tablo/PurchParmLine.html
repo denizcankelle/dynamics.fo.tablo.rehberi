@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchParmLine table: Line data of purchase posting | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchParmLine: Line data of purchase posting. Descriptions and types of its 50 fields: OrderAccount, changedManually, closed, currencyCode, DeliveryName, DeliveryPostalAddress.">
+<meta name="description" content="Dynamics 365 table PurchParmLine: Line data of purchase posting. Descriptions and types of its 54 fields: OrderAccount, changedManually, closed, currencyCode, DeliveryName, DeliveryPostalAddress.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParmLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchParmLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchParmLine.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchParmLine</code> table</h1>
 <p>Line data of purchase posting. Part of the Procurement module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>PdsCWPreviousReceiveNow</code>, <code>PdsCWRemainBeforeInvent</code>, <code>PreviousDeviationQty</code>, <code>PreviousReceiveNow</code>, <code>Tax1099Amount</code>, <code>Tax1099Fields</code>, <code>Tax1099State</code>, <code>Tax1099StateAmount</code></p>
+<p class="not">Fields without a description: <code>PdsCWPreviousReceiveNow</code>, <code>PdsCWRemainBeforeInvent</code>, <code>PreviousDeviationQty</code>, <code>PreviousReceiveNow</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -68,6 +68,10 @@
 <tr><td><code>RemainBeforeInvent</code></td><td>Remaining before inventory</td><td>numeric</td></tr>
 <tr><td><code>RemainBeforeInventPhysical</code></td><td>Remaining before inventory physical</td><td>numeric</td></tr>
 <tr><td><code>TableRefId</code></td><td>Table reference ID</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099Amount</code></td><td>Amount to report on the 1099 form (US)</td><td>numeric</td></tr>
+<tr><td><code>Tax1099Fields</code></td><td>Box on the 1099 form (US)</td><td>bigint</td></tr>
+<tr><td><code>Tax1099State</code></td><td>1099 state (US)</td><td>nvarchar</td></tr>
+<tr><td><code>Tax1099StateAmount</code></td><td>1099 state amount (US)</td><td>numeric</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td>Tax item group</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustTrans table: Customer transactions | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustTrans: Customer transactions. Descriptions and types of its 85 fields: PostingProfileClose, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
+<meta name="description" content="Dynamics 365 table CustTrans: Customer transactions. Descriptions and types of its 87 fields: PostingProfileClose, AccountingEvent, AccountNum, AmountCur, AmountMST, Approved.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>CustTrans</code> table</h1>
 <p>Customer transactions. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>TaxInvoiceSalesId</code>, <code>CredManExcludeFromCreditControl</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -98,6 +97,7 @@
 <tr><td><code>SettleAmountMST</code></td><td>Settle amount (company currency)</td><td>numeric</td></tr>
 <tr><td><code>SettleAmountReporting</code></td><td>Settle amount reporting</td><td>numeric</td></tr>
 <tr><td><code>Settlement</code></td><td>Settlement</td><td>int</td></tr>
+<tr><td><code>TaxInvoiceSalesId</code></td><td>Tax invoice number</td><td>nvarchar</td></tr>
 <tr><td><code>ThirdPartyBankAccountId</code></td><td>Third party bank account ID</td><td>nvarchar</td></tr>
 <tr><td><code>TransDate</code></td><td>Transaction date</td><td>datetime</td></tr>
 <tr><td><code>TransType</code></td><td>Transaction type (1 transfer, 2 sales order, 3 purchase order, 4 inventory, 5 production, 6 project, 7 interest, 8 customer, 9 currency revaluation, 12 fixed assets, 13 collection letter, 14 vendor, 15 payment, 16 sales tax, 17 bank)</td><td>int</td></tr>
@@ -105,6 +105,7 @@
 <tr><td><code>Voucher</code></td><td>Voucher number</td><td>nvarchar</td></tr>
 <tr><td><code>PaymSchedId</code></td><td>Payment scheduled ID</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
+<tr><td><code>CredManExcludeFromCreditControl</code></td><td>Exclude from credit control</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

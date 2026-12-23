@@ -434,8 +434,6 @@ Journal header (general, payment and invoice journals)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CurrentOperationsTax`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -447,6 +445,7 @@ Journal header (general, payment and invoice journals)
 | `BankAccountId` | nvarchar |  | Bank account ID |
 | `BankRemittanceType` | int |  | Bank remittance type |
 | `CurrencyCode` | nvarchar |  | Currency code |
+| `CurrentOperationsTax` | int |  | Posting layer of the journal (current, operations, tax) |
 | `CustVendNegInstProtestProcess` | int |  | Customer vendor negotiable instrument protest process |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DetailSummaryPosting` | int |  | Detail summary posting |
@@ -520,7 +519,7 @@ Journal lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankReconcileAccountAtPost`, `CustEinvoicePaymDeliveryNum`, `CustEinvoicePaymSectionNum`, `CustEinvoicePaymTransNum`, `MCRCCGeneralLedgerId`, `RCashDocRepresPersonId`, `RCashDocRepresType`, `RCashPayTransType`, `Tax1099Amount`, `Tax1099Fields`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `RevRecNewValuesFromReallocation`
+> Fields without a description: `CustEinvoicePaymDeliveryNum`, `CustEinvoicePaymSectionNum`, `CustEinvoicePaymTransNum`, `MCRCCGeneralLedgerId`, `RCashPayTransType`
 
 **Primary key:** `RecId`
 
@@ -549,6 +548,7 @@ Journal lines
 | `BankDepositVoucher` | int |  | Bank deposit voucher |
 | `BankNegInstRecipientName` | nvarchar |  | Bank negotiable instrument recipient name |
 | `BankPromissoryNoteNum` | nvarchar |  | Bank promissory note number |
+| `BankReconcileAccountAtPost` | int |  | Reconcile the bank account when posting |
 | `BankRemittanceFileId` | nvarchar |  | Bank remittance file ID |
 | `BankRemittanceType` | int |  | Bank remittance type |
 | `BankTransType` | nvarchar |  | Bank transaction type |
@@ -623,6 +623,8 @@ Journal lines
 | `PurchIdRange` | nvarchar |  | Purchase ID range |
 | `PurchLedgerPosting` | int |  | Purchase ledger posting |
 | `Qty` | numeric |  | Quantity |
+| `RCashDocRepresPersonId` | nvarchar |  | Representative on the cash document |
+| `RCashDocRepresType` | int |  | Type of the representative on the cash document |
 | `ReasonRefRecID` | bigint |  | Reason record reference |
 | `ReleaseDate` | datetime |  | Release date |
 | `ReleaseDateComment` | nvarchar |  | Release date comment |
@@ -635,6 +637,11 @@ Journal lines
 | `RevRecId` | bigint |  | Revenue recognition ID |
 | `SettleVoucher` | int |  | Settle voucher |
 | `SkipBlockedForManualEntryCheck` | int |  | Skip blocked for manual entry check |
+| `Tax1099Amount` | numeric |  | Amount to report on the 1099 form (US) |
+| `Tax1099Fields` | bigint |  | Box on the 1099 form (US) |
+| `Tax1099RecId` | bigint |  | 1099 box definition record (US) |
+| `Tax1099State` | nvarchar |  | 1099 state (US) |
+| `Tax1099StateAmount` | numeric |  | 1099 state amount (US) |
 | `TaxCode` | nvarchar |  | Tax code |
 | `TaxDirectionControl` | int |  | Tax direction control |
 | `TaxGroup` | nvarchar |  | Tax group |
@@ -668,6 +675,7 @@ Journal lines
 | `RevRecDeferredRecognizedQty` | numeric |  | Revenue recognition deferred recognized quantity |
 | `RevRecDeferredType` | int |  | Revenue recognition deferred type |
 | `RevRecLedgerPostingType` | int |  | Revenue recognition ledger posting type |
+| `RevRecNewValuesFromReallocation` | int |  | Values come from revenue reallocation |
 | `RevRecSalesId` | nvarchar |  | Revenue recognition sales ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -699,7 +707,7 @@ Journal names and types
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CurrentOperationsTax`, `EndBalanceControl`, `LedgerJournalFeePosting`, `NewVoucher`, `TaxBookTypeJournal`, `TaxHideAmountFields`
+> Fields without a description: `EndBalanceControl`, `LedgerJournalFeePosting`, `NewVoucher`, `TaxBookTypeJournal`, `TaxHideAmountFields`
 
 **Primary key:** `RecId`
 
@@ -712,6 +720,7 @@ Journal names and types
 | `BlockUserGroupId` | nvarchar |  | Block user group ID |
 | `Configuration` | nvarchar |  | Configuration |
 | `CurrencyCode` | nvarchar |  | Currency code |
+| `CurrentOperationsTax` | int |  | Posting layer of the journal (current, operations, tax) |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DetailSummary` | int |  | Detail summary |
 | `DocumentNum` | nvarchar |  | Document number |
@@ -954,7 +963,7 @@ Closing sheet header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CurrentOperationsTax`, `PostDate`, `SumBalanceSheet`, `SumCapital`, `SumResult`, `SumTransfer`, `SumTrialBalanceSheet`
+> Fields without a description: `PostDate`, `SumBalanceSheet`, `SumCapital`, `SumResult`, `SumTransfer`, `SumTrialBalanceSheet`
 
 **Primary key:** `RecId`
 
@@ -963,6 +972,7 @@ Closing sheet header
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AcknowledgementDate` | datetime |  | Acknowledgement date |
+| `CurrentOperationsTax` | int |  | Posting layer of the journal (current, operations, tax) |
 | `FiscalCalendarPeriod` | bigint |  | Fiscal calendar period |
 | `FromDate` | datetime |  | From date |
 | `Name` | nvarchar |  | Name |

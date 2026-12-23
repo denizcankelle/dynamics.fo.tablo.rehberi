@@ -20,6 +20,10 @@
 | [Net value of fixed assets](14-duran-varlik-degeri.sql) | Total of transactions by asset and book |
 | [Bank balances](15-banka-bakiyeleri.sql) | Balances of bank accounts on a date |
 | [Customer contact list](16-musteri-iletisim.sql) | Main address, phone and email of customers |
+| [Item profitability](17-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](18-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](19-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](20-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 

@@ -2,7 +2,7 @@
 
 # Dynamics 365 Finance & Operations Tablo Rehberi
 
-Microsoft Dynamics 365 Finance ve Supply Chain Management (eski adıyla Dynamics AX, Axapta) için modüllere ayrılmış Türkçe başvuru kaynağı. 675 tablo ve 11.027 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
+Microsoft Dynamics 365 Finance ve Supply Chain Management (eski adıyla Dynamics AX, Axapta) için modüllere ayrılmış Türkçe başvuru kaynağı. 675 tablo ve 11.612 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Microsoft'un resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve eklentilere göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -42,7 +42,7 @@ Business Central (eski Navision) ayrı bir programdır, rehberi de ayrıdır: [B
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, verilere ulaşma yolları, temel kavramlar ve kod listeleri](fo/tablolar.md)
-- [Hazır raporlar](fo/raporlar/README.md): yaşlandırma, cari bakiye, mizan, muavin, stok, açık siparişler, aylık satış, hareketsiz stok, üretim, vergi, duran varlık, banka
+- [Hazır raporlar](fo/raporlar/README.md): yaşlandırma, cari bakiye, mizan, muavin, stok, açık siparişler, aylık satış, hareketsiz stok, üretim, vergi, duran varlık, banka, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - [Tablo ilişki şeması](fo/iliski-semasi.md)
 - [Sık yapılan hatalar](fo/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)

@@ -48,7 +48,7 @@ Vendor master
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ResidenceForeignCountryRegionId`, `CISCompanyRegNum`, `CISNationalInsuranceNum`, `CISStatus`, `CISUniqueTaxPayerRef`, `CISVerificationDate`, `CISVerificationNum`, `CompanyIdSiret`, `CompanyNAFCode`, `DisabledOwned`, `EthnicOriginId`, `FATCAFilingRequirement`, `FemaleOwned`, `ForeignEntityIndicator`, `HUBZone`, `LocallyOwned`, `LvPaymTransCodes`, `MinorityOwned`, `NameControl`, `PurchAmountPurchaseOrder`, `SecondTIN`, `SmallBusiness`, `TAMRebateGroupID`, `Tax1099Fields`, `Tax1099NameChoice`, `Tax1099RegNum`, `Tax1099Reports`, `VeteranOwned`, `W9`, `W9Included`, `CXMLOrderEnable`
+> Fields without a description: `LvPaymTransCodes`, `SecondTIN`, `Tax1099NameChoice`, `Tax1099RegNum`, `Tax1099Reports`
 
 **Primary key:** `RecId`
 
@@ -57,6 +57,7 @@ Vendor master
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
+| `ResidenceForeignCountryRegionId` | nvarchar |  | Foreign country of residence |
 | `PaymTermId` | nvarchar |  | Payment term ID |
 | `LineDisc` | nvarchar |  | Line discount |
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
@@ -71,8 +72,16 @@ Vendor master
 | `ChangeRequestAllowOverride` | int |  | Change request allow override |
 | `ChangeRequestEnabled` | int |  | Change request enabled |
 | `ChangeRequestOverride` | int |  | Change request override |
+| `CISCompanyRegNum` | nvarchar |  | Construction Industry Scheme company number (United Kingdom) |
+| `CISNationalInsuranceNum` | nvarchar |  | Construction Industry Scheme national insurance number (United Kingdom) |
+| `CISStatus` | int |  | Construction Industry Scheme status (United Kingdom) |
+| `CISUniqueTaxPayerRef` | nvarchar |  | Construction Industry Scheme taxpayer reference (United Kingdom) |
+| `CISVerificationDate` | datetime |  | Construction Industry Scheme verification date (United Kingdom) |
+| `CISVerificationNum` | nvarchar |  | Construction Industry Scheme verification number (United Kingdom) |
 | `ClearingPeriod` | nvarchar |  | Clearing period |
 | `CompanyChainId` | nvarchar |  | Company chain ID |
+| `CompanyIdSiret` | nvarchar |  | SIRET establishment number (France) |
+| `CompanyNAFCode` | bigint |  | Company NAF activity code (France) |
 | `ContactPersonId` | nvarchar |  | Contact person ID |
 | `CreditMax` | numeric |  | Credit max |
 | `CreditRating` | nvarchar |  | Credit rating |
@@ -81,23 +90,32 @@ Vendor master
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DefaultInventStatusId` | nvarchar |  | Default inventory status ID |
 | `DestinationCodeId` | nvarchar |  | Destination code ID |
+| `DisabledOwned` | int |  | Disabled owned (US) |
 | `DlvMode` | nvarchar |  | Mode of delivery |
 | `DlvTerm` | nvarchar |  | Delivery terms |
 | `EndDisc` | nvarchar |  | End discount |
+| `EthnicOriginId` | nvarchar |  | Ethnic origin (US) |
 | `FactoringAccount` | nvarchar |  | Factoring account |
+| `FATCAFilingRequirement` | int |  | FATCA filing requirement (US) |
+| `FemaleOwned` | int |  | Female owned (US) |
 | `FiscalCode` | nvarchar |  | Fiscal code |
+| `ForeignEntityIndicator` | int |  | Foreign entity |
 | `FreightZone` | nvarchar |  | Freight zone |
+| `HUBZone` | int |  | HUBZone business (US) |
 | `InclTax` | int |  | Incl tax |
 | `InventLocation` | nvarchar |  | Warehouse |
 | `InventSiteId` | nvarchar |  | Site ID |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `ItemBuyerGroupId` | nvarchar |  | Item buyer group ID |
 | `LineOfBusinessId` | nvarchar |  | Line of business ID |
+| `LocallyOwned` | int |  | Locally owned (US) |
 | `MainContactWorker` | bigint |  | Main contact worker |
 | `MarkupGroup` | nvarchar |  | Markup group |
 | `MatchingPolicy` | int |  | Matching policy |
 | `Memo` | nvarchar |  | Memo |
+| `MinorityOwned` | int |  | Minority owned (US) |
 | `MultiLineDisc` | nvarchar |  | Multi line discount |
+| `NameControl` | nvarchar |  | IRS name control (US) |
 | `numberSequenceGroup` | nvarchar |  | Number sequence group |
 | `OffsetAccountType` | int |  | Offset account type |
 | `OffsetLedgerDimension` | bigint |  | Offset account |
@@ -111,11 +129,15 @@ Vendor master
 | `PaymSched` | nvarchar |  | Payment scheduled |
 | `PaymSpec` | nvarchar |  | Payment spec |
 | `PriceGroup` | nvarchar |  | Price group |
+| `PurchAmountPurchaseOrder` | int |  | Purchase order amount |
 | `PurchCalendarId` | nvarchar |  | Purchase calendar ID |
 | `PurchPoolId` | nvarchar |  | Purchase pool ID |
 | `SegmentId` | nvarchar |  | Segment ID |
+| `SmallBusiness` | int |  | Small business |
 | `SubsegmentId` | nvarchar |  | Subsegment ID |
 | `SuppItemGroupId` | nvarchar |  | Supp item group ID |
+| `TAMRebateGroupID` | nvarchar |  | Vendor rebate group |
+| `Tax1099Fields` | bigint |  | Box on the 1099 form (US) |
 | `TaxGroup` | nvarchar |  | Tax group |
 | `TaxIDType` | int |  | Tax ID type |
 | `TaxWithholdCalculate` | int |  | Tax withholding calculate |
@@ -125,11 +147,15 @@ Vendor master
 | `VendGroup` | nvarchar |  | Vendor group |
 | `VendItemGroupId` | nvarchar |  | Vendor item group ID |
 | `VendPriceToleranceGroupId` | nvarchar |  | Vendor price tolerance group ID |
+| `VeteranOwned` | int |  | Veteran owned (US) |
+| `W9` | int |  | W-9 form received (US) |
+| `W9Included` | int |  | Check for the W-9 form (US) |
 | `YourAccountNum` | nvarchar |  | Your account number |
 | `VendVendorCollaborationType` | int |  | Vendor vendor collaboration type |
 | `BirthDate` | datetime |  | Birth date |
 | `EnterpriseCode` | nvarchar |  | Enterprise code |
 | `WorkflowState` | int |  | Workflow state |
+| `CXMLOrderEnable` | int |  | Send orders by cXML |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -190,8 +216,6 @@ Vendor groups
 Vendor transactions
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `RBOVendTrans`, `SettleTax1099Amount`, `SettleTax1099StateAmount`, `Tax1099Amount`, `Tax1099Date`, `Tax1099Fields`, `Tax1099Num`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`, `TaxInvoicePurchId`
 
 **Primary key:** `RecId`
 
@@ -256,6 +280,7 @@ Vendor transactions
 | `PromissoryNoteID` | nvarchar |  | Promissory note ID |
 | `PromissoryNoteSeqNum` | int |  | Promissory note sequence number |
 | `PromissoryNoteStatus` | int |  | Promissory note status |
+| `RBOVendTrans` | int |  | Vendor transaction from a store |
 | `ReasonRefRecId` | bigint |  | Reason record reference |
 | `ReleaseDateComment` | nvarchar |  | Release date comment |
 | `RemittanceAddress` | bigint |  | Remittance address |
@@ -268,6 +293,16 @@ Vendor transactions
 | `SettleAmountMST` | numeric |  | Settle amount (company currency) |
 | `SettleAmountReporting` | numeric |  | Settle amount reporting |
 | `Settlement` | int |  | Settlement |
+| `SettleTax1099Amount` | numeric |  | 1099 amount of the settlement (US) |
+| `SettleTax1099StateAmount` | numeric |  | 1099 state amount of the settlement (US) |
+| `Tax1099Amount` | numeric |  | Amount to report on the 1099 form (US) |
+| `Tax1099Date` | datetime |  | 1099 date (US) |
+| `Tax1099Fields` | bigint |  | Box on the 1099 form (US) |
+| `Tax1099Num` | nvarchar |  | 1099 number (US) |
+| `Tax1099RecId` | bigint |  | 1099 box definition record (US) |
+| `Tax1099State` | nvarchar |  | 1099 state (US) |
+| `Tax1099StateAmount` | numeric |  | 1099 state amount (US) |
+| `TaxInvoicePurchId` | nvarchar |  | Purchase tax invoice number |
 | `ThirdPartyBankAccountId` | nvarchar |  | Third party bank account ID |
 | `TransDate` | datetime |  | Transaction date |
 | `TransType` | int |  | Transaction type (1 transfer, 2 sales order, 3 purchase order, 4 inventory, 5 production, 6 project, 7 interest, 8 customer, 9 currency revaluation, 12 fixed assets, 13 collection letter, 14 vendor, 15 payment, 16 sales tax, 17 bank) |
@@ -302,7 +337,7 @@ Open vendor items and due dates
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankDiscNoticeDeadline`, `Tax1099Amount`, `Tax1099StateAmount`
+> Fields without a description: `BankDiscNoticeDeadline`
 
 **Primary key:** `RecId`
 
@@ -323,6 +358,8 @@ Open vendor items and due dates
 | `PossibleCashDisc` | numeric |  | Possible cash discount |
 | `RefRecId` | bigint |  | Record reference |
 | `ReportingCurrencyAmount` | numeric |  | Reporting currency amount |
+| `Tax1099Amount` | numeric |  | Amount to report on the 1099 form (US) |
+| `Tax1099StateAmount` | numeric |  | 1099 state amount (US) |
 | `ThirdPartyBankAccountId` | nvarchar |  | Third party bank account ID |
 | `TransDate` | datetime |  | Transaction date |
 | `UseCashDisc` | int |  | Use cash discount |
@@ -343,8 +380,6 @@ Open vendor items and due dates
 Settlement of vendor transactions
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `SettleTax1099Amount`, `SettleTax1099StateAmount`, `StatusVoucher`
 
 **Primary key:** `RecId`
 
@@ -372,6 +407,9 @@ Settlement of vendor transactions
 | `SettleAmountReporting` | numeric |  | Settle amount reporting |
 | `SettlementGroup` | bigint |  | Settlement group |
 | `SettlementVoucher` | nvarchar |  | Settlement voucher |
+| `SettleTax1099Amount` | numeric |  | 1099 amount of the settlement (US) |
+| `SettleTax1099StateAmount` | numeric |  | 1099 state amount of the settlement (US) |
+| `StatusVoucher` | nvarchar |  | Status of the voucher |
 | `ThirdPartyBankAccountId` | nvarchar |  | Third party bank account ID |
 | `TransCompany` | nvarchar |  | Transaction company |
 | `TransDate` | datetime |  | Transaction date |
@@ -475,8 +513,6 @@ Vendor invoice header (posted)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IntrastatDispatch`, `TaxInvoicePurchId`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -515,6 +551,7 @@ Vendor invoice header (posted)
 | `InterCompanyPosted` | int |  | Intercompany posted |
 | `InterCompanySalesId` | nvarchar |  | Intercompany sales ID |
 | `InternalInvoiceId` | nvarchar |  | Internal invoice ID |
+| `IntrastatDispatch` | nvarchar |  | Intrastat dispatch number |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoiceAmount` | numeric |  | Invoice amount |
 | `InvoiceAmountMST` | numeric |  | Invoice amount (company currency) |
@@ -550,6 +587,7 @@ Vendor invoice header (posted)
 | `SumMarkupMST` | numeric |  | Sum markup (company currency) |
 | `SumTax` | numeric |  | Sum tax |
 | `TaxGroup` | nvarchar |  | Tax group |
+| `TaxInvoicePurchId` | nvarchar |  | Purchase tax invoice number |
 | `TaxPrintOnInvoice` | int |  | Tax print on invoice |
 | `TaxRoundOff` | numeric |  | Tax round off |
 | `TaxSpecifyByLine` | int |  | Tax specify by line |
@@ -597,8 +635,6 @@ Vendor invoice lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IntrastatDispatchId`, `IsPwp`, `IntrastatCommodity`, `RBOPackageLineNum`, `SettleTax1099Amount`, `SettleTax1099StateAmount`, `Tax1099Amount`, `Tax1099Date`, `Tax1099Fields`, `Tax1099Num`, `Tax1099RecId`, `Tax1099State`, `Tax1099StateAmount`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -620,6 +656,7 @@ Vendor invoice lines
 | `ExternalItemId` | nvarchar |  | External item ID |
 | `InterCompanyInventTransId` | nvarchar |  | Intercompany lot ID |
 | `InternalInvoiceId` | nvarchar |  | Internal invoice ID |
+| `IntrastatDispatchId` | nvarchar |  | Intrastat dispatch number |
 | `InventDate` | datetime |  | Inventory date |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `InventQty` | numeric |  | Inventory quantity |
@@ -629,6 +666,8 @@ Vendor invoice lines
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `InvoiceId` | nvarchar |  | Invoice ID |
+| `IsPwp` | int |  | Pay when paid |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `ItemId` | nvarchar |  | Item number |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `LineAmount` | numeric |  | Line amount |
@@ -659,12 +698,22 @@ Vendor invoice lines
 | `PurchUnit` | nvarchar |  | Purchase unit |
 | `Qty` | numeric |  | Quantity |
 | `QtyPhysical` | numeric |  | Quantity physical |
+| `RBOPackageLineNum` | numeric |  | Package line number |
 | `ReadyForPayment` | int |  | Ready for payment |
 | `ReasonTableRef` | bigint |  | Reason table reference |
 | `RetailPackageId` | nvarchar |  | Retail package ID |
+| `SettleTax1099Amount` | numeric |  | 1099 amount of the settlement (US) |
+| `SettleTax1099StateAmount` | numeric |  | 1099 state amount of the settlement (US) |
 | `SourceDocumentLine` | bigint |  | Source document line |
 | `StatProcId` | nvarchar |  | Statistics process ID |
 | `StockedProduct` | int |  | Stocked product |
+| `Tax1099Amount` | numeric |  | Amount to report on the 1099 form (US) |
+| `Tax1099Date` | datetime |  | 1099 date (US) |
+| `Tax1099Fields` | bigint |  | Box on the 1099 form (US) |
+| `Tax1099Num` | nvarchar |  | 1099 number (US) |
+| `Tax1099RecId` | bigint |  | 1099 box definition record (US) |
+| `Tax1099State` | nvarchar |  | 1099 state (US) |
+| `Tax1099StateAmount` | numeric |  | 1099 state amount (US) |
 | `TaxAmount` | numeric |  | Tax amount |
 | `TaxAutogenerated` | int |  | Tax generated automatically |
 | `TaxGroup` | nvarchar |  | Tax group |
@@ -848,7 +897,7 @@ Pending vendor invoice lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PayrollLedgerDimension`, `PDSCalculatedUnitPrice`, `PdsCWRemainAfter`, `PSAIsFinal`, `PSAReleasePercent`, `PSARetainageBalance`, `PSARetainagePercent`, `Tax1099Amount`, `Tax1099BoxDetail`, `Tax1099Fields`, `Tax1099State`, `Tax1099StateAmount`, `TaxWithholdItemGroupHeadingId`, `IntrastatCommodity`, `InvoiceLineNum`
+> Fields without a description: `PayrollLedgerDimension`, `PDSCalculatedUnitPrice`, `PdsCWRemainAfter`, `PSAIsFinal`, `PSAReleasePercent`, `PSARetainageBalance`, `PSARetainagePercent`, `Tax1099BoxDetail`, `TaxWithholdItemGroupHeadingId`, `InvoiceLineNum`
 
 **Primary key:** `RecId`
 
@@ -909,11 +958,16 @@ Pending vendor invoice lines
 | `SourceDocumentLine` | bigint |  | Source document line |
 | `StatProcId` | nvarchar |  | Statistics process ID |
 | `TableRefId` | nvarchar |  | Table reference ID |
+| `Tax1099Amount` | numeric |  | Amount to report on the 1099 form (US) |
+| `Tax1099Fields` | bigint |  | Box on the 1099 form (US) |
+| `Tax1099State` | nvarchar |  | 1099 state (US) |
+| `Tax1099StateAmount` | numeric |  | 1099 state amount (US) |
 | `TaxGroup` | nvarchar |  | Tax group |
 | `TaxItemGroup` | nvarchar |  | Tax item group |
 | `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
 | `TransactionCode` | nvarchar |  | Transaction code |
 | `Transport` | nvarchar |  | Transport |
+| `IntrastatCommodity` | bigint |  | Intrastat commodity code record |
 | `OrigCountryRegionId` | nvarchar |  | Original country/region ID |
 | `OrigStateId` | nvarchar |  | Original state ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1024,7 +1078,7 @@ Bank accounts of a vendor
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ActiveDate`, `BankCIN`, `BankConstantSymbol`, `DirDunsNumber`, `IntermBankAccountId`, `LvDefaultBank`, `SpecificSymbol`, `VendDuns4Number`, `VendPaymentTextCode`
+> Fields without a description: `ActiveDate`, `BankCIN`, `DirDunsNumber`, `IntermBankAccountId`, `LvDefaultBank`, `VendDuns4Number`, `VendPaymentTextCode`
 
 **Primary key:** `RecId`
 
@@ -1036,6 +1090,7 @@ Bank accounts of a vendor
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `BankAccountType` | int |  | Bank account type |
 | `BankCodeType` | int |  | Bank code type |
+| `BankConstantSymbol` | bigint |  | Constant symbol (Czech Republic) |
 | `BankContractAccount` | nvarchar |  | Bank contract account |
 | `BankGroupID` | nvarchar |  | Bank group ID |
 | `BankIBAN` | nvarchar |  | Bank IBAN |
@@ -1055,6 +1110,7 @@ Bank accounts of a vendor
 | `PhoneLocal` | nvarchar |  | Phone local |
 | `RegistrationNum` | nvarchar |  | Registration number |
 | `SMS` | nvarchar |  | SMS |
+| `SpecificSymbol` | nvarchar |  | Specific symbol (Czech Republic) |
 | `SWIFTNo` | nvarchar |  | SWIFT no |
 | `TeleFax` | nvarchar |  | Fax |
 | `Telex` | nvarchar |  | Telex |
@@ -1094,7 +1150,7 @@ Vendor methods of payment
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IsabelpaymentReference`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERConfigurationForReturn`, `ERReturnConfiguration`, `ERReturnConfigurationSecondary`
+> Fields without a description: `IsabelpaymentReference`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERConfigurationForReturn`, `ERReturnConfiguration`, `ERReturnConfigurationSecondary`
 
 **Primary key:** `RecId`
 
@@ -1127,6 +1183,7 @@ Vendor methods of payment
 | `PaymOnInvoice` | int |  | Payment on invoice |
 | `PaymStatus` | int |  | Payment status |
 | `PaymSumBy` | int |  | Payment sum by |
+| `PDCClearingPosting` | int |  | Postdated check clearing posting |
 | `TypeOfDraft` | int |  | Type of draft |
 | `DirectDebit` | int |  | Direct debit |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1266,7 +1323,7 @@ Accounts payable parameters
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MCRRoyaltyJournalName`, `AccountReceipt`, `AdvancePostingProfile`, `CheckInvoice`, `CheckTaxInvoice`, `ConfirmingInvoices`, `CreditNoteSettlementType`, `DefaultVend`, `DisplayExtendedPriceToleranceIcon`, `DisplayMiscChargeToleranceIcon`, `DisplayPriceMatchIcon`, `DisplayTotalPriceMatchIcon`, `KeepSalesTaxAdjustmentsForPO`, `MatchingPolicyAllowOverride`, `MCRBrokerDifferentialJournal`, `MCRBrokerExpenseJournal`, `MCRBrokerManualJourPost`, `MCRProcurementCategory`, `MCRRoyaltyLedgerDimension`, `MCRRoyaltyOffsetLedgerDimension`, `MCRStartingDayOfWeekPeriod`, `MiscChargeTolerancePercentage`, `NotesJournalsValidations`, `PolicyViolationAction`, `PostChargeAccount`, `PostingProfileInvoiceRemit`, `PostingProfileNotes`, `PostingProfileRemitNotes`, `PostInvoiceMatchDiscrepancies`, `RTax25ProfitTable`, `RTax25UnrealisedRevenueLedgerDimension`, `UseDocumentDate`, `UseExtendedPriceMatching`, `UseInvoiceMatching`, `UseMiscChargeMatching`, `UseTotalPriceMatching`, `VendDiscountOffsetMethod_psn`, `VendInvoiceDefaultGroupType`, `VendInvoiceDocDate`, `VendInvoiceGroupingEnable`, `VendInvoiceInternalDefaultGroup`, `VendInvoicePolicy`, `VendInvoiceWebServiceDefaultGroup`, `VendNameFromVATNum`, `VendPaymentGroupingEnable`, `VendTaxRegisterApproval`, `W9Validation`, `MCRBrokerProcurementCategory`, `AutomaticHeaderMatching`, `UseFiscalInvoiceAccount`, `PurchPrepayApplicationPolicy`, `CalculateInvoiceTotal`, `VendTableChangeProposalIsEnabled`, `ChangeProposalDataEntityBehavior`, `EnableElectronicPaymentNumber`, `DefaultFilterForVendorTransactions`, `PurchBookFormatMappingID`, `PurchBookAdditionalListFormatMappingID`, `VendInvoiceInUseRecoverEnable`, `MaxInvoicesPerBatch`, `MaxWaitTimeForInvoiceScheduledStatus_Hours`, `PollingInterval_Minutes`, `PreventDuplicateTaxId`
+> Fields without a description: `MCRRoyaltyJournalName`, `AccountReceipt`, `AdvancePostingProfile`, `CheckInvoice`, `CheckTaxInvoice`, `ConfirmingInvoices`, `CreditNoteSettlementType`, `DefaultVend`, `DisplayExtendedPriceToleranceIcon`, `DisplayMiscChargeToleranceIcon`, `DisplayPriceMatchIcon`, `DisplayTotalPriceMatchIcon`, `KeepSalesTaxAdjustmentsForPO`, `MatchingPolicyAllowOverride`, `MCRBrokerDifferentialJournal`, `MCRBrokerExpenseJournal`, `MCRBrokerManualJourPost`, `MCRProcurementCategory`, `MCRRoyaltyLedgerDimension`, `MCRRoyaltyOffsetLedgerDimension`, `MCRStartingDayOfWeekPeriod`, `MiscChargeTolerancePercentage`, `NotesJournalsValidations`, `PolicyViolationAction`, `PostChargeAccount`, `PostingProfileInvoiceRemit`, `PostingProfileNotes`, `PostingProfileRemitNotes`, `PostInvoiceMatchDiscrepancies`, `RTax25ProfitTable`, `RTax25UnrealisedRevenueLedgerDimension`, `UseDocumentDate`, `UseExtendedPriceMatching`, `UseInvoiceMatching`, `UseMiscChargeMatching`, `UseTotalPriceMatching`, `VendDiscountOffsetMethod_psn`, `VendInvoiceDefaultGroupType`, `VendInvoiceDocDate`, `VendInvoiceGroupingEnable`, `VendInvoiceInternalDefaultGroup`, `VendInvoicePolicy`, `VendInvoiceWebServiceDefaultGroup`, `VendNameFromVATNum`, `VendPaymentGroupingEnable`, `VendTaxRegisterApproval`, `W9Validation`, `MCRBrokerProcurementCategory`, `AutomaticHeaderMatching`, `PurchPrepayApplicationPolicy`, `CalculateInvoiceTotal`, `VendTableChangeProposalIsEnabled`, `ChangeProposalDataEntityBehavior`, `EnableElectronicPaymentNumber`, `DefaultFilterForVendorTransactions`, `PurchBookFormatMappingID`, `PurchBookAdditionalListFormatMappingID`, `VendInvoiceInUseRecoverEnable`, `MaxInvoicesPerBatch`, `MaxWaitTimeForInvoiceScheduledStatus_Hours`, `PollingInterval_Minutes`, `PreventDuplicateTaxId`
 
 **Primary key:** `RecId`
 
@@ -1307,6 +1364,7 @@ Accounts payable parameters
 | `PrepaymentPostingProfile` | nvarchar |  | Prepayment posting profile |
 | `TaxOnPrepayment` | int |  | Tax on prepayment |
 | `TotalPriceTolerancePercentage` | numeric |  | Total price tolerance percentage |
+| `UseFiscalInvoiceAccount` | int |  | Use the fiscal invoice account |
 | `EditCashDiscountsWhenDueDateChanged` | int |  | Edit cash discounts when due date changed |
 | `SettlementWriteOffEnabled` | int |  | Settlement write off enabled |
 | `SettlementWriteOffLedgerDimension` | bigint |  | Settlement write off account |
@@ -1359,8 +1417,6 @@ Terms of payment
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CreditCardCreditCheck`, `CreditCardPaymentType`, `CustomerUpdateDueDate`, `PostOffsettingAR`, `ShipCarrierAncillaryCharge`, `ShipCarrierCertifiedCheck`, `VendorUpdateDueDate`, `CFMPaymentRequestTypePayment`, `CFMPaymentRequestTypePrepayment`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1370,6 +1426,9 @@ Terms of payment
 | `AdditionalMonths` | int |  | Additional months |
 | `Cash` | int |  | Is it a cash payment? |
 | `CashLedgerDimension` | bigint |  | Cash account |
+| `CreditCardCreditCheck` | int |  | Credit card credit check |
+| `CreditCardPaymentType` | int |  | Credit card payment type |
+| `CustomerUpdateDueDate` | int |  | Update the customer due date |
 | `CutOffDay` | int |  | Cut off day |
 | `Description` | nvarchar |  | Description |
 | `NumOfDays` | int |  | Number of days |
@@ -1378,6 +1437,12 @@ Terms of payment
 | `PaymMethod` | int |  | Payment method |
 | `PaymSched` | nvarchar |  | Payment scheduled |
 | `PaymTermId` | nvarchar |  | Payment term ID |
+| `PostOffsettingAR` | int |  | Post the offset to accounts receivable |
+| `ShipCarrierAncillaryCharge` | int |  | Carrier ancillary charge |
+| `ShipCarrierCertifiedCheck` | int |  | Certified check required by the carrier |
+| `VendorUpdateDueDate` | int |  | Update the vendor due date |
+| `CFMPaymentRequestTypePayment` | bigint |  | Payment request type: payment |
+| `CFMPaymentRequestTypePrepayment` | bigint |  | Payment request type: prepayment |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1483,7 +1548,7 @@ Charges codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustPosting`, `MCRBrokerContractFee`, `MCRProRate`, `UseInMatching`, `VendPosting`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
+> Fields without a description: `CustPosting`, `MCRProRate`, `UseInMatching`, `VendPosting`, `IncludeIntoIntrastatInvoiceValue`, `IncludeIntoIntrastatStatisticalValue`, `IsShipping`, `Refundable`
 
 **Primary key:** `RecId`
 
@@ -1495,6 +1560,7 @@ Charges codes
 | `CustType` | int |  | Customer side type |
 | `MarkupCode` | nvarchar |  | Markup code |
 | `MaxAmount` | numeric |  | Maximum amount |
+| `MCRBrokerContractFee` | int |  | Broker contract fee |
 | `ModuleType` | int |  | Module type |
 | `TaxItemGroup` | nvarchar |  | Tax item group |
 | `Txt` | nvarchar |  | Description text |
@@ -1516,7 +1582,7 @@ Charges added to documents
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRBrokerContractFee`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
+> Fields without a description: `CorrectedMarkupTrans`, `InterCompanyInvoiceId`, `InterCompanyMarkupUseValue`, `InterCompanyMarkupValue`, `InterCompanyRefRecId`, `IsAutoCharge`, `IsTieredCharge`, `MCRCouponMarkup`, `MCRInstallmentEligible`, `MCRMarkupTransCreatedBy`, `MCRMiscChargeOverride`, `MCROriginalMiscChargeValue`, `MCRRetailInfocodeId`, `MCRSavedRecID`, `MCRSavedTableID`, `OrigRecId`, `OrigTableId`, `MarkupAutoTableRecId`, `RetailShippingPromotionDiscount`, `IsAdvancedLineProrated`, `IsOverriddenProratedLine`, `MarkupAutoLineRecId`, `IsOverriddenLine`, `PreviousValue`, `PreviousOverriddenFieldValue`
 
 **Primary key:** `RecId`
 
@@ -1538,6 +1604,7 @@ Charges added to documents
 | `LineNum` | numeric |  | Line number |
 | `MarkupCategory` | int |  | Markup category |
 | `MarkupCode` | nvarchar |  | Markup code |
+| `MCRBrokerContractFee` | int |  | Broker contract fee |
 | `MCRReasonCode` | nvarchar |  | Reason code |
 | `ModuleCategory` | int |  | Module category |
 | `ModuleType` | int |  | Module type |
@@ -1593,7 +1660,7 @@ Automatic charges rules
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `DlvModeCode`, `DlvModeRelation`, `MarkupReturn`, `ReturnRelation`, `RetailConcessionFeeLegacy`, `RetailConcessionFee`, `SHA256Hash`, `RetailAdvancedChargesDeliveryProrate`, `RetailChannelCode`, `RetailChannelRelation`
+> Fields without a description: `DlvModeCode`, `DlvModeRelation`, `MarkupReturn`, `ReturnRelation`, `RetailConcessionFeeLegacy`, `RetailConcessionFee`, `RetailAdvancedChargesDeliveryProrate`, `RetailChannelCode`, `RetailChannelRelation`
 
 **Primary key:** `RecId`
 
@@ -1607,6 +1674,7 @@ Automatic charges rules
 | `ItemRelation` | nvarchar |  | Item relation |
 | `ModuleCategory` | int |  | Module category |
 | `ModuleType` | int |  | Module type |
+| `SHA256Hash` | nvarchar |  | SHA-256 hash used to find the record quickly |
 | `Description` | nvarchar |  | Description |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |

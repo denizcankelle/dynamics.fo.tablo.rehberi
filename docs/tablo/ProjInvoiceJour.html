@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjInvoiceJour tablosu: Proje faturası başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProjInvoiceJour tablosu: Proje faturası başlığı. 64 alanın Türkçe açıklaması ve tipi: OrderAccount, CashDisc, CashDiscCode, CashDiscDate, CashDiscPercent, CostValue.">
+<meta name="description" content="Dynamics 365 ProjInvoiceJour tablosu: Proje faturası başlığı. 66 alanın Türkçe açıklaması ve tipi: OrderAccount, CashDisc, CashDiscCode, CashDiscDate, CashDiscPercent, CostValue.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceJour.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjInvoiceJour.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjInvoiceJour.html">
@@ -18,7 +18,7 @@
 <h1><code>ProjInvoiceJour</code> tablosu</h1>
 <p>Proje faturası başlığı. Dynamics 365 veritabanında, Proje Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpecific</code>, <code>IntrastatDispatchId</code>, <code>PostingJournalId</code>, <code>ProjInvoiceType</code>, <code>PSAEndDateMaxInvoiceId</code>, <code>SMASpecIndexCalc</code>, <code>IsProforma</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>EInvoiceLineSpecific</code>, <code>PostingJournalId</code>, <code>ProjInvoiceType</code>, <code>PSAEndDateMaxInvoiceId</code>, <code>SMASpecIndexCalc</code>, <code>IsProforma</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -37,6 +37,7 @@
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
 <tr><td><code>DlvTerm</code></td><td>Teslim koşulu</td><td>nvarchar</td></tr>
 <tr><td><code>DueDate</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>EInvoiceAccountCode</code></td><td>e-Fatura muhasebe hesap kodu</td><td>nvarchar</td></tr>
 <tr><td><code>EndDisc</code></td><td>Fatura altı indirim</td><td>numeric</td></tr>
 <tr><td><code>EnterpriseNumber</code></td><td>Kurum numarası</td><td>nvarchar</td></tr>
 <tr><td><code>EUSalesList</code></td><td>AB satış listesinde</td><td>nvarchar</td></tr>
@@ -44,6 +45,7 @@
 <tr><td><code>ExchrateSecondary</code></td><td>İkincil kur</td><td>numeric</td></tr>
 <tr><td><code>GiroType</code></td><td>Ödeme formu türü</td><td>int</td></tr>
 <tr><td><code>InterCompanyPosted</code></td><td>Şirketler arası kayıt yapıldı</td><td>int</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat bildirim numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAccount</code></td><td>Fatura hesabı (faturanın kesildiği cari)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Fatura tutarı</td><td>numeric</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Fatura tarihi</td><td>datetime</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustPackingSlipTrans table: Sales packing slip lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustPackingSlipTrans: Sales packing slip lines. Descriptions and types of its 50 fields: AmountCur, CountryRegionOfShipment, CurrencyCode, DefaultDimension, DeliveryDate, DeliveryPostalAddress.">
+<meta name="description" content="Dynamics 365 table CustPackingSlipTrans: Sales packing slip lines. Descriptions and types of its 56 fields: AmountCur, CountryRegionOfShipment, CurrencyCode, DefaultDimension, DeliveryDate, DeliveryPostalAddress.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPackingSlipTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustPackingSlipTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustPackingSlipTrans.html">
@@ -18,7 +18,6 @@
 <h1><code>CustPackingSlipTrans</code> table</h1>
 <p>Sales packing slip lines. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>IntrastatDispatchId</code>, <code>IntrastatCommodity</code>, <code>SalesLineShippingDateConfirmed</code>, <code>SalesLineShippingDateRequested</code>, <code>StatValueMST</code>, <code>ParmLine</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,6 +32,7 @@
 <tr><td><code>ExternalItemId</code></td><td>External item ID</td><td>nvarchar</td></tr>
 <tr><td><code>FullyMatched</code></td><td>Fully matched</td><td>int</td></tr>
 <tr><td><code>InterCompanyInventTransId</code></td><td>Intercompany lot ID</td><td>nvarchar</td></tr>
+<tr><td><code>IntrastatDispatchId</code></td><td>Intrastat dispatch number</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
 <tr><td><code>inventQty</code></td><td>Inventory quantity</td><td>numeric</td></tr>
 <tr><td><code>InventRefId</code></td><td>Inventory reference ID</td><td>nvarchar</td></tr>
@@ -40,6 +40,7 @@
 <tr><td><code>InventRefType</code></td><td>Inventory reference type</td><td>int</td></tr>
 <tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceTransRefRecId</code></td><td>Invoice transaction record reference</td><td>bigint</td></tr>
+<tr><td><code>IntrastatCommodity</code></td><td>Intrastat commodity code record</td><td>bigint</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
 <tr><td><code>LineHeader</code></td><td>Line header</td><td>nvarchar</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>
@@ -60,16 +61,20 @@
 <tr><td><code>SalesCategory</code></td><td>Sales category</td><td>bigint</td></tr>
 <tr><td><code>SalesGroup</code></td><td>Sales group</td><td>nvarchar</td></tr>
 <tr><td><code>SalesId</code></td><td>Sales ID</td><td>nvarchar</td></tr>
+<tr><td><code>SalesLineShippingDateConfirmed</code></td><td>Confirmed ship date of the sales line</td><td>datetime</td></tr>
+<tr><td><code>SalesLineShippingDateRequested</code></td><td>Requested ship date of the sales line</td><td>datetime</td></tr>
 <tr><td><code>SalesUnit</code></td><td>Sales unit</td><td>nvarchar</td></tr>
 <tr><td><code>Scrap</code></td><td>Scrap</td><td>int</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
 <tr><td><code>StatProcId</code></td><td>Statistics process ID</td><td>nvarchar</td></tr>
+<tr><td><code>StatValueMST</code></td><td>Statistical value in the accounting currency</td><td>numeric</td></tr>
 <tr><td><code>StockedProduct</code></td><td>Stocked product</td><td>int</td></tr>
 <tr><td><code>TransactionCode</code></td><td>Transaction code</td><td>nvarchar</td></tr>
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
 <tr><td><code>ValueMST</code></td><td>Value (company currency)</td><td>numeric</td></tr>
 <tr><td><code>Weight</code></td><td>Weight</td><td>numeric</td></tr>
 <tr><td><code>ItemCodeId</code></td><td>Item code ID</td><td>nvarchar</td></tr>
+<tr><td><code>ParmLine</code></td><td>Posting parameter line</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WMSLocation table: Warehouse locations | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WMSLocation: Warehouse locations. Descriptions and types of its 18 fields: aisleId, depth, height, inventLocationId, level, locationType.">
+<meta name="description" content="Dynamics 365 table WMSLocation: Warehouse locations. Descriptions and types of its 29 fields: absoluteHeight, aisleId, checkText, depth, height, inputBlockingCauseId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WMSLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WMSLocation.html">
@@ -18,19 +18,27 @@
 <h1><code>WMSLocation</code> table</h1>
 <p>Warehouse locations. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>absoluteHeight</code>, <code>checkText</code>, <code>inputBlockingCauseId</code>, <code>inputLocation</code>, <code>LastCountedUTCDateTime</code>, <code>manualName</code>, <code>manualSortCode</code>, <code>MCRReservationPriority</code>, <code>outputBlockingCauseId</code>, <code>AdditionalZone1</code>, <code>AdditionalZone2</code>, <code>AdditionalZone3</code></p>
+<p class="not">Fields without a description: <code>MCRReservationPriority</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>absoluteHeight</code></td><td>Absolute height</td><td>numeric</td></tr>
 <tr><td><code>aisleId</code></td><td>Aisle ID</td><td>nvarchar</td></tr>
+<tr><td><code>checkText</code></td><td>Check text of the location</td><td>nvarchar</td></tr>
 <tr><td><code>depth</code></td><td>Depth</td><td>numeric</td></tr>
 <tr><td><code>height</code></td><td>Height</td><td>numeric</td></tr>
+<tr><td><code>inputBlockingCauseId</code></td><td>Input blocking cause</td><td>nvarchar</td></tr>
+<tr><td><code>inputLocation</code></td><td>Input location</td><td>nvarchar</td></tr>
 <tr><td><code>inventLocationId</code></td><td>Warehouse ID</td><td>nvarchar</td></tr>
+<tr><td><code>LastCountedUTCDateTime</code></td><td>Last counted</td><td>datetime</td></tr>
 <tr><td><code>level</code></td><td>Level</td><td>int</td></tr>
 <tr><td><code>locationType</code></td><td>Location type (picking, bulk, dock)</td><td>int</td></tr>
 <tr><td><code>LocProfileId</code></td><td>Location profile ID</td><td>nvarchar</td></tr>
+<tr><td><code>manualName</code></td><td>Name entered manually</td><td>int</td></tr>
+<tr><td><code>manualSortCode</code></td><td>Sort code entered manually</td><td>int</td></tr>
 <tr><td><code>maxVolume</code></td><td>Max volume</td><td>numeric</td></tr>
 <tr><td><code>maxWeight</code></td><td>Max weight</td><td>numeric</td></tr>
+<tr><td><code>outputBlockingCauseId</code></td><td>Output blocking cause</td><td>nvarchar</td></tr>
 <tr><td><code>position</code></td><td>Position</td><td>int</td></tr>
 <tr><td><code>rack</code></td><td>Rack</td><td>int</td></tr>
 <tr><td><code>sortCode</code></td><td>Sort code</td><td>int</td></tr>
@@ -38,6 +46,9 @@
 <tr><td><code>width</code></td><td>Width</td><td>numeric</td></tr>
 <tr><td><code>wMSLocationId</code></td><td>Location ID</td><td>nvarchar</td></tr>
 <tr><td><code>ZoneId</code></td><td>Zone ID</td><td>nvarchar</td></tr>
+<tr><td><code>AdditionalZone1</code></td><td>Additional zone 1</td><td>nvarchar</td></tr>
+<tr><td><code>AdditionalZone2</code></td><td>Additional zone 2</td><td>nvarchar</td></tr>
+<tr><td><code>AdditionalZone3</code></td><td>Additional zone 3</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

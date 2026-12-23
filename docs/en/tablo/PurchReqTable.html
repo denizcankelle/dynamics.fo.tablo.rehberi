@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqTable table: Purchase requisition header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table PurchReqTable: Purchase requisition header. Descriptions and types of its 18 fields: BusinessJustification, IsModified, IsWorkflowToBeResubmitted, OnHold, Originator, ProjId.">
+<meta name="description" content="Dynamics 365 table PurchReqTable: Purchase requisition header. Descriptions and types of its 20 fields: BusinessJustification, CompanyInfoDefault, HoldExplanation, IsModified, IsWorkflowToBeResubmitted, OnHold.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqTable.html">
@@ -18,11 +18,12 @@
 <h1><code>PurchReqTable</code> table</h1>
 <p>Purchase requisition header. Part of the Procurement module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>CompanyInfoDefault</code>, <code>HoldExplanation</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BusinessJustification</code></td><td>Business justification</td><td>bigint</td></tr>
+<tr><td><code>CompanyInfoDefault</code></td><td>Default buying legal entity</td><td>bigint</td></tr>
+<tr><td><code>HoldExplanation</code></td><td>Hold explanation</td><td>nvarchar</td></tr>
 <tr><td><code>IsModified</code></td><td>Is modified?</td><td>int</td></tr>
 <tr><td><code>IsWorkflowToBeResubmitted</code></td><td>Is workflow to be resubmitted?</td><td>int</td></tr>
 <tr><td><code>OnHold</code></td><td>Is it on hold?</td><td>int</td></tr>

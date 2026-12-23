@@ -2,7 +2,7 @@
 
 # Dynamics 365 Finance & Operations Table Guide
 
-A reference for Microsoft Dynamics 365 Finance and Supply Chain Management (formerly Dynamics AX, Axapta), organized by module. 675 tables and 11,027 fields with their types, descriptions, codes and relations.
+A reference for Microsoft Dynamics 365 Finance and Supply Chain Management (formerly Dynamics AX, Axapta), organized by module. 675 tables and 11,612 fields with their types, descriptions, codes and relations.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official Microsoft documentation and may contain errors. Tables vary by version and extensions; check your own system before relying on them.
 
@@ -42,7 +42,7 @@ Business Central (formerly Navision) is a different product with its own guide: 
 
 - [List of all tables](https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, how to reach the data, basic concepts and code lists](guide/tables.md)
-- [Reports](reports/README.md): aging, balances, trial balance, account transactions, stock, open orders, monthly sales, slow-moving stock, production, tax, fixed assets, bank
+- [Reports](reports/README.md): aging, balances, trial balance, account transactions, stock, open orders, monthly sales, slow-moving stock, production, tax, fixed assets, bank, profitability, inventory turnover, purchasing performance, VAT check
 - [Table relations](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (Turkish)

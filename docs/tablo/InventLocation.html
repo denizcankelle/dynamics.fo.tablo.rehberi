@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventLocation tablosu: Depolar | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventLocation tablosu: Depolar. 17 alanın Türkçe açıklaması ve tipi: BranchNumber, DefaultStatusId, InventLocationId, InventLocationIdQuarantine, InventLocationIdReqMain, InventLocationIdTransit.">
+<meta name="description" content="Dynamics 365 InventLocation tablosu: Depolar. 52 alanın Türkçe açıklaması ve tipi: AllowLaborStandards, AllowMarkingReservationRemoval, BranchNumber, ConsolidateShipAtRTW, CycleCountAllowPalletMove, DecrementLoadLine.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventLocation.html">
@@ -18,25 +18,60 @@
 <h1><code>InventLocation</code> tablosu</h1>
 <p>Depolar. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AllowLaborStandards</code>, <code>AllowMarkingReservationRemoval</code>, <code>ConsolidateShipAtRTW</code>, <code>CycleCountAllowPalletMove</code>, <code>DecrementLoadLine</code>, <code>DefaultKanbanFinishedGoodsLocation</code>, <code>DefaultProductionFinishGoodsLocation</code>, <code>DefaultShipMaintenanceLoc</code>, <code>FSHStore</code>, <code>InventLocationLevel</code>, <code>PrintBOLBeforeShipConfirm</code>, <code>ProdReserveOnlyWhse</code>, <code>RBODefaultWMSLocationId</code>, <code>RemoveInventBlockingOnStatusChange</code>, <code>ReqCalendarId</code>, <code>ReqRefill</code>, <code>ReserveAtLoadPost</code>, <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code>, <code>UniqueCheckDigits</code>, <code>WHSRawMaterialPolicy</code>, <code>WMSAisleNameActive</code>, <code>WMSLevelFormat</code>, <code>WMSLevelNameActive</code>, <code>WMSlocationIdDefaultIssue</code>, <code>WMSPositionFormat</code>, <code>WMSPositionNameActive</code>, <code>WMSRackFormat</code>, <code>WMSRackNameActive</code>, <code>WarehouseAutoReleaseReservation</code>, <code>DefaultProductionInputLocation</code>, <code>DefaultReturnCreditOnlyLocation</code>, <code>ReleaseToWarehouseRule</code>, <code>AutoUpdateShipment</code>, <code>DefaultQualityMaintenanceLocation</code>, <code>EnableQualityManagement</code>, <code>RejectOrderFulfillment</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>RetailInventNegFinancial</code>, <code>RetailInventNegPhysical</code>, <code>RetailWeightEx1</code>, <code>RetailWMSLocationIdDefaultReturn</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AllowLaborStandards</code></td><td>İşçilik standartları kullanılsın mı?</td><td>int</td></tr>
+<tr><td><code>AllowMarkingReservationRemoval</code></td><td>İşaretleme rezervasyonu kaldırılabilir mi?</td><td>int</td></tr>
 <tr><td><code>BranchNumber</code></td><td>Şube numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ConsolidateShipAtRTW</code></td><td>Depoya aktarımda sevkiyatlar birleştirilsin mi?</td><td>int</td></tr>
+<tr><td><code>CycleCountAllowPalletMove</code></td><td>Sayım sırasında palet taşınabilir mi?</td><td>int</td></tr>
+<tr><td><code>DecrementLoadLine</code></td><td>Toplanamayan miktar yük satırından düşülsün mü?</td><td>int</td></tr>
+<tr><td><code>DefaultKanbanFinishedGoodsLocation</code></td><td>Kanban mamulleri için varsayılan yer</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultProductionFinishGoodsLocation</code></td><td>Üretimden giriş için varsayılan yer</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultShipMaintenanceLoc</code></td><td>Sevk düzeltmeleri için varsayılan yer</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultStatusId</code></td><td>Varsayılan durum</td><td>nvarchar</td></tr>
+<tr><td><code>FSHStore</code></td><td>Mağaza deposu mu?</td><td>int</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdQuarantine</code></td><td>Karantina deposu</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdReqMain</code></td><td>Ana ikmal deposu</td><td>nvarchar</td></tr>
 <tr><td><code>InventLocationIdTransit</code></td><td>Yoldaki mal deposu</td><td>nvarchar</td></tr>
+<tr><td><code>InventLocationLevel</code></td><td>Deponun ikmal sırasındaki düzeyi</td><td>int</td></tr>
 <tr><td><code>InventLocationType</code></td><td>Depo türü (standart, karantina, yoldaki)</td><td>int</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
 <tr><td><code>Manual</code></td><td>Elle</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>PrintBOLBeforeShipConfirm</code></td><td>Taşıma belgesi sevk onayından önce basılsın mı?</td><td>int</td></tr>
+<tr><td><code>ProdReserveOnlyWhse</code></td><td>Üretimde yalnızca depo düzeyinde rezerve edilsin mi?</td><td>int</td></tr>
+<tr><td><code>RBODefaultWMSLocationId</code></td><td>Mağaza için varsayılan yer</td><td>nvarchar</td></tr>
+<tr><td><code>RemoveInventBlockingOnStatusChange</code></td><td>Durum değişince stok blokajı kaldırılsın mı?</td><td>int</td></tr>
+<tr><td><code>ReqCalendarId</code></td><td>Planlama takvimi</td><td>nvarchar</td></tr>
+<tr><td><code>ReqRefill</code></td><td>Ana depodan ikmal edilsin mi?</td><td>int</td></tr>
+<tr><td><code>ReserveAtLoadPost</code></td><td>Yük kaydedilince rezerve edilsin mi?</td><td>int</td></tr>
+<tr><td><code>UniqueCheckDigits</code></td><td>Yer denetim rakamları tekil mi olsun?</td><td>int</td></tr>
 <tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>WHSEnabled</code></td><td>Gelişmiş depo yönetimi açık mı?</td><td>int</td></tr>
+<tr><td><code>WHSRawMaterialPolicy</code></td><td>Hammadde çıkış kuralı</td><td>int</td></tr>
+<tr><td><code>WMSAisleNameActive</code></td><td>Yer adına koridor eklensin mi?</td><td>int</td></tr>
+<tr><td><code>WMSLevelFormat</code></td><td>Kat numarasının biçimi</td><td>nvarchar</td></tr>
+<tr><td><code>WMSLevelNameActive</code></td><td>Yer adına kat eklensin mi?</td><td>int</td></tr>
+<tr><td><code>WMSlocationIdDefaultIssue</code></td><td>Varsayılan çıkış yeri</td><td>nvarchar</td></tr>
 <tr><td><code>WMSLocationIdDefaultReceipt</code></td><td>Varsayılan kabul konumu</td><td>nvarchar</td></tr>
+<tr><td><code>WMSPositionFormat</code></td><td>Göz numarasının biçimi</td><td>nvarchar</td></tr>
+<tr><td><code>WMSPositionNameActive</code></td><td>Yer adına göz eklensin mi?</td><td>int</td></tr>
+<tr><td><code>WMSRackFormat</code></td><td>Raf numarasının biçimi</td><td>nvarchar</td></tr>
+<tr><td><code>WMSRackNameActive</code></td><td>Yer adına raf eklensin mi?</td><td>int</td></tr>
+<tr><td><code>WarehouseAutoReleaseReservation</code></td><td>Rezervasyon kendiliğinden depoya aktarılsın mı?</td><td>int</td></tr>
+<tr><td><code>DefaultProductionInputLocation</code></td><td>Üretime çıkış için varsayılan yer</td><td>nvarchar</td></tr>
+<tr><td><code>DefaultReturnCreditOnlyLocation</code></td><td>Yalnızca alacak kaydı olan iadeler için varsayılan yer</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultContainerTypeCode</code></td><td>Varsayılan koli türü</td><td>nvarchar</td></tr>
+<tr><td><code>ReleaseToWarehouseRule</code></td><td>Depoya aktarım kuralı</td><td>int</td></tr>
 <tr><td><code>WorkProcessingPolicyName</code></td><td>İş işleme ilkesi</td><td>nvarchar</td></tr>
+<tr><td><code>AutoUpdateShipment</code></td><td>Sevkiyat kendiliğinden güncellensin mi?</td><td>int</td></tr>
+<tr><td><code>DefaultQualityMaintenanceLocation</code></td><td>Kalite düzeltmeleri için varsayılan yer</td><td>nvarchar</td></tr>
+<tr><td><code>EnableQualityManagement</code></td><td>Kalite yönetimi açık mı?</td><td>int</td></tr>
+<tr><td><code>RejectOrderFulfillment</code></td><td>Mağaza sipariş karşılamayı reddedebilir mi?</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
