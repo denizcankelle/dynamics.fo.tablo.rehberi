@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchRFQTable tablosu: Satıcıya gönderilen teklif isteği | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchRFQTable tablosu: Satıcıya gönderilen teklif isteği. 55 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId, AgreementId, BidType, CashDisc.">
+<meta name="description" content="Dynamics 365 PurchRFQTable tablosu: Satıcıya gönderilen teklif isteği. 57 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, AddressRefRecId, AddressRefTableId, AgreementId, BidType, CashDisc.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchRFQTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchRFQTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchRFQTable.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchRFQTable</code> tablosu</h1>
 <p>Satıcıya gönderilen teklif isteği. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>VendPriceGroupId</code>, <code>RFQName</code>, <code>SitesPageURL</code>, <code>VendReplyDate</code>, <code>ReplySubmittedBy</code>, <code>IsBidInProgress</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>VendPriceGroupId</code>, <code>SitesPageURL</code>, <code>ReplySubmittedBy</code>, <code>IsBidInProgress</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -65,6 +65,7 @@
 <tr><td><code>ResponsibleWorkerId</code></td><td>Sorumlu çalışanın kodu</td><td>bigint</td></tr>
 <tr><td><code>RFQCaseId</code></td><td>Teklif isteği dosyası</td><td>nvarchar</td></tr>
 <tr><td><code>RFQId</code></td><td>Teklif isteği</td><td>nvarchar</td></tr>
+<tr><td><code>RFQName</code></td><td>Teklif isteğinin adı</td><td>nvarchar</td></tr>
 <tr><td><code>RFQType</code></td><td>Teklif isteği türü</td><td>int</td></tr>
 <tr><td><code>SolicitationType</code></td><td>Teklif isteme türü</td><td>bigint</td></tr>
 <tr><td><code>StatusHigh</code></td><td>En yüksek belge durumu</td><td>int</td></tr>
@@ -74,6 +75,7 @@
 <tr><td><code>ValidityDateStart</code></td><td>Geçerliliğin başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>VATNum</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
 <tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>VendReplyDate</code></td><td>Satıcının yanıt tarihi</td><td>datetime</td></tr>
 <tr><td><code>RequestingDepartment</code></td><td>Talep eden departman</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

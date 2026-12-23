@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LogisticsElectronicAddress table: Phone numbers, emails and URLs | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LogisticsElectronicAddress: Phone numbers, emails and URLs. Descriptions and types of its 7 fields: Description, IsPrimary, IsPrivate, Location, PrivateForParty, Type.">
+<meta name="description" content="Dynamics 365 table LogisticsElectronicAddress: Phone numbers, emails and URLs. Descriptions and types of its 10 fields: Description, IsMobilePhone, IsPrimary, IsPrivate, Location, Locator.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsElectronicAddress.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsElectronicAddress.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsElectronicAddress.html">
@@ -18,14 +18,17 @@
 <h1><code>LogisticsElectronicAddress</code> table</h1>
 <p>Phone numbers, emails and URLs. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>CountryRegionCode</code>, <code>IsInstantMessage</code>, <code>IsMobilePhone</code>, <code>Locator</code>, <code>LocatorExtension</code>, <code>ElectronicAddressRoles</code>, <code>RetailMarketingOptIn</code></p>
+<p class="not">Fields without a description: <code>CountryRegionCode</code>, <code>IsInstantMessage</code>, <code>ElectronicAddressRoles</code>, <code>RetailMarketingOptIn</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>IsMobilePhone</code></td><td>Is it a mobile phone?</td><td>int</td></tr>
 <tr><td><code>IsPrimary</code></td><td>Is primary?</td><td>int</td></tr>
 <tr><td><code>IsPrivate</code></td><td>Is private?</td><td>int</td></tr>
 <tr><td><code>Location</code></td><td>Location</td><td>bigint</td></tr>
+<tr><td><code>Locator</code></td><td>Phone number, email or URL</td><td>nvarchar</td></tr>
+<tr><td><code>LocatorExtension</code></td><td>Extension</td><td>nvarchar</td></tr>
 <tr><td><code>PrivateForParty</code></td><td>Private for party</td><td>bigint</td></tr>
 <tr><td><code>Type</code></td><td>Type</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

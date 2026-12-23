@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdRouteJob tablosu: Üretim emrinin işleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProdRouteJob tablosu: Üretim emrinin işleri. 18 alanın Türkçe açıklaması ve tipi: ExecutedPct, FromDate, FromTime, JobFinished, JobId, JobPayType.">
+<meta name="description" content="Dynamics 365 ProdRouteJob tablosu: Üretim emrinin işleri. 21 alanın Türkçe açıklaması ve tipi: ExecutedPct, FromDate, FromTime, JobFinished, JobId, JobPayType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteJob.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdRouteJob.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdRouteJob.html">
@@ -18,7 +18,7 @@
 <h1><code>ProdRouteJob</code> tablosu</h1>
 <p>Üretim emrinin işleri. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CalcTimeHours</code>, <code>JobControl</code>, <code>JobStatus</code>, <code>Link</code>, <code>NumPrimary</code>, <code>NumSecondary</code>, <code>NumType</code>, <code>RealizedEndDate</code>, <code>RealizedEndTime</code>, <code>RealizedStartDate</code>, <code>RealizedStartTime</code>, <code>SchedCancelled</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CalcTimeHours</code>, <code>JobControl</code>, <code>Link</code>, <code>NumPrimary</code>, <code>NumSecondary</code>, <code>NumType</code>, <code>RealizedEndTime</code>, <code>RealizedStartTime</code>, <code>SchedCancelled</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,12 +28,15 @@
 <tr><td><code>JobFinished</code></td><td>İş bitti</td><td>int</td></tr>
 <tr><td><code>JobId</code></td><td>İş numarası</td><td>nvarchar</td></tr>
 <tr><td><code>JobPayType</code></td><td>İş ödeme türü</td><td>int</td></tr>
+<tr><td><code>JobStatus</code></td><td>İşin durumu</td><td>int</td></tr>
 <tr><td><code>JobType</code></td><td>İş türü</td><td>int</td></tr>
 <tr><td><code>LinkType</code></td><td>Bağlantı türü</td><td>int</td></tr>
 <tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
 <tr><td><code>OprPriority</code></td><td>Operasyon önceliği</td><td>int</td></tr>
 <tr><td><code>ProdId</code></td><td>Üretim emri</td><td>nvarchar</td></tr>
 <tr><td><code>PropertyId</code></td><td>Özellik</td><td>nvarchar</td></tr>
+<tr><td><code>RealizedEndDate</code></td><td>Gerçekleşen bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>RealizedStartDate</code></td><td>Gerçekleşen başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>SchedTimeHours</code></td><td>Planlanan süre (saat)</td><td>numeric</td></tr>
 <tr><td><code>ToDate</code></td><td>Bitiş günü</td><td>datetime</td></tr>
 <tr><td><code>ToTime</code></td><td>Bitiş saati</td><td>int</td></tr>

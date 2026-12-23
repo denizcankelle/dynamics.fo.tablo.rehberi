@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MainAccountCategory tablosu: Ana hesap kategorileri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 MainAccountCategory tablosu: Ana hesap kategorileri. 5 alanın Türkçe açıklaması ve tipi: AccountCategoryRef, AccountType, Closed, Description, RecId.">
+<meta name="description" content="Dynamics 365 MainAccountCategory tablosu: Ana hesap kategorileri. 7 alanın Türkçe açıklaması ve tipi: AccountCategory, AccountCategoryRef, AccountCategoryDisplayOrder, AccountType, Closed, Description.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MainAccountCategory.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/MainAccountCategory.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/MainAccountCategory.html">
@@ -18,11 +18,12 @@
 <h1><code>MainAccountCategory</code> tablosu</h1>
 <p>Ana hesap kategorileri. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AccountCategory</code>, <code>AccountCategoryDisplayOrder</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AccountCategory</code></td><td>Hesap kategorisi</td><td>nvarchar</td></tr>
 <tr><td><code>AccountCategoryRef</code></td><td>Hesap kategorisi</td><td>int</td></tr>
+<tr><td><code>AccountCategoryDisplayOrder</code></td><td>Kategori sırası</td><td>int</td></tr>
 <tr><td><code>AccountType</code></td><td>Hesap türü</td><td>int</td></tr>
 <tr><td><code>Closed</code></td><td>Kapalı</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>

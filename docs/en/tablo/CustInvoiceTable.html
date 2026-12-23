@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInvoiceTable table: Free text invoice header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustInvoiceTable: Free text invoice header. Descriptions and types of its 64 fields: OrderAccount, AccountingDistributionTemplate, BankCentralBankPurposeCode, BankCentralBankPurposeText, CashDiscBaseDate, CashDiscBaseDays.">
+<meta name="description" content="Dynamics 365 table CustInvoiceTable: Free text invoice header. Descriptions and types of its 65 fields: OrderAccount, AccountingDistributionTemplate, BankCentralBankPurposeCode, BankCentralBankPurposeText, CashDiscBaseDate, CashDiscBaseDays.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInvoiceTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInvoiceTable.html">
@@ -18,7 +18,7 @@
 <h1><code>CustInvoiceTable</code> table</h1>
 <p>Free text invoice header. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AdjustingInvoiceDate</code>, <code>ComplementedInvoiceId</code>, <code>CorrectionReasonCode</code>, <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>ForInterestAdjustment</code>, <code>InvoiceComplementaryType</code>, <code>MCRGiftCard</code>, <code>MCRLedgerVoucher</code>, <code>MCRNumberSequenceCode</code>, <code>MCRSalesID</code>, <code>ProjIntercompany</code>, <code>SubLedgerJournalStatus</code>, <code>WorkflowApprovalState</code>, <code>OrderAccountRefRecId</code>, <code>CustomerInvoiceOriginId</code></p>
+<p class="not">Fields without a description: <code>AdjustingInvoiceDate</code>, <code>ComplementedInvoiceId</code>, <code>CorrectionReasonCode</code>, <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>ForInterestAdjustment</code>, <code>InvoiceComplementaryType</code>, <code>MCRGiftCard</code>, <code>MCRLedgerVoucher</code>, <code>MCRNumberSequenceCode</code>, <code>MCRSalesID</code>, <code>ProjIntercompany</code>, <code>SubLedgerJournalStatus</code>, <code>OrderAccountRefRecId</code>, <code>CustomerInvoiceOriginId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -82,6 +82,7 @@
 <tr><td><code>Transport</code></td><td>Transport</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>
 <tr><td><code>WorkerSalesTaker</code></td><td>Worker sales taker</td><td>bigint</td></tr>
+<tr><td><code>WorkflowApprovalState</code></td><td>Workflow approval status</td><td>int</td></tr>
 <tr><td><code>WorkflowApprovalStatus</code></td><td>Workflow approval status</td><td>int</td></tr>
 <tr><td><code>ExternalInvoiceId</code></td><td>External invoice ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

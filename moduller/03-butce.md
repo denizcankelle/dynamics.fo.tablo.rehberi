@@ -5,8 +5,8 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`BudgetModel`](#budgetmodel) | Bütçe modelleri | 8 |
-| [`BudgetTransactionHeader`](#budgettransactionheader) | Bütçe kaydı başlığı | 11 |
-| [`BudgetTransactionLine`](#budgettransactionline) | Bütçe kaydı satırları | 13 |
+| [`BudgetTransactionHeader`](#budgettransactionheader) | Bütçe kaydı başlığı | 14 |
+| [`BudgetTransactionLine`](#budgettransactionline) | Bütçe kaydı satırları | 15 |
 | [`BudgetTransactionCode`](#budgettransactioncode) | Bütçe kodları | 7 |
 | [`BudgetCycle`](#budgetcycle) | Bütçe dönemleri | 3 |
 | [`BudgetCycleTimeSpan`](#budgetcycletimespan) | Bütçe dönemi uzunlukları | 3 |
@@ -15,8 +15,8 @@
 | [`BudgetSource`](#budgetsource) | Bütçe denetiminin kaynak belgeleri | 3 |
 | [`BudgetSourceTracking`](#budgetsourcetracking) | Bütçe kullanımının izlenmesi | 8 |
 | [`BudgetSourceTrackingDetail`](#budgetsourcetrackingdetail) | Bütçe kullanımının ayrıntısı | 4 |
-| [`BudgetPlanHeader`](#budgetplanheader) | Bütçe planı başlığı | 9 |
-| [`BudgetPlanLine`](#budgetplanline) | Bütçe planı satırları | 14 |
+| [`BudgetPlanHeader`](#budgetplanheader) | Bütçe planı başlığı | 11 |
+| [`BudgetPlanLine`](#budgetplanline) | Bütçe planı satırları | 17 |
 | [`BudgetPlanScenario`](#budgetplanscenario) | Bütçe planı senaryoları | 5 |
 | [`BudgetPlanningProcess`](#budgetplanningprocess) | Bütçe planlama süreçleri | 5 |
 | [`BudgetParameters`](#budgetparameters) | Bütçe parametreleri | 4 |
@@ -48,7 +48,7 @@ Bütçe kaydı başlığı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BudgetSubModelId`, `BudgetTransactionCode`, `IsOneTimeAmendment`, `TransactionNumber`, `TransferSourceNumber`
+> Açıklaması yazılmayan alanlar: `IsOneTimeAmendment`, `TransferSourceNumber`
 
 **Birincil anahtar:** `RecId`
 
@@ -59,11 +59,14 @@ Bütçe kaydı başlığı
 | `BudgetModelDataAreaId` | nvarchar |  | Bütçe modelinin şirketi |
 | `BudgetModelId` | nvarchar |  | Bütçe modeli kodu |
 | `BudgetModelType` | int |  | Bütçe modeli türü |
+| `BudgetSubModelId` | nvarchar |  | Bütçe alt modeli |
+| `BudgetTransactionCode` | bigint |  | Bütçe kodu |
 | `BudgetTransactionType` | int |  | Bütçe hareket türü |
 | `Date` | datetime |  | Tarih |
 | `InUseBy` | nvarchar |  | Kullanan |
 | `PrimaryLedger` | bigint |  | Birincil defter |
 | `ReasonTableRef` | bigint |  | Neden referans kaydı |
+| `TransactionNumber` | nvarchar |  | Kayıt numarası |
 | `TransactionStatus` | int |  | İşlem durumu |
 | `WorkflowStatus` | int |  | İş akışının durumu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -73,6 +76,7 @@ Bütçe kaydı başlığı
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `BudgetModelId` | [`BudgetModel`](#budgetmodel) | ModelId ile eşleşir |
+| `BudgetTransactionCode` | [`BudgetTransactionCode`](#budgettransactioncode) | RecId ile eşleşir |
 | `ReasonTableRef` | [`ReasonTableRef`](01-genel-muhasebe.md#reasontableref) | RecId ile eşleşir |
 
 ## BudgetTransactionLine
@@ -81,7 +85,7 @@ Bütçe kaydı satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AssetBudget`, `BudgetTransactionHeader`, `BudgetType`, `IncludeInCashFlowForecast`, `ProjTransBudgetTransId`
+> Açıklaması yazılmayan alanlar: `AssetBudget`, `IncludeInCashFlowForecast`, `ProjTransBudgetTransId`
 
 **Birincil anahtar:** `RecId`
 
@@ -90,6 +94,8 @@ Bütçe kaydı satırları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `AccountingCurrencyAmount` | numeric |  | Şirket para birimiyle tutar |
+| `BudgetTransactionHeader` | bigint |  | Bütçe kaydı başlığı |
+| `BudgetType` | int |  | Bütçe türü (gider, gelir) |
 | `Comment` | nvarchar |  | Yorum |
 | `Date` | datetime |  | Tarih |
 | `GeneralJournalEntry` | bigint |  | Muhasebe fişi |
@@ -107,6 +113,7 @@ Bütçe kaydı satırları
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
+| `BudgetTransactionHeader` | [`BudgetTransactionHeader`](#budgettransactionheader) | RecId ile eşleşir |
 | `GeneralJournalEntry` | [`GeneralJournalEntry`](01-genel-muhasebe.md#generaljournalentry) | RecId ile eşleşir |
 | `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | RecId ile eşleşir |
 | `TaxGroup` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | TaxGroup ile eşleşir |
@@ -306,7 +313,7 @@ Bütçe planı başlığı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BudgetingOrganization`, `BudgetPlanningProcess`, `BudgetPlanningStage`, `BudgetPlanPreparer`, `BudgetPlanPriority`, `ParentBudgetPlanHeader`, `PlanningUserGroup`, `Layout`, `NeedsUpdate`
+> Açıklaması yazılmayan alanlar: `BudgetingOrganization`, `BudgetPlanPreparer`, `BudgetPlanPriority`, `ParentBudgetPlanHeader`, `PlanningUserGroup`, `Layout`, `NeedsUpdate`
 
 **Birincil anahtar:** `RecId`
 
@@ -314,6 +321,8 @@ Bütçe planı başlığı
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BudgetPlanningProcess` | bigint |  | Bütçe planlama süreci |
+| `BudgetPlanningStage` | bigint |  | Bütçe planlama aşaması |
 | `DocumentNumber` | nvarchar |  | Belge no |
 | `DocumentStatus` | int |  | Belge aşaması |
 | `IsHistorical` | int |  | Geçmiş kayıt mı? |
@@ -328,6 +337,7 @@ Bütçe planı başlığı
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
+| `BudgetPlanningProcess` | [`BudgetPlanningProcess`](#budgetplanningprocess) | RecId ile eşleşir |
 | `Currency` | [`Currency`](22-kurulus-adres.md#currency) | CurrencyCode ile eşleşir |
 
 ## BudgetPlanLine
@@ -336,7 +346,7 @@ Bütçe planı satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BudgetPlanHeader`, `BudgetPlanScenario`, `LineReferenceId`, `EstimateType`, `BudgetClass`, `TransactionUnitPrice`, `IsNewRequest`, `IsRecurring`, `ProposedAsset`, `ProposedProject`, `ProjectId`, `PositionScenario`, `SourceDataAreaId`, `SourceBudgetPlanLine`, `PlanCurrencyCode`, `PlanCurrencyAmount`, `ScenarioLineNumber`
+> Açıklaması yazılmayan alanlar: `LineReferenceId`, `EstimateType`, `TransactionUnitPrice`, `IsNewRequest`, `IsRecurring`, `ProposedAsset`, `ProposedProject`, `ProjectId`, `PositionScenario`, `SourceDataAreaId`, `SourceBudgetPlanLine`, `PlanCurrencyCode`, `PlanCurrencyAmount`, `ScenarioLineNumber`
 
 **Birincil anahtar:** `RecId`
 
@@ -344,8 +354,11 @@ Bütçe planı satırları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BudgetPlanHeader` | bigint |  | Bütçe planı başlığı |
+| `BudgetPlanScenario` | bigint |  | Bütçe planı senaryosu |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `EffectiveDate` | datetime |  | Yürürlük tarihi |
+| `BudgetClass` | int |  | Bütçe sınıfı (gider, gelir) |
 | `Quantity` | numeric |  | Adet miktarı |
 | `UnitOfMeasure` | bigint |  | Ölçü birimi |
 | `AccountingCurrencyAmount` | numeric |  | Şirket para birimiyle tutar |
@@ -363,6 +376,8 @@ Bütçe planı satırları
 
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
+| `BudgetPlanHeader` | [`BudgetPlanHeader`](#budgetplanheader) | RecId ile eşleşir |
+| `BudgetPlanScenario` | [`BudgetPlanScenario`](#budgetplanscenario) | RecId ile eşleşir |
 | `LedgerDimension` | [`DimensionAttributeValueCombination`](02-boyut.md#dimensionattributevaluecombination) | RecId ile eşleşir |
 | `TransactionCurrencyCode` | [`Currency`](22-kurulus-adres.md#currency) | CurrencyCode ile eşleşir |
 | `AssetId` | [`AssetTable`](08-duran-varlik.md#assettable) | AssetId ile eşleşir |

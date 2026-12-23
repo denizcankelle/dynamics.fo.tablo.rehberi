@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdCalcTrans table: Estimated and realized cost of a production order | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProdCalcTrans: Estimated and realized cost of a production order. Descriptions and types of its 28 fields: BOM, CalcGroupId, CalcType, CollectRefLevel, CollectRefProdId, ConsumpType.">
+<meta name="description" content="Dynamics 365 table ProdCalcTrans: Estimated and realized cost of a production order. Descriptions and types of its 34 fields: BOM, CalcGroupId, CalcType, CollectRefLevel, CollectRefProdId, ConsumpConstant.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdCalcTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdCalcTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>ProdCalcTrans</code> table</h1>
 <p>Estimated and realized cost of a production order. Part of the Production module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ConsumpConstant</code>, <code>ConsumpVariable</code>, <code>DerivedReference</code>, <code>DerivedRefNum</code>, <code>IdRefRecId</code>, <code>IdRefTableId</code>, <code>PmfCostAllocation</code>, <code>PmfCostAllocationPct</code>, <code>PmfOverheadAmt</code>, <code>PmfOverheadPct</code>, <code>Production</code>, <code>RealConsump</code>, <code>RealCostAdjustment</code>, <code>RealCostAmount</code>, <code>RealQty</code></p>
+<p class="not">Fields without a description: <code>DerivedReference</code>, <code>DerivedRefNum</code>, <code>IdRefRecId</code>, <code>IdRefTableId</code>, <code>PmfCostAllocation</code>, <code>PmfCostAllocationPct</code>, <code>PmfOverheadAmt</code>, <code>PmfOverheadPct</code>, <code>Production</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,7 +27,9 @@
 <tr><td><code>CalcType</code></td><td>Calculation type</td><td>int</td></tr>
 <tr><td><code>CollectRefLevel</code></td><td>Collect reference level</td><td>int</td></tr>
 <tr><td><code>CollectRefProdId</code></td><td>Collect reference production ID</td><td>nvarchar</td></tr>
+<tr><td><code>ConsumpConstant</code></td><td>Constant consumption</td><td>numeric</td></tr>
 <tr><td><code>ConsumpType</code></td><td>Consumption type</td><td>int</td></tr>
+<tr><td><code>ConsumpVariable</code></td><td>Variable consumption</td><td>numeric</td></tr>
 <tr><td><code>CostAmount</code></td><td>Cost amount</td><td>numeric</td></tr>
 <tr><td><code>CostGroupId</code></td><td>Cost group ID</td><td>nvarchar</td></tr>
 <tr><td><code>CostMarkup</code></td><td>Cost markup</td><td>numeric</td></tr>
@@ -39,6 +41,10 @@
 <tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
 <tr><td><code>PriceDiscQty</code></td><td>Price discount quantity</td><td>numeric</td></tr>
 <tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
+<tr><td><code>RealConsump</code></td><td>Realized consumption</td><td>numeric</td></tr>
+<tr><td><code>RealCostAdjustment</code></td><td>Realized cost adjustment</td><td>numeric</td></tr>
+<tr><td><code>RealCostAmount</code></td><td>Realized cost amount</td><td>numeric</td></tr>
+<tr><td><code>RealQty</code></td><td>Realized quantity</td><td>numeric</td></tr>
 <tr><td><code>Resource</code></td><td>Resource</td><td>nvarchar</td></tr>
 <tr><td><code>SalesAmount</code></td><td>Sales amount</td><td>numeric</td></tr>
 <tr><td><code>SalesMarkup</code></td><td>Sales markup</td><td>numeric</td></tr>

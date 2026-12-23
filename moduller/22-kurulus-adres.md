@@ -4,19 +4,19 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CompanyInfo`](#companyinfo) | Şirket (tüzel kişi) bilgileri | 15 |
+| [`CompanyInfo`](#companyinfo) | Şirket (tüzel kişi) bilgileri | 21 |
 | [`DirPartyTable`](#dirpartytable) | Taraflar: kişi ve kuruluşların ortak kaydı | 17 |
-| [`DirPerson`](#dirperson) | Kişiler | 1 |
-| [`DirPersonName`](#dirpersonname) | Kişi adları | 4 |
+| [`DirPerson`](#dirperson) | Kişiler | 9 |
+| [`DirPersonName`](#dirpersonname) | Kişi adları | 7 |
 | [`DirOrganizationBase`](#dirorganizationbase) | Kuruluşların temel kaydı | 2 |
 | [`DirOrganization`](#dirorganization) | Dış kuruluşlar | 1 |
-| [`DirPartyLocation`](#dirpartylocation) | Tarafın adres ve iletişim bağlantıları | 6 |
+| [`DirPartyLocation`](#dirpartylocation) | Tarafın adres ve iletişim bağlantıları | 10 |
 | [`DirPartyLocationRole`](#dirpartylocationrole) | Adresin kullanım amaçları | 1 |
 | [`DirPartyRelationship`](#dirpartyrelationship) | Taraflar arası ilişkiler | 3 |
 | [`DirAddressBook`](#diraddressbook) | Adres defterleri | 3 |
-| [`LogisticsLocation`](#logisticslocation) | Konum (adres ve iletişim) kayıtları | 5 |
-| [`LogisticsPostalAddress`](#logisticspostaladdress) | Posta adresleri | 16 |
-| [`LogisticsElectronicAddress`](#logisticselectronicaddress) | Telefon, e-posta ve web adresleri | 7 |
+| [`LogisticsLocation`](#logisticslocation) | Konum (adres ve iletişim) kayıtları | 6 |
+| [`LogisticsPostalAddress`](#logisticspostaladdress) | Posta adresleri | 21 |
+| [`LogisticsElectronicAddress`](#logisticselectronicaddress) | Telefon, e-posta ve web adresleri | 10 |
 | [`LogisticsLocationRole`](#logisticslocationrole) | Adres amaçları (fatura, teslimat) | 4 |
 | [`LogisticsAddressCountryRegion`](#logisticsaddresscountryregion) | Ülkeler ve bölgeler | 6 |
 | [`LogisticsAddressState`](#logisticsaddressstate) | İller (eyaletler) | 5 |
@@ -25,16 +25,16 @@
 | [`LogisticsAddressZipCode`](#logisticsaddresszipcode) | Posta kodları | 10 |
 | [`LogisticsAddressFormatHeading`](#logisticsaddressformatheading) | Adres biçimleri | 3 |
 | [`OMInternalOrganization`](#ominternalorganization) | İç kuruluşlar | 1 |
-| [`OMOperatingUnit`](#omoperatingunit) | İşletme birimleri (departman, masraf merkezi) | 1 |
+| [`OMOperatingUnit`](#omoperatingunit) | İşletme birimleri (departman, masraf merkezi) | 3 |
 | [`OMTeam`](#omteam) | Ekipler | 3 |
-| [`Currency`](#currency) | Para birimleri | 3 |
-| [`ExchangeRate`](#exchangerate) | Döviz kurları | 4 |
-| [`ExchangeRateCurrencyPair`](#exchangeratecurrencypair) | Kur çiftleri | 2 |
+| [`Currency`](#currency) | Para birimleri | 7 |
+| [`ExchangeRate`](#exchangerate) | Döviz kurları | 5 |
+| [`ExchangeRateCurrencyPair`](#exchangeratecurrencypair) | Kur çiftleri | 5 |
 | [`ExchangeRateType`](#exchangeratetype) | Kur türleri | 4 |
 | [`CurrencyOnlineConversion`](#currencyonlineconversion) | Euro dönüşüm para birimleri | 3 |
-| [`DocuRef`](#docuref) | Kayda eklenen belge ve notlar | 10 |
+| [`DocuRef`](#docuref) | Kayda eklenen belge ve notlar | 13 |
 | [`DocuValue`](#docuvalue) | Ek dosyaların kaydı | 4 |
-| [`DocuType`](#docutype) | Belge türleri | 6 |
+| [`DocuType`](#docutype) | Belge türleri | 8 |
 | [`DataArea`](#dataarea) | Şirket kodları (DataAreaId) | 3 |
 | [`CaseDetailBase`](#casedetailbase) | Destek ve olay kayıtları | 2 |
 
@@ -44,7 +44,7 @@
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AccountOfficeRefNum`, `ActivityCode`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `CoRegNum`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IsConsolidationCompany`, `IsEliminationCompany`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `PlanningCompany`, `RAlienCorpCountry`, `RAlienCorpName`, `RegNum`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
+> Açıklaması yazılmayan alanlar: `AccountOfficeRefNum`, `BranchId`, `CombinedFedStateFiler`, `CompanyRegComFR`, `ConversionDate`, `DVRid`, `ForeignEntityIndicator`, `Giro`, `GiroContract`, `GiroContractAccount`, `ImportVATNum`, `ImportVATNumBranchId`, `IntrastatCode`, `IssuingSignature`, `LastFilingIndicator`, `LegalFormFR`, `NameControl`, `PaymRoutingDNB`, `PaymTraderNumber`, `RAlienCorpCountry`, `RAlienCorpName`, `RFullName`, `SiaCode`, `Tax1099RegNum`, `TaxRepresentative`, `TCC`, `UPSNum`, `validate1099OnEntry`, `VATNumBranchId`, `SubordinateCode`, `LocalizationCountryRegionCode`, `DashboardImageType`, `NAICS`, `BankAcctUsedFor1099`, `CompanyNAFCode`, `ShippingCalendarId`, `PackMaterialFeeLicenseNum`, `EeEnablePersonalDataReadLog`, `EeEnableRoleChangeLog`, `ProfitMarginScheme_AE`, `VATRefund_AE`, `VATOnCustomerBehalf_AE`, `TaxablePersonName_AE`, `DeclarantName_AE`, `TaxableAgentName_AE`, `TaxableAgencyName_AE`
 
 **Birincil anahtar:** `RecId`
 
@@ -52,12 +52,18 @@
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ActivityCode` | nvarchar |  | Faaliyet kodu |
 | `AddrFormat` | nvarchar |  | Adres biçimi |
+| `CoRegNum` | nvarchar |  | Ticaret sicil numarası |
 | `DataArea` | nvarchar |  | Şirket kodu |
 | `DBA` | nvarchar |  | Ticari unvan |
 | `EnterpriseCode` | nvarchar |  | Kurum kodu |
+| `IsConsolidationCompany` | int |  | Birleştirme şirketi mi? |
+| `IsEliminationCompany` | int |  | Eleme şirketi mi? |
 | `Key` | int |  | Anahtar |
 | `OrgId` | nvarchar |  | Kuruluş kimliği |
+| `PlanningCompany` | int |  | Planlama şirketi mi? |
+| `RegNum` | nvarchar |  | Şirket banka yönlendirme numarası |
 | `VATNum` | nvarchar |  | Vergi numarası |
 | `Bank` | nvarchar |  | Banka |
 | `BankCentralBankPurposeText` | nvarchar |  | Merkez bankası amaç metni |
@@ -106,7 +112,7 @@ Kişiler
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AnniversaryDay`, `AnniversaryMonth`, `AnniversaryYear`, `BirthDay`, `BirthMonth`, `BirthYear`, `ChildrenNames`, `CommunicatorSignIn`, `Gender`, `Hobbies`, `Initials`, `MaritalStatus`, `NameSequence`, `PersonalSuffix`, `PersonalTitle`, `PhoneticFirstName`, `PhoneticLastName`, `PhoneticMiddleName`, `ProfessionalSuffix`, `ProfessionalTitle`
+> Açıklaması yazılmayan alanlar: `AnniversaryDay`, `AnniversaryMonth`, `AnniversaryYear`, `ChildrenNames`, `CommunicatorSignIn`, `Hobbies`, `NameSequence`, `PersonalSuffix`, `PhoneticFirstName`, `PhoneticLastName`, `PhoneticMiddleName`, `ProfessionalSuffix`
 
 **Birincil anahtar:** `RecId`
 
@@ -114,6 +120,14 @@ Kişiler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `BirthDay` | int |  | Doğum günü |
+| `BirthMonth` | int |  | Doğum ayı |
+| `BirthYear` | int |  | Doğum yılı |
+| `Gender` | int |  | Cinsiyet |
+| `Initials` | nvarchar |  | Ad baş harfleri |
+| `MaritalStatus` | int |  | Medeni hâl |
+| `PersonalTitle` | bigint |  | Unvan |
+| `ProfessionalTitle` | nvarchar |  | Meslek unvanı |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## DirPersonName
@@ -122,7 +136,7 @@ Kişi adları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `FirstName`, `LastNamePrefix`, `LastName`, `MiddleName`
+> Açıklaması yazılmayan alanlar: `LastNamePrefix`
 
 **Birincil anahtar:** `RecId`
 
@@ -130,6 +144,9 @@ Kişi adları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `FirstName` | nvarchar |  | Ad (kişi) |
+| `LastName` | nvarchar |  | Soyadı |
+| `MiddleName` | nvarchar |  | İkinci ad |
 | `Person` | bigint |  | Kişi |
 | `ValidFrom` | datetime |  | Geçerlilik başlangıcı |
 | `ValidTo` | datetime |  | Geçerlilik sonu |
@@ -174,7 +191,7 @@ Tarafın adres ve iletişim bağlantıları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AttentionToAddressLine`, `IsLocationOwner`, `IsPrimaryTaxRegistration`, `IsRoleBusiness`, `IsRoleDelivery`, `IsRoleHome`, `IsRoleInvoice`, `PostalAddressRoles`
+> Açıklaması yazılmayan alanlar: `AttentionToAddressLine`, `IsLocationOwner`, `IsPrimaryTaxRegistration`, `PostalAddressRoles`
 
 **Birincil anahtar:** `RecId`
 
@@ -185,6 +202,10 @@ Tarafın adres ve iletişim bağlantıları
 | `IsPostalAddress` | int |  | Posta adresi mi? |
 | `IsPrimary` | int |  | Birincil mi? |
 | `IsPrivate` | int |  | Özel mi? |
+| `IsRoleBusiness` | int |  | İş adresi mi? |
+| `IsRoleDelivery` | int |  | Teslimat adresi mi? |
+| `IsRoleHome` | int |  | Ev adresi mi? |
+| `IsRoleInvoice` | int |  | Fatura adresi mi? |
 | `Location` | bigint |  | Konum |
 | `Party` | bigint |  | Taraf (kişi veya kuruluş kaydı) |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -253,8 +274,6 @@ Konum (adres ve iletişim) kayıtları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ParentLocation`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -265,6 +284,7 @@ Konum (adres ve iletişim) kayıtları
 | `DunsNumberRecId` | bigint |  | DUNS numarası kaydı |
 | `IsPostalAddress` | int |  | Posta adresi mi? |
 | `LocationId` | nvarchar |  | Konum kodu |
+| `ParentLocation` | bigint |  | Üst konum |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## LogisticsPostalAddress
@@ -273,7 +293,7 @@ Posta adresleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `BuildingCompliment`, `Latitude`, `Longitude`, `PostBox`, `Street`, `StreetNumber`, `ZipCodeRecId`
+> Açıklaması yazılmayan alanlar: `BuildingCompliment`, `ZipCodeRecId`
 
 **Birincil anahtar:** `RecId`
 
@@ -289,9 +309,14 @@ Posta adresleri
 | `District` | bigint |  | Bölge |
 | `DistrictName` | nvarchar |  | Bölge adı |
 | `IsPrivate` | int |  | Özel mi? |
+| `Latitude` | numeric |  | Enlem |
 | `Location` | bigint |  | Konum |
+| `Longitude` | numeric |  | Boylam |
+| `PostBox` | nvarchar |  | Posta kutusu |
 | `PrivateForParty` | bigint |  | Yalnızca bu taraf için |
 | `State` | nvarchar |  | Durum veya il |
+| `Street` | nvarchar |  | Sokak |
+| `StreetNumber` | nvarchar |  | Kapı numarası |
 | `TimeZone` | int |  | Saat dilimi |
 | `ValidFrom` | datetime |  | Geçerlilik başlangıcı |
 | `ValidTo` | datetime |  | Geçerlilik sonu |
@@ -310,7 +335,7 @@ Telefon, e-posta ve web adresleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `CountryRegionCode`, `IsInstantMessage`, `IsMobilePhone`, `Locator`, `LocatorExtension`, `ElectronicAddressRoles`, `RetailMarketingOptIn`
+> Açıklaması yazılmayan alanlar: `CountryRegionCode`, `IsInstantMessage`, `ElectronicAddressRoles`, `RetailMarketingOptIn`
 
 **Birincil anahtar:** `RecId`
 
@@ -319,9 +344,12 @@ Telefon, e-posta ve web adresleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `Description` | nvarchar |  | Açıklama |
+| `IsMobilePhone` | int |  | Cep telefonu mu? |
 | `IsPrimary` | int |  | Birincil mi? |
 | `IsPrivate` | int |  | Özel mi? |
 | `Location` | bigint |  | Konum |
+| `Locator` | nvarchar |  | Telefon, e-posta veya web adresi |
+| `LocatorExtension` | nvarchar |  | Dahili numara |
 | `PrivateForParty` | bigint |  | Yalnızca bu taraf için |
 | `Type` | int |  | Tür |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -520,7 +548,7 @@ Adres biçimleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `OMOperatingUnitNumber`, `OMOperatingUnitType`, `HcmWorker`
+> Açıklaması yazılmayan alanlar: `HcmWorker`
 
 **Birincil anahtar:** `RecId`
 
@@ -528,6 +556,8 @@ Adres biçimleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `OMOperatingUnitNumber` | nvarchar |  | İşletme birimi numarası |
+| `OMOperatingUnitType` | int |  | İşletme birimi türü (departman, masraf merkezi) |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## OMTeam
@@ -554,7 +584,7 @@ Para birimleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `CurrencyCodeISO`, `IsEuro`, `RoundingPrecision`, `RoundOffPrice`, `RoundOffPurch`, `RoundOffSales`, `RoundOffTypePrice`, `RoundOffTypePurch`, `RoundOffTypeSales`, `Symbol`
+> Açıklaması yazılmayan alanlar: `IsEuro`, `RoundOffPurch`, `RoundOffSales`, `RoundOffTypePrice`, `RoundOffTypePurch`, `RoundOffTypeSales`
 
 **Birincil anahtar:** `RecId`
 
@@ -563,6 +593,10 @@ Para birimleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
+| `CurrencyCodeISO` | nvarchar |  | ISO para birimi kodu |
+| `RoundingPrecision` | numeric |  | Yuvarlama hassasiyeti |
+| `RoundOffPrice` | numeric |  | Fiyat yuvarlama |
+| `Symbol` | nvarchar |  | Simge |
 | `Txt` | nvarchar |  | Açıklama metni |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -572,8 +606,6 @@ Döviz kurları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ExchangeRateCurrencyPair`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -581,9 +613,16 @@ Döviz kurları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `ExchangeRate` | numeric |  | Döviz kuru değeri |
+| `ExchangeRateCurrencyPair` | bigint |  | Para birimi çifti |
 | `ValidFrom` | datetime |  | Geçerlilik başlangıcı |
 | `ValidTo` | datetime |  | Geçerlilik sonu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
+
+**İlişkiler**
+
+| Alan | İlişkili tablo | Koşul |
+|---|---|---|
+| `ExchangeRateCurrencyPair` | [`ExchangeRateCurrencyPair`](#exchangeratecurrencypair) | RecId ile eşleşir |
 
 ## ExchangeRateCurrencyPair
 
@@ -591,15 +630,16 @@ Kur çiftleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ExchangeRateDisplayFactor`, `FromCurrencyCode`, `ToCurrencyCode`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ExchangeRateDisplayFactor` | int |  | Kur gösterim katsayısı |
 | `ExchangeRateType` | bigint |  | Kur türü |
+| `FromCurrencyCode` | nvarchar |  | Kaynak para birimi (kur) |
+| `ToCurrencyCode` | nvarchar |  | Hedef para birimi (kur) |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 **İlişkiler**
@@ -607,6 +647,8 @@ Kur çiftleri
 | Alan | İlişkili tablo | Koşul |
 |---|---|---|
 | `ExchangeRateType` | [`ExchangeRateType`](#exchangeratetype) | RecId ile eşleşir |
+| `FromCurrencyCode` | [`Currency`](#currency) | CurrencyCode ile eşleşir |
+| `ToCurrencyCode` | [`Currency`](#currency) | CurrencyCode ile eşleşir |
 
 ## ExchangeRateType
 
@@ -661,7 +703,7 @@ Kayda eklenen belge ve notlar
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `RefCompanyId`, `ActualCompanyId`, `Author`, `Restriction`, `ValueRecId`, `DocumentId`, `DefaultAttachment`, `IsJustification`, `smmEMailEntryID`, `smmEMailStoreID`, `smmTable`, `EncyclopediaItemId`, `EngChgEngineeringDocumentRecId`
+> Açıklaması yazılmayan alanlar: `ActualCompanyId`, `ValueRecId`, `DocumentId`, `DefaultAttachment`, `IsJustification`, `smmEMailEntryID`, `smmEMailStoreID`, `smmTable`, `EncyclopediaItemId`, `EngChgEngineeringDocumentRecId`
 
 **Birincil anahtar:** `RecId`
 
@@ -669,12 +711,15 @@ Kayda eklenen belge ve notlar
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `RefCompanyId` | nvarchar |  | Ekin bağlı olduğu şirket |
+| `Author` | bigint |  | Yazar |
 | `InterCompanySkipUpdate` | int |  | Şirketler arası güncellemeyi atla |
 | `Name` | nvarchar |  | Ad |
 | `Notes` | nvarchar |  | Notlar |
 | `Party` | bigint |  | Taraf (kişi veya kuruluş kaydı) |
 | `RefRecId` | bigint |  | Referans kaydın RecId değeri |
 | `RefTableId` | int |  | Referans tablonun numarası |
+| `Restriction` | int |  | Erişim kısıtı |
 | `TypeId` | nvarchar |  | Tür kodu |
 | `ContactPersonId` | nvarchar |  | İlgili kişi kodu |
 | `EngChgEngineeringReferenceId` | nvarchar |  | Mühendislik referansı |
@@ -711,7 +756,7 @@ Belge türleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ActionClassId`, `ArchivePath`, `DocuStructureType`, `FilePlace`, `FileRemovalConfirmation`, `RemoveOption`, `TypeGroup`, `Host`, `FolderPath`
+> Açıklaması yazılmayan alanlar: `ActionClassId`, `ArchivePath`, `DocuStructureType`, `FileRemovalConfirmation`, `RemoveOption`, `Host`, `FolderPath`
 
 **Birincil anahtar:** `RecId`
 
@@ -719,8 +764,10 @@ Belge türleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `FilePlace` | int |  | Dosyanın yeri |
 | `Name` | nvarchar |  | Ad |
 | `Parameters` | varbinary |  | Parametreler |
+| `TypeGroup` | int |  | Ek türü grubu |
 | `TypeId` | nvarchar |  | Tür kodu |
 | `Site` | nvarchar |  | Site |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |

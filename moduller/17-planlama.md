@@ -5,12 +5,12 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`ReqPlanVersion`](#reqplanversion) | Plan sürümleri | 3 |
-| [`ReqPlan`](#reqplan) | Ana planlar | 5 |
+| [`ReqPlan`](#reqplan) | Ana planlar | 6 |
 | [`ReqPO`](#reqpo) | Planlı siparişler | 43 |
 | [`ReqTrans`](#reqtrans) | İhtiyaç ve karşılama hareketleri | 57 |
 | [`ReqTransCov`](#reqtranscov) | İhtiyaç ile karşılamanın eşleşmesi | 7 |
 | [`ReqGroup`](#reqgroup) | Karşılama grupları | 16 |
-| [`ReqItemTable`](#reqitemtable) | Stokun karşılama ayarları | 21 |
+| [`ReqItemTable`](#reqitemtable) | Stokun karşılama ayarları | 26 |
 | [`ReqItemJournalTable`](#reqitemjournaltable) | Emniyet stoku günlüğü başlığı | 17 |
 | [`ReqItemJournalTrans`](#reqitemjournaltrans) | Emniyet stoku günlüğü satırları | 9 |
 | [`ReqSafetyKey`](#reqsafetykey) | Emniyet stoku anahtarları | 4 |
@@ -49,7 +49,7 @@ Ana planlar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ForecastReduceType`, `MCRReqPlanIdContinuity`, `PlanType`, `UseForecastDemand`, `UseForecastSupply`, `MPSPlanFilter`, `MPSPlanFilterSerialized`
+> Açıklaması yazılmayan alanlar: `ForecastReduceType`, `MCRReqPlanIdContinuity`, `UseForecastDemand`, `UseForecastSupply`, `MPSPlanFilter`, `MPSPlanFilterSerialized`
 
 **Birincil anahtar:** `RecId`
 
@@ -59,6 +59,7 @@ Ana planlar
 |---|---|---|---|
 | `ForecastModelId` | nvarchar |  | Tahmin modeli |
 | `Name` | nvarchar |  | Ad |
+| `PlanType` | int |  | Plan türü |
 | `ReqPlanId` | nvarchar |  | Ana plan |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -293,7 +294,7 @@ Stokun karşılama ayarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProduction`, `LeadTimeProductionActive`, `LeadTimePurchase`, `LeadTimePurchaseActive`, `LeadTimeTransfer`, `LeadTimeTransferActive`, `MaxInventOnhand`, `MaxSafetyKeyId`, `MinInventOnhand`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
+> Açıklaması yazılmayan alanlar: `MinSafetyKeyId`, `CalendarDaysProduction`, `CalendarDaysPurchase`, `CalendarDaysTransfer`, `CovFieldsActive`, `ItemCovFieldsActive`, `LeadTimeProductionActive`, `LeadTimePurchaseActive`, `LeadTimeTransferActive`, `MaxSafetyKeyId`, `MinSafetyPeriod`, `MinSatisfy`, `PmfPlanPriorityDateChanged`, `PmfPlanPriorityDefault`, `ReqPOTypeActive`, `TimeFenceFieldsActive`, `OnHandActive`
 
 **Birincil anahtar:** `RecId`
 
@@ -310,9 +311,14 @@ Stokun karşılama ayarları
 | `ExplosionTimeFence` | int |  | Açılım süre sınırı |
 | `InventLocationIdReqMain` | nvarchar |  | Ana ikmal deposu |
 | `ItemId` | nvarchar |  | Stok kodu |
+| `LeadTimeProduction` | int |  | Üretim temin süresi |
+| `LeadTimePurchase` | int |  | Satınalma temin süresi |
+| `LeadTimeTransfer` | int |  | Transfer süresi |
 | `LockingTimeFence` | int |  | Dondurma süresi |
+| `MaxInventOnhand` | numeric |  | En çok stok |
 | `MaxNegativeDays` | int |  | En fazla eksi gün |
 | `MaxPositiveDays` | int |  | En fazla artı gün |
+| `MinInventOnhand` | numeric |  | En az stok |
 | `PmfPlanningItemId` | nvarchar |  | Planlama stoku |
 | `PmfPlanPriorityCurrent` | int |  | Geçerli plan önceliği |
 | `ReqGroupId` | nvarchar |  | Karşılama grubu |

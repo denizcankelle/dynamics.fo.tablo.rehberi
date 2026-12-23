@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventItemGroup tablosu: Stok grupları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventItemGroup tablosu: Stok grupları. 12 alanın Türkçe açıklaması ve tipi: ItemGroupId, LoadTemplateId, Name, RevRecDefaultRevenueRecognitionSchedule, RevRecExcludeFromCarveOut, RevRecMedianPrice.">
+<meta name="description" content="Dynamics 365 InventItemGroup tablosu: Stok grupları. 14 alanın Türkçe açıklaması ve tipi: TaxItemGroupIdSales, ItemGroupId, LoadTemplateId, Name, TaxItemGroupIdPurch, RevRecDefaultRevenueRecognitionSchedule.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventItemGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventItemGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventItemGroup.html">
@@ -18,13 +18,15 @@
 <h1><code>InventItemGroup</code> tablosu</h1>
 <p>Stok grupları. Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>TaxItemGroupIdSales</code>, <code>StandardItemAllocateId</code>, <code>TaxItemGroupIdPurch</code>, <code>RetailSAFTStandardVATCode</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>StandardItemAllocateId</code>, <code>RetailSAFTStandardVATCode</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TaxItemGroupIdSales</code></td><td>Satış stok vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>ItemGroupId</code></td><td>Stok grubu</td><td>nvarchar</td></tr>
 <tr><td><code>LoadTemplateId</code></td><td>Yük şablonu</td><td>nvarchar</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>TaxItemGroupIdPurch</code></td><td>Satınalma stok vergi grubu</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecDefaultRevenueRecognitionSchedule</code></td><td>Varsayılan gelir tanıma planı</td><td>nvarchar</td></tr>
 <tr><td><code>RevRecExcludeFromCarveOut</code></td><td>Gelir dağıtımından hariç</td><td>int</td></tr>
 <tr><td><code>RevRecMedianPrice</code></td><td>Medyan fiyat</td><td>int</td></tr>

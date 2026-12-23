@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventQualityOrderTable table: Quality order header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventQualityOrderTable: Quality order header. Descriptions and types of its 28 fields: AcceptableQualityLevel, AccountRelation, DefaultDimension, FailedInventStatusId, InventDimId, InventRefId.">
+<meta name="description" content="Dynamics 365 table InventQualityOrderTable: Quality order header. Descriptions and types of its 32 fields: AcceptableQualityLevel, AccountRelation, DefaultDimension, FailedInventStatusId, InventDimId, InventRefId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventQualityOrderTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventQualityOrderTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventQualityOrderTable.html">
@@ -18,7 +18,7 @@
 <h1><code>InventQualityOrderTable</code> table</h1>
 <p>Quality order header. Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BlockingQty</code>, <code>CompleteBlocking</code>, <code>OrderStatus</code>, <code>PdsCWBlockingQty</code>, <code>ReferenceType</code>, <code>RouteOprId</code>, <code>ValidatedByWorker</code>, <code>ValidatedDateTime</code></p>
+<p class="not">Fields without a description: <code>BlockingQty</code>, <code>CompleteBlocking</code>, <code>PdsCWBlockingQty</code>, <code>RouteOprId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -34,6 +34,7 @@
 <tr><td><code>ItemName</code></td><td>Item name</td><td>nvarchar</td></tr>
 <tr><td><code>ItemSamplingId</code></td><td>Item sampling ID</td><td>nvarchar</td></tr>
 <tr><td><code>OprNum</code></td><td>Operation number</td><td>int</td></tr>
+<tr><td><code>OrderStatus</code></td><td>Quality order status</td><td>int</td></tr>
 <tr><td><code>PassedInventStatusId</code></td><td>Passed inventory status ID</td><td>nvarchar</td></tr>
 <tr><td><code>PdsCWQty</code></td><td>Catch weight quantity</td><td>numeric</td></tr>
 <tr><td><code>PdsFailedQualityDispositionCode</code></td><td>Failed quality disposition code</td><td>nvarchar</td></tr>
@@ -43,10 +44,13 @@
 <tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
 <tr><td><code>QualityOrderId</code></td><td>Quality order ID</td><td>nvarchar</td></tr>
 <tr><td><code>QuarantineOnFailure</code></td><td>Quarantine on failure</td><td>int</td></tr>
+<tr><td><code>ReferenceType</code></td><td>Type of source document</td><td>int</td></tr>
 <tr><td><code>RouteId</code></td><td>Route ID</td><td>nvarchar</td></tr>
 <tr><td><code>TestDestructive</code></td><td>Test destructive</td><td>int</td></tr>
 <tr><td><code>TestGroupId</code></td><td>Test group ID</td><td>nvarchar</td></tr>
 <tr><td><code>UpdateInventStatus</code></td><td>Update inventory status</td><td>int</td></tr>
+<tr><td><code>ValidatedByWorker</code></td><td>Validated by</td><td>bigint</td></tr>
+<tr><td><code>ValidatedDateTime</code></td><td>Validated date and time</td><td>datetime</td></tr>
 <tr><td><code>WrkCtrId</code></td><td>Resource ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

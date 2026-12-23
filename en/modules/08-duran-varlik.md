@@ -138,7 +138,7 @@ Books and depreciation data of an asset
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AcquisitionMethod`, `AcquisitionPrice`, `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `DisposalDate`, `LastDepreciationDate`, `LastDepreciationDateExtraOrd`, `LifeTimeRest`, `MaxPercentRB`, `RBSLFactor`, `ReplacementDate`, `ReserveTypeId`, `RevaluationGroupId`, `SaleValue`, `ScrapValue`, `UsedFromDate`, `VendInvoiceId`, `AcquisitionPriceReportingCurrency`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
+> Fields without a description: `AssetFairValue`, `ConsumptionFactorId`, `ConsumptionQtyEstimated`, `ConsumptionUnitId`, `DepreciationAmountUnit`, `LastDepreciationDateExtraOrd`, `MaxPercentRB`, `RBSLFactor`, `ReserveTypeId`, `ScrapValueReportingCurrency`, `DepreciationAmountUnitReportingCurrency`
 
 **Primary key:** `RecId`
 
@@ -147,6 +147,8 @@ Books and depreciation data of an asset
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AcquisitionDate` | datetime |  | Acquisition date |
+| `AcquisitionMethod` | nvarchar |  | Acquisition method |
+| `AcquisitionPrice` | numeric |  | Acquisition price |
 | `AssetGroup` | nvarchar |  | Asset group |
 | `AssetId` | nvarchar |  | Asset ID |
 | `BookId` | nvarchar |  | Book ID |
@@ -157,22 +159,32 @@ Books and depreciation data of an asset
 | `Depreciation` | int |  | Depreciation |
 | `DepreciationConvention` | int |  | Depreciation convention |
 | `DepreciationStartDate` | datetime |  | Depreciation start date |
+| `DisposalDate` | datetime |  | Disposal date |
 | `ExceedingNetBookValue` | int |  | Exceeding net book value |
 | `IsDisposalSameYear` | int |  | Is disposal same year? |
 | `IsTrueUpDepreciation` | int |  | Is true up depreciation? |
+| `LastDepreciationDate` | datetime |  | Last depreciation date |
 | `LifeTime` | int |  | Life time |
+| `LifeTimeRest` | numeric |  | Remaining lifetime (periods) |
 | `NegativeNetBookValue` | int |  | Negative net book value |
 | `PostingProfile` | nvarchar |  | Posting profile |
 | `PurchId` | nvarchar |  | Purchase ID |
+| `ReplacementDate` | datetime |  | Replacement date |
+| `RevaluationGroupId` | nvarchar |  | Revaluation group ID |
+| `SaleValue` | numeric |  | Sale value |
+| `ScrapValue` | numeric |  | Scrap value |
 | `ServiceLife` | numeric |  | Service life |
 | `SortingId` | nvarchar |  | Sorting ID |
 | `SortingId2` | nvarchar |  | Sorting ID 2 |
 | `SortingId3` | nvarchar |  | Sorting ID 3 |
 | `Status` | int |  | Status |
+| `UsedFromDate` | datetime |  | Used from date |
 | `VendAccount` | nvarchar |  | Vendor account |
+| `VendInvoiceId` | nvarchar |  | Vendor invoice number |
 | `DepreciationProfile` | nvarchar |  | Depreciation profile |
 | `DepreciationAltProfile` | nvarchar |  | Depreciation alt profile |
 | `DepreciationExtProfile` | nvarchar |  | Depreciation ext profile |
+| `AcquisitionPriceReportingCurrency` | numeric |  | Acquisition price (reporting currency) |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

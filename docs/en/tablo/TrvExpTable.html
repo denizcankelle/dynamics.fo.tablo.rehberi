@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TrvExpTable table: Expense report header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table TrvExpTable: Expense report header. Descriptions and types of its 18 fields: ApprovalStatus, CreatingWorker, CustAccount, DefaultDimension, Destination, ExpNumber.">
+<meta name="description" content="Dynamics 365 table TrvExpTable: Expense report header. Descriptions and types of its 20 fields: ApprovalStatus, CreatingWorker, CustAccount, DefaultDimension, Destination, ExpNumber.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TrvExpTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TrvExpTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TrvExpTable.html">
@@ -18,7 +18,7 @@
 <h1><code>TrvExpTable</code> table</h1>
 <p>Expense report header. Part of the Human Resources and Expenses module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AntiCorruptionApproverFlag</code>, <code>AntiCorruptionSubmitterFlag</code>, <code>FinalApprover</code>, <code>PaymentVoucher</code>, <code>PreApprovalNumber</code>, <code>Txt1</code>, <code>Txt2</code></p>
+<p class="not">Fields without a description: <code>AntiCorruptionApproverFlag</code>, <code>AntiCorruptionSubmitterFlag</code>, <code>PaymentVoucher</code>, <code>Txt1</code>, <code>Txt2</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,10 +28,12 @@
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>Destination</code></td><td>Destination</td><td>nvarchar</td></tr>
 <tr><td><code>ExpNumber</code></td><td>Expense number</td><td>nvarchar</td></tr>
+<tr><td><code>FinalApprover</code></td><td>Final approver</td><td>bigint</td></tr>
 <tr><td><code>LegalEntity</code></td><td>Legal entity</td><td>bigint</td></tr>
 <tr><td><code>InterCompanyLE</code></td><td>Intercompany LE</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
 <tr><td><code>PaymentDate</code></td><td>Payment date</td><td>datetime</td></tr>
+<tr><td><code>PreApprovalNumber</code></td><td>Pre approval number</td><td>nvarchar</td></tr>
 <tr><td><code>PostedDate</code></td><td>Posted date</td><td>datetime</td></tr>
 <tr><td><code>ReferenceDataAreaId</code></td><td>Reference data area ID</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Source document header</td><td>bigint</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSLoadLine table: Load lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WHSLoadLine: Load lines. Descriptions and types of its 18 fields: Invalid, InventDimId, InventQty, InventTransId, InventTransType, ItemId.">
+<meta name="description" content="Dynamics 365 table WHSLoadLine: Load lines. Descriptions and types of its 19 fields: Invalid, InventDimId, InventQty, InventTransId, InventTransType, ItemId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLoadLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLoadLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLoadLine.html">
@@ -18,7 +18,7 @@
 <h1><code>WHSLoadLine</code> table</h1>
 <p>Load lines. Part of the Warehouse Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>LoadClosedUTCDateTime</code>, <code>LoadInProcessUTCDateTime</code>, <code>LoadOpenUTCDateTime</code>, <code>LoadReadyToShipUTCDateTime</code>, <code>PackingQty</code>, <code>ParentInventTransType</code>, <code>ParentOrderNum</code>, <code>PickedQty</code>, <code>QtyLeftToStructure</code>, <code>ReleaseToWarehouseId</code>, <code>TransportRequest</code>, <code>PickedWeight</code>, <code>CrossDockEvaluatedQuantity</code>, <code>CrossDockQuantity</code>, <code>CrossDockReservedPhysical</code></p>
+<p class="not">Fields without a description: <code>LoadClosedUTCDateTime</code>, <code>LoadInProcessUTCDateTime</code>, <code>LoadOpenUTCDateTime</code>, <code>LoadReadyToShipUTCDateTime</code>, <code>PackingQty</code>, <code>ParentInventTransType</code>, <code>ParentOrderNum</code>, <code>QtyLeftToStructure</code>, <code>ReleaseToWarehouseId</code>, <code>TransportRequest</code>, <code>PickedWeight</code>, <code>CrossDockEvaluatedQuantity</code>, <code>CrossDockQuantity</code>, <code>CrossDockReservedPhysical</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -32,6 +32,7 @@
 <tr><td><code>LoadId</code></td><td>Load ID</td><td>nvarchar</td></tr>
 <tr><td><code>OrderNum</code></td><td>Order number</td><td>nvarchar</td></tr>
 <tr><td><code>OverDeliveryPct</code></td><td>Over delivery percent</td><td>numeric</td></tr>
+<tr><td><code>PickedQty</code></td><td>Picked</td><td>numeric</td></tr>
 <tr><td><code>Qty</code></td><td>Quantity</td><td>numeric</td></tr>
 <tr><td><code>ShipmentId</code></td><td>Shipment ID</td><td>nvarchar</td></tr>
 <tr><td><code>UnderDeliveryPct</code></td><td>Under delivery percent</td><td>numeric</td></tr>

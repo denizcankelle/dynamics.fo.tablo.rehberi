@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DocuRef table: Attachments and notes on records | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DocuRef: Attachments and notes on records. Descriptions and types of its 10 fields: InterCompanySkipUpdate, Name, Notes, Party, RefRecId, RefTableId.">
+<meta name="description" content="Dynamics 365 table DocuRef: Attachments and notes on records. Descriptions and types of its 13 fields: RefCompanyId, Author, InterCompanySkipUpdate, Name, Notes, Party.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DocuRef.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuRef.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DocuRef.html">
@@ -18,16 +18,19 @@
 <h1><code>DocuRef</code> table</h1>
 <p>Attachments and notes on records. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>RefCompanyId</code>, <code>ActualCompanyId</code>, <code>Author</code>, <code>Restriction</code>, <code>ValueRecId</code>, <code>DocumentId</code>, <code>DefaultAttachment</code>, <code>IsJustification</code>, <code>smmEMailEntryID</code>, <code>smmEMailStoreID</code>, <code>smmTable</code>, <code>EncyclopediaItemId</code>, <code>EngChgEngineeringDocumentRecId</code></p>
+<p class="not">Fields without a description: <code>ActualCompanyId</code>, <code>ValueRecId</code>, <code>DocumentId</code>, <code>DefaultAttachment</code>, <code>IsJustification</code>, <code>smmEMailEntryID</code>, <code>smmEMailStoreID</code>, <code>smmTable</code>, <code>EncyclopediaItemId</code>, <code>EngChgEngineeringDocumentRecId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RefCompanyId</code></td><td>Company of the linked record</td><td>nvarchar</td></tr>
+<tr><td><code>Author</code></td><td>Author</td><td>bigint</td></tr>
 <tr><td><code>InterCompanySkipUpdate</code></td><td>Intercompany skip update</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
 <tr><td><code>Notes</code></td><td>Notes</td><td>nvarchar</td></tr>
 <tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
 <tr><td><code>RefRecId</code></td><td>Record reference</td><td>bigint</td></tr>
 <tr><td><code>RefTableId</code></td><td>Reference table ID</td><td>int</td></tr>
+<tr><td><code>Restriction</code></td><td>Restriction (internal, external)</td><td>int</td></tr>
 <tr><td><code>TypeId</code></td><td>Type ID</td><td>nvarchar</td></tr>
 <tr><td><code>ContactPersonId</code></td><td>Contact person ID</td><td>nvarchar</td></tr>
 <tr><td><code>EngChgEngineeringReferenceId</code></td><td>Eng chg engineering reference ID</td><td>nvarchar</td></tr>

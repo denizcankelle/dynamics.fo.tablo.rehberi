@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EcoResProduct table: Product master (shared by all companies) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table EcoResProduct: Product master (shared by all companies). Descriptions and types of its 3 fields: InstanceRelationType, ProductType, RecId.">
+<meta name="description" content="Dynamics 365 table EcoResProduct: Product master (shared by all companies). Descriptions and types of its 6 fields: DisplayProductNumber, InstanceRelationType, ProductType, SearchName, ServiceType, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/EcoResProduct.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/EcoResProduct.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/EcoResProduct.html">
@@ -18,12 +18,15 @@
 <h1><code>EcoResProduct</code> table</h1>
 <p>Product master (shared by all companies). Part of the Product Information module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>DisplayProductNumber</code>, <code>PdsCWProduct</code>, <code>SearchName</code>, <code>ServiceType</code>, <code>EngChgProductOwnerId</code>, <code>EngChgProductType</code></p>
+<p class="not">Fields without a description: <code>PdsCWProduct</code>, <code>EngChgProductOwnerId</code>, <code>EngChgProductType</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DisplayProductNumber</code></td><td>Product number</td><td>nvarchar</td></tr>
 <tr><td><code>InstanceRelationType</code></td><td>Table number of the actual (derived) record</td><td>bigint</td></tr>
 <tr><td><code>ProductType</code></td><td>Product type</td><td>int</td></tr>
+<tr><td><code>SearchName</code></td><td>Name alias</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceType</code></td><td>Service type</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>

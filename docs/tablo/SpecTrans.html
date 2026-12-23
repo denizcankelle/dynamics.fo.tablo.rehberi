@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SpecTrans tablosu: Kapatılmak üzere işaretlenen kalemler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SpecTrans tablosu: Kapatılmak üzere işaretlenen kalemler. 8 alanın Türkçe açıklaması ve tipi: Code, ErrorCodePayment, Payment, PaymentStatus, RefCompany, RefRecId.">
+<meta name="description" content="Dynamics 365 SpecTrans tablosu: Kapatılmak üzere işaretlenen kalemler. 11 alanın Türkçe açıklaması ve tipi: Balance01, Code, ErrorCodePayment, Payment, PaymentStatus, RefCompany.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SpecTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SpecTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SpecTrans.html">
@@ -18,10 +18,11 @@
 <h1><code>SpecTrans</code> tablosu</h1>
 <p>Kapatılmak üzere işaretlenen kalemler. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>Balance01</code>, <code>CashDiscToTake</code>, <code>CrossRate</code>, <code>FullSettlement</code>, <code>SelectedDateUsedToCalcCashDisc</code>, <code>SpecCompany</code>, <code>SpecRecId</code>, <code>SpecTableId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CashDiscToTake</code>, <code>CrossRate</code>, <code>FullSettlement</code>, <code>SelectedDateUsedToCalcCashDisc</code>, <code>SpecCompany</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Balance01</code></td><td>Kapatılacak tutar</td><td>numeric</td></tr>
 <tr><td><code>Code</code></td><td>Kod</td><td>nvarchar</td></tr>
 <tr><td><code>ErrorCodePayment</code></td><td>Ödeme hata kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Payment</code></td><td>Ödeme koşulu</td><td>int</td></tr>
@@ -29,6 +30,8 @@
 <tr><td><code>RefCompany</code></td><td>Referans şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>RefRecId</code></td><td>Referans kaydın RecId değeri</td><td>bigint</td></tr>
 <tr><td><code>RefTableId</code></td><td>Referans tablonun numarası</td><td>int</td></tr>
+<tr><td><code>SpecRecId</code></td><td>Seçilen hareketin kaydı</td><td>bigint</td></tr>
+<tr><td><code>SpecTableId</code></td><td>Seçilen hareketin tablosu</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/05-satici.md#spectrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

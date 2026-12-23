@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankChequePaymTrans table: Transactions paid by a check | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankChequePaymTrans: Transactions paid by a check. Descriptions and types of its 14 fields: AccountId, ChequeNum, CurrencyCode, InvoiceDate, InvoiceId, RecipientAccountNum.">
+<meta name="description" content="Dynamics 365 table BankChequePaymTrans: Transactions paid by a check. Descriptions and types of its 16 fields: AccountId, ChequeNum, CurrencyCode, InvoiceAmountCur, InvoiceDate, InvoiceId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankChequePaymTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankChequePaymTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankChequePaymTrans.html">
@@ -18,15 +18,17 @@
 <h1><code>BankChequePaymTrans</code> table</h1>
 <p>Transactions paid by a check. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CashDiscAmountCur</code>, <code>InvoiceAccountNum</code>, <code>InvoiceAmountCur</code>, <code>InvoiceCompany</code>, <code>InvoiceTransDate</code>, <code>InvoiceVoucher</code>, <code>PaymentAmountCur</code></p>
+<p class="not">Fields without a description: <code>CashDiscAmountCur</code>, <code>InvoiceAccountNum</code>, <code>InvoiceCompany</code>, <code>InvoiceTransDate</code>, <code>InvoiceVoucher</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountId</code></td><td>Account ID</td><td>nvarchar</td></tr>
 <tr><td><code>ChequeNum</code></td><td>Cheque number</td><td>nvarchar</td></tr>
 <tr><td><code>CurrencyCode</code></td><td>Currency code</td><td>nvarchar</td></tr>
+<tr><td><code>InvoiceAmountCur</code></td><td>Invoice amount (transaction currency)</td><td>numeric</td></tr>
 <tr><td><code>InvoiceDate</code></td><td>Invoice date</td><td>datetime</td></tr>
 <tr><td><code>InvoiceId</code></td><td>Invoice ID</td><td>nvarchar</td></tr>
+<tr><td><code>PaymentAmountCur</code></td><td>Payment amount (transaction currency)</td><td>numeric</td></tr>
 <tr><td><code>RecipientAccountNum</code></td><td>Recipient account number</td><td>nvarchar</td></tr>
 <tr><td><code>RecipientCompany</code></td><td>Recipient company</td><td>nvarchar</td></tr>
 <tr><td><code>RecipientType</code></td><td>Recipient type</td><td>int</td></tr>

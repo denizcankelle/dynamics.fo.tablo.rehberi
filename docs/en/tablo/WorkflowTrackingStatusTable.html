@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WorkflowTrackingStatusTable table: Workflow statuses | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table WorkflowTrackingStatusTable: Workflow statuses. Descriptions and types of its 8 fields: CorrelationId, DocumentType, Originator, Owner, ParentCorrelationId, RootCorrelationId.">
+<meta name="description" content="Dynamics 365 table WorkflowTrackingStatusTable: Workflow statuses. Descriptions and types of its 14 fields: ConfigurationName, ContextCompanyId, ContextRecId, ContextTableId, CorrelationId, DocumentType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WorkflowTrackingStatusTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WorkflowTrackingStatusTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WorkflowTrackingStatusTable.html">
@@ -18,10 +18,14 @@
 <h1><code>WorkflowTrackingStatusTable</code> table</h1>
 <p>Workflow statuses. Part of the System, Security and Workflow module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>InstanceNumber</code>, <code>ConfigurationName</code>, <code>ConfigurationNumber</code>, <code>ConfigurationVersionId</code>, <code>ContextCompanyId</code>, <code>ContextRecId</code>, <code>ContextTableId</code>, <code>Document</code>, <code>TrackingStatus</code>, <code>WorkflowType</code>, <code>WorkflowVersionTable</code></p>
+<p class="not">Fields without a description: <code>InstanceNumber</code>, <code>ConfigurationNumber</code>, <code>ConfigurationVersionId</code>, <code>Document</code>, <code>WorkflowVersionTable</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ConfigurationName</code></td><td>Workflow configuration</td><td>nvarchar</td></tr>
+<tr><td><code>ContextCompanyId</code></td><td>Company of the record in the workflow</td><td>nvarchar</td></tr>
+<tr><td><code>ContextRecId</code></td><td>Record in the workflow</td><td>bigint</td></tr>
+<tr><td><code>ContextTableId</code></td><td>Table of the record in the workflow</td><td>int</td></tr>
 <tr><td><code>CorrelationId</code></td><td>Correlation ID</td><td>uniqueidentifier</td></tr>
 <tr><td><code>DocumentType</code></td><td>Document type</td><td>nvarchar</td></tr>
 <tr><td><code>Originator</code></td><td>Originator</td><td>nvarchar</td></tr>
@@ -29,6 +33,8 @@
 <tr><td><code>ParentCorrelationId</code></td><td>Parent correlation ID</td><td>uniqueidentifier</td></tr>
 <tr><td><code>RootCorrelationId</code></td><td>Root correlation ID</td><td>uniqueidentifier</td></tr>
 <tr><td><code>SubWorkflowId</code></td><td>Sub workflow ID</td><td>uniqueidentifier</td></tr>
+<tr><td><code>TrackingStatus</code></td><td>Workflow state</td><td>int</td></tr>
+<tr><td><code>WorkflowType</code></td><td>Workflow type</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/23-sistem.md#workflowtrackingstatustable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

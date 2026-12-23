@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustGroup table: Customer groups | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustGroup: Customer groups. Descriptions and types of its 9 fields: ClearingPeriod, CustGroup, DefaultDimension, Name, PaymTermId, TaxGroupId.">
+<meta name="description" content="Dynamics 365 table CustGroup: Customer groups. Descriptions and types of its 11 fields: ClearingPeriod, CustGroup, DefaultDimension, Name, PaymTermId, PriceIncludeSalesTax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustGroup.html">
@@ -18,7 +18,7 @@
 <h1><code>CustGroup</code> table</h1>
 <p>Customer groups. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankCustPaymIdTable</code>, <code>PriceIncludeSalesTax</code>, <code>CustAccountNumSeq</code></p>
+<p class="not">Fields without a description: <code>BankCustPaymIdTable</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,8 +27,10 @@
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Payment term ID</td><td>nvarchar</td></tr>
+<tr><td><code>PriceIncludeSalesTax</code></td><td>Do prices include sales tax?</td><td>int</td></tr>
 <tr><td><code>TaxGroupId</code></td><td>Tax group ID</td><td>nvarchar</td></tr>
 <tr><td><code>CustWriteOffRefRecId</code></td><td>Customer write off record reference</td><td>bigint</td></tr>
+<tr><td><code>CustAccountNumSeq</code></td><td>Customer number sequence</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

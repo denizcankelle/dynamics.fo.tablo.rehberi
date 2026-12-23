@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EcoResProduct tablosu: Ürün ana kaydı (bütün şirketlerde ortak) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 EcoResProduct tablosu: Ürün ana kaydı (bütün şirketlerde ortak). 3 alanın Türkçe açıklaması ve tipi: InstanceRelationType, ProductType, RecId.">
+<meta name="description" content="Dynamics 365 EcoResProduct tablosu: Ürün ana kaydı (bütün şirketlerde ortak). 6 alanın Türkçe açıklaması ve tipi: DisplayProductNumber, InstanceRelationType, ProductType, SearchName, ServiceType, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/EcoResProduct.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/EcoResProduct.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/EcoResProduct.html">
@@ -18,12 +18,15 @@
 <h1><code>EcoResProduct</code> tablosu</h1>
 <p>Ürün ana kaydı (bütün şirketlerde ortak). Dynamics 365 veritabanında, Ürün Bilgisi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>DisplayProductNumber</code>, <code>PdsCWProduct</code>, <code>SearchName</code>, <code>ServiceType</code>, <code>EngChgProductOwnerId</code>, <code>EngChgProductType</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>PdsCWProduct</code>, <code>EngChgProductOwnerId</code>, <code>EngChgProductType</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DisplayProductNumber</code></td><td>Ürün numarası</td><td>nvarchar</td></tr>
 <tr><td><code>InstanceRelationType</code></td><td>Kaydın gerçek (alt) tablo numarası</td><td>bigint</td></tr>
 <tr><td><code>ProductType</code></td><td>Ürün türü</td><td>int</td></tr>
+<tr><td><code>SearchName</code></td><td>Arama adı</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceType</code></td><td>Hizmet türü</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>smmLeadTable tablosu: Aday müşteriler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 smmLeadTable tablosu: Aday müşteriler. 18 alanın Türkçe açıklaması ve tipi: ClosedByWorker, DaysToClose, OpenedByWorker, OwnerWorker, Party, Priority.">
+<meta name="description" content="Dynamics 365 smmLeadTable tablosu: Aday müşteriler. 23 alanın Türkçe açıklaması ve tipi: ClosedByWorker, DateClose, DateOpen, DaysToClose, LeadDescription, LeadId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmLeadTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmLeadTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmLeadTable.html">
@@ -18,17 +18,21 @@
 <h1><code>smmLeadTable</code> tablosu</h1>
 <p>Aday müşteriler. Dynamics 365 veritabanında, Satış ve Pazarlama (CRM) modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>DateClose</code>, <code>DateOpen</code>, <code>LeadDescription</code>, <code>LeadId</code>, <code>Rating</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>ClosedByWorker</code></td><td>Kapatan çalışan</td><td>bigint</td></tr>
+<tr><td><code>DateClose</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>DateOpen</code></td><td>Açılış tarihi</td><td>datetime</td></tr>
 <tr><td><code>DaysToClose</code></td><td>Kapanmasına kalan gün</td><td>int</td></tr>
+<tr><td><code>LeadDescription</code></td><td>Aday müşteri açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>LeadId</code></td><td>Aday müşteri numarası</td><td>nvarchar</td></tr>
 <tr><td><code>OpenedByWorker</code></td><td>Açan çalışan</td><td>bigint</td></tr>
 <tr><td><code>OwnerWorker</code></td><td>Sorumlu çalışan</td><td>bigint</td></tr>
 <tr><td><code>Party</code></td><td>Taraf (kişi veya kuruluş kaydı)</td><td>bigint</td></tr>
 <tr><td><code>Priority</code></td><td>Öncelik</td><td>nvarchar</td></tr>
 <tr><td><code>ProcessName</code></td><td>Süreç adı</td><td>nvarchar</td></tr>
+<tr><td><code>Rating</code></td><td>Derecelendirme</td><td>nvarchar</td></tr>
 <tr><td><code>ReasonId</code></td><td>Neden kodu</td><td>nvarchar</td></tr>
 <tr><td><code>SalesUnitId</code></td><td>Satış birimi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDescription</code></td><td>Kaynak açıklaması</td><td>nvarchar</td></tr>

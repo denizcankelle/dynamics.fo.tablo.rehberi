@@ -2,7 +2,7 @@
 
 # Dynamics 365 Finance & Operations Tablo Rehberi
 
-Microsoft Dynamics 365 Finance ve Supply Chain Management (eski adıyla Dynamics AX, Axapta) için modüllere ayrılmış Türkçe başvuru kaynağı. 675 tablo ve 10.630 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
+Microsoft Dynamics 365 Finance ve Supply Chain Management (eski adıyla Dynamics AX, Axapta) için modüllere ayrılmış Türkçe başvuru kaynağı. 675 tablo ve 11.027 alan; tipleri, açıklamaları, kodları ve ilişkileriyle burada.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Microsoft'un resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve eklentilere göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 

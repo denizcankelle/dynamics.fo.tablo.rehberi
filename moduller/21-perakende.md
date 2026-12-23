@@ -4,18 +4,18 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`RetailTransactionTable`](#retailtransactiontable) | Mağaza satış işlemi başlığı | 54 |
-| [`RetailTransactionSalesTrans`](#retailtransactionsalestrans) | Mağaza satış işleminin ürün satırları | 61 |
-| [`RetailTransactionPaymentTrans`](#retailtransactionpaymenttrans) | Mağaza satış işleminin ödemeleri | 30 |
+| [`RetailTransactionTable`](#retailtransactiontable) | Mağaza satış işlemi başlığı | 61 |
+| [`RetailTransactionSalesTrans`](#retailtransactionsalestrans) | Mağaza satış işleminin ürün satırları | 66 |
+| [`RetailTransactionPaymentTrans`](#retailtransactionpaymenttrans) | Mağaza satış işleminin ödemeleri | 32 |
 | [`RetailTransactionDiscountTrans`](#retailtransactiondiscounttrans) | Mağaza satış işleminin iskontoları | 12 |
 | [`RetailTransactionTaxTrans`](#retailtransactiontaxtrans) | Mağaza satış işleminin vergileri | 11 |
 | [`RetailTransactionIncomeExpenseTrans`](#retailtransactionincomeexpensetrans) | Mağaza gelir ve gider işlemleri | 21 |
 | [`RetailTransactionTenderDeclarationTrans`](#retailtransactiontenderdeclarationtrans) | Kasa sayım beyanları | 26 |
-| [`RetailTransactionBankedTenderTrans`](#retailtransactionbankedtendertrans) | Bankaya yatırılan tutarlar | 27 |
+| [`RetailTransactionBankedTenderTrans`](#retailtransactionbankedtendertrans) | Bankaya yatırılan tutarlar | 28 |
 | [`RetailTransactionLoyaltyRewardPointTrans`](#retailtransactionloyaltyrewardpointtrans) | İşlemde kazanılan veya kullanılan puanlar | 20 |
 | [`RetailStatementTable`](#retailstatementtable) | Mağaza hesap özeti (ekstre) | 28 |
 | [`RetailStatementTrans`](#retailstatementtrans) | Mağaza hesap özetinin satırları | 13 |
-| [`RetailStoreTable`](#retailstoretable) | Mağazalar | 13 |
+| [`RetailStoreTable`](#retailstoretable) | Mağazalar | 17 |
 | [`RetailChannelTable`](#retailchanneltable) | Satış kanalları | 9 |
 | [`RetailTerminalTable`](#retailterminaltable) | Kasalar (POS terminalleri) | 8 |
 | [`RetailStaffTable`](#retailstafftable) | Mağaza çalışanları | 5 |
@@ -43,7 +43,7 @@ Mağaza satış işlemi başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `amountToAccount`, `BatchTerminalId`, `ChannelReferenceId`, `CreatedOffline`, `createdOnPosTerminal`, `entryStatus`, `FiscalDocumentId`, `FiscalSerialId`, `grossAmount`, `includedInStatistics`, `incomeExpenseAmount`, `infocodeDiscGroup`, `InvoiceComment`, `itemsPosted`, `numberOfInvoices`, `numberOfItemLines`, `numberOfItems`, `numberOfPaymentLines`, `paymentAmount`, `postAsShipment`, `receiptEmail`, `receiptEmailSent`, `refundReceiptId`, `replicated`, `replicationCounterFromOrigin`, `retrievedFromReceiptId`, `roundedAmount`, `saleIsReturnSale`, `salesInvoiceAmount`, `salesOrderAmount`, `salesPaymentDifference`, `sellToContactId`, `SkipAggregation`, `timeWhenTotalPressed`, `timeWhenTransClosed`, `toAccount`, `TotalManualDiscountAmount`, `TotalManualDiscountPercentage`, `transCode`, `wrongShift`, `CustAccountAsync`, `FTCExempt`, `OutOfBalanceReleaseType`, `PaymOutOfBalanceType`, `InstallmentBillingPrompt`, `AllocationPriority`, `TaxCalculationType`, `ValidationStatus`, `ValidationDateTime`, `IsTaxIncludedInPrice`, `SuspendedTransactionId`, `GiftCardActiveFrom`, `GiftCardExpireDate`, `GiftCardIssueAmount`, `GiftCardHistoryDetails`, `GiftCardIdMasked`, `RetailTransactionAggregationFieldList`, `TransactionOrderType`, `BeginDateTime`, `DefaultDimensionStamped`, `IsTaxExemptedForPriceInclusive`
+> Açıklaması yazılmayan alanlar: `amountToAccount`, `BatchTerminalId`, `ChannelReferenceId`, `CreatedOffline`, `createdOnPosTerminal`, `FiscalDocumentId`, `FiscalSerialId`, `includedInStatistics`, `incomeExpenseAmount`, `infocodeDiscGroup`, `InvoiceComment`, `itemsPosted`, `numberOfInvoices`, `numberOfItemLines`, `numberOfPaymentLines`, `postAsShipment`, `receiptEmailSent`, `replicated`, `replicationCounterFromOrigin`, `retrievedFromReceiptId`, `roundedAmount`, `salesInvoiceAmount`, `salesOrderAmount`, `salesPaymentDifference`, `sellToContactId`, `SkipAggregation`, `timeWhenTotalPressed`, `timeWhenTransClosed`, `toAccount`, `TotalManualDiscountAmount`, `TotalManualDiscountPercentage`, `transCode`, `wrongShift`, `CustAccountAsync`, `FTCExempt`, `OutOfBalanceReleaseType`, `PaymOutOfBalanceType`, `InstallmentBillingPrompt`, `AllocationPriority`, `TaxCalculationType`, `ValidationStatus`, `ValidationDateTime`, `IsTaxIncludedInPrice`, `SuspendedTransactionId`, `GiftCardActiveFrom`, `GiftCardExpireDate`, `GiftCardIssueAmount`, `GiftCardHistoryDetails`, `GiftCardIdMasked`, `RetailTransactionAggregationFieldList`, `TransactionOrderType`, `BeginDateTime`, `DefaultDimensionStamped`, `IsTaxExemptedForPriceInclusive`
 
 **Birincil anahtar:** `RecId`
 
@@ -67,7 +67,9 @@ Mağaza satış işlemi başlığı
 | `discAmount` | numeric |  | İndirim tutarı |
 | `discAmountWithoutTax` | numeric |  | Vergisiz indirim tutarı |
 | `DlvMode` | nvarchar |  | Teslim şekli |
+| `entryStatus` | int |  | Kayıt durumu (geçerli, iptal) |
 | `exchRate` | numeric |  | Döviz kuru |
+| `grossAmount` | numeric |  | Brüt tutar |
 | `InventLocationId` | nvarchar |  | Depo |
 | `InventSiteId` | nvarchar |  | Site (tesis) |
 | `invoiceId` | nvarchar |  | Fatura numarası |
@@ -75,10 +77,15 @@ Mağaza satış işlemi başlığı
 | `loyaltyCardId` | nvarchar |  | Sadakat kartı |
 | `netAmount` | numeric |  | Net tutar |
 | `netPrice` | numeric |  | Net fiyat |
+| `numberOfItems` | numeric |  | Ürün adedi |
 | `openDrawer` | int |  | Kasa çekmecesini aç |
 | `Origin` | nvarchar |  | Kaynak |
+| `paymentAmount` | numeric |  | Ödeme tutarı |
 | `ReceiptDateRequested` | datetime |  | İstenen teslim alma tarihi |
+| `receiptEmail` | nvarchar |  | Fişin gönderildiği e-posta |
 | `receiptId` | nvarchar |  | Fiş numarası (mağaza) |
+| `refundReceiptId` | nvarchar |  | İade edilen fiş |
+| `saleIsReturnSale` | int |  | İade mi? |
 | `salesOrderId` | nvarchar |  | Satış siparişi kimliği |
 | `shift` | nvarchar |  | Vardiya |
 | `shiftDate` | datetime |  | Vardiya tarihi |
@@ -122,7 +129,7 @@ Mağaza satış işleminin ürün satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BlockQty`, `Catalog`, `custInvoiceDiscAmount`, `discAmountFromStdPrice`, `discGroupId`, `discOfferId`, `DiscountAmountForPrinting`, `ElectronicDeliveryEmail`, `ElectronicDeliveryEmailContent`, `giftcard`, `infocodeDiscAmount`, `inventStatusSales`, `itemCorrectedLine`, `itemIdScanned`, `itemPostingGroup`, `keyboardItemEntry`, `lineDscAmount`, `LineManualDiscountAmount`, `LineManualDiscountPercentage`, `lineWasDiscounted`, `linkedItemNotOriginal`, `ListingId`, `netAmountInclTax`, `originalOfLinkedItemList`, `originalPrice`, `OriginalTaxGroup`, `OriginalTaxItemGroup`, `periodicDiscAmount`, `periodicDiscGroup`, `periodicDiscType`, `PeriodicPercentageDiscount`, `prescriptionId`, `priceChange`, `priceInBarcode`, `pumpId`, `replicated`, `replicationCounterFromOrigin`, `returnLineNum`, `returnNoSale`, `returnQty`, `returnStore`, `returnTerminalId`, `returnTransactionId`, `section`, `shelf`, `stdNetPrice`, `totalDiscInfoCodeLineNum`, `totalDiscPct`, `totalRoundedAmount`, `unitQty`, `weightItem`, `weightManuallyEntered`, `CustAccountAsync`, `FulfillmentStoreId`, `GiftCardNumber`, `ContinuityScheduleId`, `CustInvoiceTransRecId`, `InstallmentEligible`, `UpSellOrigin`, `UpSellOriginOfferId`, `ParentInventTransId`, `WarehouseLocation`, `LicensePlate`, `InventStatus`, `LinePercentageDiscount`, `ReturnInventDimId`, `PostingCalculatedWMSLocationId`, `TaxOverrideCode`, `IsTaxExemptByTaxOverride`, `GiftCardOperation`, `GiftCardType`, `TenderDiscountAmount`, `TenderDiscountPercentage`, `TaxRatePercent`
+> Açıklaması yazılmayan alanlar: `BlockQty`, `Catalog`, `custInvoiceDiscAmount`, `discAmountFromStdPrice`, `discGroupId`, `discOfferId`, `DiscountAmountForPrinting`, `ElectronicDeliveryEmail`, `ElectronicDeliveryEmailContent`, `giftcard`, `infocodeDiscAmount`, `inventStatusSales`, `itemCorrectedLine`, `itemIdScanned`, `itemPostingGroup`, `keyboardItemEntry`, `lineDscAmount`, `LineManualDiscountAmount`, `LineManualDiscountPercentage`, `lineWasDiscounted`, `linkedItemNotOriginal`, `ListingId`, `originalOfLinkedItemList`, `OriginalTaxGroup`, `OriginalTaxItemGroup`, `periodicDiscGroup`, `periodicDiscType`, `PeriodicPercentageDiscount`, `prescriptionId`, `priceChange`, `priceInBarcode`, `pumpId`, `replicated`, `replicationCounterFromOrigin`, `returnLineNum`, `returnNoSale`, `returnStore`, `returnTerminalId`, `section`, `shelf`, `stdNetPrice`, `totalDiscInfoCodeLineNum`, `totalDiscPct`, `totalRoundedAmount`, `unitQty`, `weightItem`, `weightManuallyEntered`, `CustAccountAsync`, `FulfillmentStoreId`, `GiftCardNumber`, `ContinuityScheduleId`, `CustInvoiceTransRecId`, `InstallmentEligible`, `UpSellOrigin`, `UpSellOriginOfferId`, `ParentInventTransId`, `WarehouseLocation`, `LicensePlate`, `InventStatus`, `LinePercentageDiscount`, `ReturnInventDimId`, `PostingCalculatedWMSLocationId`, `TaxOverrideCode`, `IsTaxExemptByTaxOverride`, `GiftCardOperation`, `GiftCardType`, `TenderDiscountAmount`, `TenderDiscountPercentage`, `TaxRatePercent`
 
 **Birincil anahtar:** `RecId`
 
@@ -159,13 +166,18 @@ Mağaza satış işleminin ürün satırları
 | `lineNum` | numeric |  | Satır numarası |
 | `LogisticsPostalAddress` | bigint |  | Posta adresi |
 | `netAmount` | numeric |  | Net tutar |
+| `netAmountInclTax` | numeric |  | Vergi dahil net tutar |
 | `netPrice` | numeric |  | Net fiyat |
 | `Origin` | nvarchar |  | Kaynak |
+| `originalPrice` | numeric |  | İlk fiyat |
+| `periodicDiscAmount` | numeric |  | Kampanya indirimi |
 | `price` | numeric |  | Fiyat |
 | `purchId` | nvarchar |  | Satınalma siparişi numarası |
 | `qty` | numeric |  | Miktar |
 | `ReceiptDateRequested` | datetime |  | İstenen teslim alma tarihi |
 | `receiptId` | nvarchar |  | Fiş numarası (mağaza) |
+| `returnQty` | numeric |  | İade miktarı |
+| `returnTransactionId` | nvarchar |  | İade edilen işlem |
 | `scaleItem` | int |  | Tartılan ürün |
 | `shift` | nvarchar |  | Vardiya |
 | `shiftDate` | datetime |  | Vardiya tarihi |
@@ -213,7 +225,7 @@ Mağaza satış işleminin ödemeleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `authenticationCode`, `cardOrAccount`, `changeLine`, `creditVoucherId`, `giftCardId`, `isPrepayment`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
+> Açıklaması yazılmayan alanlar: `authenticationCode`, `changeLine`, `creditVoucherId`, `isPrepayment`, `managerKeyLive`, `messageNum`, `paymentAuthorization`, `replicated`, `replicationCounterFromOrigin`, `sigCapData`, `IsCaptureFailed`, `paymentCardToken`, `IsPaymentCaptured`, `VoidStatus`, `AuthorizedAmount`, `PaymentRefRecId`, `CardPaymentAccountId`, `CreditCardProcessorStatus`, `IsCustomerAccountFloorLimitUsed`, `IsLinkedRefund`, `LinkedPaymentStore`, `LinkedPaymentTerminalId`, `LinkedPaymentTransactionId`, `LinkedPaymentLineNumber`, `LinkedPaymentCurrency`, `RefundableAmount`, `PaymentCaptureToken`, `LinkedPaymentRefRecId`
 
 **Birincil anahtar:** `RecId`
 
@@ -225,6 +237,7 @@ Mağaza satış işleminin ödemeleri
 | `amountMST` | numeric |  | Şirket para birimiyle tutar |
 | `amountTendered` | numeric |  | Alınan ödeme tutarı |
 | `businessDate` | datetime |  | İş günü tarihi |
+| `cardOrAccount` | nvarchar |  | Kart veya hesap numarası (maskeli) |
 | `cardTypeId` | nvarchar |  | Kart türü |
 | `Channel` | bigint |  | Satış kanalı |
 | `counter` | int |  | Sayaç |
@@ -232,6 +245,7 @@ Mağaza satış işleminin ödemeleri
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `exchRate` | numeric |  | Döviz kuru |
 | `exchRateMST` | numeric |  | Şirket para birimi kuru |
+| `giftCardId` | nvarchar |  | Hediye kartı numarası |
 | `lineNum` | numeric |  | Satır numarası |
 | `loyaltyCardId` | nvarchar |  | Sadakat kartı |
 | `Origin` | nvarchar |  | Kaynak |
@@ -425,7 +439,7 @@ Bankaya yatırılan tutarlar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `amountCurPOS`, `amountMSTPOS`, `amountTenderedPOS`, `BankBagNo`, `CardorAccount`, `ChangeLine`, `ManagersKeyLive`, `MessageNum`, `Replicated`, `replicationCounterFromOrigin`, `statusType`
+> Açıklaması yazılmayan alanlar: `amountCurPOS`, `amountMSTPOS`, `amountTenderedPOS`, `BankBagNo`, `ChangeLine`, `ManagersKeyLive`, `MessageNum`, `Replicated`, `replicationCounterFromOrigin`, `statusType`
 
 **Birincil anahtar:** `RecId`
 
@@ -437,6 +451,7 @@ Bankaya yatırılan tutarlar
 | `amountMST` | numeric |  | Şirket para birimiyle tutar |
 | `AmountTendered` | numeric |  | Alınan ödeme tutarı |
 | `businessDate` | datetime |  | İş günü tarihi |
+| `CardorAccount` | nvarchar |  | Kart veya hesap numarası (maskeli) |
 | `CardTypeId` | nvarchar |  | Kart türü |
 | `Channel` | bigint |  | Satış kanalı |
 | `Counter` | numeric |  | Sayaç |
@@ -604,7 +619,7 @@ Mağazalar
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `createLabelsForZeroPrice`, `DatabaseName`, `functionalityProfile`, `generatesItemLabels`, `generatesShelfLabels`, `hideTrainingMode`, `InventLocationIdForCustomerOrder`, `inventoryLookup`, `maximumPostingDifference`, `maximumTextLengthOnReceipt`, `maxRoundingAmount`, `maxRoundingTaxAmount`, `maxShiftDifferenceAmount`, `maxTransactionDifferenceAmount`, `numberOfTopOrBottomLines`, `OfflineProfile`, `openFrom`, `openTo`, `Password`, `poItemFilter`, `removeAddTender`, `replicationCounter`, `RetailReqPlanIdSched`, `RoundingAccountLedgerDimension`, `roundingTaxAccount`, `separateStmtPerStaffTerminal`, `serviceChargePct`, `serviceChargePrompt`, `SQLServerName`, `stmtCalcBatchEndTime`, `stmtPostAsBusinessDay`, `StoreNumber`, `TaxGroupDataAreaId`, `TaxIdentificationNumber`, `TaxOverrideGroup`, `UseCustomerBasedTax`, `UseDefaultCustAccount`, `UseDestinationBasedTax`, `EFTStoreNumber`, `IsCallCenter`, `LinkedCallCenter`, `UseCustomerBasedTaxExemption`, `IsSpokeChannel`
+> Açıklaması yazılmayan alanlar: `createLabelsForZeroPrice`, `DatabaseName`, `functionalityProfile`, `generatesItemLabels`, `generatesShelfLabels`, `hideTrainingMode`, `InventLocationIdForCustomerOrder`, `inventoryLookup`, `maximumPostingDifference`, `maximumTextLengthOnReceipt`, `maxRoundingAmount`, `maxRoundingTaxAmount`, `maxShiftDifferenceAmount`, `maxTransactionDifferenceAmount`, `numberOfTopOrBottomLines`, `OfflineProfile`, `Password`, `poItemFilter`, `removeAddTender`, `replicationCounter`, `RetailReqPlanIdSched`, `RoundingAccountLedgerDimension`, `roundingTaxAccount`, `separateStmtPerStaffTerminal`, `serviceChargePct`, `serviceChargePrompt`, `SQLServerName`, `stmtCalcBatchEndTime`, `stmtPostAsBusinessDay`, `TaxGroupDataAreaId`, `TaxOverrideGroup`, `UseCustomerBasedTax`, `UseDefaultCustAccount`, `UseDestinationBasedTax`, `EFTStoreNumber`, `IsCallCenter`, `LinkedCallCenter`, `UseCustomerBasedTaxExemption`, `IsSpokeChannel`
 
 **Birincil anahtar:** `RecId`
 
@@ -617,8 +632,12 @@ Mağazalar
 | `cultureName` | nvarchar |  | Dil ve bölge ayarı |
 | `itemIdOnReceipt` | int |  | Fişteki stok kodu |
 | `oneStatementPerDay` | int |  | Günde tek hesap özeti |
+| `openFrom` | int |  | Açılış saati |
+| `openTo` | int |  | Kapanış saati |
 | `phone` | nvarchar |  | Telefon |
 | `statementMethod` | int |  | Hesap özeti yöntemi |
+| `StoreNumber` | nvarchar |  | Mağaza numarası |
+| `TaxIdentificationNumber` | nvarchar |  | Vergi kimlik numarası (mağaza) |
 | `tenderDeclarationCalculation` | int |  | Ödeme beyanı hesaplama |
 | `UserName` | nvarchar |  | Kullanıcı adı |
 | `layoutId` | nvarchar |  | Yerleşim kimliği |

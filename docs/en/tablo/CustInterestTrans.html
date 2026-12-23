@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustInterestTrans table: Interest note lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustInterestTrans: Interest note lines. Descriptions and types of its 17 fields: CurrencyCode, CustInvoiceLineIdRef, CustTransId, DueDate, GeneralJournalEntry, InterestAmount.">
+<meta name="description" content="Dynamics 365 table CustInterestTrans: Interest note lines. Descriptions and types of its 19 fields: CurrencyCode, CustInvoiceLineIdRef, CustTransId, DueDate, GeneralJournalEntry, InterestAmount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInterestTrans.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustInterestTrans.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustInterestTrans.html">
@@ -18,7 +18,7 @@
 <h1><code>CustInterestTrans</code> table</h1>
 <p>Interest note lines. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AdjustmentStatus</code>, <code>CalcFrom</code>, <code>InterestCalculate</code>, <code>InterestDays</code>, <code>InterestPercent</code>, <code>LastAdjustmentInvoice</code>, <code>WriteOffAmount</code></p>
+<p class="not">Fields without a description: <code>AdjustmentStatus</code>, <code>CalcFrom</code>, <code>InterestCalculate</code>, <code>LastAdjustmentInvoice</code>, <code>WriteOffAmount</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -28,7 +28,9 @@
 <tr><td><code>DueDate</code></td><td>Due date</td><td>datetime</td></tr>
 <tr><td><code>GeneralJournalEntry</code></td><td>General journal entry</td><td>bigint</td></tr>
 <tr><td><code>InterestAmount</code></td><td>Interest amount</td><td>numeric</td></tr>
+<tr><td><code>InterestDays</code></td><td>Interest days</td><td>int</td></tr>
 <tr><td><code>InterestNote</code></td><td>Interest note</td><td>nvarchar</td></tr>
+<tr><td><code>InterestPercent</code></td><td>Interest percentage</td><td>numeric</td></tr>
 <tr><td><code>Invoice</code></td><td>Invoice</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceAmount</code></td><td>Invoice amount</td><td>numeric</td></tr>
 <tr><td><code>LineNum</code></td><td>Line number</td><td>numeric</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventQualityOrderTable tablosu: Kalite emri başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 InventQualityOrderTable tablosu: Kalite emri başlığı. 28 alanın Türkçe açıklaması ve tipi: AcceptableQualityLevel, AccountRelation, DefaultDimension, FailedInventStatusId, InventDimId, InventRefId.">
+<meta name="description" content="Dynamics 365 InventQualityOrderTable tablosu: Kalite emri başlığı. 32 alanın Türkçe açıklaması ve tipi: AcceptableQualityLevel, AccountRelation, DefaultDimension, FailedInventStatusId, InventDimId, InventRefId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventQualityOrderTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventQualityOrderTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventQualityOrderTable.html">
@@ -18,7 +18,7 @@
 <h1><code>InventQualityOrderTable</code> tablosu</h1>
 <p>Kalite emri başlığı. Dynamics 365 veritabanında, Stok Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BlockingQty</code>, <code>CompleteBlocking</code>, <code>OrderStatus</code>, <code>PdsCWBlockingQty</code>, <code>ReferenceType</code>, <code>RouteOprId</code>, <code>ValidatedByWorker</code>, <code>ValidatedDateTime</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BlockingQty</code>, <code>CompleteBlocking</code>, <code>PdsCWBlockingQty</code>, <code>RouteOprId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -34,6 +34,7 @@
 <tr><td><code>ItemName</code></td><td>Stok adı</td><td>nvarchar</td></tr>
 <tr><td><code>ItemSamplingId</code></td><td>Numune alma tanımı</td><td>nvarchar</td></tr>
 <tr><td><code>OprNum</code></td><td>Operasyon numarası</td><td>int</td></tr>
+<tr><td><code>OrderStatus</code></td><td>Kalite emrinin durumu</td><td>int</td></tr>
 <tr><td><code>PassedInventStatusId</code></td><td>Başarılı testteki stok durumu</td><td>nvarchar</td></tr>
 <tr><td><code>PdsCWQty</code></td><td>Miktar (değişken ağırlık)</td><td>numeric</td></tr>
 <tr><td><code>PdsFailedQualityDispositionCode</code></td><td>Kalitesiz parti durumu kodu</td><td>nvarchar</td></tr>
@@ -43,10 +44,13 @@
 <tr><td><code>Qty</code></td><td>Miktar</td><td>numeric</td></tr>
 <tr><td><code>QualityOrderId</code></td><td>Kalite emri</td><td>nvarchar</td></tr>
 <tr><td><code>QuarantineOnFailure</code></td><td>Test kalınca karantinaya al</td><td>int</td></tr>
+<tr><td><code>ReferenceType</code></td><td>Kaynak belge türü</td><td>int</td></tr>
 <tr><td><code>RouteId</code></td><td>Rota</td><td>nvarchar</td></tr>
 <tr><td><code>TestDestructive</code></td><td>Tahribatlı test</td><td>int</td></tr>
 <tr><td><code>TestGroupId</code></td><td>Test grubu</td><td>nvarchar</td></tr>
 <tr><td><code>UpdateInventStatus</code></td><td>Stok durumunu güncelle</td><td>int</td></tr>
+<tr><td><code>ValidatedByWorker</code></td><td>Doğrulayan çalışan</td><td>bigint</td></tr>
+<tr><td><code>ValidatedDateTime</code></td><td>Doğrulanma zamanı</td><td>datetime</td></tr>
 <tr><td><code>WrkCtrId</code></td><td>Kaynak (makine veya işçilik)</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

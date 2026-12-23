@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`TrvExpTable`](#trvexptable) | Masraf raporu başlığı | 18 |
-| [`TrvExpTrans`](#trvexptrans) | Masraf raporu satırları | 37 |
+| [`TrvExpTable`](#trvexptable) | Masraf raporu başlığı | 20 |
+| [`TrvExpTrans`](#trvexptrans) | Masraf raporu satırları | 44 |
 | [`TrvCostType`](#trvcosttype) | Masraf kategorileri | 7 |
 | [`TrvPayMethod`](#trvpaymethod) | Masraf ödeme yöntemleri | 5 |
 | [`TrvRequisitionTable`](#trvrequisitiontable) | Seyahat talepleri | 11 |
@@ -27,7 +27,7 @@ Masraf raporu başlığı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AntiCorruptionApproverFlag`, `AntiCorruptionSubmitterFlag`, `FinalApprover`, `PaymentVoucher`, `PreApprovalNumber`, `Txt1`, `Txt2`
+> Açıklaması yazılmayan alanlar: `AntiCorruptionApproverFlag`, `AntiCorruptionSubmitterFlag`, `PaymentVoucher`, `Txt1`, `Txt2`
 
 **Birincil anahtar:** `RecId`
 
@@ -41,10 +41,12 @@ Masraf raporu başlığı
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Destination` | nvarchar |  | Varış yeri |
 | `ExpNumber` | nvarchar |  | Masraf raporu numarası |
+| `FinalApprover` | bigint |  | Son onaylayan |
 | `LegalEntity` | bigint |  | Şirket (tüzel kişi) |
 | `InterCompanyLE` | nvarchar |  | Karşı şirket (tüzel kişi) |
 | `InvoiceId` | nvarchar |  | Fatura numarası |
 | `PaymentDate` | datetime |  | Ödeme tarihi |
+| `PreApprovalNumber` | nvarchar |  | Ön onay numarası |
 | `PostedDate` | datetime |  | Kaydetme tarihi |
 | `ReferenceDataAreaId` | nvarchar |  | Referans kaydın şirketi |
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
@@ -71,7 +73,7 @@ Masraf raporu satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ExpTransNumber`, `ExchangeCode`, `AccountingCurrencyOverBudgetAmount`, `AccountingCurrencyReconciledAmount`, `AdditionalInformation`, `AddressCity`, `AddressZipCode`, `AmountCurr`, `BillIssuedTo`, `BusinessPurpose`, `CashAdvanceRecId`, `CorrectedTaxAmount`, `CorrectedTaxAmountMST`, `CountryRegion`, `CreditCardTransactionCurrency`, `CreditCardTransactionCurrencyAmount`, `DateFrom`, `DateTo`, `Deduktion`, `DeduktionBreakfest`, `DeduktionDinner`, `DeduktionLunch`, `EntertainmentLocation`, `IntercompanyBilled`, `InterCompanyCategory`, `IntercompanySalesCurrency`, `IntercompanySalesPrice`, `IntercompanyTransferCurrency`, `IntercompanyTransferPrice`, `InvoiceAmt`, `IsPreAuthorized`, `IsSplit`, `KMOwnCar`, `KMPrice`, `MappedToRequisitionLine`, `MerchantId`, `MileageFromAddress`, `MileageToAddress`, `NetTransactionAmount`, `NotApprovedDate`, `NumberOfPassengers`, `OriginalReceiptsRecvd`, `OriginalSourceDocumentLine`, `PBS_Statement`, `PBSRecId`, `PostingErrors`, `ReceiptNumber`, `ReceiptRequired`, `ReceiptsAttached`, `ReimburseAmt`, `SubCategoryRecId`, `TicketClass`, `TicketNumber`, `TicketUsed`, `TransactionText`, `TransRowNum`, `TrvExpTable`, `VehicleType`, `Mobile_Statement`, `AddressState`, `LineLevelPosting`, `PostAccount`, `PostAccountType`, `SplitLineType`
+> Açıklaması yazılmayan alanlar: `ExchangeCode`, `AccountingCurrencyOverBudgetAmount`, `AccountingCurrencyReconciledAmount`, `AdditionalInformation`, `AddressCity`, `AddressZipCode`, `BillIssuedTo`, `CashAdvanceRecId`, `CorrectedTaxAmount`, `CorrectedTaxAmountMST`, `CountryRegion`, `CreditCardTransactionCurrency`, `CreditCardTransactionCurrencyAmount`, `Deduktion`, `DeduktionBreakfest`, `DeduktionDinner`, `DeduktionLunch`, `EntertainmentLocation`, `IntercompanyBilled`, `InterCompanyCategory`, `IntercompanySalesCurrency`, `IntercompanySalesPrice`, `IntercompanyTransferCurrency`, `IntercompanyTransferPrice`, `InvoiceAmt`, `IsPreAuthorized`, `IsSplit`, `KMOwnCar`, `KMPrice`, `MappedToRequisitionLine`, `MileageFromAddress`, `MileageToAddress`, `NetTransactionAmount`, `NotApprovedDate`, `NumberOfPassengers`, `OriginalReceiptsRecvd`, `OriginalSourceDocumentLine`, `PBS_Statement`, `PBSRecId`, `PostingErrors`, `ReceiptRequired`, `ReceiptsAttached`, `ReimburseAmt`, `SubCategoryRecId`, `TicketClass`, `TicketNumber`, `TicketUsed`, `TransactionText`, `TransRowNum`, `TrvExpTable`, `VehicleType`, `Mobile_Statement`, `AddressState`, `LineLevelPosting`, `PostAccount`, `PostAccountType`, `SplitLineType`
 
 **Birincil anahtar:** `RecId`
 
@@ -79,14 +81,19 @@ Masraf raporu satırları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ExpTransNumber` | nvarchar |  | Masraf satırı numarası |
+| `AmountCurr` | numeric |  | Masraf tutarı (işlem para birimi) |
 | `AmountMST` | numeric |  | Şirket para birimiyle tutar |
 | `ApplyAction` | int |  | Uygulanacak işlem |
 | `ApprovalStatus` | int |  | Onay durumu |
 | `ApprovedDate` | datetime |  | Onaylanma tarihi |
+| `BusinessPurpose` | nvarchar |  | İş amacı |
 | `City` | nvarchar |  | Şehir |
 | `CostOwner` | int |  | Maliyetin sahibi |
 | `CostType` | nvarchar |  | Maliyet türü |
 | `CreatingWorker` | bigint |  | Oluşturan çalışan |
+| `DateFrom` | datetime |  | Başlangıç (masraf) |
+| `DateTo` | datetime |  | Bitiş (masraf) |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Description` | nvarchar |  | Açıklama |
 | `ExchangeRate` | numeric |  | Döviz kuru değeri |
@@ -98,6 +105,7 @@ Masraf raporu satırları
 | `LineNumber` | numeric |  | Satır no |
 | `LineType` | int |  | Satır türü |
 | `Location` | nvarchar |  | Konum |
+| `MerchantId` | nvarchar |  | Satıcı işyeri |
 | `ParentRecId` | bigint |  | Üst kayıt |
 | `PayMethod` | nvarchar |  | Masraf ödeme yöntemi |
 | `ProjActivityNumber` | nvarchar |  | Proje aktivitesi |
@@ -106,6 +114,7 @@ Masraf raporu satırları
 | `ProjPolicyText` | nvarchar |  | Proje ilke metni |
 | `ProjStatusId` | nvarchar |  | Proje aşaması kodu |
 | `Reason` | nvarchar |  | Neden |
+| `ReceiptNumber` | nvarchar |  | Fiş veya makbuz numarası |
 | `ReferenceDataAreaId` | nvarchar |  | Referans kaydın şirketi |
 | `SourceDocumentLine` | bigint |  | Kaynak belge satırı kaydı |
 | `TaxGroup` | nvarchar |  | Vergi grubu |

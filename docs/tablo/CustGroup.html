@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustGroup tablosu: Müşteri grupları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CustGroup tablosu: Müşteri grupları. 9 alanın Türkçe açıklaması ve tipi: ClearingPeriod, CustGroup, DefaultDimension, Name, PaymTermId, TaxGroupId.">
+<meta name="description" content="Dynamics 365 CustGroup tablosu: Müşteri grupları. 11 alanın Türkçe açıklaması ve tipi: ClearingPeriod, CustGroup, DefaultDimension, Name, PaymTermId, PriceIncludeSalesTax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustGroup.html">
@@ -18,7 +18,7 @@
 <h1><code>CustGroup</code> tablosu</h1>
 <p>Müşteri grupları. Dynamics 365 veritabanında, Müşteri ve Alacaklar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BankCustPaymIdTable</code>, <code>PriceIncludeSalesTax</code>, <code>CustAccountNumSeq</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BankCustPaymIdTable</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -27,8 +27,10 @@
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>PaymTermId</code></td><td>Ödeme koşulu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>PriceIncludeSalesTax</code></td><td>Fiyata vergi dahil mi?</td><td>int</td></tr>
 <tr><td><code>TaxGroupId</code></td><td>Vergi grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>CustWriteOffRefRecId</code></td><td>Müşteri alacak silme kaydı</td><td>bigint</td></tr>
+<tr><td><code>CustAccountNumSeq</code></td><td>Müşteri numarası serisi</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

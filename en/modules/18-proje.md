@@ -151,7 +151,7 @@ Project groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AccruedCostCategoryId`, `CompletePrincip`, `costTransCost`, `CostTransTurnover`, `EmplTransCost`, `EmplTransTurnover`, `ForeseablesLosses`, `InvoicePosting`, `ItemTransCost`, `ItemTransTurnover`, `LedgerPosting`, `MatchingPrincip`, `ProductionCategoryId`, `ProfitCategoryId`, `projType`, `RevenueTransTurnover`, `SalesPriceMatchingPrincip`, `SalesvalueCategoryId`
+> Fields without a description: `AccruedCostCategoryId`, `CompletePrincip`, `costTransCost`, `CostTransTurnover`, `EmplTransCost`, `EmplTransTurnover`, `ForeseablesLosses`, `InvoicePosting`, `ItemTransCost`, `ItemTransTurnover`, `LedgerPosting`, `MatchingPrincip`, `ProductionCategoryId`, `ProfitCategoryId`, `RevenueTransTurnover`, `SalesPriceMatchingPrincip`, `SalesvalueCategoryId`
 
 **Primary key:** `RecId`
 
@@ -165,6 +165,7 @@ Project groups
 | `PeriodId` | nvarchar |  | Period ID |
 | `ProjGroupId` | nvarchar |  | Project group ID |
 | `ProjLinePropertySearch` | int |  | Project line property search |
+| `projType` | int |  | Project type (time and material, fixed price, internal) |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -174,7 +175,7 @@ Project contracts
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `SalesResponsible`, `TransactionCodeId`
+> Fields without a description: `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForecastInvoiceFrequency`, `ProjEnableAdvancedFunding`, `ProjLockSalesCurrency`, `PSAContractDate`, `PSAContractLines`, `PSAProgressInvoicing`, `PSARetainPercent`, `TransactionCodeId`
 
 **Primary key:** `RecId`
 
@@ -204,6 +205,7 @@ Project contracts
 | `ProjInvoiceProjId` | nvarchar |  | Project invoice project ID |
 | `ProjPriceGroup` | nvarchar |  | Project price group |
 | `PSARetainScheduleId` | nvarchar |  | Retain schedule ID |
+| `SalesResponsible` | bigint |  | Worker responsible sales |
 | `TaxGroupId` | nvarchar |  | Tax group ID |
 | `TimePostDetailSummary` | int |  | Time post detail summary |
 | `ProjDataSource` | bigint |  | Project data source |
@@ -226,7 +228,7 @@ Project funding sources
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CashDiscountId`, `ContractId`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `FundingSourceId`, `FundingType`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
+> Fields without a description: `CashDiscountId`, `ContractId`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `InvoiceName`, `PaymentscheduleId`, `PaymentTermsId`, `ProjGrant`, `PSACustRetentionTermId`
 
 **Primary key:** `RecId`
 
@@ -239,6 +241,8 @@ Project funding sources
 | `CustPurchaseOrder` | nvarchar |  | Customer purchase order |
 | `CustRef` | nvarchar |  | Customer reference |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `FundingSourceId` | nvarchar |  | Funding source |
+| `FundingType` | int |  | Funding type |
 | `GiroType` | int |  | Giro type |
 | `IndividualBuffer` | nvarchar |  | Individual buffer |
 | `InvoiceLocation` | bigint |  | Invoice location |
@@ -547,7 +551,7 @@ Item transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ProjTransIdRef`, `PSAContractLineNum`, `VendInvoiceTransRecId`, `VoucherPackingSlip`
+> Fields without a description: `ProjTransIdRef`, `PSAContractLineNum`, `VendInvoiceTransRecId`
 
 **Primary key:** `RecId`
 
@@ -580,6 +584,7 @@ Item transactions
 | `TransactionOrigin` | int |  | Transaction origin |
 | `TransDate` | datetime |  | Transaction date |
 | `Txt` | nvarchar |  | Description text |
+| `VoucherPackingSlip` | nvarchar |  | Packing slip voucher |
 | `SalesQty` | numeric |  | Sales quantity |
 | `VendorAccount` | nvarchar |  | Vendor account |
 | `VendorName` | nvarchar |  | Vendor name |
@@ -665,7 +670,7 @@ On-account transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `IsMilestoneComplete`, `PSAContractLineNum`, `PSAProjProgressInvoice`
+> Fields without a description: `PSAContractLineNum`, `PSAProjProgressInvoice`
 
 **Primary key:** `RecId`
 
@@ -677,6 +682,7 @@ On-account transactions
 | `CurrencyId` | nvarchar |  | Currency ID |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Description` | nvarchar |  | Description |
+| `IsMilestoneComplete` | int |  | Is the milestone complete? |
 | `ProjID` | nvarchar |  | Project ID |
 | `PSAIsOnAccount` | int |  | Is on account? |
 | `PSARefRecId` | bigint |  | Record reference |
@@ -708,7 +714,7 @@ Ledger postings of project transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `costSales`, `EmplItemId`, `LedgerOrigin`, `ProjType`
+> Fields without a description: `EmplItemId`, `LedgerOrigin`
 
 **Primary key:** `RecId`
 
@@ -719,6 +725,7 @@ Ledger postings of project transactions
 | `ActivityNumber` | nvarchar |  | Activity number |
 | `AmountMst` | numeric |  | Amount in company currency |
 | `CategoryId` | nvarchar |  | Category ID |
+| `costSales` | int |  | Cost or sales? |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `InventTransId` | nvarchar |  | Lot ID (link to inventory transactions) |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
@@ -731,6 +738,7 @@ Ledger postings of project transactions
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjTransDate` | datetime |  | Project transaction date |
 | `ProjTransType` | int |  | Project transaction type |
+| `ProjType` | int |  | Project type (time and material, fixed price, internal) |
 | `Qty` | numeric |  | Quantity |
 | `Resource` | bigint |  | Resource |
 | `ResourceCategory` | bigint |  | Resource category |
@@ -1503,7 +1511,7 @@ Project budget
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BudgetId`, `BudgetState`, `BudgetWorkflowStatus`, `OriginalBudgetForecastModel`, `RemainingBudgetForecastModel`, `RootProjId`
+> Fields without a description: `BudgetWorkflowStatus`, `OriginalBudgetForecastModel`, `RemainingBudgetForecastModel`
 
 **Primary key:** `RecId`
 
@@ -1511,7 +1519,10 @@ Project budget
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BudgetId` | nvarchar |  | Budget ID |
+| `BudgetState` | int |  | Budget state |
 | `Description` | nvarchar |  | Description |
+| `RootProjId` | nvarchar |  | Root project ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1521,7 +1532,7 @@ Project budget lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CommittedRevisions`, `OriginalBudget`, `ProjAllocationMethod`, `ProjBudget`, `ProjBudgetLineType`, `TotalBudget`, `UncommittedRevisions`
+> Fields without a description: `ProjAllocationMethod`, `ProjBudgetLineType`, `UncommittedRevisions`
 
 **Primary key:** `RecId`
 
@@ -1531,8 +1542,12 @@ Project budget lines
 |---|---|---|---|
 | `ActivityNumber` | nvarchar |  | Activity number |
 | `CategoryId` | nvarchar |  | Category ID |
+| `CommittedRevisions` | numeric |  | Committed revisions |
+| `OriginalBudget` | numeric |  | Original budget |
+| `ProjBudget` | bigint |  | Project budget header |
 | `ProjId` | nvarchar |  | Project ID |
 | `ProjTransType` | int |  | Project transaction type |
+| `TotalBudget` | numeric |  | Total budget |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1540,6 +1555,7 @@ Project budget lines
 
 | Field | Table | Condition |
 |---|---|---|
+| `ProjBudget` | [`ProjBudget`](#projbudget) | matches RecId |
 | `ProjId` | [`ProjTable`](#projtable) | matches ProjId |
 
 ## ProjParameters
@@ -1596,7 +1612,7 @@ Line properties (chargeability)
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `isEfficiency`, `NormBillable`, `NormEfficiency`, `OnInvoice`, `OnQuotation`, `ToBeAccrued`, `ToBeCapitalize`, `ToBeInvoiced`
+> Fields without a description: `isEfficiency`, `NormBillable`, `NormEfficiency`, `OnInvoice`, `OnQuotation`, `ToBeAccrued`
 
 **Primary key:** `RecId`
 
@@ -1608,6 +1624,8 @@ Line properties (chargeability)
 | `LinePropertyId` | nvarchar |  | Line property ID |
 | `Name` | nvarchar |  | Name |
 | `SalesMarkup` | numeric |  | Sales markup |
+| `ToBeCapitalize` | int |  | Is it to be capitalized? |
+| `ToBeInvoiced` | int |  | Is it to be invoiced? |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

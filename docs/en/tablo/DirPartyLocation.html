@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPartyLocation table: Address and contact links of a party | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DirPartyLocation: Address and contact links of a party. Descriptions and types of its 6 fields: IsPostalAddress, IsPrimary, IsPrivate, Location, Party, RecId.">
+<meta name="description" content="Dynamics 365 table DirPartyLocation: Address and contact links of a party. Descriptions and types of its 10 fields: IsPostalAddress, IsPrimary, IsPrivate, IsRoleBusiness, IsRoleDelivery, IsRoleHome.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyLocation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPartyLocation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPartyLocation.html">
@@ -18,13 +18,17 @@
 <h1><code>DirPartyLocation</code> table</h1>
 <p>Address and contact links of a party. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AttentionToAddressLine</code>, <code>IsLocationOwner</code>, <code>IsPrimaryTaxRegistration</code>, <code>IsRoleBusiness</code>, <code>IsRoleDelivery</code>, <code>IsRoleHome</code>, <code>IsRoleInvoice</code>, <code>PostalAddressRoles</code></p>
+<p class="not">Fields without a description: <code>AttentionToAddressLine</code>, <code>IsLocationOwner</code>, <code>IsPrimaryTaxRegistration</code>, <code>PostalAddressRoles</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>IsPostalAddress</code></td><td>Is postal address?</td><td>int</td></tr>
 <tr><td><code>IsPrimary</code></td><td>Is primary?</td><td>int</td></tr>
 <tr><td><code>IsPrivate</code></td><td>Is private?</td><td>int</td></tr>
+<tr><td><code>IsRoleBusiness</code></td><td>Is it a business address?</td><td>int</td></tr>
+<tr><td><code>IsRoleDelivery</code></td><td>Is it a delivery address?</td><td>int</td></tr>
+<tr><td><code>IsRoleHome</code></td><td>Is it a home address?</td><td>int</td></tr>
+<tr><td><code>IsRoleInvoice</code></td><td>Is it an invoice address?</td><td>int</td></tr>
 <tr><td><code>Location</code></td><td>Location</td><td>bigint</td></tr>
 <tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`smmLeadTable`](#smmleadtable) | Aday müşteriler | 18 |
-| [`smmOpportunityTable`](#smmopportunitytable) | Satış fırsatları | 19 |
+| [`smmLeadTable`](#smmleadtable) | Aday müşteriler | 23 |
+| [`smmOpportunityTable`](#smmopportunitytable) | Satış fırsatları | 22 |
 | [`smmBusRelTable`](#smmbusreltable) | Potansiyel müşteriler | 29 |
 | [`smmCampaignTable`](#smmcampaigntable) | Kampanyalar | 11 |
 | [`smmCampaignGroup`](#smmcampaigngroup) | Kampanya grupları | 3 |
@@ -26,8 +26,6 @@ Aday müşteriler
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `DateClose`, `DateOpen`, `LeadDescription`, `LeadId`, `Rating`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -35,12 +33,17 @@ Aday müşteriler
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `ClosedByWorker` | bigint |  | Kapatan çalışan |
+| `DateClose` | datetime |  | Kapanış tarihi |
+| `DateOpen` | datetime |  | Açılış tarihi |
 | `DaysToClose` | int |  | Kapanmasına kalan gün |
+| `LeadDescription` | nvarchar |  | Aday müşteri açıklaması |
+| `LeadId` | nvarchar |  | Aday müşteri numarası |
 | `OpenedByWorker` | bigint |  | Açan çalışan |
 | `OwnerWorker` | bigint |  | Sorumlu çalışan |
 | `Party` | bigint |  | Taraf (kişi veya kuruluş kaydı) |
 | `Priority` | nvarchar |  | Öncelik |
 | `ProcessName` | nvarchar |  | Süreç adı |
+| `Rating` | nvarchar |  | Derecelendirme |
 | `ReasonId` | nvarchar |  | Neden kodu |
 | `SalesUnitId` | nvarchar |  | Satış birimi kodu |
 | `SourceDescription` | nvarchar |  | Kaynak açıklaması |
@@ -66,7 +69,7 @@ Satış fırsatları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `EstimatedRevenue`, `OpenedDate`, `ProbabilityId`, `PrognosisId`
+> Açıklaması yazılmayan alanlar: `PrognosisId`
 
 **Birincil anahtar:** `RecId`
 
@@ -77,11 +80,14 @@ Satış fırsatları
 | `ClosedByWorker` | bigint |  | Kapatan çalışan |
 | `ClosedDate` | datetime |  | Kapanış tarihi |
 | `DaysToClose` | int |  | Kapanmasına kalan gün |
+| `EstimatedRevenue` | numeric |  | Tahmini gelir |
 | `Memo` | nvarchar |  | Not alanı |
 | `OpenedByWorker` | bigint |  | Açan çalışan |
+| `OpenedDate` | datetime |  | Açıldığı tarih |
 | `OpportunityId` | nvarchar |  | Fırsat numarası |
 | `OwnerWorker` | bigint |  | Sorumlu çalışan |
 | `Party` | bigint |  | Taraf (kişi veya kuruluş kaydı) |
+| `ProbabilityId` | int |  | Olasılık |
 | `ProcessName` | nvarchar |  | Süreç adı |
 | `Reason` | nvarchar |  | Neden |
 | `SalesUnitId` | nvarchar |  | Satış birimi kodu |

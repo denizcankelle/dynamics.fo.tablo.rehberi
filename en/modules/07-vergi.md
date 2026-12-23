@@ -35,7 +35,7 @@ Sales tax codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ExcludeFromInvoice`, `NotEUSalesList`, `PaymentTaxCode`, `RepFieldBaseIncoming`, `RepFieldBaseIncomingCreditNote`, `RepFieldBaseOutgoing`, `RepFieldBaseOutgoingCreditNote`, `RepFieldBaseUseTax`, `RepFieldBaseUseTaxCreditNote`, `RepFieldBaseUseTaxOffset`, `RepFieldBaseUseTaxOffsetCreditNote`, `RepFieldTaxFreeBuy`, `RepFieldTaxFreeBuyCreditNote`, `RepFieldTaxFreeSales`, `RepFieldTaxFreeSalesCreditNote`, `RepFieldTaxIncoming`, `RepFieldTaxIncomingCreditNote`, `RepFieldTaxOutgoing`, `RepFieldTaxOutgoingCreditNote`, `RepFieldUseTax`, `RepFieldUseTaxCreditNote`, `RepFieldUseTaxOffset`, `RepFieldUseTaxOffsetCreditNote`, `TaxBase`, `TaxCalcMethod`, `TaxCountryRegionType`, `TaxCurrencyCode`, `TaxIncludeInTax`, `TaxLimitBase`, `TaxName`, `TaxOnTax`, `TaxPackagingSort`, `TaxPackagingTax`, `TaxPurchaseTax`, `TaxRoundOffType`, `TaxUnit`, `TaxWriteSelection`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
+> Fields without a description: `ExcludeFromInvoice`, `NotEUSalesList`, `PaymentTaxCode`, `RepFieldBaseIncoming`, `RepFieldBaseIncomingCreditNote`, `RepFieldBaseOutgoing`, `RepFieldBaseOutgoingCreditNote`, `RepFieldBaseUseTax`, `RepFieldBaseUseTaxCreditNote`, `RepFieldBaseUseTaxOffset`, `RepFieldBaseUseTaxOffsetCreditNote`, `RepFieldTaxFreeBuy`, `RepFieldTaxFreeBuyCreditNote`, `RepFieldTaxFreeSales`, `RepFieldTaxFreeSalesCreditNote`, `RepFieldTaxIncoming`, `RepFieldTaxIncomingCreditNote`, `RepFieldTaxOutgoing`, `RepFieldTaxOutgoingCreditNote`, `RepFieldUseTax`, `RepFieldUseTaxCreditNote`, `RepFieldUseTaxOffset`, `RepFieldUseTaxOffsetCreditNote`, `TaxCountryRegionType`, `TaxIncludeInTax`, `TaxLimitBase`, `TaxPackagingSort`, `TaxPackagingTax`, `TaxPurchaseTax`, `TaxRoundOffType`, `TaxWriteSelection`, `RetailSAFTStandardVATCode`, `RetailPrintCode`
 
 **Primary key:** `RecId`
 
@@ -47,9 +47,15 @@ Sales tax codes
 | `NegativeTax` | int |  | Negative tax |
 | `PrintCode` | nvarchar |  | Print code |
 | `TaxAccountGroup` | nvarchar |  | Tax account group |
+| `TaxBase` | int |  | Tax base |
+| `TaxCalcMethod` | int |  | Tax calculation method |
+| `TaxCurrencyCode` | nvarchar |  | Tax currency code |
 | `TaxJurisdictionCode` | nvarchar |  | Tax jurisdiction code |
+| `TaxName` | nvarchar |  | Tax name |
+| `TaxOnTax` | nvarchar |  | Tax on tax |
 | `TaxPeriod` | nvarchar |  | Tax period |
 | `TaxRoundOff` | numeric |  | Tax round off |
+| `TaxUnit` | nvarchar |  | Tax unit |
 | `UnrealizedTax` | int |  | Unrealized tax |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -60,7 +66,7 @@ Sales tax rates
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TaxLimitMax`, `TaxLimitMin`, `TaxSubstitutionMarkupValue`
+> Fields without a description: `TaxSubstitutionMarkupValue`
 
 **Primary key:** `RecId`
 
@@ -71,6 +77,8 @@ Sales tax rates
 | `PrintCode` | nvarchar |  | Print code |
 | `TaxCode` | nvarchar |  | Tax code |
 | `TaxFromDate` | datetime |  | Tax from date |
+| `TaxLimitMax` | numeric |  | Upper tax limit |
+| `TaxLimitMin` | numeric |  | Lower tax limit |
 | `TaxToDate` | datetime |  | Tax to date |
 | `TaxValue` | numeric |  | Tax value |
 | `VATExemptPct` | numeric |  | VAT exempt percent |
@@ -253,7 +261,7 @@ Sales tax groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MCRCity`, `MCRCountry`, `MCRCounty`, `MCRState`, `MCRZipCode`, `SearchField1`, `SearchField2`, `TaxGroupName`, `TaxGroupRounding`, `TaxGroupSetup`, `TaxReverseOnCashDisc`
+> Fields without a description: `MCRCity`, `MCRCountry`, `MCRCounty`, `MCRState`, `MCRZipCode`, `SearchField1`, `SearchField2`, `TaxGroupRounding`, `TaxGroupSetup`, `TaxReverseOnCashDisc`
 
 **Primary key:** `RecId`
 
@@ -262,6 +270,7 @@ Sales tax groups
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `TaxGroup` | nvarchar |  | Tax group |
+| `TaxGroupName` | nvarchar |  | Tax group name |
 | `TaxPrintDetail` | int |  | Tax print detail |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -271,8 +280,6 @@ Sales tax groups
 Tax codes in a sales tax group
 
 > Company-specific: filter on `DataAreaId`.
-
-> Fields without a description: `UseTax`, `ReverseCharge`
 
 **Primary key:** `RecId`
 
@@ -285,6 +292,8 @@ Tax codes in a sales tax group
 | `TaxCode` | nvarchar |  | Tax code |
 | `TaxExemptCode` | nvarchar |  | Tax exempt code |
 | `TaxGroup` | nvarchar |  | Tax group |
+| `UseTax` | int |  | Is it use tax? |
+| `ReverseCharge` | int |  | Is it reverse charge? |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -345,7 +354,7 @@ Ledger posting groups for tax
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CashDiscountIncomingLedgerDimension`, `CashDiscountOutgoingLedgerDimension`, `PennyDifferenceCustomerLedgerDimension`, `PennyDifferenceVendorLedgerDimension`, `TaxFreePercentLedgerDimension`, `TaxIncomingDifferenceLedgerDimension`, `TaxIncomingDiffOffsetLedgerDimension`, `TaxIncomingLedgerDimension`, `TaxOutgoingDifferenceLedgerDimension`, `TaxOutgoingDiffOffsetLedgerDimension`, `TaxOutgoingLedgerDimension`, `TaxUnrealizedPayablesLedgerDimension`, `TaxUnrealizedReceivablesLedgerDimension`, `TaxUseTaxLedgerDimension`
+> Fields without a description: `CashDiscountIncomingLedgerDimension`, `CashDiscountOutgoingLedgerDimension`, `PennyDifferenceCustomerLedgerDimension`, `PennyDifferenceVendorLedgerDimension`, `TaxFreePercentLedgerDimension`, `TaxIncomingDifferenceLedgerDimension`, `TaxIncomingDiffOffsetLedgerDimension`, `TaxOutgoingDifferenceLedgerDimension`, `TaxOutgoingDiffOffsetLedgerDimension`, `TaxUnrealizedPayablesLedgerDimension`, `TaxUnrealizedReceivablesLedgerDimension`, `TaxUseTaxLedgerDimension`
 
 **Primary key:** `RecId`
 
@@ -355,7 +364,9 @@ Ledger posting groups for tax
 |---|---|---|---|
 | `Name` | nvarchar |  | Name |
 | `TaxAccountGroup` | nvarchar |  | Tax account group |
+| `TaxIncomingLedgerDimension` | bigint |  | Sales tax receivable account |
 | `TaxOffsetUseTaxLedgerDimension` | bigint |  | Tax offset use tax account |
+| `TaxOutgoingLedgerDimension` | bigint |  | Sales tax payable account |
 | `TaxReportLedgerDimension` | bigint |  | Tax report account |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -436,7 +447,7 @@ Sales tax authorities
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `PrintBlankPage`, `RoundOffGainLedgerDimension`, `RoundOffLossLedgerDimension`, `RoundOffType`, `SeparateTaxSummary`, `TaxAuthorityId`
+> Fields without a description: `PrintBlankPage`, `RoundOffGainLedgerDimension`, `RoundOffLossLedgerDimension`, `RoundOffType`, `SeparateTaxSummary`
 
 **Primary key:** `RecId`
 
@@ -455,6 +466,7 @@ Sales tax authorities
 | `RoundOff` | numeric |  | Round off |
 | `SMS` | nvarchar |  | SMS |
 | `TaxAuthority` | nvarchar |  | Tax authority |
+| `TaxAuthorityId` | nvarchar |  | Tax authority |
 | `TaxReportLayout` | int |  | Tax report layout |
 | `TeleFax` | nvarchar |  | Fax |
 | `Telex` | nvarchar |  | Telex |
@@ -618,7 +630,7 @@ Withholding tax codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TaxWithhold770Form`, `TaxWithholdBaseType`, `TaxWithholdName`, `TaxWithholdReasonCode`, `TaxWithholdRecipient`, `TaxWithholdRoundOff`, `TaxWithholdRoundOffType`, `TaxWithholdServiceType`, `TaxWithholdSource`
+> Fields without a description: `TaxWithhold770Form`, `TaxWithholdBaseType`, `TaxWithholdReasonCode`, `TaxWithholdRecipient`, `TaxWithholdRoundOff`, `TaxWithholdRoundOffType`, `TaxWithholdServiceType`, `TaxWithholdSource`
 
 **Primary key:** `RecId`
 
@@ -630,6 +642,7 @@ Withholding tax codes
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `TaxReportLedgerDimension` | bigint |  | Tax report account |
 | `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `TaxWithholdName` | nvarchar |  | Withholding tax name |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -646,7 +659,7 @@ Withholding tax rates
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `TaxWithholdExclude`, `TaxWithholdFromDate`, `TaxWithholdLimitMax`, `TaxWithholdLimitMin`, `TaxWithholdToDate`, `TaxWithholdValue`
+> Fields without a description: `TaxWithholdExclude`, `TaxWithholdLimitMax`, `TaxWithholdLimitMin`
 
 **Primary key:** `RecId`
 
@@ -655,6 +668,9 @@ Withholding tax rates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `TaxWithholdCode` | nvarchar |  | Tax withholding code |
+| `TaxWithholdFromDate` | datetime |  | Withholding tax from date |
+| `TaxWithholdToDate` | datetime |  | Withholding tax to date |
+| `TaxWithholdValue` | numeric |  | Withholding tax rate |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -699,7 +715,7 @@ Withholding tax transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CompetenceDate`, `CustTransInvoiceId`, `CustTransPaymId`, `ExemptedAmount`, `InvoiceBaseAmount`, `InvoiceCurrency`, `InvoiceExemptedAmount`, `InvoiceNotTaxableByTreaty`, `InvoiceNotTaxableExpenses`, `InvoiceTaxAmount`, `InvoiceTaxWithholdAmount`, `InvoiceWithholdBaseAmount`, `NotTaxableByTreaty`, `NotTaxableExpenses`, `PaymCompany`, `PaymCurrency`, `PaymExemptedAmount`, `PaymNotTaxableByTreaty`, `PaymNotTaxableExpenses`, `PaymTaxWithholdAmount`, `PaymVendor`, `PaymWithholdBaseAmount`, `Settled`, `SpecTransId`, `TaxExemptedAmount`, `TaxNotTaxableByTreaty`, `TaxNotTaxableExpenses`, `TaxTaxWithholdAmount`, `TaxWithholdAmount`, `TaxWithholdBaseAmount`, `TaxWithholdCurrency`, `VendTransInvoiceId`, `VendTransPaymId`, `VoucherInvoice`, `WithholdBaseAmount`, `TaxWithholdAccumulatedBaseAmount`
+> Fields without a description: `CompetenceDate`, `CustTransInvoiceId`, `CustTransPaymId`, `ExemptedAmount`, `InvoiceBaseAmount`, `InvoiceCurrency`, `InvoiceExemptedAmount`, `InvoiceNotTaxableByTreaty`, `InvoiceNotTaxableExpenses`, `InvoiceTaxAmount`, `InvoiceTaxWithholdAmount`, `InvoiceWithholdBaseAmount`, `NotTaxableByTreaty`, `NotTaxableExpenses`, `PaymCompany`, `PaymCurrency`, `PaymExemptedAmount`, `PaymNotTaxableByTreaty`, `PaymNotTaxableExpenses`, `PaymTaxWithholdAmount`, `PaymVendor`, `PaymWithholdBaseAmount`, `Settled`, `SpecTransId`, `TaxExemptedAmount`, `TaxNotTaxableByTreaty`, `TaxNotTaxableExpenses`, `TaxTaxWithholdAmount`, `TaxWithholdCurrency`, `VendTransInvoiceId`, `VendTransPaymId`, `VoucherInvoice`, `WithholdBaseAmount`, `TaxWithholdAccumulatedBaseAmount`
 
 **Primary key:** `RecId`
 
@@ -715,6 +731,8 @@ Withholding tax transactions
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `Posted` | int |  | Posted |
 | `SettlementVoucher` | nvarchar |  | Settlement voucher |
+| `TaxWithholdAmount` | numeric |  | Withholding tax amount |
+| `TaxWithholdBaseAmount` | numeric |  | Withholding tax base amount |
 | `TaxWithholdCode` | nvarchar |  | Tax withholding code |
 | `TaxWithholdGroup` | nvarchar |  | Tax withholding group |
 | `TransDate` | datetime |  | Transaction date |

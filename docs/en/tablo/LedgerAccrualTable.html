@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LedgerAccrualTable table: Accrual schemes | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LedgerAccrualTable: Accrual schemes. Descriptions and types of its 7 fields: Description, Id, NumberSequenceTable, TransTxt, Voucher, DataAreaId.">
+<meta name="description" content="Dynamics 365 table LedgerAccrualTable: Accrual schemes. Descriptions and types of its 9 fields: CreditLedgerDimension, DebitLedgerDimension, Description, Id, NumberSequenceTable, TransTxt.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerAccrualTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LedgerAccrualTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LedgerAccrualTable.html">
@@ -18,10 +18,12 @@
 <h1><code>LedgerAccrualTable</code> table</h1>
 <p>Accrual schemes. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AllocateKeyId</code>, <code>CreditLedgerDimension</code>, <code>DebitLedgerDimension</code>, <code>Period</code>, <code>PeriodLength</code>, <code>PeriodType</code>, <code>PostingFreq</code>, <code>ValuePosted</code>, <code>PostingDate</code></p>
+<p class="not">Fields without a description: <code>AllocateKeyId</code>, <code>Period</code>, <code>PeriodLength</code>, <code>PeriodType</code>, <code>PostingFreq</code>, <code>ValuePosted</code>, <code>PostingDate</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CreditLedgerDimension</code></td><td>Credit account</td><td>bigint</td></tr>
+<tr><td><code>DebitLedgerDimension</code></td><td>Debit account</td><td>bigint</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>Id</code></td><td>ID</td><td>nvarchar</td></tr>
 <tr><td><code>NumberSequenceTable</code></td><td>Number sequence table</td><td>bigint</td></tr>

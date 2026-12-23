@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ReqPlan table: Master plans | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ReqPlan: Master plans. Descriptions and types of its 5 fields: ForecastModelId, Name, ReqPlanId, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table ReqPlan: Master plans. Descriptions and types of its 6 fields: ForecastModelId, Name, PlanType, ReqPlanId, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqPlan.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ReqPlan.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ReqPlan.html">
@@ -18,12 +18,13 @@
 <h1><code>ReqPlan</code> table</h1>
 <p>Master plans. Part of the Master Planning module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ForecastReduceType</code>, <code>MCRReqPlanIdContinuity</code>, <code>PlanType</code>, <code>UseForecastDemand</code>, <code>UseForecastSupply</code>, <code>MPSPlanFilter</code>, <code>MPSPlanFilterSerialized</code></p>
+<p class="not">Fields without a description: <code>ForecastReduceType</code>, <code>MCRReqPlanIdContinuity</code>, <code>UseForecastDemand</code>, <code>UseForecastSupply</code>, <code>MPSPlanFilter</code>, <code>MPSPlanFilterSerialized</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ForecastModelId</code></td><td>Forecast model ID</td><td>nvarchar</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>PlanType</code></td><td>Plan type</td><td>int</td></tr>
 <tr><td><code>ReqPlanId</code></td><td>Requirement plan ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

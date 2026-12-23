@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ledger table: Ledger of a company: chart of accounts, currency, fiscal calendar | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table Ledger: Ledger of a company: chart of accounts, currency, fiscal calendar. Descriptions and types of its 4 fields: Description, FiscalCalendar, Name, RecId.">
+<meta name="description" content="Dynamics 365 table Ledger: Ledger of a company: chart of accounts, currency, fiscal calendar. Descriptions and types of its 12 fields: AccountingCurrency, BudgetExchangeRateType, ChartOfAccounts, DefaultExchangeRateType, Description, FiscalCalendar.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/Ledger.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/Ledger.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/Ledger.html">
@@ -18,18 +18,30 @@
 <h1><code>Ledger</code> table</h1>
 <p>Ledger of a company: chart of accounts, currency, fiscal calendar. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AccountingCurrency</code>, <code>BudgetExchangeRateType</code>, <code>ChartOfAccounts</code>, <code>DefaultExchangeRateType</code>, <code>IsBudgetControlEnabled</code>, <code>PrimaryForLegalEntity</code>, <code>ReportingCurrency</code>, <code>ReportingCurrencyExchangeRateType</code>, <code>MostRecentYearEndClose</code></p>
+<p class="not">Fields without a description: <code>MostRecentYearEndClose</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AccountingCurrency</code></td><td>Accounting currency</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetExchangeRateType</code></td><td>Budget exchange rate type</td><td>bigint</td></tr>
+<tr><td><code>ChartOfAccounts</code></td><td>Ledger chart of accounts</td><td>bigint</td></tr>
+<tr><td><code>DefaultExchangeRateType</code></td><td>Default exchange rate type</td><td>bigint</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>FiscalCalendar</code></td><td>Fiscal calendar</td><td>bigint</td></tr>
+<tr><td><code>IsBudgetControlEnabled</code></td><td>Is budget control enabled?</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>PrimaryForLegalEntity</code></td><td>Legal entity of the ledger</td><td>bigint</td></tr>
+<tr><td><code>ReportingCurrency</code></td><td>Reporting currency</td><td>nvarchar</td></tr>
+<tr><td><code>ReportingCurrencyExchangeRateType</code></td><td>Reporting currency exchange rate type</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AccountingCurrency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
+<tr><td><code>ChartOfAccounts</code></td><td><a href="LedgerChartOfAccounts.html"><code>LedgerChartOfAccounts</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>FiscalCalendar</code></td><td><a href="FiscalCalendar.html"><code>FiscalCalendar</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>PrimaryForLegalEntity</code></td><td><a href="CompanyInfo.html"><code>CompanyInfo</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>ReportingCurrency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
 <p><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a>, <a href="LedgerExchAdjHist.html"><code>LedgerExchAdjHist</code></a>, <a href="SubledgerJournalEntry.html"><code>SubledgerJournalEntry</code></a>, <a href="LedgerFiscalCalendarPeriod.html"><code>LedgerFiscalCalendarPeriod</code></a>, <a href="BudgetPlanningProcess.html"><code>BudgetPlanningProcess</code></a></p>

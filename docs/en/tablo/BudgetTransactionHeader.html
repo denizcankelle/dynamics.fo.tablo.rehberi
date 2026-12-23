@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetTransactionHeader table: Budget register entry header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BudgetTransactionHeader: Budget register entry header. Descriptions and types of its 11 fields: BudgetModelDataAreaId, BudgetModelId, BudgetModelType, BudgetTransactionType, Date, InUseBy.">
+<meta name="description" content="Dynamics 365 table BudgetTransactionHeader: Budget register entry header. Descriptions and types of its 14 fields: BudgetModelDataAreaId, BudgetModelId, BudgetModelType, BudgetSubModelId, BudgetTransactionCode, BudgetTransactionType.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionHeader.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionHeader.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionHeader.html">
@@ -18,18 +18,21 @@
 <h1><code>BudgetTransactionHeader</code> table</h1>
 <p>Budget register entry header. Part of the Budgeting module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>BudgetSubModelId</code>, <code>BudgetTransactionCode</code>, <code>IsOneTimeAmendment</code>, <code>TransactionNumber</code>, <code>TransferSourceNumber</code></p>
+<p class="not">Fields without a description: <code>IsOneTimeAmendment</code>, <code>TransferSourceNumber</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BudgetModelDataAreaId</code></td><td>Budget model data area ID</td><td>nvarchar</td></tr>
 <tr><td><code>BudgetModelId</code></td><td>Budget model ID</td><td>nvarchar</td></tr>
 <tr><td><code>BudgetModelType</code></td><td>Budget model type</td><td>int</td></tr>
+<tr><td><code>BudgetSubModelId</code></td><td>Budget submodel</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetTransactionCode</code></td><td>Budget code</td><td>bigint</td></tr>
 <tr><td><code>BudgetTransactionType</code></td><td>Budget transaction type</td><td>int</td></tr>
 <tr><td><code>Date</code></td><td>Date</td><td>datetime</td></tr>
 <tr><td><code>InUseBy</code></td><td>In use by</td><td>nvarchar</td></tr>
 <tr><td><code>PrimaryLedger</code></td><td>Primary ledger</td><td>bigint</td></tr>
 <tr><td><code>ReasonTableRef</code></td><td>Reason table reference</td><td>bigint</td></tr>
+<tr><td><code>TransactionNumber</code></td><td>Entry number</td><td>nvarchar</td></tr>
 <tr><td><code>TransactionStatus</code></td><td>Transaction status</td><td>int</td></tr>
 <tr><td><code>WorkflowStatus</code></td><td>Workflow status</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
@@ -37,8 +40,11 @@
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BudgetModelId</code></td><td><a href="BudgetModel.html"><code>BudgetModel</code></a></td><td>matches ModelId</td></tr>
+<tr><td><code>BudgetTransactionCode</code></td><td><a href="BudgetTransactionCode.html"><code>BudgetTransactionCode</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>ReasonTableRef</code></td><td><a href="ReasonTableRef.html"><code>ReasonTableRef</code></a></td><td>matches RecId</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BudgetTransactionLine.html"><code>BudgetTransactionLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/03-butce.md#budgettransactionheader">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>

@@ -443,7 +443,7 @@ Sales quotation header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationExpiryDate`, `QuotationFollowupActivity`, `QuotationFollowUpDate`, `QuotationName`, `SalesIdRef`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
+> Fields without a description: `CallListID`, `DocuConclusion`, `DocuIntro`, `DocuTitle`, `OrigQuotationId`, `PSAEstdProjDuration`, `PSAEstProjEndDate`, `PSAEstProjStartDate`, `PSAExternalDescription`, `PSAInternalDescription`, `PSAWizardNotOk`, `QuotationCategory`, `QuotationFollowupActivity`, `ServiceId`, `TemplateActive`, `TransferredToForecast`, `TransferredToItemReq`
 
 **Primary key:** `RecId`
 
@@ -509,12 +509,16 @@ Sales quotation header
 | `ProjInvoiceProjId` | nvarchar |  | Project invoice project ID |
 | `PSASchedCalendarId` | nvarchar |  | Scheduled calendar ID |
 | `PSASchedIgnoreCalendar` | int |  | Scheduled ignore calendar |
+| `QuotationExpiryDate` | datetime |  | Quotation expiry date |
+| `QuotationFollowUpDate` | datetime |  | Quotation follow up date |
+| `QuotationName` | nvarchar |  | Quotation name |
 | `QuotationStatus` | int |  | Quotation status |
 | `QuotationType` | int |  | Quotation type |
 | `ReasonId` | nvarchar |  | Reason ID |
 | `ReceiptDateRequested` | datetime |  | Receipt date requested |
 | `RetailChannelTable` | bigint |  | Retail channel table |
 | `SalesGroup` | nvarchar |  | Sales group |
+| `SalesIdRef` | nvarchar |  | Sales order created from the quotation |
 | `SalesOriginId` | nvarchar |  | Sales origin ID |
 | `SalesPoolId` | nvarchar |  | Sales pool ID |
 | `SalesUnitId` | nvarchar |  | Sales unit ID |
@@ -1009,7 +1013,7 @@ Sales packing slip header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `InternalPackingSlipId`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
+> Fields without a description: `BOLAddress`, `BOLPackageAppearance`, `Compiler`, `IntrastatDispatch`, `ShipCarrierEmail`, `ShipCarrierPhone`, `TransportationDeliveryContractor`, `TransportationDeliveryLoader`, `TransportationDeliveryOwner`
 
 **Primary key:** `RecId`
 
@@ -1037,6 +1041,7 @@ Sales packing slip header
 | `InterCompanyCompanyId` | nvarchar |  | Intercompany company ID |
 | `InterCompanyPosted` | int |  | Intercompany posted |
 | `InterCompanyPurchId` | nvarchar |  | Intercompany purchase ID |
+| `InternalPackingSlipId` | nvarchar |  | Internal packing slip number |
 | `inventLocationId` | nvarchar |  | Warehouse ID |
 | `InvoiceAccount` | nvarchar |  | Invoice account (the party being invoiced) |
 | `InvoicePostalAddress` | bigint |  | Invoice postal address |
@@ -1661,7 +1666,7 @@ Sales representatives earning commission
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustomersContact`, `Proportion`
+> Fields without a description: `CustomersContact`
 
 **Primary key:** `RecId`
 
@@ -1671,6 +1676,7 @@ Sales representatives earning commission
 |---|---|---|---|
 | `GroupId` | nvarchar |  | Group ID |
 | `Person` | bigint |  | Person |
+| `Proportion` | numeric |  | Commission share (percent) |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 

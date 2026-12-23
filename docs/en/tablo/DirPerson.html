@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPerson table: Persons | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DirPerson: Persons. Descriptions and types of its 1 fields: RecId.">
+<meta name="description" content="Dynamics 365 table DirPerson: Persons. Descriptions and types of its 9 fields: BirthDay, BirthMonth, BirthYear, Gender, Initials, MaritalStatus.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPerson.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPerson.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPerson.html">
@@ -18,10 +18,18 @@
 <h1><code>DirPerson</code> table</h1>
 <p>Persons. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AnniversaryDay</code>, <code>AnniversaryMonth</code>, <code>AnniversaryYear</code>, <code>BirthDay</code>, <code>BirthMonth</code>, <code>BirthYear</code>, <code>ChildrenNames</code>, <code>CommunicatorSignIn</code>, <code>Gender</code>, <code>Hobbies</code>, <code>Initials</code>, <code>MaritalStatus</code>, <code>NameSequence</code>, <code>PersonalSuffix</code>, <code>PersonalTitle</code>, <code>PhoneticFirstName</code>, <code>PhoneticLastName</code>, <code>PhoneticMiddleName</code>, <code>ProfessionalSuffix</code>, <code>ProfessionalTitle</code></p>
+<p class="not">Fields without a description: <code>AnniversaryDay</code>, <code>AnniversaryMonth</code>, <code>AnniversaryYear</code>, <code>ChildrenNames</code>, <code>CommunicatorSignIn</code>, <code>Hobbies</code>, <code>NameSequence</code>, <code>PersonalSuffix</code>, <code>PhoneticFirstName</code>, <code>PhoneticLastName</code>, <code>PhoneticMiddleName</code>, <code>ProfessionalSuffix</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BirthDay</code></td><td>Birth day</td><td>int</td></tr>
+<tr><td><code>BirthMonth</code></td><td>Birth month</td><td>int</td></tr>
+<tr><td><code>BirthYear</code></td><td>Birth year</td><td>int</td></tr>
+<tr><td><code>Gender</code></td><td>Gender</td><td>int</td></tr>
+<tr><td><code>Initials</code></td><td>Initials</td><td>nvarchar</td></tr>
+<tr><td><code>MaritalStatus</code></td><td>Marital status</td><td>int</td></tr>
+<tr><td><code>PersonalTitle</code></td><td>Personal title</td><td>bigint</td></tr>
+<tr><td><code>ProfessionalTitle</code></td><td>Professional title</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/22-kurulus-adres.md#dirperson">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`WMSLocation`](#wmslocation) | Depo konumları (raf) | 16 |
+| [`WMSLocation`](#wmslocation) | Depo konumları (raf) | 18 |
 | [`WMSAisle`](#wmsaisle) | Koridorlar | 6 |
 | [`WMSOrder`](#wmsorder) | Çıkış emirleri | 21 |
 | [`WMSOrderTrans`](#wmsordertrans) | Çıkış emrinin toplama satırları | 24 |
@@ -12,24 +12,24 @@
 | [`WMSShipment`](#wmsshipment) | Eski depo yapısındaki sevkiyatlar | 8 |
 | [`WMSJournalTable`](#wmsjournaltable) | Varış günlüğü başlığı | 25 |
 | [`WMSJournalTrans`](#wmsjournaltrans) | Varış günlüğü satırları | 17 |
-| [`WHSLoadTable`](#whsloadtable) | Yük başlığı | 30 |
-| [`WHSLoadLine`](#whsloadline) | Yük satırları | 18 |
-| [`WHSShipmentTable`](#whsshipmenttable) | Sevkiyatlar | 27 |
-| [`WHSWaveTable`](#whswavetable) | Dalgalar | 9 |
+| [`WHSLoadTable`](#whsloadtable) | Yük başlığı | 35 |
+| [`WHSLoadLine`](#whsloadline) | Yük satırları | 19 |
+| [`WHSShipmentTable`](#whsshipmenttable) | Sevkiyatlar | 30 |
+| [`WHSWaveTable`](#whswavetable) | Dalgalar | 11 |
 | [`WHSWaveLine`](#whswaveline) | Dalga satırları | 7 |
 | [`WHSWaveTemplateTable`](#whswavetemplatetable) | Dalga şablonları | 6 |
 | [`WHSWorkTable`](#whsworktable) | Depo işi başlığı | 43 |
 | [`WHSWorkLine`](#whsworkline) | Depo işinin satırları | 43 |
 | [`WHSWorkClassTable`](#whsworkclasstable) | İş sınıfları | 5 |
-| [`WHSWorkUser`](#whsworkuser) | Mobil cihaz kullanıcıları | 5 |
+| [`WHSWorkUser`](#whsworkuser) | Mobil cihaz kullanıcıları | 7 |
 | [`WHSWorkTemplateTable`](#whsworktemplatetable) | İş şablonları | 11 |
-| [`WHSWorkInventTrans`](#whsworkinventtrans) | Depo işinin stok hareketleri | 8 |
+| [`WHSWorkInventTrans`](#whsworkinventtrans) | Depo işinin stok hareketleri | 13 |
 | [`WHSWorker`](#whsworker) | Depo çalışanları | 4 |
-| [`WHSLicensePlate`](#whslicenseplate) | Taşıma birimleri (palet plakası) | 5 |
+| [`WHSLicensePlate`](#whslicenseplate) | Taşıma birimleri (palet plakası) | 6 |
 | [`WHSContainerTable`](#whscontainertable) | Koliler | 12 |
 | [`WHSContainerLine`](#whscontainerline) | Koli içeriği | 9 |
 | [`WHSContainerType`](#whscontainertype) | Koli türleri | 11 |
-| [`WHSLocationProfile`](#whslocationprofile) | Konum profilleri | 9 |
+| [`WHSLocationProfile`](#whslocationprofile) | Konum profilleri | 12 |
 | [`WHSLocationType`](#whslocationtype) | Konum türleri | 4 |
 | [`WHSZone`](#whszone) | Bölgeler | 4 |
 | [`WHSZoneGroup`](#whszonegroup) | Bölge grupları | 3 |
@@ -58,7 +58,7 @@ Depo konumları (raf)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `locationType`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `rack`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
+> Açıklaması yazılmayan alanlar: `absoluteHeight`, `checkText`, `inputBlockingCauseId`, `inputLocation`, `LastCountedUTCDateTime`, `manualName`, `manualSortCode`, `MCRReservationPriority`, `outputBlockingCauseId`, `AdditionalZone1`, `AdditionalZone2`, `AdditionalZone3`
 
 **Birincil anahtar:** `RecId`
 
@@ -71,10 +71,12 @@ Depo konumları (raf)
 | `height` | numeric |  | Yükseklik |
 | `inventLocationId` | nvarchar |  | Depo |
 | `level` | int |  | Düzey |
+| `locationType` | int |  | Konum türü (toplama, dökme, rampa) |
 | `LocProfileId` | nvarchar |  | Konum profili |
 | `maxVolume` | numeric |  | En yüksek hacim |
 | `maxWeight` | numeric |  | En yüksek ağırlık |
 | `position` | int |  | Pozisyon |
+| `rack` | int |  | Raf |
 | `sortCode` | int |  | Banka sıralama kodu |
 | `volume` | numeric |  | Hacim |
 | `width` | numeric |  | Genişlik |
@@ -377,7 +379,7 @@ Yük başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadNetWeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadSchedShipUTCDateTime`, `LoadShipConfirmUTCDateTime`, `LoadStatus`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWeight`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
+> Açıklaması yazılmayan alanlar: `ActualGrossWeight`, `ActualNetWeight`, `ActualTareWeight`, `CarNumber`, `CustVendRef`, `CutOffUTCDateTime`, `ETA`, `ETD`, `FinalDestination`, `HouseBill`, `InspectionSeal`, `LastUpdateUTCDateTime`, `LateShipReasonCode`, `LoadArrivalUTCDateTime`, `LoadDepth`, `Loader`, `LoadFloorStack`, `LoadHeight`, `LoadPaysFreight`, `LoadReferenceNum`, `LoadTipVolume`, `LoadTipWeight`, `LoadUserDef1`, `LoadUserDef2`, `LoadUserDef3`, `LoadWidth`, `MaxFreightPieces`, `RequiredSailUTCDateTime`, `SealNum`, `SystemTareWeight`, `TransportationTemplateId`, `PackingSlipType`, `ActualVolume`, `LoadingStrategy`, `AllowLoadSplitShipConfirm`, `LoadBuildTemplateName`, `CredManInCreditControl`
 
 **Birincil anahtar:** `RecId`
 
@@ -401,7 +403,12 @@ Yük başlığı
 | `InventSiteId` | nvarchar |  | Site (tesis) |
 | `LoadDirection` | int |  | Yükleme yönü |
 | `LoadId` | nvarchar |  | Yük numarası |
+| `LoadNetWeight` | numeric |  | Yükün net ağırlığı |
+| `LoadSchedShipUTCDateTime` | datetime |  | Planlanan sevk zamanı |
+| `LoadShipConfirmUTCDateTime` | datetime |  | Sevk onay zamanı |
+| `LoadStatus` | int |  | Yük durumu |
 | `LoadTemplateId` | nvarchar |  | Yük şablonu |
+| `LoadWeight` | numeric |  | Yük ağırlığı |
 | `ModeCode` | nvarchar |  | Taşıma şekli kodu |
 | `OrderNum` | nvarchar |  | Sipariş numarası |
 | `OriginName` | nvarchar |  | Çıkış yeri adı |
@@ -430,7 +437,7 @@ Yük satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `LoadClosedUTCDateTime`, `LoadInProcessUTCDateTime`, `LoadOpenUTCDateTime`, `LoadReadyToShipUTCDateTime`, `PackingQty`, `ParentInventTransType`, `ParentOrderNum`, `PickedQty`, `QtyLeftToStructure`, `ReleaseToWarehouseId`, `TransportRequest`, `PickedWeight`, `CrossDockEvaluatedQuantity`, `CrossDockQuantity`, `CrossDockReservedPhysical`
+> Açıklaması yazılmayan alanlar: `LoadClosedUTCDateTime`, `LoadInProcessUTCDateTime`, `LoadOpenUTCDateTime`, `LoadReadyToShipUTCDateTime`, `PackingQty`, `ParentInventTransType`, `ParentOrderNum`, `QtyLeftToStructure`, `ReleaseToWarehouseId`, `TransportRequest`, `PickedWeight`, `CrossDockEvaluatedQuantity`, `CrossDockQuantity`, `CrossDockReservedPhysical`
 
 **Birincil anahtar:** `RecId`
 
@@ -448,6 +455,7 @@ Yük satırları
 | `LoadId` | nvarchar |  | Yük numarası |
 | `OrderNum` | nvarchar |  | Sipariş numarası |
 | `OverDeliveryPct` | numeric |  | Fazla teslimat yüzdesi |
+| `PickedQty` | numeric |  | Toplanan miktar |
 | `Qty` | numeric |  | Miktar |
 | `ShipmentId` | nvarchar |  | Sevkiyat numarası |
 | `UnderDeliveryPct` | numeric |  | Eksik teslimat yüzdesi |
@@ -472,7 +480,7 @@ Sevkiyatlar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipConfirmUTCDateTime`, `ShipmentArrivalUTCDateTime`, `ShipmentStatus`, `StopNum`, `WayBill`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
+> Açıklaması yazılmayan alanlar: `CountryRegionISOCode`, `CustomerReq`, `DropOffUTCDateTime`, `FreightTermCode`, `SCAC`, `ShipmentArrivalUTCDateTime`, `StopNum`, `ManifestedWeight`, `ManifestedWeightUOM`, `WaveLabelsPrintedDateTime`, `WaveLabelsPrintedBy`, `WaveLabelsPrinted`, `HMIMMultimodalDGId`, `HMIMCarrOfMerchByRoadId`, `HMIMAirWaybillNum`
 
 **Birincil anahtar:** `RecId`
 
@@ -501,8 +509,11 @@ Sevkiyatlar
 | `Reference` | nvarchar |  | Referans |
 | `RouteCode` | nvarchar |  | Rota kodu |
 | `ShipCarrierAccount` | nvarchar |  | Taşıyıcıdaki hesap |
+| `ShipConfirmUTCDateTime` | datetime |  | Sevkiyat onay zamanı |
 | `ShipmentId` | nvarchar |  | Sevkiyat numarası |
+| `ShipmentStatus` | int |  | Sevkiyat durumu |
 | `WaveId` | nvarchar |  | Dalga numarası |
+| `WayBill` | nvarchar |  | Taşıma belgesi |
 | `WorkTransType` | int |  | İşin hareket türü |
 | `ShipConsolidationPolicy` | bigint |  | Sevkiyat birleştirme ilkesi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -526,7 +537,7 @@ Dalgalar
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `DemandWaveId`, `Execute`, `ExecutingUTCDateTime`, `HeldUTCDateTime`, `ReleasedUTCDateTime`, `WaveStatus`
+> Açıklaması yazılmayan alanlar: `DemandWaveId`, `Execute`, `ExecutingUTCDateTime`, `HeldUTCDateTime`
 
 **Birincil anahtar:** `RecId`
 
@@ -537,8 +548,10 @@ Dalgalar
 | `Description` | nvarchar |  | Açıklama |
 | `InventLocationId` | nvarchar |  | Depo |
 | `InventSiteId` | nvarchar |  | Site (tesis) |
+| `ReleasedUTCDateTime` | datetime |  | Serbest bırakılma zamanı |
 | `WaveAttributeCode` | nvarchar |  | Dalga niteliği kodu |
 | `WaveId` | nvarchar |  | Dalga numarası |
+| `WaveStatus` | int |  | Dalga durumu |
 | `WaveTemplateName` | nvarchar |  | Dalga şablonu adı |
 | `WorkBuildId` | nvarchar |  | İş oluşturma kimliği |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -771,7 +784,7 @@ Mobil cihaz kullanıcıları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AllowLocOverridePick`, `AllowLocOverridePut`, `Disabled`, `MenuName`, `UserDefaultWarehouse`, `UserPasswordHash`, `UserPasswordIterations`, `UserPasswordSalt`, `WorkCountIsSupervisor`, `WorkCountMaxPercent`, `WorkCountMaxQty`, `WorkCountMaxValue`, `AllowOverpickSales`, `AllowOverpickTransfer`, `AllowInventoryMovementWithAssociatedWork`, `AllowManualItemReallocation`, `AuthenticationFailures`, `UserGuid`, `AllowAdjustmentsFromUserLocation`
+> Açıklaması yazılmayan alanlar: `AllowLocOverridePick`, `AllowLocOverridePut`, `MenuName`, `UserPasswordHash`, `UserPasswordIterations`, `UserPasswordSalt`, `WorkCountIsSupervisor`, `WorkCountMaxPercent`, `WorkCountMaxQty`, `WorkCountMaxValue`, `AllowOverpickSales`, `AllowOverpickTransfer`, `AllowInventoryMovementWithAssociatedWork`, `AllowManualItemReallocation`, `AuthenticationFailures`, `UserGuid`, `AllowAdjustmentsFromUserLocation`
 
 **Birincil anahtar:** `RecId`
 
@@ -779,6 +792,8 @@ Mobil cihaz kullanıcıları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `Disabled` | int |  | Devre dışı mı? |
+| `UserDefaultWarehouse` | nvarchar |  | Kullanıcının varsayılan deposu |
 | `UserId` | nvarchar |  | Kullanıcı kodu |
 | `UserName` | nvarchar |  | Kullanıcı adı |
 | `Worker` | bigint |  | Çalışan |
@@ -824,7 +839,7 @@ Depo işinin stok hareketleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `InventDimIdFrom`, `InventDimIdTo`, `InventTransIdFrom`, `InventTransIdParent`, `InventTransIdTo`, `TransDateTime`, `WorkHasReservation`, `TransactionWeight`, `RemainingTransactionWeight`
+> Açıklaması yazılmayan alanlar: `InventTransIdParent`, `WorkHasReservation`, `TransactionWeight`, `RemainingTransactionWeight`
 
 **Birincil anahtar:** `RecId`
 
@@ -832,10 +847,15 @@ Depo işinin stok hareketleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `InventDimIdFrom` | nvarchar |  | Çıkış stok boyutu |
+| `InventDimIdTo` | nvarchar |  | Giriş stok boyutu |
 | `InventQtyRemain` | numeric |  | Kalan stok miktarı |
+| `InventTransIdFrom` | nvarchar |  | Çıkış lot kimliği |
+| `InventTransIdTo` | nvarchar |  | Giriş lot kimliği |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LineNum` | numeric |  | Satır numarası |
 | `Qty` | numeric |  | Miktar |
+| `TransDateTime` | datetime |  | Hareket zamanı |
 | `WorkId` | nvarchar |  | İş numarası (depo) |
 | `InventTransOriginIdSupply` | bigint |  | Karşılayan stok hareketi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -873,7 +893,7 @@ Taşıma birimleri (palet plakası)
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `LicensePlateLevel`, `LicensePlateParent`
+> Açıklaması yazılmayan alanlar: `LicensePlateLevel`
 
 **Birincil anahtar:** `RecId`
 
@@ -884,6 +904,7 @@ Taşıma birimleri (palet plakası)
 | `AgingDate` | datetime |  | Yaşlandırma tarihi |
 | `ContainerTypeCode` | nvarchar |  | Koli türü kodu |
 | `LicensePlateId` | nvarchar |  | Palet plakası |
+| `LicensePlateParent` | nvarchar |  | Üst taşıma birimi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -985,7 +1006,7 @@ Konum profilleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AllowMixedBatches`, `AllowMixedItems`, `AllowMixedStatus`, `CycleCountable`, `DimensionFillPCT`, `DockMgmtProfileId`, `FillPercentage`, `GenCheckDigit`, `IgnoreBatchDates`, `LocFormatId`, `LocProfileName`, `LPControlled`, `StorageUnit`, `TotalVolume`, `UsableDepth`, `UsableHeight`, `UsableVolume`, `UsableWidth`, `AllowedContainerTypeGroup`, `EnableLocationActivityDateTimeUpdate`, `EnableItemInLocationUpdate`, `EnableLocationStatusUpdate`, `WorkAvailabilityThresholdType`, `ReplenishmentExceedLocationCapacity`, `ReplenishmentOverflowCapacityPercent`, `ReplenishmentOverflowCapacityQty`, `ReplenishmentOverflowCapacityUnit`, `EnableLocationLicensePlatePositioning`, `DisplayMobileDeviceLocationLicensePlatePositioning`, `ProductDimFixed`, `EnableLocationProductDimensionSpecificMixing`
+> Açıklaması yazılmayan alanlar: `AllowMixedStatus`, `CycleCountable`, `DimensionFillPCT`, `DockMgmtProfileId`, `FillPercentage`, `GenCheckDigit`, `IgnoreBatchDates`, `LocFormatId`, `LPControlled`, `StorageUnit`, `TotalVolume`, `UsableDepth`, `UsableHeight`, `UsableVolume`, `UsableWidth`, `AllowedContainerTypeGroup`, `EnableLocationActivityDateTimeUpdate`, `EnableItemInLocationUpdate`, `EnableLocationStatusUpdate`, `WorkAvailabilityThresholdType`, `ReplenishmentExceedLocationCapacity`, `ReplenishmentOverflowCapacityPercent`, `ReplenishmentOverflowCapacityQty`, `ReplenishmentOverflowCapacityUnit`, `EnableLocationLicensePlatePositioning`, `DisplayMobileDeviceLocationLicensePlatePositioning`, `ProductDimFixed`, `EnableLocationProductDimensionSpecificMixing`
 
 **Birincil anahtar:** `RecId`
 
@@ -993,10 +1014,13 @@ Konum profilleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AllowMixedBatches` | int |  | Karışık parti konabilir mi? |
+| `AllowMixedItems` | int |  | Karışık stok konabilir mi? |
 | `AllowNegative` | int |  | Eksi stoka izin ver |
 | `Depth` | numeric |  | Derinlik |
 | `Height` | numeric |  | Yükseklik |
 | `LocProfileId` | nvarchar |  | Konum profili |
+| `LocProfileName` | nvarchar |  | Konum profili adı |
 | `LocType` | nvarchar |  | Konum türü |
 | `MaxWeight` | numeric |  | En yüksek ağırlık |
 | `Width` | numeric |  | Genişlik |

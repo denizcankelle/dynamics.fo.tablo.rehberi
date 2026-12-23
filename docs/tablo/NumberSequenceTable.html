@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NumberSequenceTable tablosu: Numara serileri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 NumberSequenceTable tablosu: Numara serileri. 7 alanın Türkçe açıklaması ve tipi: Blocked, Format, Manual, NextRec, NumberSequenceScope, Txt.">
+<meta name="description" content="Dynamics 365 NumberSequenceTable tablosu: Numara serileri. 13 alanın Türkçe açıklaması ve tipi: AnnotatedFormat, Blocked, Continuous, Cyclic, Format, Highest.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/NumberSequenceTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/NumberSequenceTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/NumberSequenceTable.html">
@@ -18,14 +18,20 @@
 <h1><code>NumberSequenceTable</code> tablosu</h1>
 <p>Numara serileri. Dynamics 365 veritabanında, Sistem, Yetki ve İş Akışı modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AllowChangeDown</code>, <code>AllowChangeUp</code>, <code>AnnotatedFormat</code>, <code>CleanAtAccess</code>, <code>CleanInterval</code>, <code>Continuous</code>, <code>Cyclic</code>, <code>FetchAhead</code>, <code>FetchAheadQty</code>, <code>Highest</code>, <code>InUse</code>, <code>LatestCleanDateTime</code>, <code>Lowest</code>, <code>NoIncrement</code>, <code>NumberSequence</code>, <code>SkipReferenceCheckOnDelete</code>, <code>DefaultRangeSizePerDeployment</code>, <code>SkipUpdateOnDeployment</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AllowChangeDown</code>, <code>AllowChangeUp</code>, <code>CleanAtAccess</code>, <code>CleanInterval</code>, <code>FetchAhead</code>, <code>FetchAheadQty</code>, <code>InUse</code>, <code>LatestCleanDateTime</code>, <code>NoIncrement</code>, <code>SkipReferenceCheckOnDelete</code>, <code>DefaultRangeSizePerDeployment</code>, <code>SkipUpdateOnDeployment</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AnnotatedFormat</code></td><td>Numara biçimi</td><td>nvarchar</td></tr>
 <tr><td><code>Blocked</code></td><td>Bloke durumu</td><td>int</td></tr>
+<tr><td><code>Continuous</code></td><td>Boşluksuz mu?</td><td>int</td></tr>
+<tr><td><code>Cyclic</code></td><td>Başa döner mi?</td><td>int</td></tr>
 <tr><td><code>Format</code></td><td>Biçim</td><td>nvarchar</td></tr>
+<tr><td><code>Highest</code></td><td>En büyük numara</td><td>int</td></tr>
+<tr><td><code>Lowest</code></td><td>En küçük numara</td><td>int</td></tr>
 <tr><td><code>Manual</code></td><td>Elle</td><td>int</td></tr>
 <tr><td><code>NextRec</code></td><td>Sonraki numara</td><td>int</td></tr>
+<tr><td><code>NumberSequence</code></td><td>Numara serisi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>NumberSequenceScope</code></td><td>Numara serisi kapsamı</td><td>bigint</td></tr>
 <tr><td><code>Txt</code></td><td>Açıklama metni</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>

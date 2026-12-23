@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri. 15 alanın Türkçe açıklaması ve tipi: AddrFormat, DataArea, DBA, EnterpriseCode, Key, OrgId.">
+<meta name="description" content="Dynamics 365 CompanyInfo tablosu: Şirket (tüzel kişi) bilgileri. 21 alanın Türkçe açıklaması ve tipi: ActivityCode, AddrFormat, CoRegNum, DataArea, DBA, EnterpriseCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
@@ -18,16 +18,22 @@
 <h1><code>CompanyInfo</code> tablosu</h1>
 <p>Şirket (tüzel kişi) bilgileri. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AccountOfficeRefNum</code>, <code>ActivityCode</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>CoRegNum</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IsConsolidationCompany</code>, <code>IsEliminationCompany</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>PlanningCompany</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RegNum</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AccountOfficeRefNum</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ActivityCode</code></td><td>Faaliyet kodu</td><td>nvarchar</td></tr>
 <tr><td><code>AddrFormat</code></td><td>Adres biçimi</td><td>nvarchar</td></tr>
+<tr><td><code>CoRegNum</code></td><td>Ticaret sicil numarası</td><td>nvarchar</td></tr>
 <tr><td><code>DataArea</code></td><td>Şirket kodu</td><td>nvarchar</td></tr>
 <tr><td><code>DBA</code></td><td>Ticari unvan</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Kurum kodu</td><td>nvarchar</td></tr>
+<tr><td><code>IsConsolidationCompany</code></td><td>Birleştirme şirketi mi?</td><td>int</td></tr>
+<tr><td><code>IsEliminationCompany</code></td><td>Eleme şirketi mi?</td><td>int</td></tr>
 <tr><td><code>Key</code></td><td>Anahtar</td><td>int</td></tr>
 <tr><td><code>OrgId</code></td><td>Kuruluş kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>PlanningCompany</code></td><td>Planlama şirketi mi?</td><td>int</td></tr>
+<tr><td><code>RegNum</code></td><td>Şirket banka yönlendirme numarası</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
 <tr><td><code>Bank</code></td><td>Banka</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Merkez bankası amaç metni</td><td>nvarchar</td></tr>
@@ -38,6 +44,8 @@
 <tr><td><code>PaymInstruction4</code></td><td>Ödeme yönergesi 4</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="Ledger.html"><code>Ledger</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#companyinfo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SourceDocumentLine tablosu: Kaynak belge satırı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SourceDocumentLine tablosu: Kaynak belge satırı. 7 alanın Türkçe açıklaması ve tipi: AccountingStatus, ExchangeRateDate, SourceDocumentHeader, SourceRelationType, TypeEnumName, TypeEnumValue.">
+<meta name="description" content="Dynamics 365 SourceDocumentLine tablosu: Kaynak belge satırı. 8 alanın Türkçe açıklaması ve tipi: AccountingStatus, ExchangeRateDate, ParentSourceDocumentLine, SourceDocumentHeader, SourceRelationType, TypeEnumName.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SourceDocumentLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SourceDocumentLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SourceDocumentLine.html">
@@ -18,12 +18,13 @@
 <h1><code>SourceDocumentLine</code> tablosu</h1>
 <p>Kaynak belge satırı. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>IsFinal</code>, <code>ParentSourceDocumentLine</code>, <code>StateContainer</code>, <code>TermQuantity</code>, <code>DraftVersion</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>IsFinal</code>, <code>StateContainer</code>, <code>TermQuantity</code>, <code>DraftVersion</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountingStatus</code></td><td>Muhasebe durumu</td><td>int</td></tr>
 <tr><td><code>ExchangeRateDate</code></td><td>Kur tarihi</td><td>datetime</td></tr>
+<tr><td><code>ParentSourceDocumentLine</code></td><td>Üst kaynak belge satırı</td><td>bigint</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Kaynak belge</td><td>bigint</td></tr>
 <tr><td><code>SourceRelationType</code></td><td>Kaynak ilişki türü</td><td>int</td></tr>
 <tr><td><code>TypeEnumName</code></td><td>Seçenek listesi (enum) adı</td><td>nvarchar</td></tr>

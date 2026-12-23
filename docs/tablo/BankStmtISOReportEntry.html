@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankStmtISOReportEntry tablosu: Banka ekstresi satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BankStmtISOReportEntry tablosu: Banka ekstresi satırları. 7 alanın Türkçe açıklaması ve tipi: Amount, Reconciled, SourceDocumentLine, TaxAmount, TaxId, DataAreaId.">
+<meta name="description" content="Dynamics 365 BankStmtISOReportEntry tablosu: Banka ekstresi satırları. 11 alanın Türkçe açıklaması ve tipi: Amount, AmountCreditDebitIndicator, BookingDateTime, EntryReference, Reconciled, ReferenceNumber.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankStmtISOReportEntry.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankStmtISOReportEntry.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankStmtISOReportEntry.html">
@@ -18,12 +18,16 @@
 <h1><code>BankStmtISOReportEntry</code> tablosu</h1>
 <p>Banka ekstresi satırları. Dynamics 365 veritabanında, Kasa ve Banka modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AccountServicerReference</code>, <code>AdditionalEntryInformation</code>, <code>AmountCreditDebitIndicator</code>, <code>BankDocumentNumber</code>, <code>BankStatementCounterCurrency</code>, <code>BankStatementCounterCurrencyAmount</code>, <code>BankStatementCounterExchangeRate</code>, <code>BankStatementLineStatus</code>, <code>BankStmtISOAccountStatement</code>, <code>BookingDateTime</code>, <code>ChargeRate</code>, <code>EntryReference</code>, <code>InterestRate</code>, <code>IsNewBankDocument</code>, <code>ParentBankStmtISOReportEntry</code>, <code>ProprietaryBankTransactionCode</code>, <code>ReferenceNumber</code>, <code>RelatedBankAccount</code>, <code>RelatedBankName</code>, <code>ReversalIndicator</code>, <code>TaxRate</code>, <code>TradingParty</code>, <code>BankStatementInstructedCurrency</code>, <code>BankStatementInstructedCurrencyAmt</code>, <code>BankStatementInstructedExchangeRate</code>, <code>CreditorReferenceInformation</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AccountServicerReference</code>, <code>AdditionalEntryInformation</code>, <code>BankDocumentNumber</code>, <code>BankStatementCounterCurrency</code>, <code>BankStatementCounterCurrencyAmount</code>, <code>BankStatementCounterExchangeRate</code>, <code>BankStatementLineStatus</code>, <code>BankStmtISOAccountStatement</code>, <code>ChargeRate</code>, <code>InterestRate</code>, <code>IsNewBankDocument</code>, <code>ParentBankStmtISOReportEntry</code>, <code>ProprietaryBankTransactionCode</code>, <code>RelatedBankAccount</code>, <code>RelatedBankName</code>, <code>ReversalIndicator</code>, <code>TaxRate</code>, <code>TradingParty</code>, <code>BankStatementInstructedCurrency</code>, <code>BankStatementInstructedCurrencyAmt</code>, <code>BankStatementInstructedExchangeRate</code>, <code>CreditorReferenceInformation</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>Amount</code></td><td>Tutar</td><td>numeric</td></tr>
+<tr><td><code>AmountCreditDebitIndicator</code></td><td>Borç/alacak göstergesi</td><td>int</td></tr>
+<tr><td><code>BookingDateTime</code></td><td>Kayıt zamanı (banka)</td><td>datetime</td></tr>
+<tr><td><code>EntryReference</code></td><td>Hareket referansı</td><td>nvarchar</td></tr>
 <tr><td><code>Reconciled</code></td><td>Mutabakatı yapıldı</td><td>int</td></tr>
+<tr><td><code>ReferenceNumber</code></td><td>Referans numarası</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Kaynak belge satırı kaydı</td><td>bigint</td></tr>
 <tr><td><code>TaxAmount</code></td><td>Vergi tutarı</td><td>numeric</td></tr>
 <tr><td><code>TaxId</code></td><td>Vergi kimlik numarası</td><td>nvarchar</td></tr>

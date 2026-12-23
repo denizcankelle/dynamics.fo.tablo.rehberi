@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustVendExternalItem table: Item numbers used by customers and vendors | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustVendExternalItem: Item numbers used by customers and vendors. Descriptions and types of its 8 fields: CustVendRelation, Description, ExternalItemId, InventDimId, ItemId, ModuleType.">
+<meta name="description" content="Dynamics 365 table CustVendExternalItem: Item numbers used by customers and vendors. Descriptions and types of its 9 fields: CustVendRelation, Description, ExternalItemId, ExternalItemTxt, InventDimId, ItemId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustVendExternalItem.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustVendExternalItem.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustVendExternalItem.html">
@@ -18,13 +18,14 @@
 <h1><code>CustVendExternalItem</code> table</h1>
 <p>Item numbers used by customers and vendors. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ABCCategory</code>, <code>ExternalItemTxt</code>, <code>SHA256Hash</code></p>
+<p class="not">Fields without a description: <code>ABCCategory</code>, <code>SHA256Hash</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>CustVendRelation</code></td><td>Customer vendor relation</td><td>nvarchar</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>ExternalItemId</code></td><td>External item ID</td><td>nvarchar</td></tr>
+<tr><td><code>ExternalItemTxt</code></td><td>External item description</td><td>nvarchar</td></tr>
 <tr><td><code>InventDimId</code></td><td>Inventory dimension ID</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
 <tr><td><code>ModuleType</code></td><td>Module type</td><td>int</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SMAServiceOrderTable tablosu: Servis emirleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SMAServiceOrderTable tablosu: Servis emirleri. 18 alanın Türkçe açıklaması ve tipi: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
+<meta name="description" content="Dynamics 365 SMAServiceOrderTable tablosu: Servis emirleri. 21 alanın Türkçe açıklaması ve tipi: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SMAServiceOrderTable</code> tablosu</h1>
 <p>Servis emirleri. Dynamics 365 veritabanında, Servis ve Varlık Bakımı modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>Progress</code>, <code>ServiceAddressName</code>, <code>ServiceDateTime</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code>, <code>StageId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>ServiceAddressName</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -33,9 +33,12 @@
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>Origin</code></td><td>Kaynak</td><td>int</td></tr>
 <tr><td><code>Priority</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>Progress</code></td><td>İlerleme durumu</td><td>int</td></tr>
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceDateTime</code></td><td>Hizmet zamanı</td><td>datetime</td></tr>
 <tr><td><code>ServiceOrderId</code></td><td>Servis emri</td><td>nvarchar</td></tr>
 <tr><td><code>SignOff</code></td><td>İmza onayı</td><td>int</td></tr>
+<tr><td><code>StageId</code></td><td>Aşama</td><td>nvarchar</td></tr>
 <tr><td><code>WorkerPreferredTechnician</code></td><td>Tercih edilen teknisyen</td><td>bigint</td></tr>
 <tr><td><code>WorkerResponsible</code></td><td>Sorumlu çalışan</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

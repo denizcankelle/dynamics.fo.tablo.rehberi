@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Batch tablosu: Toplu iş görevleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 Batch tablosu: Toplu iş görevleri. 13 alanın Türkçe açıklaması ve tipi: BatchJobId, Caption, Company, DataPartition, EndDateTime, ExecutedBy.">
+<meta name="description" content="Dynamics 365 Batch tablosu: Toplu iş görevleri. 16 alanın Türkçe açıklaması ve tipi: BatchJobId, Caption, ClassNumber, Company, DataPartition, EndDateTime.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/Batch.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/Batch.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/Batch.html">
@@ -18,12 +18,13 @@
 <h1><code>Batch</code> tablosu</h1>
 <p>Toplu iş görevleri. Dynamics 365 veritabanında, Sistem, Yetki ve İş Akışı modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AutomaticTransaction</code>, <code>ClassNumber</code>, <code>ConstraintType</code>, <code>ExceptionCode</code>, <code>IgnoreOnFail</code>, <code>Info</code>, <code>PrivateTask</code>, <code>retriesOnFailure</code>, <code>retryCount</code>, <code>RunTimeTask</code>, <code>RunType</code>, <code>ServerId</code>, <code>SessionIdx</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AutomaticTransaction</code>, <code>ConstraintType</code>, <code>ExceptionCode</code>, <code>IgnoreOnFail</code>, <code>Info</code>, <code>PrivateTask</code>, <code>retriesOnFailure</code>, <code>RunTimeTask</code>, <code>RunType</code>, <code>SessionIdx</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BatchJobId</code></td><td>Toplu iş kimliği</td><td>bigint</td></tr>
 <tr><td><code>Caption</code></td><td>Başlık metni</td><td>nvarchar</td></tr>
+<tr><td><code>ClassNumber</code></td><td>Çalışan sınıf numarası</td><td>int</td></tr>
 <tr><td><code>Company</code></td><td>Şirket</td><td>nvarchar</td></tr>
 <tr><td><code>DataPartition</code></td><td>Veri bölümü</td><td>nvarchar</td></tr>
 <tr><td><code>EndDateTime</code></td><td>Bitiş tarihi ve saati</td><td>datetime</td></tr>
@@ -31,6 +32,8 @@
 <tr><td><code>GroupId</code></td><td>Grup kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Parameters</code></td><td>Parametreler</td><td>varbinary</td></tr>
 <tr><td><code>Priority</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>retryCount</code></td><td>Deneme sayısı</td><td>int</td></tr>
+<tr><td><code>ServerId</code></td><td>Sunucu</td><td>nvarchar</td></tr>
 <tr><td><code>SessionLoginDateTime</code></td><td>Oturum açma zamanı</td><td>datetime</td></tr>
 <tr><td><code>StartDateTime</code></td><td>Başlangıç tarihi ve saati</td><td>datetime</td></tr>
 <tr><td><code>Status</code></td><td>Durum</td><td>int</td></tr>

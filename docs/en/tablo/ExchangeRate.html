@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ExchangeRate table: Exchange rates | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ExchangeRate: Exchange rates. Descriptions and types of its 4 fields: ExchangeRate, ValidFrom, ValidTo, RecId.">
+<meta name="description" content="Dynamics 365 table ExchangeRate: Exchange rates. Descriptions and types of its 5 fields: ExchangeRate, ExchangeRateCurrencyPair, ValidFrom, ValidTo, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ExchangeRate.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ExchangeRate.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ExchangeRate.html">
@@ -18,14 +18,18 @@
 <h1><code>ExchangeRate</code> table</h1>
 <p>Exchange rates. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>ExchangeRateCurrencyPair</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ExchangeRate</code></td><td>Exchange rate</td><td>numeric</td></tr>
+<tr><td><code>ExchangeRateCurrencyPair</code></td><td>Currency pair</td><td>bigint</td></tr>
 <tr><td><code>ValidFrom</code></td><td>Valid from</td><td>datetime</td></tr>
 <tr><td><code>ValidTo</code></td><td>Valid to</td><td>datetime</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ExchangeRateCurrencyPair</code></td><td><a href="ExchangeRateCurrencyPair.html"><code>ExchangeRateCurrencyPair</code></a></td><td>matches RecId</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/22-kurulus-adres.md#exchangerate">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

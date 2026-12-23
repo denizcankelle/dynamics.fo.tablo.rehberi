@@ -6,8 +6,8 @@
 |---|---|---|
 | [`SMAAgreementTable`](#smaagreementtable) | Servis sözleşmeleri | 12 |
 | [`SMAAgreementLine`](#smaagreementline) | Servis sözleşmesinin satırları | 28 |
-| [`SMAServiceOrderTable`](#smaserviceordertable) | Servis emirleri | 18 |
-| [`SMAServiceOrderLine`](#smaserviceorderline) | Servis emri satırları | 33 |
+| [`SMAServiceOrderTable`](#smaserviceordertable) | Servis emirleri | 21 |
+| [`SMAServiceOrderLine`](#smaserviceorderline) | Servis emri satırları | 36 |
 | [`SMAServiceObjectTable`](#smaserviceobjecttable) | Servis nesneleri | 6 |
 | [`SMAServiceTask`](#smaservicetask) | Servis görevleri | 4 |
 | [`SMASubscriptionTable`](#smasubscriptiontable) | Servis abonelikleri | 10 |
@@ -112,7 +112,7 @@ Servis emirleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CalendarConflict`, `Compliance`, `IncomingWebOrder`, `Progress`, `ServiceAddressName`, `ServiceDateTime`, `ServiceLevelAgreement`, `ServiceLevelAgreementStatus`, `ServicePostalAddress`, `SignOffDateTime`, `StageId`
+> Açıklaması yazılmayan alanlar: `CalendarConflict`, `Compliance`, `IncomingWebOrder`, `ServiceAddressName`, `ServiceLevelAgreement`, `ServiceLevelAgreementStatus`, `ServicePostalAddress`, `SignOffDateTime`
 
 **Birincil anahtar:** `RecId`
 
@@ -131,9 +131,12 @@ Servis emirleri
 | `Description` | nvarchar |  | Açıklama |
 | `Origin` | int |  | Kaynak |
 | `Priority` | int |  | Öncelik |
+| `Progress` | int |  | İlerleme durumu |
 | `ProjId` | nvarchar |  | Proje |
+| `ServiceDateTime` | datetime |  | Hizmet zamanı |
 | `ServiceOrderId` | nvarchar |  | Servis emri |
 | `SignOff` | int |  | İmza onayı |
+| `StageId` | nvarchar |  | Aşama |
 | `WorkerPreferredTechnician` | bigint |  | Tercih edilen teknisyen |
 | `WorkerResponsible` | bigint |  | Sorumlu çalışan |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -154,7 +157,7 @@ Servis emri satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ProjCurrencyCode`, `DateCalculated`, `DateExecution`, `DateRangeFrom`, `DateRangeTo`, `IsSalesPriceModified`, `OffsetAccountTypeExpense`, `ProjTaxGroup`, `ProjTaxItemGroup`, `ServiceOrderLineNum`, `ServiceOrderStatus`, `TaxGroupExpense`, `TaxItemGroupExpense`, `TimeSheetEndTime`, `TimeSheetStartTime`
+> Açıklaması yazılmayan alanlar: `ProjCurrencyCode`, `DateCalculated`, `DateRangeFrom`, `DateRangeTo`, `IsSalesPriceModified`, `OffsetAccountTypeExpense`, `ProjTaxGroup`, `ProjTaxItemGroup`, `TaxGroupExpense`, `TaxItemGroupExpense`, `TimeSheetEndTime`, `TimeSheetStartTime`
 
 **Birincil anahtar:** `RecId`
 
@@ -167,6 +170,7 @@ Servis emri satırları
 | `AgreementId` | nvarchar |  | Sözleşme kimliği |
 | `AgreementLineNum` | int |  | Sözleşme satır numarası |
 | `CurrencyIdCost` | nvarchar |  | Maliyet para birimi |
+| `DateExecution` | datetime |  | Yapılma tarihi |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Description` | nvarchar |  | Açıklama |
 | `DescriptionService` | nvarchar |  | Hizmet açıklaması |
@@ -186,6 +190,8 @@ Servis emri satırları
 | `ServiceObjectId` | nvarchar |  | Servis nesnesi |
 | `ServiceObjectRelationId` | nvarchar |  | Servis nesnesi ilişkisi |
 | `ServiceOrderId` | nvarchar |  | Servis emri |
+| `ServiceOrderLineNum` | numeric |  | Servis emri satır numarası |
+| `ServiceOrderStatus` | int |  | Servis emri durumu |
 | `ServiceTaskId` | nvarchar |  | Servis görevi |
 | `ServiceTimeEndBefore` | int |  | En geç servis bitişi |
 | `ServiceTimeStartAfter` | int |  | En erken servis başlangıcı |

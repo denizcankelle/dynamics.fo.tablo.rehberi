@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NumberSequenceTable table: Number sequences | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table NumberSequenceTable: Number sequences. Descriptions and types of its 7 fields: Blocked, Format, Manual, NextRec, NumberSequenceScope, Txt.">
+<meta name="description" content="Dynamics 365 table NumberSequenceTable: Number sequences. Descriptions and types of its 13 fields: AnnotatedFormat, Blocked, Continuous, Cyclic, Format, Highest.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/NumberSequenceTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/NumberSequenceTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/NumberSequenceTable.html">
@@ -18,14 +18,20 @@
 <h1><code>NumberSequenceTable</code> table</h1>
 <p>Number sequences. Part of the System, Security and Workflow module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AllowChangeDown</code>, <code>AllowChangeUp</code>, <code>AnnotatedFormat</code>, <code>CleanAtAccess</code>, <code>CleanInterval</code>, <code>Continuous</code>, <code>Cyclic</code>, <code>FetchAhead</code>, <code>FetchAheadQty</code>, <code>Highest</code>, <code>InUse</code>, <code>LatestCleanDateTime</code>, <code>Lowest</code>, <code>NoIncrement</code>, <code>NumberSequence</code>, <code>SkipReferenceCheckOnDelete</code>, <code>DefaultRangeSizePerDeployment</code>, <code>SkipUpdateOnDeployment</code></p>
+<p class="not">Fields without a description: <code>AllowChangeDown</code>, <code>AllowChangeUp</code>, <code>CleanAtAccess</code>, <code>CleanInterval</code>, <code>FetchAhead</code>, <code>FetchAheadQty</code>, <code>InUse</code>, <code>LatestCleanDateTime</code>, <code>NoIncrement</code>, <code>SkipReferenceCheckOnDelete</code>, <code>DefaultRangeSizePerDeployment</code>, <code>SkipUpdateOnDeployment</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AnnotatedFormat</code></td><td>Number format</td><td>nvarchar</td></tr>
 <tr><td><code>Blocked</code></td><td>Blocked</td><td>int</td></tr>
+<tr><td><code>Continuous</code></td><td>Is it continuous?</td><td>int</td></tr>
+<tr><td><code>Cyclic</code></td><td>Does it restart?</td><td>int</td></tr>
 <tr><td><code>Format</code></td><td>Format</td><td>nvarchar</td></tr>
+<tr><td><code>Highest</code></td><td>Highest number</td><td>int</td></tr>
+<tr><td><code>Lowest</code></td><td>Lowest number</td><td>int</td></tr>
 <tr><td><code>Manual</code></td><td>Manual</td><td>int</td></tr>
 <tr><td><code>NextRec</code></td><td>Next record</td><td>int</td></tr>
+<tr><td><code>NumberSequence</code></td><td>Number sequence</td><td>nvarchar</td></tr>
 <tr><td><code>NumberSequenceScope</code></td><td>Number sequence scope</td><td>bigint</td></tr>
 <tr><td><code>Txt</code></td><td>Description text</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

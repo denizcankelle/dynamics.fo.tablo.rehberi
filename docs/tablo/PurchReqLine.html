@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqLine tablosu: Satınalma talebi satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchReqLine tablosu: Satınalma talebi satırları. 49 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
+<meta name="description" content="Dynamics 365 PurchReqLine tablosu: Satınalma talebi satırları. 54 alanın Türkçe açıklaması ve tipi: AccountingDistributionTemplate, ActivityNumber, AddressRefRecId, AddressRefTableId, AssetGroup, BusinessJustification.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqLine.html">
@@ -18,7 +18,7 @@
 <h1><code>PurchReqLine</code> tablosu</h1>
 <p>Satınalma talebi satırları. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>LineRefId</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchReqConsolidationStatus</code>, <code>PurchReqTable</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>PurchUnitOfMeasure</code>, <code>ReceivingOperatingUnit</code>, <code>Requisitioner</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ActivityNumberDataArea</code>, <code>AssetGroupDataArea</code>, <code>AssetRuleQualifierOption</code>, <code>AssetRuleQualifierOptionLocal</code>, <code>AssetRuleQualifierOptionName</code>, <code>Attention</code>, <code>InventDimIdDataArea</code>, <code>InventLocationIdDataArea</code>, <code>IsPreEncumbranceRequired</code>, <code>IsPrepayment</code>, <code>IsPurchaseOrderGenerationManual</code>, <code>IsSaved</code>, <code>ItemIdDataArea</code>, <code>ItemIdNonCatalog</code>, <code>LineComplete</code>, <code>PrePaymentDetails</code>, <code>PriceDiscountTransfer</code>, <code>ProjCategoryIdDataArea</code>, <code>ProjLinePropertyIdDataArea</code>, <code>ProjSalesUnitOfMeasure</code>, <code>ProjTaxGroupIdDataArea</code>, <code>ProjTaxItemGroupIdDataArea</code>, <code>ProjTransIdDataArea</code>, <code>PurchAgreement</code>, <code>PurchIdDataArea</code>, <code>PurchLineCreated</code>, <code>PurchRFQCaseId</code>, <code>PurchRFQCaseIdDataArea</code>, <code>ReceivingOperatingUnit</code>, <code>RFQRequirement</code>, <code>TaxGroupDataArea</code>, <code>TaxItemGroupDataArea</code>, <code>VendAccountDataArea</code>, <code>VendQuoteNumber</code>, <code>IsPriceDiscCalculated</code>, <code>PurchSupplierAuxId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -42,6 +42,7 @@
 <tr><td><code>LineDisc</code></td><td>Satır indirimi</td><td>numeric</td></tr>
 <tr><td><code>LineNum</code></td><td>Satır numarası</td><td>numeric</td></tr>
 <tr><td><code>LinePercent</code></td><td>Satır indirim yüzdesi</td><td>numeric</td></tr>
+<tr><td><code>LineRefId</code></td><td>Satır referansı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>LineType</code></td><td>Satır türü</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>PriceUnit</code></td><td>Fiyat birimi</td><td>numeric</td></tr>
@@ -59,8 +60,12 @@
 <tr><td><code>PurchMarkup</code></td><td>Satınalma masrafı</td><td>numeric</td></tr>
 <tr><td><code>PurchPrice</code></td><td>Satınalma fiyatı</td><td>numeric</td></tr>
 <tr><td><code>PurchQty</code></td><td>Satınalma miktarı</td><td>numeric</td></tr>
+<tr><td><code>PurchReqConsolidationStatus</code></td><td>Talep birleştirme durumu</td><td>int</td></tr>
+<tr><td><code>PurchReqTable</code></td><td>Satınalma talebi başlığı</td><td>bigint</td></tr>
+<tr><td><code>PurchUnitOfMeasure</code></td><td>Satınalma birimi</td><td>bigint</td></tr>
 <tr><td><code>ReasonRefRecId</code></td><td>Neden kaydı</td><td>bigint</td></tr>
 <tr><td><code>RequiredDate</code></td><td>Gereken tarih</td><td>datetime</td></tr>
+<tr><td><code>Requisitioner</code></td><td>Talep eden çalışan</td><td>bigint</td></tr>
 <tr><td><code>RequisitionPurpose</code></td><td>Talep amacı</td><td>int</td></tr>
 <tr><td><code>RequisitionStatus</code></td><td>Talebin durumu</td><td>int</td></tr>
 <tr><td><code>SequenceNumber</code></td><td>Sıra numarası</td><td>int</td></tr>
@@ -87,6 +92,7 @@
 <tr><td><code>ProjTaxGroupId</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
 <tr><td><code>ProjTaxItemGroupId</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>
 <tr><td><code>PurchId</code></td><td><a href="PurchTable.html"><code>PurchTable</code></a></td><td>PurchId ile eşleşir</td></tr>
+<tr><td><code>PurchReqTable</code></td><td><a href="PurchReqTable.html"><code>PurchReqTable</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td><a href="SourceDocumentLine.html"><code>SourceDocumentLine</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>
 <tr><td><code>TaxItemGroup</code></td><td><a href="TaxItemGroupHeading.html"><code>TaxItemGroupHeading</code></a></td><td>TaxItemGroup ile eşleşir</td></tr>

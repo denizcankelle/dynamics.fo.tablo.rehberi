@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CustDirectDebitMandate table: Direct debit mandates | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CustDirectDebitMandate: Direct debit mandates. Descriptions and types of its 8 fields: BankAccount, CustAccount, ExpirationDate, PrenotificationDaysFirst, PrenotificationDaysRecurring, Status.">
+<meta name="description" content="Dynamics 365 table CustDirectDebitMandate: Direct debit mandates. Descriptions and types of its 11 fields: BankAccount, CancellationDate, CustAccount, ExpirationDate, MandateReference, PrenotificationDaysFirst.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustDirectDebitMandate.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CustDirectDebitMandate.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CustDirectDebitMandate.html">
@@ -18,15 +18,18 @@
 <h1><code>CustDirectDebitMandate</code> table</h1>
 <p>Direct debit mandates. Part of the Accounts Receivable module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BankSubmissionDaysFirst</code>, <code>BankSubmissionDaysRecurring</code>, <code>CancellationDate</code>, <code>CustomerAddress</code>, <code>ExpectedUsageCount</code>, <code>IsFirst</code>, <code>MandatePaymentType</code>, <code>MandateReference</code>, <code>MandateScheme</code>, <code>PreviousIBAN</code>, <code>SignatureDate</code>, <code>SignatureLocation</code>, <code>UsageCount</code>, <code>LastLogNum</code>, <code>CreditorBankAccount</code></p>
+<p class="not">Fields without a description: <code>BankSubmissionDaysFirst</code>, <code>BankSubmissionDaysRecurring</code>, <code>CustomerAddress</code>, <code>ExpectedUsageCount</code>, <code>IsFirst</code>, <code>MandatePaymentType</code>, <code>MandateScheme</code>, <code>PreviousIBAN</code>, <code>SignatureLocation</code>, <code>UsageCount</code>, <code>LastLogNum</code>, <code>CreditorBankAccount</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>BankAccount</code></td><td>Bank account</td><td>nvarchar</td></tr>
+<tr><td><code>CancellationDate</code></td><td>Cancellation date</td><td>datetime</td></tr>
 <tr><td><code>CustAccount</code></td><td>Customer account</td><td>nvarchar</td></tr>
 <tr><td><code>ExpirationDate</code></td><td>Expiration date</td><td>datetime</td></tr>
+<tr><td><code>MandateReference</code></td><td>Mandate reference</td><td>nvarchar</td></tr>
 <tr><td><code>PrenotificationDaysFirst</code></td><td>Prenotification days first</td><td>int</td></tr>
 <tr><td><code>PrenotificationDaysRecurring</code></td><td>Prenotification days recurring</td><td>int</td></tr>
+<tr><td><code>SignatureDate</code></td><td>Signature date</td><td>datetime</td></tr>
 <tr><td><code>Status</code></td><td>Status</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

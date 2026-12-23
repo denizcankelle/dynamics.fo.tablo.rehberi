@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionFinancialTagTranslation table: Translations of custom dimension values | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DimensionFinancialTagTranslation: Translations of custom dimension values. Descriptions and types of its 3 fields: Description, LanguageId, RecId.">
+<meta name="description" content="Dynamics 365 table DimensionFinancialTagTranslation: Translations of custom dimension values. Descriptions and types of its 4 fields: Description, DimensionFinancialTag, LanguageId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionFinancialTagTranslation.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionFinancialTagTranslation.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionFinancialTagTranslation.html">
@@ -18,13 +18,17 @@
 <h1><code>DimensionFinancialTagTranslation</code> table</h1>
 <p>Translations of custom dimension values. Part of the Financial Dimensions module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>DimensionFinancialTag</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>DimensionFinancialTag</code></td><td>Custom dimension value</td><td>bigint</td></tr>
 <tr><td><code>LanguageId</code></td><td>Language ID</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DimensionFinancialTag</code></td><td><a href="DimensionFinancialTag.html"><code>DimensionFinancialTag</code></a></td><td>matches RecId</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/02-boyut.md#dimensionfinancialtagtranslation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

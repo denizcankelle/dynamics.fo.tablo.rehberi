@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProdJournalBOM tablosu: Malzeme tüketim günlüğü satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ProdJournalBOM tablosu: Malzeme tüketim günlüğü satırları. 32 alanın Türkçe açıklaması ve tipi: ActivityNumber, BOMConsump, BOMUnitId, DefaultDimension, EndConsump, ErrorCause.">
+<meta name="description" content="Dynamics 365 ProdJournalBOM tablosu: Malzeme tüketim günlüğü satırları. 35 alanın Türkçe açıklaması ve tipi: ActivityNumber, BOMConsump, BOMProposal, BOMUnitId, DefaultDimension, EndConsump.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdJournalBOM.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProdJournalBOM.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProdJournalBOM.html">
@@ -18,18 +18,21 @@
 <h1><code>ProdJournalBOM</code> tablosu</h1>
 <p>Malzeme tüketim günlüğü satırları. Dynamics 365 veritabanında, Üretim modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>BOMProposal</code>, <code>BOMScrap</code>, <code>InventConsump</code>, <code>InventProposal</code>, <code>PdsCWInventConsump</code>, <code>PdsCWInventProposal</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>BOMScrap</code>, <code>PdsCWInventConsump</code>, <code>PdsCWInventProposal</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>ActivityNumber</code></td><td>Aktivite numarası</td><td>nvarchar</td></tr>
 <tr><td><code>BOMConsump</code></td><td>Malzeme tüketim türü</td><td>numeric</td></tr>
+<tr><td><code>BOMProposal</code></td><td>Önerilen malzeme miktarı</td><td>numeric</td></tr>
 <tr><td><code>BOMUnitId</code></td><td>Ürün ağacı birimi</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>EndConsump</code></td><td>Bitiş tüketim tarihi</td><td>int</td></tr>
 <tr><td><code>ErrorCause</code></td><td>Hata nedeni</td><td>int</td></tr>
+<tr><td><code>InventConsump</code></td><td>Tüketilen miktar (stok birimi)</td><td>numeric</td></tr>
 <tr><td><code>InventControlProposal</code></td><td>Stok denetim önerisi</td><td>int</td></tr>
 <tr><td><code>InventDimId</code></td><td>Stok boyutu kimliği</td><td>nvarchar</td></tr>
+<tr><td><code>InventProposal</code></td><td>Önerilen miktar (stok birimi)</td><td>numeric</td></tr>
 <tr><td><code>InventReturnFlag</code></td><td>İade işareti</td><td>int</td></tr>
 <tr><td><code>InventTransChildRefId</code></td><td>Alt stok hareketi</td><td>nvarchar</td></tr>
 <tr><td><code>InventTransChildType</code></td><td>Alt stok hareketinin türü</td><td>int</td></tr>

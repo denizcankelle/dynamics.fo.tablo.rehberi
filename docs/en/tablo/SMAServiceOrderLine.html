@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SMAServiceOrderLine table: Service order lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SMAServiceOrderLine: Service order lines. Descriptions and types of its 33 fields: ActivityId, ActivityNumber, AgreementId, AgreementLineNum, CurrencyIdCost, DefaultDimension.">
+<meta name="description" content="Dynamics 365 table SMAServiceOrderLine: Service order lines. Descriptions and types of its 36 fields: ActivityId, ActivityNumber, AgreementId, AgreementLineNum, CurrencyIdCost, DateExecution.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderLine.html">
@@ -18,7 +18,7 @@
 <h1><code>SMAServiceOrderLine</code> table</h1>
 <p>Service order lines. Part of the Service and Asset Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ProjCurrencyCode</code>, <code>DateCalculated</code>, <code>DateExecution</code>, <code>DateRangeFrom</code>, <code>DateRangeTo</code>, <code>IsSalesPriceModified</code>, <code>OffsetAccountTypeExpense</code>, <code>ProjTaxGroup</code>, <code>ProjTaxItemGroup</code>, <code>ServiceOrderLineNum</code>, <code>ServiceOrderStatus</code>, <code>TaxGroupExpense</code>, <code>TaxItemGroupExpense</code>, <code>TimeSheetEndTime</code>, <code>TimeSheetStartTime</code></p>
+<p class="not">Fields without a description: <code>ProjCurrencyCode</code>, <code>DateCalculated</code>, <code>DateRangeFrom</code>, <code>DateRangeTo</code>, <code>IsSalesPriceModified</code>, <code>OffsetAccountTypeExpense</code>, <code>ProjTaxGroup</code>, <code>ProjTaxItemGroup</code>, <code>TaxGroupExpense</code>, <code>TaxItemGroupExpense</code>, <code>TimeSheetEndTime</code>, <code>TimeSheetStartTime</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +27,7 @@
 <tr><td><code>AgreementId</code></td><td>Agreement ID</td><td>nvarchar</td></tr>
 <tr><td><code>AgreementLineNum</code></td><td>Agreement line number</td><td>int</td></tr>
 <tr><td><code>CurrencyIdCost</code></td><td>Currency ID cost</td><td>nvarchar</td></tr>
+<tr><td><code>DateExecution</code></td><td>Execution date</td><td>datetime</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>DescriptionService</code></td><td>Description service</td><td>nvarchar</td></tr>
@@ -46,6 +47,8 @@
 <tr><td><code>ServiceObjectId</code></td><td>Service object ID</td><td>nvarchar</td></tr>
 <tr><td><code>ServiceObjectRelationId</code></td><td>Service object relation ID</td><td>nvarchar</td></tr>
 <tr><td><code>ServiceOrderId</code></td><td>Service order ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceOrderLineNum</code></td><td>Service order line number</td><td>numeric</td></tr>
+<tr><td><code>ServiceOrderStatus</code></td><td>Service order status</td><td>int</td></tr>
 <tr><td><code>ServiceTaskId</code></td><td>Service task ID</td><td>nvarchar</td></tr>
 <tr><td><code>ServiceTimeEndBefore</code></td><td>Service time end before</td><td>int</td></tr>
 <tr><td><code>ServiceTimeStartAfter</code></td><td>Service time start after</td><td>int</td></tr>

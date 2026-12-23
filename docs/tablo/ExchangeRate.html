@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ExchangeRate tablosu: Döviz kurları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 ExchangeRate tablosu: Döviz kurları. 4 alanın Türkçe açıklaması ve tipi: ExchangeRate, ValidFrom, ValidTo, RecId.">
+<meta name="description" content="Dynamics 365 ExchangeRate tablosu: Döviz kurları. 5 alanın Türkçe açıklaması ve tipi: ExchangeRate, ExchangeRateCurrencyPair, ValidFrom, ValidTo, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ExchangeRate.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ExchangeRate.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ExchangeRate.html">
@@ -18,14 +18,18 @@
 <h1><code>ExchangeRate</code> tablosu</h1>
 <p>Döviz kurları. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ExchangeRateCurrencyPair</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>ExchangeRate</code></td><td>Döviz kuru değeri</td><td>numeric</td></tr>
+<tr><td><code>ExchangeRateCurrencyPair</code></td><td>Para birimi çifti</td><td>bigint</td></tr>
 <tr><td><code>ValidFrom</code></td><td>Geçerlilik başlangıcı</td><td>datetime</td></tr>
 <tr><td><code>ValidTo</code></td><td>Geçerlilik sonu</td><td>datetime</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ExchangeRateCurrencyPair</code></td><td><a href="ExchangeRateCurrencyPair.html"><code>ExchangeRateCurrencyPair</code></a></td><td>RecId ile eşleşir</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#exchangerate">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

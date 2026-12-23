@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TrvExpTable tablosu: Masraf raporu başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TrvExpTable tablosu: Masraf raporu başlığı. 18 alanın Türkçe açıklaması ve tipi: ApprovalStatus, CreatingWorker, CustAccount, DefaultDimension, Destination, ExpNumber.">
+<meta name="description" content="Dynamics 365 TrvExpTable tablosu: Masraf raporu başlığı. 20 alanın Türkçe açıklaması ve tipi: ApprovalStatus, CreatingWorker, CustAccount, DefaultDimension, Destination, ExpNumber.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TrvExpTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TrvExpTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TrvExpTable.html">
@@ -18,7 +18,7 @@
 <h1><code>TrvExpTable</code> tablosu</h1>
 <p>Masraf raporu başlığı. Dynamics 365 veritabanında, İnsan Kaynakları ve Masraf modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AntiCorruptionApproverFlag</code>, <code>AntiCorruptionSubmitterFlag</code>, <code>FinalApprover</code>, <code>PaymentVoucher</code>, <code>PreApprovalNumber</code>, <code>Txt1</code>, <code>Txt2</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AntiCorruptionApproverFlag</code>, <code>AntiCorruptionSubmitterFlag</code>, <code>PaymentVoucher</code>, <code>Txt1</code>, <code>Txt2</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -28,10 +28,12 @@
 <tr><td><code>DefaultDimension</code></td><td>Varsayılan finansal boyutlar</td><td>bigint</td></tr>
 <tr><td><code>Destination</code></td><td>Varış yeri</td><td>nvarchar</td></tr>
 <tr><td><code>ExpNumber</code></td><td>Masraf raporu numarası</td><td>nvarchar</td></tr>
+<tr><td><code>FinalApprover</code></td><td>Son onaylayan</td><td>bigint</td></tr>
 <tr><td><code>LegalEntity</code></td><td>Şirket (tüzel kişi)</td><td>bigint</td></tr>
 <tr><td><code>InterCompanyLE</code></td><td>Karşı şirket (tüzel kişi)</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PaymentDate</code></td><td>Ödeme tarihi</td><td>datetime</td></tr>
+<tr><td><code>PreApprovalNumber</code></td><td>Ön onay numarası</td><td>nvarchar</td></tr>
 <tr><td><code>PostedDate</code></td><td>Kaydetme tarihi</td><td>datetime</td></tr>
 <tr><td><code>ReferenceDataAreaId</code></td><td>Referans kaydın şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Kaynak belge</td><td>bigint</td></tr>

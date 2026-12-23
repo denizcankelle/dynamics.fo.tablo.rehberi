@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationTable tablosu: Satış teklifi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 SalesQuotationTable tablosu: Satış teklifi başlığı. 84 alanın Türkçe açıklaması ve tipi: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
+<meta name="description" content="Dynamics 365 SalesQuotationTable tablosu: Satış teklifi başlığı. 88 alanın Türkçe açıklaması ve tipi: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesQuotationTable</code> tablosu</h1>
 <p>Satış teklifi başlığı. Dynamics 365 veritabanında, Satış modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationExpiryDate</code>, <code>QuotationFollowupActivity</code>, <code>QuotationFollowUpDate</code>, <code>QuotationName</code>, <code>SalesIdRef</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationFollowupActivity</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -80,12 +80,16 @@
 <tr><td><code>ProjInvoiceProjId</code></td><td>Faturalanan proje sözleşmesi</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedCalendarId</code></td><td>Plan takvimi</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedIgnoreCalendar</code></td><td>Plan takvimini yok say</td><td>int</td></tr>
+<tr><td><code>QuotationExpiryDate</code></td><td>Teklifin geçerlilik sonu</td><td>datetime</td></tr>
+<tr><td><code>QuotationFollowUpDate</code></td><td>Teklif takip tarihi</td><td>datetime</td></tr>
+<tr><td><code>QuotationName</code></td><td>Teklif adı</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationStatus</code></td><td>Teklif durumu</td><td>int</td></tr>
 <tr><td><code>QuotationType</code></td><td>Teklif türü bilgisi</td><td>int</td></tr>
 <tr><td><code>ReasonId</code></td><td>Neden kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ReceiptDateRequested</code></td><td>İstenen teslim alma tarihi</td><td>datetime</td></tr>
 <tr><td><code>RetailChannelTable</code></td><td>Satış kanalı kaydı</td><td>bigint</td></tr>
 <tr><td><code>SalesGroup</code></td><td>Komisyon satış grubu</td><td>nvarchar</td></tr>
+<tr><td><code>SalesIdRef</code></td><td>Tekliften oluşan sipariş</td><td>nvarchar</td></tr>
 <tr><td><code>SalesOriginId</code></td><td>Satış kaynağı</td><td>nvarchar</td></tr>
 <tr><td><code>SalesPoolId</code></td><td>Satış havuzu</td><td>nvarchar</td></tr>
 <tr><td><code>SalesUnitId</code></td><td>Satış birimi kodu</td><td>nvarchar</td></tr>

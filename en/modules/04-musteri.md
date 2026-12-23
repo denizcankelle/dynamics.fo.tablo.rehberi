@@ -213,7 +213,7 @@ Customer groups
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCustPaymIdTable`, `PriceIncludeSalesTax`, `CustAccountNumSeq`
+> Fields without a description: `BankCustPaymIdTable`
 
 **Primary key:** `RecId`
 
@@ -226,8 +226,10 @@ Customer groups
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Name` | nvarchar |  | Name |
 | `PaymTermId` | nvarchar |  | Payment term ID |
+| `PriceIncludeSalesTax` | int |  | Do prices include sales tax? |
 | `TaxGroupId` | nvarchar |  | Tax group ID |
 | `CustWriteOffRefRecId` | bigint |  | Customer write off record reference |
+| `CustAccountNumSeq` | bigint |  | Customer number sequence |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -403,7 +405,7 @@ Settlement of customer transactions
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustCashDiscDate`, `SettleTax1099Amount`, `SettleTax1099StateAmount`
+> Fields without a description: `SettleTax1099Amount`, `SettleTax1099StateAmount`
 
 **Primary key:** `RecId`
 
@@ -415,6 +417,7 @@ Settlement of customer transactions
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `CanBeReversed` | int |  | Can be reversed |
 | `CashDiscountLedgerDimension` | bigint |  | Cash discount account |
+| `CustCashDiscDate` | datetime |  | Customer cash discount date |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DueDate` | datetime |  | Due date |
 | `EUSalesList` | nvarchar |  | EU sales list |
@@ -842,7 +845,7 @@ Free text invoice header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `WorkflowApprovalState`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
+> Fields without a description: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
 
 **Primary key:** `RecId`
 
@@ -910,6 +913,7 @@ Free text invoice header
 | `Transport` | nvarchar |  | Transport |
 | `VATNum` | nvarchar |  | VAT number |
 | `WorkerSalesTaker` | bigint |  | Worker sales taker |
+| `WorkflowApprovalState` | int |  | Workflow approval status |
 | `WorkflowApprovalStatus` | int |  | Workflow approval status |
 | `ExternalInvoiceId` | nvarchar |  | External invoice ID |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -943,7 +947,7 @@ Free text invoice lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AmountDetails`, `CorrectedCustInvoiceLine`, `CustBillingCode`, `EInvoiceAccountCode`, `InvoiceTxt`, `IntrastatCommodity`
+> Fields without a description: `AmountDetails`, `CustBillingCode`, `EInvoiceAccountCode`, `IntrastatCommodity`
 
 **Primary key:** `RecId`
 
@@ -957,11 +961,13 @@ Free text invoice lines
 | `AssetBookId` | nvarchar |  | Asset book ID |
 | `AssetId` | nvarchar |  | Asset ID |
 | `BillingCode` | nvarchar |  | Billing code |
+| `CorrectedCustInvoiceLine` | bigint |  | Corrected invoice line |
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `CustInvoiceLineTemplate` | bigint |  | Customer invoice line template |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `DeliveryLocation` | bigint |  | Delivery location |
 | `Description` | nvarchar |  | Description |
+| `InvoiceTxt` | nvarchar |  | Invoice text |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
 | `LineNum` | numeric |  | Line number |
 | `OrigState` | nvarchar |  | Original state |
@@ -1132,7 +1138,7 @@ Customer methods of payment
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankCustPaymIdTable`, `ClassIdIn`, `IsSEPA`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
+> Fields without a description: `BankCustPaymIdTable`, `ClassIdIn`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
 
 **Primary key:** `RecId`
 
@@ -1153,6 +1159,7 @@ Customer methods of payment
 | `ExportOnInvoice` | int |  | Export on invoice |
 | `FurtherPosting` | int |  | Further posting |
 | `InterCompanyLedgerDimension` | bigint |  | Intercompany account |
+| `IsSEPA` | int |  | Is it a SEPA payment? |
 | `LastSequenceNumber` | int |  | Last sequence number |
 | `LastSequenceNumDate` | datetime |  | Last sequence number date |
 | `LastSequenceNumToday` | int |  | Last sequence number today |
@@ -1182,7 +1189,7 @@ Customer payment schedules
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MCRMiscchargeDist`, `MCRRefRecID`, `MCRRefTableID`, `PaymentAmount`
+> Fields without a description: `MCRMiscchargeDist`, `MCRRefRecID`, `MCRRefTableID`
 
 **Primary key:** `RecId`
 
@@ -1197,6 +1204,7 @@ Customer payment schedules
 | `Name` | nvarchar |  | Name |
 | `Notes` | nvarchar |  | Notes |
 | `NumOfPayment` | int |  | Number of payment |
+| `PaymentAmount` | numeric |  | Payment amount |
 | `PaymSchedBy` | int |  | Payment scheduled by |
 | `PeriodUnit` | int |  | Period unit |
 | `QtyUnit` | int |  | Quantity unit |
@@ -1235,7 +1243,7 @@ Customer aging snapshot
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AgedBy`, `AgingPeriod1`, `AgingPeriod2`, `AgingPeriod3`, `AgingPeriod4`, `AgingPeriod5`, `AgingPeriod6`, `CustTable`, `FirstNonzeroBalancePeriod`, `StatRepInterval`, `AgingPeriod1ReportingCurrency`, `AgingPeriod2ReportingCurrency`, `AgingPeriod3ReportingCurrency`, `AgingPeriod4ReportingCurrency`, `AgingPeriod5ReportingCurrency`, `AgingPeriod6ReportingCurrency`
+> Fields without a description: `AgingPeriod1`, `AgingPeriod2`, `AgingPeriod3`, `AgingPeriod4`, `AgingPeriod5`, `AgingPeriod6`, `CustTable`, `FirstNonzeroBalancePeriod`, `StatRepInterval`, `AgingPeriod1ReportingCurrency`, `AgingPeriod2ReportingCurrency`, `AgingPeriod3ReportingCurrency`, `AgingPeriod4ReportingCurrency`, `AgingPeriod5ReportingCurrency`, `AgingPeriod6ReportingCurrency`
 
 **Primary key:** `RecId`
 
@@ -1243,6 +1251,7 @@ Customer aging snapshot
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AgedBy` | int |  | Aging basis |
 | `AgingDate` | datetime |  | Aging date |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1253,7 +1262,7 @@ Aging totals by legal entity
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AmountDueMst`, `CreditLimitMst`, `CreditRemainingMst`, `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `OpenOrderBalanceMst`, `PackingSlipBalanceMst`, `SourceLegalEntity`, `NumOpenInvoices`, `LastPaymentDate`, `LastPaymentAmount`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
+> Fields without a description: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
 
 **Primary key:** `RecId`
 
@@ -1261,6 +1270,14 @@ Aging totals by legal entity
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AmountDueMst` | numeric |  | Amount due (company currency) |
+| `CreditLimitMst` | numeric |  | Credit limit (company currency) |
+| `CreditRemainingMst` | numeric |  | Remaining credit (company currency) |
+| `OpenOrderBalanceMst` | numeric |  | Open order balance (company currency) |
+| `PackingSlipBalanceMst` | numeric |  | Packing slip balance (company currency) |
+| `NumOpenInvoices` | int |  | Number of open invoices |
+| `LastPaymentDate` | datetime |  | Last payment date |
+| `LastPaymentAmount` | numeric |  | Last payment amount |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -1270,7 +1287,7 @@ Amounts by aging bucket
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustAgingLegalEntity`, `OpenBalanceMst`, `StatRepIntervalLineName`, `StatRepIntervalLineNum`, `OpenBalanceMstSecondary`
+> Fields without a description: `CustAgingLegalEntity`, `StatRepIntervalLineName`, `StatRepIntervalLineNum`, `OpenBalanceMstSecondary`
 
 **Primary key:** `RecId`
 
@@ -1278,6 +1295,7 @@ Amounts by aging bucket
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `OpenBalanceMst` | numeric |  | Open balance (company currency) |
 | `Position` | int |  | Position |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1312,8 +1330,6 @@ Collection letter stages
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `MinAmount`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1326,6 +1342,7 @@ Collection letter stages
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `Fee` | numeric |  | Fee |
 | `LedgerDimension` | bigint |  | Account and dimension combination (LedgerDimension) |
+| `MinAmount` | numeric |  | Lowest amount |
 | `Notes` | nvarchar |  | Notes |
 | `NumOfDays` | int |  | Number of days |
 | `TaxItemGroup` | nvarchar |  | Tax item group |
@@ -1347,7 +1364,7 @@ Collection letters sent
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CollectionLetterDate`, `JournalPrinted`, `PrintDate`
+> Fields without a description: `JournalPrinted`, `PrintDate`
 
 **Primary key:** `RecId`
 
@@ -1359,6 +1376,7 @@ Collection letters sent
 | `Block` | int |  | Block |
 | `Canceled` | datetime |  | Canceled |
 | `CollectionLetterCode` | int |  | Collection letter code |
+| `CollectionLetterDate` | datetime |  | Collection letter date |
 | `CollectionLetterNum` | nvarchar |  | Collection letter number |
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `CustBillingClassification` | bigint |  | Customer billing classification |
@@ -1476,7 +1494,7 @@ Interest codes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustInterestType`, `InterestCode`
+> Fields without a description: `CustInterestType`
 
 **Primary key:** `RecId`
 
@@ -1484,6 +1502,7 @@ Interest codes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `InterestCode` | nvarchar |  | Interest code |
 | `Txt` | nvarchar |  | Description text |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1494,8 +1513,6 @@ Effective versions of an interest code
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `GraceDays`
-
 **Primary key:** `RecId`
 
 **Fields**
@@ -1503,6 +1520,7 @@ Effective versions of an interest code
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CustInterest` | bigint |  | Customer interest |
+| `GraceDays` | int |  | Grace days |
 | `ValidFrom` | datetime |  | Valid from |
 | `ValidTo` | datetime |  | Valid to |
 | `DataAreaId` | nvarchar | 4 | Company code |
@@ -1574,7 +1592,7 @@ Interest note lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AdjustmentStatus`, `CalcFrom`, `InterestCalculate`, `InterestDays`, `InterestPercent`, `LastAdjustmentInvoice`, `WriteOffAmount`
+> Fields without a description: `AdjustmentStatus`, `CalcFrom`, `InterestCalculate`, `LastAdjustmentInvoice`, `WriteOffAmount`
 
 **Primary key:** `RecId`
 
@@ -1588,7 +1606,9 @@ Interest note lines
 | `DueDate` | datetime |  | Due date |
 | `GeneralJournalEntry` | bigint |  | General journal entry |
 | `InterestAmount` | numeric |  | Interest amount |
+| `InterestDays` | int |  | Interest days |
 | `InterestNote` | nvarchar |  | Interest note |
+| `InterestPercent` | numeric |  | Interest percentage |
 | `Invoice` | nvarchar |  | Invoice |
 | `InvoiceAmount` | numeric |  | Invoice amount |
 | `LineNum` | numeric |  | Line number |
@@ -1679,7 +1699,7 @@ Direct debit mandates
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankSubmissionDaysFirst`, `BankSubmissionDaysRecurring`, `CancellationDate`, `CustomerAddress`, `ExpectedUsageCount`, `IsFirst`, `MandatePaymentType`, `MandateReference`, `MandateScheme`, `PreviousIBAN`, `SignatureDate`, `SignatureLocation`, `UsageCount`, `LastLogNum`, `CreditorBankAccount`
+> Fields without a description: `BankSubmissionDaysFirst`, `BankSubmissionDaysRecurring`, `CustomerAddress`, `ExpectedUsageCount`, `IsFirst`, `MandatePaymentType`, `MandateScheme`, `PreviousIBAN`, `SignatureLocation`, `UsageCount`, `LastLogNum`, `CreditorBankAccount`
 
 **Primary key:** `RecId`
 
@@ -1688,10 +1708,13 @@ Direct debit mandates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BankAccount` | nvarchar |  | Bank account |
+| `CancellationDate` | datetime |  | Cancellation date |
 | `CustAccount` | nvarchar |  | Customer account |
 | `ExpirationDate` | datetime |  | Expiration date |
+| `MandateReference` | nvarchar |  | Mandate reference |
 | `PrenotificationDaysFirst` | int |  | Prenotification days first |
 | `PrenotificationDaysRecurring` | int |  | Prenotification days recurring |
+| `SignatureDate` | datetime |  | Signature date |
 | `Status` | int |  | Status |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -1708,7 +1731,7 @@ Customer disputes
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CustTrans`, `StatusChangedDate`, `FollowUpDate`, `TransactionBalance`, `IsAutomaticUpdate`, `LastPayment`
+> Fields without a description: `CustTrans`, `TransactionBalance`, `IsAutomaticUpdate`, `LastPayment`
 
 **Primary key:** `RecId`
 
@@ -1718,6 +1741,8 @@ Customer disputes
 |---|---|---|---|
 | `ReasonTableRef` | bigint |  | Reason table reference |
 | `Status` | int |  | Status |
+| `StatusChangedDate` | datetime |  | Status change date |
+| `FollowUpDate` | datetime |  | Follow up date |
 | `AmountCur` | numeric |  | Amount in transaction currency |
 | `TransactionCurrency` | nvarchar |  | Transaction currency |
 | `Note` | nvarchar |  | Note |
@@ -1753,7 +1778,7 @@ Item numbers used by customers and vendors
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ABCCategory`, `ExternalItemTxt`, `SHA256Hash`
+> Fields without a description: `ABCCategory`, `SHA256Hash`
 
 **Primary key:** `RecId`
 
@@ -1764,6 +1789,7 @@ Item numbers used by customers and vendors
 | `CustVendRelation` | nvarchar |  | Customer vendor relation |
 | `Description` | nvarchar |  | Description |
 | `ExternalItemId` | nvarchar |  | External item ID |
+| `ExternalItemTxt` | nvarchar |  | External item description |
 | `InventDimId` | nvarchar |  | Inventory dimension ID |
 | `ItemId` | nvarchar |  | Item number |
 | `ModuleType` | int |  | Module type |

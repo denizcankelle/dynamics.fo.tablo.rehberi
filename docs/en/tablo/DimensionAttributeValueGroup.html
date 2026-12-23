@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DimensionAttributeValueGroup table: Dimension value groups | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table DimensionAttributeValueGroup: Dimension value groups. Descriptions and types of its 3 fields: DimensionHierarchy, ImpliedDataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table DimensionAttributeValueGroup: Dimension value groups. Descriptions and types of its 4 fields: DimensionHierarchy, Levels, ImpliedDataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueGroup.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DimensionAttributeValueGroup.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DimensionAttributeValueGroup.html">
@@ -18,11 +18,12 @@
 <h1><code>DimensionAttributeValueGroup</code> table</h1>
 <p>Dimension value groups. Part of the Financial Dimensions module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>Hash</code>, <code>Levels</code></p>
+<p class="not">Fields without a description: <code>Hash</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>DimensionHierarchy</code></td><td>Dimension hierarchy</td><td>bigint</td></tr>
+<tr><td><code>Levels</code></td><td>Number of levels</td><td>int</td></tr>
 <tr><td><code>ImpliedDataAreaId</code></td><td>Implied data area ID</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

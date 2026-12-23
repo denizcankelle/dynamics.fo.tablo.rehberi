@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FiscalCalendarPeriod table: Fiscal periods | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table FiscalCalendarPeriod: Fiscal periods. Descriptions and types of its 8 fields: Description, EndDate, FiscalCalendar, FiscalCalendarYear, Name, StartDate.">
+<meta name="description" content="Dynamics 365 table FiscalCalendarPeriod: Fiscal periods. Descriptions and types of its 11 fields: Description, EndDate, FiscalCalendar, FiscalCalendarYear, Month, Name.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/FiscalCalendarPeriod.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/FiscalCalendarPeriod.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/FiscalCalendarPeriod.html">
@@ -18,7 +18,6 @@
 <h1><code>FiscalCalendarPeriod</code> table</h1>
 <p>Fiscal periods. Part of the General Ledger module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>Month</code>, <code>Quarter</code>, <code>ShortName</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -26,7 +25,10 @@
 <tr><td><code>EndDate</code></td><td>End date</td><td>datetime</td></tr>
 <tr><td><code>FiscalCalendar</code></td><td>Fiscal calendar</td><td>bigint</td></tr>
 <tr><td><code>FiscalCalendarYear</code></td><td>Fiscal calendar year</td><td>bigint</td></tr>
+<tr><td><code>Month</code></td><td>Month</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>Quarter</code></td><td>Quarter</td><td>int</td></tr>
+<tr><td><code>ShortName</code></td><td>Short name</td><td>nvarchar</td></tr>
 <tr><td><code>StartDate</code></td><td>Start date</td><td>datetime</td></tr>
 <tr><td><code>Type</code></td><td>Type</td><td>int</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

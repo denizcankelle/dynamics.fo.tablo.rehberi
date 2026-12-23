@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesQuotationTable table: Sales quotation header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SalesQuotationTable: Sales quotation header. Descriptions and types of its 84 fields: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
+<meta name="description" content="Dynamics 365 table SalesQuotationTable: Sales quotation header. Descriptions and types of its 88 fields: LineDisc, QuotationId, AddressRefRecId, AddressRefTableId, BankDocumentType, BusRelAccount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SalesQuotationTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SalesQuotationTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SalesQuotationTable</code> table</h1>
 <p>Sales quotation header. Part of the Sales module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationExpiryDate</code>, <code>QuotationFollowupActivity</code>, <code>QuotationFollowUpDate</code>, <code>QuotationName</code>, <code>SalesIdRef</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
+<p class="not">Fields without a description: <code>CallListID</code>, <code>DocuConclusion</code>, <code>DocuIntro</code>, <code>DocuTitle</code>, <code>OrigQuotationId</code>, <code>PSAEstdProjDuration</code>, <code>PSAEstProjEndDate</code>, <code>PSAEstProjStartDate</code>, <code>PSAExternalDescription</code>, <code>PSAInternalDescription</code>, <code>PSAWizardNotOk</code>, <code>QuotationCategory</code>, <code>QuotationFollowupActivity</code>, <code>ServiceId</code>, <code>TemplateActive</code>, <code>TransferredToForecast</code>, <code>TransferredToItemReq</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -80,12 +80,16 @@
 <tr><td><code>ProjInvoiceProjId</code></td><td>Project invoice project ID</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedCalendarId</code></td><td>Scheduled calendar ID</td><td>nvarchar</td></tr>
 <tr><td><code>PSASchedIgnoreCalendar</code></td><td>Scheduled ignore calendar</td><td>int</td></tr>
+<tr><td><code>QuotationExpiryDate</code></td><td>Quotation expiry date</td><td>datetime</td></tr>
+<tr><td><code>QuotationFollowUpDate</code></td><td>Quotation follow up date</td><td>datetime</td></tr>
+<tr><td><code>QuotationName</code></td><td>Quotation name</td><td>nvarchar</td></tr>
 <tr><td><code>QuotationStatus</code></td><td>Quotation status</td><td>int</td></tr>
 <tr><td><code>QuotationType</code></td><td>Quotation type</td><td>int</td></tr>
 <tr><td><code>ReasonId</code></td><td>Reason ID</td><td>nvarchar</td></tr>
 <tr><td><code>ReceiptDateRequested</code></td><td>Receipt date requested</td><td>datetime</td></tr>
 <tr><td><code>RetailChannelTable</code></td><td>Retail channel table</td><td>bigint</td></tr>
 <tr><td><code>SalesGroup</code></td><td>Sales group</td><td>nvarchar</td></tr>
+<tr><td><code>SalesIdRef</code></td><td>Sales order created from the quotation</td><td>nvarchar</td></tr>
 <tr><td><code>SalesOriginId</code></td><td>Sales origin ID</td><td>nvarchar</td></tr>
 <tr><td><code>SalesPoolId</code></td><td>Sales pool ID</td><td>nvarchar</td></tr>
 <tr><td><code>SalesUnitId</code></td><td>Sales unit ID</td><td>nvarchar</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WHSLocationProfile tablosu: Konum profilleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 WHSLocationProfile tablosu: Konum profilleri. 9 alanın Türkçe açıklaması ve tipi: AllowNegative, Depth, Height, LocProfileId, LocType, MaxWeight.">
+<meta name="description" content="Dynamics 365 WHSLocationProfile tablosu: Konum profilleri. 12 alanın Türkçe açıklaması ve tipi: AllowMixedBatches, AllowMixedItems, AllowNegative, Depth, Height, LocProfileId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLocationProfile.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/WHSLocationProfile.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/WHSLocationProfile.html">
@@ -18,14 +18,17 @@
 <h1><code>WHSLocationProfile</code> tablosu</h1>
 <p>Konum profilleri. Dynamics 365 veritabanında, Depo Yönetimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AllowMixedBatches</code>, <code>AllowMixedItems</code>, <code>AllowMixedStatus</code>, <code>CycleCountable</code>, <code>DimensionFillPCT</code>, <code>DockMgmtProfileId</code>, <code>FillPercentage</code>, <code>GenCheckDigit</code>, <code>IgnoreBatchDates</code>, <code>LocFormatId</code>, <code>LocProfileName</code>, <code>LPControlled</code>, <code>StorageUnit</code>, <code>TotalVolume</code>, <code>UsableDepth</code>, <code>UsableHeight</code>, <code>UsableVolume</code>, <code>UsableWidth</code>, <code>AllowedContainerTypeGroup</code>, <code>EnableLocationActivityDateTimeUpdate</code>, <code>EnableItemInLocationUpdate</code>, <code>EnableLocationStatusUpdate</code>, <code>WorkAvailabilityThresholdType</code>, <code>ReplenishmentExceedLocationCapacity</code>, <code>ReplenishmentOverflowCapacityPercent</code>, <code>ReplenishmentOverflowCapacityQty</code>, <code>ReplenishmentOverflowCapacityUnit</code>, <code>EnableLocationLicensePlatePositioning</code>, <code>DisplayMobileDeviceLocationLicensePlatePositioning</code>, <code>ProductDimFixed</code>, <code>EnableLocationProductDimensionSpecificMixing</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AllowMixedStatus</code>, <code>CycleCountable</code>, <code>DimensionFillPCT</code>, <code>DockMgmtProfileId</code>, <code>FillPercentage</code>, <code>GenCheckDigit</code>, <code>IgnoreBatchDates</code>, <code>LocFormatId</code>, <code>LPControlled</code>, <code>StorageUnit</code>, <code>TotalVolume</code>, <code>UsableDepth</code>, <code>UsableHeight</code>, <code>UsableVolume</code>, <code>UsableWidth</code>, <code>AllowedContainerTypeGroup</code>, <code>EnableLocationActivityDateTimeUpdate</code>, <code>EnableItemInLocationUpdate</code>, <code>EnableLocationStatusUpdate</code>, <code>WorkAvailabilityThresholdType</code>, <code>ReplenishmentExceedLocationCapacity</code>, <code>ReplenishmentOverflowCapacityPercent</code>, <code>ReplenishmentOverflowCapacityQty</code>, <code>ReplenishmentOverflowCapacityUnit</code>, <code>EnableLocationLicensePlatePositioning</code>, <code>DisplayMobileDeviceLocationLicensePlatePositioning</code>, <code>ProductDimFixed</code>, <code>EnableLocationProductDimensionSpecificMixing</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AllowMixedBatches</code></td><td>Karışık parti konabilir mi?</td><td>int</td></tr>
+<tr><td><code>AllowMixedItems</code></td><td>Karışık stok konabilir mi?</td><td>int</td></tr>
 <tr><td><code>AllowNegative</code></td><td>Eksi stoka izin ver</td><td>int</td></tr>
 <tr><td><code>Depth</code></td><td>Derinlik</td><td>numeric</td></tr>
 <tr><td><code>Height</code></td><td>Yükseklik</td><td>numeric</td></tr>
 <tr><td><code>LocProfileId</code></td><td>Konum profili</td><td>nvarchar</td></tr>
+<tr><td><code>LocProfileName</code></td><td>Konum profili adı</td><td>nvarchar</td></tr>
 <tr><td><code>LocType</code></td><td>Konum türü</td><td>nvarchar</td></tr>
 <tr><td><code>MaxWeight</code></td><td>En yüksek ağırlık</td><td>numeric</td></tr>
 <tr><td><code>Width</code></td><td>Genişlik</td><td>numeric</td></tr>

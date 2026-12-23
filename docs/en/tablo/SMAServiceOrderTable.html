@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SMAServiceOrderTable table: Service orders | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table SMAServiceOrderTable: Service orders. Descriptions and types of its 18 fields: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
+<meta name="description" content="Dynamics 365 table SMAServiceOrderTable: Service orders. Descriptions and types of its 21 fields: ActivityNumber, ActivityTypeId, AddressRefRecId, AddressRefTableId, AgreementId, CertifiedPayroll.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/SMAServiceOrderTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/SMAServiceOrderTable.html">
@@ -18,7 +18,7 @@
 <h1><code>SMAServiceOrderTable</code> table</h1>
 <p>Service orders. Part of the Service and Asset Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>Progress</code>, <code>ServiceAddressName</code>, <code>ServiceDateTime</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code>, <code>StageId</code></p>
+<p class="not">Fields without a description: <code>CalendarConflict</code>, <code>Compliance</code>, <code>IncomingWebOrder</code>, <code>ServiceAddressName</code>, <code>ServiceLevelAgreement</code>, <code>ServiceLevelAgreementStatus</code>, <code>ServicePostalAddress</code>, <code>SignOffDateTime</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -33,9 +33,12 @@
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>Origin</code></td><td>Origin</td><td>int</td></tr>
 <tr><td><code>Priority</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>Progress</code></td><td>Progress</td><td>int</td></tr>
 <tr><td><code>ProjId</code></td><td>Project ID</td><td>nvarchar</td></tr>
+<tr><td><code>ServiceDateTime</code></td><td>Service date and time</td><td>datetime</td></tr>
 <tr><td><code>ServiceOrderId</code></td><td>Service order ID</td><td>nvarchar</td></tr>
 <tr><td><code>SignOff</code></td><td>Sign off</td><td>int</td></tr>
+<tr><td><code>StageId</code></td><td>Stage ID</td><td>nvarchar</td></tr>
 <tr><td><code>WorkerPreferredTechnician</code></td><td>Worker preferred technician</td><td>bigint</td></tr>
 <tr><td><code>WorkerResponsible</code></td><td>Worker responsible</td><td>bigint</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>

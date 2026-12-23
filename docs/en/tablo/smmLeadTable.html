@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>smmLeadTable table: Leads | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table smmLeadTable: Leads. Descriptions and types of its 18 fields: ClosedByWorker, DaysToClose, OpenedByWorker, OwnerWorker, Party, Priority.">
+<meta name="description" content="Dynamics 365 table smmLeadTable: Leads. Descriptions and types of its 23 fields: ClosedByWorker, DateClose, DateOpen, DaysToClose, LeadDescription, LeadId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmLeadTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/smmLeadTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/smmLeadTable.html">
@@ -18,17 +18,21 @@
 <h1><code>smmLeadTable</code> table</h1>
 <p>Leads. Part of the Sales and Marketing (CRM) module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>DateClose</code>, <code>DateOpen</code>, <code>LeadDescription</code>, <code>LeadId</code>, <code>Rating</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ClosedByWorker</code></td><td>Closed by worker</td><td>bigint</td></tr>
+<tr><td><code>DateClose</code></td><td>Closed date</td><td>datetime</td></tr>
+<tr><td><code>DateOpen</code></td><td>Date opened</td><td>datetime</td></tr>
 <tr><td><code>DaysToClose</code></td><td>Days to close</td><td>int</td></tr>
+<tr><td><code>LeadDescription</code></td><td>Lead description</td><td>nvarchar</td></tr>
+<tr><td><code>LeadId</code></td><td>Lead ID</td><td>nvarchar</td></tr>
 <tr><td><code>OpenedByWorker</code></td><td>Opened by worker</td><td>bigint</td></tr>
 <tr><td><code>OwnerWorker</code></td><td>Worker responsible</td><td>bigint</td></tr>
 <tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
 <tr><td><code>Priority</code></td><td>Priority</td><td>nvarchar</td></tr>
 <tr><td><code>ProcessName</code></td><td>Process name</td><td>nvarchar</td></tr>
+<tr><td><code>Rating</code></td><td>Rating</td><td>nvarchar</td></tr>
 <tr><td><code>ReasonId</code></td><td>Reason ID</td><td>nvarchar</td></tr>
 <tr><td><code>SalesUnitId</code></td><td>Sales unit ID</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDescription</code></td><td>Source description</td><td>nvarchar</td></tr>

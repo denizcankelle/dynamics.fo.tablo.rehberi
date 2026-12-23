@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DocuType tablosu: Belge türleri | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DocuType tablosu: Belge türleri. 6 alanın Türkçe açıklaması ve tipi: Name, Parameters, TypeId, Site, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 DocuType tablosu: Belge türleri. 8 alanın Türkçe açıklaması ve tipi: FilePlace, Name, Parameters, TypeGroup, TypeId, Site.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuType.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DocuType.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DocuType.html">
@@ -18,12 +18,14 @@
 <h1><code>DocuType</code> tablosu</h1>
 <p>Belge türleri. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>ActionClassId</code>, <code>ArchivePath</code>, <code>DocuStructureType</code>, <code>FilePlace</code>, <code>FileRemovalConfirmation</code>, <code>RemoveOption</code>, <code>TypeGroup</code>, <code>Host</code>, <code>FolderPath</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>ActionClassId</code>, <code>ArchivePath</code>, <code>DocuStructureType</code>, <code>FileRemovalConfirmation</code>, <code>RemoveOption</code>, <code>Host</code>, <code>FolderPath</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FilePlace</code></td><td>Dosyanın yeri</td><td>int</td></tr>
 <tr><td><code>Name</code></td><td>Ad</td><td>nvarchar</td></tr>
 <tr><td><code>Parameters</code></td><td>Parametreler</td><td>varbinary</td></tr>
+<tr><td><code>TypeGroup</code></td><td>Ek türü grubu</td><td>int</td></tr>
 <tr><td><code>TypeId</code></td><td>Tür kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Site</code></td><td>Site</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>

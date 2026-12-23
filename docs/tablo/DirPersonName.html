@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPersonName tablosu: Kişi adları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DirPersonName tablosu: Kişi adları. 4 alanın Türkçe açıklaması ve tipi: Person, ValidFrom, ValidTo, RecId.">
+<meta name="description" content="Dynamics 365 DirPersonName tablosu: Kişi adları. 7 alanın Türkçe açıklaması ve tipi: FirstName, LastName, MiddleName, Person, ValidFrom, ValidTo.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPersonName.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPersonName.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPersonName.html">
@@ -18,10 +18,13 @@
 <h1><code>DirPersonName</code> tablosu</h1>
 <p>Kişi adları. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>FirstName</code>, <code>LastNamePrefix</code>, <code>LastName</code>, <code>MiddleName</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>LastNamePrefix</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FirstName</code></td><td>Ad (kişi)</td><td>nvarchar</td></tr>
+<tr><td><code>LastName</code></td><td>Soyadı</td><td>nvarchar</td></tr>
+<tr><td><code>MiddleName</code></td><td>İkinci ad</td><td>nvarchar</td></tr>
 <tr><td><code>Person</code></td><td>Kişi</td><td>bigint</td></tr>
 <tr><td><code>ValidFrom</code></td><td>Geçerlilik başlangıcı</td><td>datetime</td></tr>
 <tr><td><code>ValidTo</code></td><td>Geçerlilik sonu</td><td>datetime</td></tr>

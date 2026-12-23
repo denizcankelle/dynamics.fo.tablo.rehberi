@@ -8,12 +8,12 @@
 | [`PurchLine`](#purchline) | Satınalma siparişi satırları | 149 |
 | [`PurchTableHistory`](#purchtablehistory) | Satınalma siparişi sürümleri | 101 |
 | [`PurchLineHistory`](#purchlinehistory) | Satınalma siparişi satırlarının sürümleri | 121 |
-| [`PurchReqTable`](#purchreqtable) | Satınalma talebi başlığı | 13 |
-| [`PurchReqLine`](#purchreqline) | Satınalma talebi satırları | 49 |
+| [`PurchReqTable`](#purchreqtable) | Satınalma talebi başlığı | 18 |
+| [`PurchReqLine`](#purchreqline) | Satınalma talebi satırları | 54 |
 | [`PurchReqBusinessJustificationCodes`](#purchreqbusinessjustificationcodes) | Satınalma gerekçe kodları | 3 |
 | [`PurchRFQCaseTable`](#purchrfqcasetable) | Teklif isteği başlığı | 35 |
 | [`PurchRFQCaseLine`](#purchrfqcaseline) | Teklif isteği satırları | 58 |
-| [`PurchRFQTable`](#purchrfqtable) | Satıcıya gönderilen teklif isteği | 55 |
+| [`PurchRFQTable`](#purchrfqtable) | Satıcıya gönderilen teklif isteği | 57 |
 | [`PurchRFQLine`](#purchrfqline) | Satıcıya gönderilen isteğin satırları | 61 |
 | [`PurchRFQReplyTable`](#purchrfqreplytable) | Satıcı teklifi başlığı | 16 |
 | [`PurchRFQReplyLine`](#purchrfqreplyline) | Satıcı teklifi satırları | 27 |
@@ -710,7 +710,7 @@ Satınalma talebi başlığı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `CompanyInfoDefault`, `HoldExplanation`, `OnHold`, `PurchReqName`, `PurchReqType`, `SubmittedBy`, `SubmittedDateTime`
+> Açıklaması yazılmayan alanlar: `CompanyInfoDefault`, `HoldExplanation`
 
 **Birincil anahtar:** `RecId`
 
@@ -721,14 +721,19 @@ Satınalma talebi başlığı
 | `BusinessJustification` | bigint |  | İş gerekçesi |
 | `IsModified` | int |  | Değiştirildi mi? |
 | `IsWorkflowToBeResubmitted` | int |  | İş akışına yeniden gönderilecek mi? |
+| `OnHold` | int |  | Beklemede mi? |
 | `Originator` | bigint |  | Başlatan |
 | `ProjId` | nvarchar |  | Proje |
 | `ProjIdDataArea` | nvarchar |  | Proje numarasının şirketi |
 | `PurchReqId` | nvarchar |  | Satınalma talebi numarası |
+| `PurchReqName` | nvarchar |  | Satınalma talebi adı |
+| `PurchReqType` | int |  | Satınalma talebi türü |
 | `RequiredDate` | datetime |  | Gereken tarih |
 | `RequisitionPurpose` | int |  | Talep amacı |
 | `RequisitionStatus` | int |  | Talebin durumu |
 | `SourceDocumentHeader` | bigint |  | Kaynak belge |
+| `SubmittedBy` | nvarchar |  | Gönderen |
+| `SubmittedDateTime` | datetime |  | Gönderilme zamanı |
 | `TransDate` | datetime |  | Hareket tarihi |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -745,7 +750,7 @@ Satınalma talebi satırları
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ActivityNumberDataArea`, `AssetGroupDataArea`, `AssetRuleQualifierOption`, `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`, `Attention`, `InventDimIdDataArea`, `InventLocationIdDataArea`, `IsPreEncumbranceRequired`, `IsPrepayment`, `IsPurchaseOrderGenerationManual`, `IsSaved`, `ItemIdDataArea`, `ItemIdNonCatalog`, `LineComplete`, `LineRefId`, `PrePaymentDetails`, `PriceDiscountTransfer`, `ProjCategoryIdDataArea`, `ProjLinePropertyIdDataArea`, `ProjSalesUnitOfMeasure`, `ProjTaxGroupIdDataArea`, `ProjTaxItemGroupIdDataArea`, `ProjTransIdDataArea`, `PurchAgreement`, `PurchIdDataArea`, `PurchLineCreated`, `PurchReqConsolidationStatus`, `PurchReqTable`, `PurchRFQCaseId`, `PurchRFQCaseIdDataArea`, `PurchUnitOfMeasure`, `ReceivingOperatingUnit`, `Requisitioner`, `RFQRequirement`, `TaxGroupDataArea`, `TaxItemGroupDataArea`, `VendAccountDataArea`, `VendQuoteNumber`, `IsPriceDiscCalculated`, `PurchSupplierAuxId`
+> Açıklaması yazılmayan alanlar: `ActivityNumberDataArea`, `AssetGroupDataArea`, `AssetRuleQualifierOption`, `AssetRuleQualifierOptionLocal`, `AssetRuleQualifierOptionName`, `Attention`, `InventDimIdDataArea`, `InventLocationIdDataArea`, `IsPreEncumbranceRequired`, `IsPrepayment`, `IsPurchaseOrderGenerationManual`, `IsSaved`, `ItemIdDataArea`, `ItemIdNonCatalog`, `LineComplete`, `PrePaymentDetails`, `PriceDiscountTransfer`, `ProjCategoryIdDataArea`, `ProjLinePropertyIdDataArea`, `ProjSalesUnitOfMeasure`, `ProjTaxGroupIdDataArea`, `ProjTaxItemGroupIdDataArea`, `ProjTransIdDataArea`, `PurchAgreement`, `PurchIdDataArea`, `PurchLineCreated`, `PurchRFQCaseId`, `PurchRFQCaseIdDataArea`, `ReceivingOperatingUnit`, `RFQRequirement`, `TaxGroupDataArea`, `TaxItemGroupDataArea`, `VendAccountDataArea`, `VendQuoteNumber`, `IsPriceDiscCalculated`, `PurchSupplierAuxId`
 
 **Birincil anahtar:** `RecId`
 
@@ -773,6 +778,7 @@ Satınalma talebi satırları
 | `LineDisc` | numeric |  | Satır indirimi |
 | `LineNum` | numeric |  | Satır numarası |
 | `LinePercent` | numeric |  | Satır indirim yüzdesi |
+| `LineRefId` | uniqueidentifier |  | Satır referansı |
 | `LineType` | int |  | Satır türü |
 | `Name` | nvarchar |  | Ad |
 | `PriceUnit` | numeric |  | Fiyat birimi |
@@ -790,8 +796,12 @@ Satınalma talebi satırları
 | `PurchMarkup` | numeric |  | Satınalma masrafı |
 | `PurchPrice` | numeric |  | Satınalma fiyatı |
 | `PurchQty` | numeric |  | Satınalma miktarı |
+| `PurchReqConsolidationStatus` | int |  | Talep birleştirme durumu |
+| `PurchReqTable` | bigint |  | Satınalma talebi başlığı |
+| `PurchUnitOfMeasure` | bigint |  | Satınalma birimi |
 | `ReasonRefRecId` | bigint |  | Neden kaydı |
 | `RequiredDate` | datetime |  | Gereken tarih |
+| `Requisitioner` | bigint |  | Talep eden çalışan |
 | `RequisitionPurpose` | int |  | Talep amacı |
 | `RequisitionStatus` | int |  | Talebin durumu |
 | `SequenceNumber` | int |  | Sıra numarası |
@@ -820,6 +830,7 @@ Satınalma talebi satırları
 | `ProjTaxGroupId` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | TaxGroup ile eşleşir |
 | `ProjTaxItemGroupId` | [`TaxItemGroupHeading`](07-vergi.md#taxitemgroupheading) | TaxItemGroup ile eşleşir |
 | `PurchId` | [`PurchTable`](#purchtable) | PurchId ile eşleşir |
+| `PurchReqTable` | [`PurchReqTable`](#purchreqtable) | RecId ile eşleşir |
 | `SourceDocumentLine` | [`SourceDocumentLine`](01-genel-muhasebe.md#sourcedocumentline) | RecId ile eşleşir |
 | `TaxGroup` | [`TaxGroupHeading`](07-vergi.md#taxgroupheading) | TaxGroup ile eşleşir |
 | `TaxItemGroup` | [`TaxItemGroupHeading`](07-vergi.md#taxitemgroupheading) | TaxItemGroup ile eşleşir |
@@ -1003,7 +1014,7 @@ Satıcıya gönderilen teklif isteği
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `VendPriceGroupId`, `RFQName`, `SitesPageURL`, `VendReplyDate`, `ReplySubmittedBy`, `IsBidInProgress`
+> Açıklaması yazılmayan alanlar: `VendPriceGroupId`, `SitesPageURL`, `ReplySubmittedBy`, `IsBidInProgress`
 
 **Birincil anahtar:** `RecId`
 
@@ -1054,6 +1065,7 @@ Satıcıya gönderilen teklif isteği
 | `ResponsibleWorkerId` | bigint |  | Sorumlu çalışanın kodu |
 | `RFQCaseId` | nvarchar |  | Teklif isteği dosyası |
 | `RFQId` | nvarchar |  | Teklif isteği |
+| `RFQName` | nvarchar |  | Teklif isteğinin adı |
 | `RFQType` | int |  | Teklif isteği türü |
 | `SolicitationType` | bigint |  | Teklif isteme türü |
 | `StatusHigh` | int |  | En yüksek belge durumu |
@@ -1063,6 +1075,7 @@ Satıcıya gönderilen teklif isteği
 | `ValidityDateStart` | datetime |  | Geçerliliğin başlangıç tarihi |
 | `VATNum` | nvarchar |  | Vergi numarası |
 | `VendAccount` | nvarchar |  | Satıcı hesabı |
+| `VendReplyDate` | datetime |  | Satıcının yanıt tarihi |
 | `RequestingDepartment` | nvarchar |  | Talep eden departman |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |

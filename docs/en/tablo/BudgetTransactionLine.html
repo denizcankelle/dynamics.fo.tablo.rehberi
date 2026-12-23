@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetTransactionLine table: Budget register entry lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BudgetTransactionLine: Budget register entry lines. Descriptions and types of its 13 fields: AccountingCurrencyAmount, Comment, Date, GeneralJournalEntry, LedgerDimension, LineNumber.">
+<meta name="description" content="Dynamics 365 table BudgetTransactionLine: Budget register entry lines. Descriptions and types of its 15 fields: AccountingCurrencyAmount, BudgetTransactionHeader, BudgetType, Comment, Date, GeneralJournalEntry.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionLine.html">
@@ -18,11 +18,13 @@
 <h1><code>BudgetTransactionLine</code> table</h1>
 <p>Budget register entry lines. Part of the Budgeting module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AssetBudget</code>, <code>BudgetTransactionHeader</code>, <code>BudgetType</code>, <code>IncludeInCashFlowForecast</code>, <code>ProjTransBudgetTransId</code></p>
+<p class="not">Fields without a description: <code>AssetBudget</code>, <code>IncludeInCashFlowForecast</code>, <code>ProjTransBudgetTransId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>AccountingCurrencyAmount</code></td><td>Amount in company currency</td><td>numeric</td></tr>
+<tr><td><code>BudgetTransactionHeader</code></td><td>Budget register entry header</td><td>bigint</td></tr>
+<tr><td><code>BudgetType</code></td><td>Budget type (expense, revenue)</td><td>int</td></tr>
 <tr><td><code>Comment</code></td><td>Comment</td><td>nvarchar</td></tr>
 <tr><td><code>Date</code></td><td>Date</td><td>datetime</td></tr>
 <tr><td><code>GeneralJournalEntry</code></td><td>General journal entry</td><td>bigint</td></tr>
@@ -38,6 +40,7 @@
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BudgetTransactionHeader</code></td><td><a href="BudgetTransactionHeader.html"><code>BudgetTransactionHeader</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>GeneralJournalEntry</code></td><td><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>matches TaxGroup</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjFundingSource table: Project funding sources | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjFundingSource: Project funding sources. Descriptions and types of its 15 fields: ContactPersonId, CustAccount, CustPurchaseOrder, CustRef, DefaultDimension, GiroType.">
+<meta name="description" content="Dynamics 365 table ProjFundingSource: Project funding sources. Descriptions and types of its 17 fields: ContactPersonId, CustAccount, CustPurchaseOrder, CustRef, DefaultDimension, FundingSourceId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjFundingSource.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjFundingSource.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjFundingSource.html">
@@ -18,7 +18,7 @@
 <h1><code>ProjFundingSource</code> table</h1>
 <p>Project funding sources. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>CashDiscountId</code>, <code>ContractId</code>, <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>FundingSourceId</code>, <code>FundingType</code>, <code>InvoiceName</code>, <code>PaymentscheduleId</code>, <code>PaymentTermsId</code>, <code>ProjGrant</code>, <code>PSACustRetentionTermId</code></p>
+<p class="not">Fields without a description: <code>CashDiscountId</code>, <code>ContractId</code>, <code>EInvoiceAccountCode</code>, <code>EInvoiceLineSpec</code>, <code>InvoiceName</code>, <code>PaymentscheduleId</code>, <code>PaymentTermsId</code>, <code>ProjGrant</code>, <code>PSACustRetentionTermId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +27,8 @@
 <tr><td><code>CustPurchaseOrder</code></td><td>Customer purchase order</td><td>nvarchar</td></tr>
 <tr><td><code>CustRef</code></td><td>Customer reference</td><td>nvarchar</td></tr>
 <tr><td><code>DefaultDimension</code></td><td>Default financial dimensions</td><td>bigint</td></tr>
+<tr><td><code>FundingSourceId</code></td><td>Funding source</td><td>nvarchar</td></tr>
+<tr><td><code>FundingType</code></td><td>Funding type</td><td>int</td></tr>
 <tr><td><code>GiroType</code></td><td>Giro type</td><td>int</td></tr>
 <tr><td><code>IndividualBuffer</code></td><td>Individual buffer</td><td>nvarchar</td></tr>
 <tr><td><code>InvoiceLocation</code></td><td>Invoice location</td><td>bigint</td></tr>

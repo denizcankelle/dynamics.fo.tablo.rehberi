@@ -5,43 +5,43 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`CustTable`](#custtable) | Müşteri kartı | 116 |
-| [`CustGroup`](#custgroup) | Müşteri grupları | 9 |
+| [`CustGroup`](#custgroup) | Müşteri grupları | 11 |
 | [`CustTrans`](#custtrans) | Müşteri hareketleri | 85 |
 | [`CustTransOpen`](#custtransopen) | Müşterinin açık kalemleri ve vadeleri | 21 |
-| [`CustSettlement`](#custsettlement) | Müşteri hareketlerinin kapatılması | 28 |
+| [`CustSettlement`](#custsettlement) | Müşteri hareketlerinin kapatılması | 29 |
 | [`CustTransCashDisc`](#custtranscashdisc) | Açık kalemlerin nakit indirimi | 10 |
 | [`CustLedger`](#custledger) | Müşteri kayıt profilleri | 8 |
 | [`CustLedgerAccounts`](#custledgeraccounts) | Kayıt profilinin muhasebe hesapları | 11 |
 | [`CustInvoiceJour`](#custinvoicejour) | Müşteri faturası başlığı (kaydedilmiş) | 103 |
 | [`CustInvoiceTrans`](#custinvoicetrans) | Müşteri faturası satırları | 91 |
 | [`CustInvoiceSalesLink`](#custinvoicesaleslink) | Fatura ile satış siparişi bağlantısı | 15 |
-| [`CustInvoiceTable`](#custinvoicetable) | Serbest metin faturası başlığı | 64 |
-| [`CustInvoiceLine`](#custinvoiceline) | Serbest metin faturası satırları | 38 |
+| [`CustInvoiceTable`](#custinvoicetable) | Serbest metin faturası başlığı | 65 |
+| [`CustInvoiceLine`](#custinvoiceline) | Serbest metin faturası satırları | 40 |
 | [`CustInvoiceTemplate`](#custinvoicetemplate) | Yinelenen serbest metin faturası şablonları | 21 |
 | [`CustBankAccount`](#custbankaccount) | Müşterinin banka hesapları | 28 |
 | [`CustDefaultLocation`](#custdefaultlocation) | Müşterinin varsayılan adresleri | 4 |
-| [`CustPaymModeTable`](#custpaymmodetable) | Müşteri ödeme yöntemleri | 28 |
-| [`CustPaymSched`](#custpaymsched) | Müşteri ödeme planları | 14 |
+| [`CustPaymModeTable`](#custpaymmodetable) | Müşteri ödeme yöntemleri | 29 |
+| [`CustPaymSched`](#custpaymsched) | Müşteri ödeme planları | 15 |
 | [`CustPaymSchedLine`](#custpaymschedline) | Müşteri ödeme planının satırları | 9 |
-| [`CustAging`](#custaging) | Müşteri yaşlandırma özeti | 3 |
-| [`CustAgingLegalEntity`](#custaginglegalentity) | Yaşlandırmanın şirket bazındaki toplamları | 2 |
-| [`CustAgingLine`](#custagingline) | Yaşlandırma dilimlerinin tutarları | 3 |
+| [`CustAging`](#custaging) | Müşteri yaşlandırma özeti | 4 |
+| [`CustAgingLegalEntity`](#custaginglegalentity) | Yaşlandırmanın şirket bazındaki toplamları | 10 |
+| [`CustAgingLine`](#custagingline) | Yaşlandırma dilimlerinin tutarları | 4 |
 | [`CustCollectionLetterTable`](#custcollectionlettertable) | İhtar mektubu tanımları | 5 |
-| [`CustCollectionLetterLine`](#custcollectionletterline) | İhtar aşamaları | 12 |
-| [`CustCollectionLetterJour`](#custcollectionletterjour) | Gönderilen ihtar mektupları | 29 |
+| [`CustCollectionLetterLine`](#custcollectionletterline) | İhtar aşamaları | 13 |
+| [`CustCollectionLetterJour`](#custcollectionletterjour) | Gönderilen ihtar mektupları | 30 |
 | [`CustCollectionLetterTrans`](#custcollectionlettertrans) | İhtar mektubundaki hareketler | 15 |
 | [`CustCollectionsAgent`](#custcollectionsagent) | Tahsilat sorumluları | 2 |
 | [`CustCollectionsPool`](#custcollectionspool) | Tahsilat müşteri havuzları | 6 |
-| [`CustInterest`](#custinterest) | Faiz kodları | 3 |
-| [`CustInterestVersion`](#custinterestversion) | Faiz kodunun geçerlilik sürümleri | 5 |
+| [`CustInterest`](#custinterest) | Faiz kodları | 4 |
+| [`CustInterestVersion`](#custinterestversion) | Faiz kodunun geçerlilik sürümleri | 6 |
 | [`CustInterestJour`](#custinterestjour) | Faiz notu başlığı | 27 |
-| [`CustInterestTrans`](#custinteresttrans) | Faiz notunun satırları | 17 |
+| [`CustInterestTrans`](#custinteresttrans) | Faiz notunun satırları | 19 |
 | [`CustBillOfExchangeJour`](#custbillofexchangejour) | Alacak senetleri | 13 |
 | [`CustBillOfExchangeTrans`](#custbillofexchangetrans) | Alacak senedi hareketleri | 12 |
-| [`CustDirectDebitMandate`](#custdirectdebitmandate) | Doğrudan borçlandırma talimatları | 8 |
-| [`CustDispute`](#custdispute) | Müşteri itirazları | 7 |
+| [`CustDirectDebitMandate`](#custdirectdebitmandate) | Doğrudan borçlandırma talimatları | 11 |
+| [`CustDispute`](#custdispute) | Müşteri itirazları | 9 |
 | [`CustStatisticsGroup`](#custstatisticsgroup) | Müşteri istatistik grupları | 2 |
-| [`CustVendExternalItem`](#custvendexternalitem) | Müşteri ve satıcının stok kodları | 8 |
+| [`CustVendExternalItem`](#custvendexternalitem) | Müşteri ve satıcının stok kodları | 9 |
 | [`CustVendItemGroup`](#custvenditemgroup) | Dış stok kodu grupları | 5 |
 | [`CustParameters`](#custparameters) | Alacaklar parametreleri | 42 |
 | [`CustBillingCode`](#custbillingcode) | Serbest metin faturasının fatura kodları | 4 |
@@ -213,7 +213,7 @@ Müşteri grupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`, `PriceIncludeSalesTax`, `CustAccountNumSeq`
+> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`
 
 **Birincil anahtar:** `RecId`
 
@@ -226,8 +226,10 @@ Müşteri grupları
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `Name` | nvarchar |  | Ad |
 | `PaymTermId` | nvarchar |  | Ödeme koşulu kodu |
+| `PriceIncludeSalesTax` | int |  | Fiyata vergi dahil mi? |
 | `TaxGroupId` | nvarchar |  | Vergi grubu kodu |
 | `CustWriteOffRefRecId` | bigint |  | Müşteri alacak silme kaydı |
+| `CustAccountNumSeq` | bigint |  | Müşteri numarası serisi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -403,7 +405,7 @@ Müşteri hareketlerinin kapatılması
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustCashDiscDate`, `SettleTax1099Amount`, `SettleTax1099StateAmount`
+> Açıklaması yazılmayan alanlar: `SettleTax1099Amount`, `SettleTax1099StateAmount`
 
 **Birincil anahtar:** `RecId`
 
@@ -415,6 +417,7 @@ Müşteri hareketlerinin kapatılması
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `CanBeReversed` | int |  | Ters kaydı yapılabilir |
 | `CashDiscountLedgerDimension` | bigint |  | Nakit indirimi hesabı |
+| `CustCashDiscDate` | datetime |  | Müşteri iskonto tarihi |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DueDate` | datetime |  | Vade tarihi |
 | `EUSalesList` | nvarchar |  | AB satış listesinde |
@@ -842,7 +845,7 @@ Serbest metin faturası başlığı
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `WorkflowApprovalState`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
+> Açıklaması yazılmayan alanlar: `AdjustingInvoiceDate`, `ComplementedInvoiceId`, `CorrectionReasonCode`, `EInvoiceAccountCode`, `EInvoiceLineSpec`, `ForInterestAdjustment`, `InvoiceComplementaryType`, `MCRGiftCard`, `MCRLedgerVoucher`, `MCRNumberSequenceCode`, `MCRSalesID`, `ProjIntercompany`, `SubLedgerJournalStatus`, `OrderAccountRefRecId`, `CustomerInvoiceOriginId`
 
 **Birincil anahtar:** `RecId`
 
@@ -910,6 +913,7 @@ Serbest metin faturası başlığı
 | `Transport` | nvarchar |  | Taşıma |
 | `VATNum` | nvarchar |  | Vergi numarası |
 | `WorkerSalesTaker` | bigint |  | Siparişi alan çalışan |
+| `WorkflowApprovalState` | int |  | İş akışı onay durumu |
 | `WorkflowApprovalStatus` | int |  | İş akışı onay durumu |
 | `ExternalInvoiceId` | nvarchar |  | Karşı tarafın fatura numarası |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -943,7 +947,7 @@ Serbest metin faturası satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AmountDetails`, `CorrectedCustInvoiceLine`, `CustBillingCode`, `EInvoiceAccountCode`, `InvoiceTxt`, `IntrastatCommodity`
+> Açıklaması yazılmayan alanlar: `AmountDetails`, `CustBillingCode`, `EInvoiceAccountCode`, `IntrastatCommodity`
 
 **Birincil anahtar:** `RecId`
 
@@ -957,11 +961,13 @@ Serbest metin faturası satırları
 | `AssetBookId` | nvarchar |  | Varlık defteri |
 | `AssetId` | nvarchar |  | Varlık numarası |
 | `BillingCode` | nvarchar |  | Fatura kodu |
+| `CorrectedCustInvoiceLine` | bigint |  | Düzeltilen fatura satırı |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
 | `CustInvoiceLineTemplate` | bigint |  | Fatura satırı şablonu |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |
 | `DeliveryLocation` | bigint |  | Teslimat yeri |
 | `Description` | nvarchar |  | Açıklama |
+| `InvoiceTxt` | nvarchar |  | Fatura metni |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
 | `LineNum` | numeric |  | Satır numarası |
 | `OrigState` | nvarchar |  | Çıkış ili |
@@ -1132,7 +1138,7 @@ Müşteri ödeme yöntemleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`, `ClassIdIn`, `IsSEPA`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
+> Açıklaması yazılmayan alanlar: `BankCustPaymIdTable`, `ClassIdIn`, `PDCClearingPosting`, `ERFormatMappingID`, `UseGERConfiguration`, `ERModelMappingTable`, `UseGERImport`
 
 **Birincil anahtar:** `RecId`
 
@@ -1153,6 +1159,7 @@ Müşteri ödeme yöntemleri
 | `ExportOnInvoice` | int |  | Faturada ihracat nedeni göster |
 | `FurtherPosting` | int |  | İleri kayıt |
 | `InterCompanyLedgerDimension` | bigint |  | Şirketler arası hesap |
+| `IsSEPA` | int |  | SEPA ödemesi mi? |
 | `LastSequenceNumber` | int |  | Son sıra numarası |
 | `LastSequenceNumDate` | datetime |  | Son sıra numarası tarihi |
 | `LastSequenceNumToday` | int |  | Bugünkü son sıra numarası |
@@ -1182,7 +1189,7 @@ Müşteri ödeme planları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MCRMiscchargeDist`, `MCRRefRecID`, `MCRRefTableID`, `PaymentAmount`
+> Açıklaması yazılmayan alanlar: `MCRMiscchargeDist`, `MCRRefRecID`, `MCRRefTableID`
 
 **Birincil anahtar:** `RecId`
 
@@ -1197,6 +1204,7 @@ Müşteri ödeme planları
 | `Name` | nvarchar |  | Ad |
 | `Notes` | nvarchar |  | Notlar |
 | `NumOfPayment` | int |  | Taksit sayısı |
+| `PaymentAmount` | numeric |  | Ödeme tutarı |
 | `PaymSchedBy` | int |  | Ödeme planı esası |
 | `PeriodUnit` | int |  | Dönem birimi |
 | `QtyUnit` | int |  | Miktar birimi |
@@ -1235,7 +1243,7 @@ Müşteri yaşlandırma özeti
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AgedBy`, `AgingPeriod1`, `AgingPeriod2`, `AgingPeriod3`, `AgingPeriod4`, `AgingPeriod5`, `AgingPeriod6`, `CustTable`, `FirstNonzeroBalancePeriod`, `StatRepInterval`, `AgingPeriod1ReportingCurrency`, `AgingPeriod2ReportingCurrency`, `AgingPeriod3ReportingCurrency`, `AgingPeriod4ReportingCurrency`, `AgingPeriod5ReportingCurrency`, `AgingPeriod6ReportingCurrency`
+> Açıklaması yazılmayan alanlar: `AgingPeriod1`, `AgingPeriod2`, `AgingPeriod3`, `AgingPeriod4`, `AgingPeriod5`, `AgingPeriod6`, `CustTable`, `FirstNonzeroBalancePeriod`, `StatRepInterval`, `AgingPeriod1ReportingCurrency`, `AgingPeriod2ReportingCurrency`, `AgingPeriod3ReportingCurrency`, `AgingPeriod4ReportingCurrency`, `AgingPeriod5ReportingCurrency`, `AgingPeriod6ReportingCurrency`
 
 **Birincil anahtar:** `RecId`
 
@@ -1243,6 +1251,7 @@ Müşteri yaşlandırma özeti
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AgedBy` | int |  | Yaşlandırma esası |
 | `AgingDate` | datetime |  | Yaşlandırma tarihi |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1253,7 +1262,7 @@ Yaşlandırmanın şirket bazındaki toplamları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AmountDueMst`, `CreditLimitMst`, `CreditRemainingMst`, `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `OpenOrderBalanceMst`, `PackingSlipBalanceMst`, `SourceLegalEntity`, `NumOpenInvoices`, `LastPaymentDate`, `LastPaymentAmount`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
+> Açıklaması yazılmayan alanlar: `CustAging`, `DisputedTransactionBalanceMst`, `DisputedTransactionCount`, `SourceLegalEntity`, `MSTCurrency`, `AmountDueMstSecondary`, `MSTSecondaryCurrency`, `CredManInCreditControl`, `CredManOldestDebt`, `CredManOverdueAmount`
 
 **Birincil anahtar:** `RecId`
 
@@ -1261,6 +1270,14 @@ Yaşlandırmanın şirket bazındaki toplamları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AmountDueMst` | numeric |  | Vadesi gelen tutar (şirket para birimi) |
+| `CreditLimitMst` | numeric |  | Kredi limiti (şirket para birimi) |
+| `CreditRemainingMst` | numeric |  | Kalan kredi (şirket para birimi) |
+| `OpenOrderBalanceMst` | numeric |  | Açık sipariş bakiyesi (şirket para birimi) |
+| `PackingSlipBalanceMst` | numeric |  | İrsaliye bakiyesi (şirket para birimi) |
+| `NumOpenInvoices` | int |  | Açık fatura sayısı |
+| `LastPaymentDate` | datetime |  | Son ödeme tarihi |
+| `LastPaymentAmount` | numeric |  | Son ödeme tutarı |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -1270,7 +1287,7 @@ Yaşlandırma dilimlerinin tutarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustAgingLegalEntity`, `OpenBalanceMst`, `StatRepIntervalLineName`, `StatRepIntervalLineNum`, `OpenBalanceMstSecondary`
+> Açıklaması yazılmayan alanlar: `CustAgingLegalEntity`, `StatRepIntervalLineName`, `StatRepIntervalLineNum`, `OpenBalanceMstSecondary`
 
 **Birincil anahtar:** `RecId`
 
@@ -1278,6 +1295,7 @@ Yaşlandırma dilimlerinin tutarları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `OpenBalanceMst` | numeric |  | Açık bakiye (şirket para birimi) |
 | `Position` | int |  | Pozisyon |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1312,8 +1330,6 @@ Yaşlandırma dilimlerinin tutarları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `MinAmount`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1326,6 +1342,7 @@ Yaşlandırma dilimlerinin tutarları
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
 | `Fee` | numeric |  | Masraf (ücret) |
 | `LedgerDimension` | bigint |  | Hesap ve boyut birleşimi (LedgerDimension) |
+| `MinAmount` | numeric |  | En düşük tutar |
 | `Notes` | nvarchar |  | Notlar |
 | `NumOfDays` | int |  | Gün sayısı |
 | `TaxItemGroup` | nvarchar |  | Stok vergi grubu |
@@ -1347,7 +1364,7 @@ Gönderilen ihtar mektupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CollectionLetterDate`, `JournalPrinted`, `PrintDate`
+> Açıklaması yazılmayan alanlar: `JournalPrinted`, `PrintDate`
 
 **Birincil anahtar:** `RecId`
 
@@ -1359,6 +1376,7 @@ Gönderilen ihtar mektupları
 | `Block` | int |  | Engelle |
 | `Canceled` | datetime |  | İptal edildi |
 | `CollectionLetterCode` | int |  | İhtar mektubu aşaması |
+| `CollectionLetterDate` | datetime |  | İhtar mektubu tarihi |
 | `CollectionLetterNum` | nvarchar |  | İhtar mektubu numarası |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
 | `CustBillingClassification` | bigint |  | Müşteri fatura sınıfı |
@@ -1476,7 +1494,7 @@ Faiz kodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustInterestType`, `InterestCode`
+> Açıklaması yazılmayan alanlar: `CustInterestType`
 
 **Birincil anahtar:** `RecId`
 
@@ -1484,6 +1502,7 @@ Faiz kodları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `InterestCode` | nvarchar |  | Faiz kodu |
 | `Txt` | nvarchar |  | Açıklama metni |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1494,8 +1513,6 @@ Faiz kodunun geçerlilik sürümleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `GraceDays`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
@@ -1503,6 +1520,7 @@ Faiz kodunun geçerlilik sürümleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `CustInterest` | bigint |  | Müşteri faizi |
+| `GraceDays` | int |  | Ek süre (gün) |
 | `ValidFrom` | datetime |  | Geçerlilik başlangıcı |
 | `ValidTo` | datetime |  | Geçerlilik sonu |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
@@ -1574,7 +1592,7 @@ Faiz notunun satırları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `AdjustmentStatus`, `CalcFrom`, `InterestCalculate`, `InterestDays`, `InterestPercent`, `LastAdjustmentInvoice`, `WriteOffAmount`
+> Açıklaması yazılmayan alanlar: `AdjustmentStatus`, `CalcFrom`, `InterestCalculate`, `LastAdjustmentInvoice`, `WriteOffAmount`
 
 **Birincil anahtar:** `RecId`
 
@@ -1588,7 +1606,9 @@ Faiz notunun satırları
 | `DueDate` | datetime |  | Vade tarihi |
 | `GeneralJournalEntry` | bigint |  | Muhasebe fişi |
 | `InterestAmount` | numeric |  | Faiz tutarı |
+| `InterestDays` | int |  | Faiz günü |
 | `InterestNote` | nvarchar |  | Faiz notu |
+| `InterestPercent` | numeric |  | Faiz yüzdesi |
 | `Invoice` | nvarchar |  | Fatura |
 | `InvoiceAmount` | numeric |  | Fatura tutarı |
 | `LineNum` | numeric |  | Satır numarası |
@@ -1679,7 +1699,7 @@ Doğrudan borçlandırma talimatları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `BankSubmissionDaysFirst`, `BankSubmissionDaysRecurring`, `CancellationDate`, `CustomerAddress`, `ExpectedUsageCount`, `IsFirst`, `MandatePaymentType`, `MandateReference`, `MandateScheme`, `PreviousIBAN`, `SignatureDate`, `SignatureLocation`, `UsageCount`, `LastLogNum`, `CreditorBankAccount`
+> Açıklaması yazılmayan alanlar: `BankSubmissionDaysFirst`, `BankSubmissionDaysRecurring`, `CustomerAddress`, `ExpectedUsageCount`, `IsFirst`, `MandatePaymentType`, `MandateScheme`, `PreviousIBAN`, `SignatureLocation`, `UsageCount`, `LastLogNum`, `CreditorBankAccount`
 
 **Birincil anahtar:** `RecId`
 
@@ -1688,10 +1708,13 @@ Doğrudan borçlandırma talimatları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BankAccount` | nvarchar |  | Banka hesabı |
+| `CancellationDate` | datetime |  | İptal tarihi (talimat) |
 | `CustAccount` | nvarchar |  | Müşteri hesabı |
 | `ExpirationDate` | datetime |  | Geçerlilik bitiş tarihi |
+| `MandateReference` | nvarchar |  | Talimat numarası |
 | `PrenotificationDaysFirst` | int |  | İlk ön bildirim süresi (gün) |
 | `PrenotificationDaysRecurring` | int |  | Sonraki ön bildirim süresi (gün) |
+| `SignatureDate` | datetime |  | İmza tarihi |
 | `Status` | int |  | Durum |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -1708,7 +1731,7 @@ Müşteri itirazları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `CustTrans`, `StatusChangedDate`, `FollowUpDate`, `TransactionBalance`, `IsAutomaticUpdate`, `LastPayment`
+> Açıklaması yazılmayan alanlar: `CustTrans`, `TransactionBalance`, `IsAutomaticUpdate`, `LastPayment`
 
 **Birincil anahtar:** `RecId`
 
@@ -1718,6 +1741,8 @@ Müşteri itirazları
 |---|---|---|---|
 | `ReasonTableRef` | bigint |  | Neden referans kaydı |
 | `Status` | int |  | Durum |
+| `StatusChangedDate` | datetime |  | Durum değişiklik tarihi |
+| `FollowUpDate` | datetime |  | Takip tarihi |
 | `AmountCur` | numeric |  | İşlem para birimiyle tutar |
 | `TransactionCurrency` | nvarchar |  | İşlem para birimi |
 | `Note` | nvarchar |  | Not |
@@ -1753,7 +1778,7 @@ Müşteri ve satıcının stok kodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `ABCCategory`, `ExternalItemTxt`, `SHA256Hash`
+> Açıklaması yazılmayan alanlar: `ABCCategory`, `SHA256Hash`
 
 **Birincil anahtar:** `RecId`
 
@@ -1764,6 +1789,7 @@ Müşteri ve satıcının stok kodları
 | `CustVendRelation` | nvarchar |  | Cari ilişkisi (müşteri veya satıcı) |
 | `Description` | nvarchar |  | Açıklama |
 | `ExternalItemId` | nvarchar |  | Karşı tarafın stok kodu |
+| `ExternalItemTxt` | nvarchar |  | Dış stok açıklaması |
 | `InventDimId` | nvarchar |  | Stok boyutu kimliği |
 | `ItemId` | nvarchar |  | Stok kodu |
 | `ModuleType` | int |  | Modül türü |

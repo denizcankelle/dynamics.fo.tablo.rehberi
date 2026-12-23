@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetPlanLine table: Budget plan lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BudgetPlanLine: Budget plan lines. Descriptions and types of its 14 fields: LedgerDimension, EffectiveDate, Quantity, UnitOfMeasure, AccountingCurrencyAmount, ReportingCurrencyAmount.">
+<meta name="description" content="Dynamics 365 table BudgetPlanLine: Budget plan lines. Descriptions and types of its 17 fields: BudgetPlanHeader, BudgetPlanScenario, LedgerDimension, EffectiveDate, BudgetClass, Quantity.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetPlanLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetPlanLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetPlanLine.html">
@@ -18,12 +18,15 @@
 <h1><code>BudgetPlanLine</code> table</h1>
 <p>Budget plan lines. Part of the Budgeting module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>BudgetPlanHeader</code>, <code>BudgetPlanScenario</code>, <code>LineReferenceId</code>, <code>EstimateType</code>, <code>BudgetClass</code>, <code>TransactionUnitPrice</code>, <code>IsNewRequest</code>, <code>IsRecurring</code>, <code>ProposedAsset</code>, <code>ProposedProject</code>, <code>ProjectId</code>, <code>PositionScenario</code>, <code>SourceDataAreaId</code>, <code>SourceBudgetPlanLine</code>, <code>PlanCurrencyCode</code>, <code>PlanCurrencyAmount</code>, <code>ScenarioLineNumber</code></p>
+<p class="not">Fields without a description: <code>LineReferenceId</code>, <code>EstimateType</code>, <code>TransactionUnitPrice</code>, <code>IsNewRequest</code>, <code>IsRecurring</code>, <code>ProposedAsset</code>, <code>ProposedProject</code>, <code>ProjectId</code>, <code>PositionScenario</code>, <code>SourceDataAreaId</code>, <code>SourceBudgetPlanLine</code>, <code>PlanCurrencyCode</code>, <code>PlanCurrencyAmount</code>, <code>ScenarioLineNumber</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BudgetPlanHeader</code></td><td>Budget plan header</td><td>bigint</td></tr>
+<tr><td><code>BudgetPlanScenario</code></td><td>Budget plan scenario</td><td>bigint</td></tr>
 <tr><td><code>LedgerDimension</code></td><td>Account and dimension combination (LedgerDimension)</td><td>bigint</td></tr>
 <tr><td><code>EffectiveDate</code></td><td>Effective date</td><td>datetime</td></tr>
+<tr><td><code>BudgetClass</code></td><td>Budget class (expense, revenue)</td><td>int</td></tr>
 <tr><td><code>Quantity</code></td><td>Quantity</td><td>numeric</td></tr>
 <tr><td><code>UnitOfMeasure</code></td><td>Unit of measure</td><td>bigint</td></tr>
 <tr><td><code>AccountingCurrencyAmount</code></td><td>Amount in company currency</td><td>numeric</td></tr>
@@ -39,6 +42,8 @@
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BudgetPlanHeader</code></td><td><a href="BudgetPlanHeader.html"><code>BudgetPlanHeader</code></a></td><td>matches RecId</td></tr>
+<tr><td><code>BudgetPlanScenario</code></td><td><a href="BudgetPlanScenario.html"><code>BudgetPlanScenario</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>TransactionCurrencyCode</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
 <tr><td><code>AssetId</code></td><td><a href="AssetTable.html"><code>AssetTable</code></a></td><td>matches AssetId</td></tr>

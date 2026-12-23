@@ -4,12 +4,12 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`EcoResProduct`](#ecoresproduct) | Ürün ana kaydı (bütün şirketlerde ortak) | 3 |
+| [`EcoResProduct`](#ecoresproduct) | Ürün ana kaydı (bütün şirketlerde ortak) | 6 |
 | [`EcoResProductTranslation`](#ecoresproducttranslation) | Ürün adı ve açıklaması (dile göre) | 5 |
 | [`EcoResDistinctProductVariant`](#ecoresdistinctproductvariant) | Ürün varyantları | 1 |
 | [`EcoResProductMaster`](#ecoresproductmaster) | Varyantlı ürünlerin ana kaydı | 1 |
 | [`EcoResProductIdentifier`](#ecoresproductidentifier) | Ürün numarası | 2 |
-| [`EcoResCategory`](#ecorescategory) | Ürün kategorileri | 8 |
+| [`EcoResCategory`](#ecorescategory) | Ürün kategorileri | 10 |
 | [`EcoResCategoryHierarchy`](#ecorescategoryhierarchy) | Kategori hiyerarşileri | 2 |
 | [`EcoResCategoryHierarchyRole`](#ecorescategoryhierarchyrole) | Hiyerarşinin kullanıldığı alan (satış, tedarik) | 2 |
 | [`EcoResProductCategory`](#ecoresproductcategory) | Ürünün kategorileri | 5 |
@@ -30,12 +30,12 @@
 | [`EcoResProductLifecycleState`](#ecoresproductlifecyclestate) | Ürün yaşam döngüsü durumları | 3 |
 | [`EcoResProductRelationTable`](#ecoresproductrelationtable) | İlişkili ürünler | 2 |
 | [`InventTable`](#inventtable) | Şirkete açılmış stok kartı | 99 |
-| [`InventTableModule`](#inventtablemodule) | Stokun satınalma, stok ve satış fiyat ve birimleri | 17 |
-| [`InventItemGroup`](#inventitemgroup) | Stok grupları | 12 |
+| [`InventTableModule`](#inventtablemodule) | Stokun satınalma, stok ve satış fiyat ve birimleri | 19 |
+| [`InventItemGroup`](#inventitemgroup) | Stok grupları | 14 |
 | [`InventItemGroupItem`](#inventitemgroupitem) | Stokun stok grubu | 4 |
-| [`InventModelGroup`](#inventmodelgroup) | Stok model (değerleme) grupları | 8 |
+| [`InventModelGroup`](#inventmodelgroup) | Stok model (değerleme) grupları | 13 |
 | [`InventModelGroupItem`](#inventmodelgroupitem) | Stokun model grubu | 4 |
-| [`InventItemBarcode`](#inventitembarcode) | Stok barkodları | 10 |
+| [`InventItemBarcode`](#inventitembarcode) | Stok barkodları | 13 |
 | [`InventItemGTIN`](#inventitemgtin) | Stok GTIN kodları | 6 |
 | [`InventItemPrice`](#inventitemprice) | Etkin stok maliyetleri ve fiyatları | 14 |
 | [`InventItemPriceSim`](#inventitempricesim) | Bekleyen stok maliyetleri ve fiyatları | 14 |
@@ -54,7 +54,7 @@
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `DisplayProductNumber`, `PdsCWProduct`, `SearchName`, `ServiceType`, `EngChgProductOwnerId`, `EngChgProductType`
+> Açıklaması yazılmayan alanlar: `PdsCWProduct`, `EngChgProductOwnerId`, `EngChgProductType`
 
 **Birincil anahtar:** `RecId`
 
@@ -62,8 +62,11 @@
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `DisplayProductNumber` | nvarchar |  | Ürün numarası |
 | `InstanceRelationType` | bigint |  | Kaydın gerçek (alt) tablo numarası |
 | `ProductType` | int |  | Ürün türü |
+| `SearchName` | nvarchar |  | Arama adı |
+| `ServiceType` | int |  | Hizmet türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## EcoResProductTranslation
@@ -151,7 +154,7 @@ Varyantlı ürünlerin ana kaydı
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `ChangeStatus`, `DefaultProjectGlobalCategory`, `IsCategoryAttributesInherited`, `IsTangible`, `NestedSetLeft`, `NestedSetRight`, `ParentCategory`, `PKWiUCode`
+> Açıklaması yazılmayan alanlar: `ChangeStatus`, `IsCategoryAttributesInherited`, `IsTangible`, `NestedSetLeft`, `NestedSetRight`, `PKWiUCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -161,10 +164,12 @@ Varyantlı ürünlerin ana kaydı
 |---|---|---|---|
 | `CategoryHierarchy` | bigint |  | Kategori hiyerarşisi |
 | `Code` | nvarchar |  | Kod |
+| `DefaultProjectGlobalCategory` | bigint |  | Varsayılan proje kategorisi |
 | `InstanceRelationType` | bigint |  | Kaydın gerçek (alt) tablo numarası |
 | `IsActive` | int |  | Etkin mi? |
 | `Level` | bigint |  | Düzey |
 | `Name` | nvarchar |  | Ad |
+| `ParentCategory` | bigint |  | Üst kategori |
 | `DisplayOrder` | numeric |  | Görüntüleme sırası |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -644,7 +649,7 @@ Stokun satınalma, stok ve satış fiyat ve birimleri
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `InterCompanyBlocked`, `MarkupGroupId`, `PDSPricingPrecision`, `PriceDate`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
+> Açıklaması yazılmayan alanlar: `InterCompanyBlocked`, `PDSPricingPrecision`, `EmptyString`, `RetailInventoryAvailabilityBuffer`, `RetailInventoryAvailabilityLevelProfile`
 
 **Birincil anahtar:** `RecId`
 
@@ -657,10 +662,12 @@ Stokun satınalma, stok ve satış fiyat ve birimleri
 | `ItemId` | nvarchar |  | Stok kodu |
 | `LineDisc` | nvarchar |  | Satır indirimi |
 | `Markup` | numeric |  | Masraf |
+| `MarkupGroupId` | nvarchar |  | Masraf grubu |
 | `ModuleType` | int |  | Modül türü |
 | `MultiLineDisc` | nvarchar |  | Çok satırlı indirim |
 | `OverDeliveryPct` | numeric |  | Fazla teslimat yüzdesi |
 | `Price` | numeric |  | Fiyat |
+| `PriceDate` | datetime |  | Fiyat tarihi |
 | `PriceQty` | numeric |  | Fiyatın geçerli olduğu miktar |
 | `PriceUnit` | numeric |  | Fiyat birimi |
 | `SuppItemGroupId` | nvarchar |  | Ek ürün grubu |
@@ -683,7 +690,7 @@ Stok grupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `TaxItemGroupIdSales`, `StandardItemAllocateId`, `TaxItemGroupIdPurch`, `RetailSAFTStandardVATCode`
+> Açıklaması yazılmayan alanlar: `StandardItemAllocateId`, `RetailSAFTStandardVATCode`
 
 **Birincil anahtar:** `RecId`
 
@@ -691,9 +698,11 @@ Stok grupları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `TaxItemGroupIdSales` | nvarchar |  | Satış stok vergi grubu |
 | `ItemGroupId` | nvarchar |  | Stok grubu |
 | `LoadTemplateId` | nvarchar |  | Yük şablonu |
 | `Name` | nvarchar |  | Ad |
+| `TaxItemGroupIdPurch` | nvarchar |  | Satınalma stok vergi grubu |
 | `RevRecDefaultRevenueRecognitionSchedule` | nvarchar |  | Varsayılan gelir tanıma planı |
 | `RevRecExcludeFromCarveOut` | int |  | Gelir dağıtımından hariç |
 | `RevRecMedianPrice` | int |  | Medyan fiyat |
@@ -736,7 +745,7 @@ Stok model (değerleme) grupları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `InclPhysicalValueInCost`, `InventModel`, `MandatoryDeduct`, `MandatoryPick`, `MandatoryReceive`, `MandatoryRegister`, `MCRReservation`, `NegativeFinancial`, `NegativePhysical`, `PdsCheck`, `PdsConsReq`, `PdsPickCriteria`, `PdsReqVendBatchDetail`, `PostOnhandFinancial`, `PostOnhandPhysical`, `PostPhysicalPurchase`, `PostPhysicalRevenue`, `QuarantineControl`, `ReserveByDate`, `ReserveReversed`, `StandardCost`
+> Açıklaması yazılmayan alanlar: `InclPhysicalValueInCost`, `MandatoryDeduct`, `MandatoryPick`, `MandatoryReceive`, `MandatoryRegister`, `MCRReservation`, `PdsCheck`, `PdsConsReq`, `PdsPickCriteria`, `PdsReqVendBatchDetail`, `PostOnhandFinancial`, `PostOnhandPhysical`, `PostPhysicalPurchase`, `PostPhysicalRevenue`, `ReserveByDate`, `ReserveReversed`
 
 **Birincil anahtar:** `RecId`
 
@@ -744,11 +753,16 @@ Stok model (değerleme) grupları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `InventModel` | int |  | Stok değerleme yöntemi (FIFO, LIFO, ortalama, standart) |
 | `ModelGroupId` | nvarchar |  | Stok model grubu |
 | `Name` | nvarchar |  | Ad |
+| `NegativeFinancial` | int |  | Eksi finansal stoka izin var mı? |
+| `NegativePhysical` | int |  | Eksi fiziksel stoka izin var mı? |
 | `PdsDispositionCode` | nvarchar |  | Parti kullanım durumu kodu |
 | `PdsSameLot` | int |  | Aynı partiden karşıla |
 | `PdsVendorCheckItem` | int |  | Onaylı satıcı denetimi |
+| `QuarantineControl` | int |  | Karantina denetimi |
+| `StandardCost` | int |  | Standart maliyet mi? |
 | `StockedProduct` | int |  | Stoklu ürün |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -785,7 +799,7 @@ Stok barkodları
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `itemBarCode`, `RetailShowForItem`, `useForInput`, `useForPrinting`
+> Açıklaması yazılmayan alanlar: `RetailShowForItem`
 
 **Birincil anahtar:** `RecId`
 
@@ -797,10 +811,13 @@ Stok barkodları
 | `Blocked` | int |  | Bloke durumu |
 | `description` | nvarchar |  | Açıklama |
 | `inventDimId` | nvarchar |  | Stok boyutu kimliği |
+| `itemBarCode` | nvarchar |  | Barkod |
 | `itemId` | nvarchar |  | Stok kodu |
 | `qty` | numeric |  | Miktar |
 | `RetailVariantId` | nvarchar |  | Perakende varyant numarası |
 | `UnitID` | nvarchar |  | Birim kodu |
+| `useForInput` | int |  | Okutmada kullanılır mı? |
+| `useForPrinting` | int |  | Yazdırmada kullanılır mı? |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DirPerson tablosu: Kişiler | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 DirPerson tablosu: Kişiler. 1 alanın Türkçe açıklaması ve tipi: RecId.">
+<meta name="description" content="Dynamics 365 DirPerson tablosu: Kişiler. 9 alanın Türkçe açıklaması ve tipi: BirthDay, BirthMonth, BirthYear, Gender, Initials, MaritalStatus.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPerson.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/DirPerson.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/DirPerson.html">
@@ -18,10 +18,18 @@
 <h1><code>DirPerson</code> tablosu</h1>
 <p>Kişiler. Dynamics 365 veritabanında, Kuruluş, Adres ve Para Birimi modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AnniversaryDay</code>, <code>AnniversaryMonth</code>, <code>AnniversaryYear</code>, <code>BirthDay</code>, <code>BirthMonth</code>, <code>BirthYear</code>, <code>ChildrenNames</code>, <code>CommunicatorSignIn</code>, <code>Gender</code>, <code>Hobbies</code>, <code>Initials</code>, <code>MaritalStatus</code>, <code>NameSequence</code>, <code>PersonalSuffix</code>, <code>PersonalTitle</code>, <code>PhoneticFirstName</code>, <code>PhoneticLastName</code>, <code>PhoneticMiddleName</code>, <code>ProfessionalSuffix</code>, <code>ProfessionalTitle</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AnniversaryDay</code>, <code>AnniversaryMonth</code>, <code>AnniversaryYear</code>, <code>ChildrenNames</code>, <code>CommunicatorSignIn</code>, <code>Hobbies</code>, <code>NameSequence</code>, <code>PersonalSuffix</code>, <code>PhoneticFirstName</code>, <code>PhoneticLastName</code>, <code>PhoneticMiddleName</code>, <code>ProfessionalSuffix</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BirthDay</code></td><td>Doğum günü</td><td>int</td></tr>
+<tr><td><code>BirthMonth</code></td><td>Doğum ayı</td><td>int</td></tr>
+<tr><td><code>BirthYear</code></td><td>Doğum yılı</td><td>int</td></tr>
+<tr><td><code>Gender</code></td><td>Cinsiyet</td><td>int</td></tr>
+<tr><td><code>Initials</code></td><td>Ad baş harfleri</td><td>nvarchar</td></tr>
+<tr><td><code>MaritalStatus</code></td><td>Medeni hâl</td><td>int</td></tr>
+<tr><td><code>PersonalTitle</code></td><td>Unvan</td><td>bigint</td></tr>
+<tr><td><code>ProfessionalTitle</code></td><td>Meslek unvanı</td><td>nvarchar</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/22-kurulus-adres.md#dirperson">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

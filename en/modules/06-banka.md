@@ -170,7 +170,7 @@ Bank account statements for reconciliation
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AccountStatementNum`, `EndingBalance`, `ReconcileDate`, `CancelDate`
+> Fields without a description: `CancelDate`
 
 **Primary key:** `RecId`
 
@@ -180,7 +180,10 @@ Bank account statements for reconciliation
 |---|---|---|---|
 | `AccountId` | nvarchar |  | Account ID |
 | `AccountStatementDate` | datetime |  | Account statement date |
+| `AccountStatementNum` | nvarchar |  | Statement number |
 | `CurrencyCode` | nvarchar |  | Currency code |
+| `EndingBalance` | numeric |  | End balance |
+| `ReconcileDate` | datetime |  | Reconciliation date |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
 
@@ -266,7 +269,7 @@ Checks
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `ChequeStatus`, `ProcessedByPositivePay`, `RecipientTransVoucher`
+> Fields without a description: `ProcessedByPositivePay`, `RecipientTransVoucher`
 
 **Primary key:** `RecId`
 
@@ -280,6 +283,7 @@ Checks
 | `BankCurrencyAmount` | numeric |  | Bank currency amount |
 | `BankNegInstRecipientName` | nvarchar |  | Bank negotiable instrument recipient name |
 | `ChequeNum` | nvarchar |  | Cheque number |
+| `ChequeStatus` | int |  | Check status |
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `ReasonRefRecID` | bigint |  | Reason record reference |
 | `RecipientAccountNum` | nvarchar |  | Recipient account number |
@@ -308,7 +312,7 @@ Transactions paid by a check
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `CashDiscAmountCur`, `InvoiceAccountNum`, `InvoiceAmountCur`, `InvoiceCompany`, `InvoiceTransDate`, `InvoiceVoucher`, `PaymentAmountCur`
+> Fields without a description: `CashDiscAmountCur`, `InvoiceAccountNum`, `InvoiceCompany`, `InvoiceTransDate`, `InvoiceVoucher`
 
 **Primary key:** `RecId`
 
@@ -319,8 +323,10 @@ Transactions paid by a check
 | `AccountId` | nvarchar |  | Account ID |
 | `ChequeNum` | nvarchar |  | Cheque number |
 | `CurrencyCode` | nvarchar |  | Currency code |
+| `InvoiceAmountCur` | numeric |  | Invoice amount (transaction currency) |
 | `InvoiceDate` | datetime |  | Invoice date |
 | `InvoiceId` | nvarchar |  | Invoice ID |
+| `PaymentAmountCur` | numeric |  | Payment amount (transaction currency) |
 | `RecipientAccountNum` | nvarchar |  | Recipient account number |
 | `RecipientCompany` | nvarchar |  | Recipient company |
 | `RecipientType` | int |  | Recipient type |
@@ -398,7 +404,7 @@ Imported bank statements
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AccountCurrency`, `AccountIdOtherId`, `AdditionalStatementInfo`, `AsOfDateModifier`, `BankAccountTable`, `BankStatementType`, `BankStmtISODocument`, `FromDateTime`, `GroupControlTotal`, `GroupStatus`, `OriginatorId`, `RegistrationId`, `ToDateTime`, `TotalAccountsInGroup`, `TotalEntriesNumberOfEntries`, `TotalRecordsInGroup`, `UltimateReceiverId`, `ValidatedBy`, `ValidatedDate`
+> Fields without a description: `AccountIdOtherId`, `AdditionalStatementInfo`, `AsOfDateModifier`, `BankAccountTable`, `BankStatementType`, `BankStmtISODocument`, `GroupControlTotal`, `GroupStatus`, `OriginatorId`, `RegistrationId`, `TotalAccountsInGroup`, `TotalEntriesNumberOfEntries`, `TotalRecordsInGroup`, `UltimateReceiverId`, `ValidatedBy`, `ValidatedDate`
 
 **Primary key:** `RecId`
 
@@ -406,9 +412,11 @@ Imported bank statements
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `AccountCurrency` | nvarchar |  | Account currency |
 | `AccountingDate` | datetime |  | Accounting date |
 | `AccountingDistributionTemplate` | bigint |  | Accounting distribution template |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
+| `FromDateTime` | datetime |  | From date and time |
 | `IBAN` | nvarchar |  | IBAN |
 | `Identification` | nvarchar |  | Identification |
 | `Manual` | int |  | Manual |
@@ -417,6 +425,7 @@ Imported bank statements
 | `SourceDocumentHeader` | bigint |  | Source document header |
 | `Status` | int |  | Status |
 | `SwiftNo` | nvarchar |  | SWIFT no |
+| `ToDateTime` | datetime |  | To date and time |
 | `Voucher` | nvarchar |  | Voucher number |
 | `DataAreaId` | nvarchar | 4 | Company code |
 | `RecId` | bigint |  | Record ID (primary key) |
@@ -434,7 +443,7 @@ Bank statement lines
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `AccountServicerReference`, `AdditionalEntryInformation`, `AmountCreditDebitIndicator`, `BankDocumentNumber`, `BankStatementCounterCurrency`, `BankStatementCounterCurrencyAmount`, `BankStatementCounterExchangeRate`, `BankStatementLineStatus`, `BankStmtISOAccountStatement`, `BookingDateTime`, `ChargeRate`, `EntryReference`, `InterestRate`, `IsNewBankDocument`, `ParentBankStmtISOReportEntry`, `ProprietaryBankTransactionCode`, `ReferenceNumber`, `RelatedBankAccount`, `RelatedBankName`, `ReversalIndicator`, `TaxRate`, `TradingParty`, `BankStatementInstructedCurrency`, `BankStatementInstructedCurrencyAmt`, `BankStatementInstructedExchangeRate`, `CreditorReferenceInformation`
+> Fields without a description: `AccountServicerReference`, `AdditionalEntryInformation`, `BankDocumentNumber`, `BankStatementCounterCurrency`, `BankStatementCounterCurrencyAmount`, `BankStatementCounterExchangeRate`, `BankStatementLineStatus`, `BankStmtISOAccountStatement`, `ChargeRate`, `InterestRate`, `IsNewBankDocument`, `ParentBankStmtISOReportEntry`, `ProprietaryBankTransactionCode`, `RelatedBankAccount`, `RelatedBankName`, `ReversalIndicator`, `TaxRate`, `TradingParty`, `BankStatementInstructedCurrency`, `BankStatementInstructedCurrencyAmt`, `BankStatementInstructedExchangeRate`, `CreditorReferenceInformation`
 
 **Primary key:** `RecId`
 
@@ -443,7 +452,11 @@ Bank statement lines
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `Amount` | numeric |  | Amount |
+| `AmountCreditDebitIndicator` | int |  | Credit/debit indicator |
+| `BookingDateTime` | datetime |  | Booking date and time |
+| `EntryReference` | nvarchar |  | Entry reference |
 | `Reconciled` | int |  | Reconciled |
+| `ReferenceNumber` | nvarchar |  | Reference number |
 | `SourceDocumentLine` | bigint |  | Source document line |
 | `TaxAmount` | numeric |  | Tax amount |
 | `TaxId` | nvarchar |  | Tax ID |
@@ -462,7 +475,7 @@ Advanced bank reconciliation header
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankReconciliationApprovalWFStatus`, `CutOffDate`, `IsReconciled`, `ReconciledDate`, `ReconciliationId`
+> Fields without a description: `BankReconciliationApprovalWFStatus`
 
 **Primary key:** `RecId`
 
@@ -471,9 +484,13 @@ Advanced bank reconciliation header
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `AccountId` | nvarchar |  | Account ID |
+| `CutOffDate` | datetime |  | Cut off date |
 | `Description` | nvarchar |  | Description |
 | `InUseBy` | nvarchar |  | In use by |
+| `IsReconciled` | int |  | Is it reconciled? |
 | `Log` | nvarchar |  | Log |
+| `ReconciledDate` | datetime |  | Reconciled date |
+| `ReconciliationId` | nvarchar |  | Reconciliation ID |
 | `SessionId` | int |  | Session ID |
 | `SessionLoginDateTime` | datetime |  | Session login date time |
 | `SystemBlocked` | int |  | System blocked |
@@ -511,7 +528,7 @@ Letters of credit
 
 > Company-specific: filter on `DataAreaId`.
 
-> Fields without a description: `BankLCNumber`, `DocumentaryCreditNature`, `DocumentaryCreditType`, `IssueDateTime`, `PlaceOfExpiry`, `ToleranceAmountCur`, `TolerancePercentage`, `ToleranceType`
+> Fields without a description: `DocumentaryCreditNature`, `DocumentaryCreditType`, `IssueDateTime`, `PlaceOfExpiry`, `ToleranceAmountCur`, `TolerancePercentage`, `ToleranceType`
 
 **Primary key:** `RecId`
 
@@ -519,6 +536,7 @@ Letters of credit
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `BankLCNumber` | nvarchar |  | Letter of credit number |
 | `ExpiryDateTime` | datetime |  | Expiry date time |
 | `InstanceRelationType` | bigint |  | Table number of the actual (derived) record |
 | `Version` | int |  | Version |

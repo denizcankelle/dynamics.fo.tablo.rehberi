@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LogisticsPostalAddress table: Postal addresses | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table LogisticsPostalAddress: Postal addresses. Descriptions and types of its 16 fields: Address, City, CityRecId, CountryRegionId, County, District.">
+<meta name="description" content="Dynamics 365 table LogisticsPostalAddress: Postal addresses. Descriptions and types of its 21 fields: Address, City, CityRecId, CountryRegionId, County, District.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsPostalAddress.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/LogisticsPostalAddress.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/LogisticsPostalAddress.html">
@@ -18,7 +18,7 @@
 <h1><code>LogisticsPostalAddress</code> table</h1>
 <p>Postal addresses. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>BuildingCompliment</code>, <code>Latitude</code>, <code>Longitude</code>, <code>PostBox</code>, <code>Street</code>, <code>StreetNumber</code>, <code>ZipCodeRecId</code></p>
+<p class="not">Fields without a description: <code>BuildingCompliment</code>, <code>ZipCodeRecId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -30,9 +30,14 @@
 <tr><td><code>District</code></td><td>District</td><td>bigint</td></tr>
 <tr><td><code>DistrictName</code></td><td>District name</td><td>nvarchar</td></tr>
 <tr><td><code>IsPrivate</code></td><td>Is private?</td><td>int</td></tr>
+<tr><td><code>Latitude</code></td><td>Latitude</td><td>numeric</td></tr>
 <tr><td><code>Location</code></td><td>Location</td><td>bigint</td></tr>
+<tr><td><code>Longitude</code></td><td>Longitude</td><td>numeric</td></tr>
+<tr><td><code>PostBox</code></td><td>Post box</td><td>nvarchar</td></tr>
 <tr><td><code>PrivateForParty</code></td><td>Private for party</td><td>bigint</td></tr>
 <tr><td><code>State</code></td><td>State</td><td>nvarchar</td></tr>
+<tr><td><code>Street</code></td><td>Street</td><td>nvarchar</td></tr>
+<tr><td><code>StreetNumber</code></td><td>Street number</td><td>nvarchar</td></tr>
 <tr><td><code>TimeZone</code></td><td>Timezone</td><td>int</td></tr>
 <tr><td><code>ValidFrom</code></td><td>Valid from</td><td>datetime</td></tr>
 <tr><td><code>ValidTo</code></td><td>Valid to</td><td>datetime</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RetailTransactionTable tablosu: Mağaza satış işlemi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 RetailTransactionTable tablosu: Mağaza satış işlemi başlığı. 54 alanın Türkçe açıklaması ve tipi: terminal, BatchID, businessDate, Channel, comment, costAmount.">
+<meta name="description" content="Dynamics 365 RetailTransactionTable tablosu: Mağaza satış işlemi başlığı. 61 alanın Türkçe açıklaması ve tipi: terminal, BatchID, businessDate, Channel, comment, costAmount.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/RetailTransactionTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/RetailTransactionTable.html">
@@ -18,7 +18,7 @@
 <h1><code>RetailTransactionTable</code> tablosu</h1>
 <p>Mağaza satış işlemi başlığı. Dynamics 365 veritabanında, Perakende ve Ticaret modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>amountToAccount</code>, <code>BatchTerminalId</code>, <code>ChannelReferenceId</code>, <code>CreatedOffline</code>, <code>createdOnPosTerminal</code>, <code>entryStatus</code>, <code>FiscalDocumentId</code>, <code>FiscalSerialId</code>, <code>grossAmount</code>, <code>includedInStatistics</code>, <code>incomeExpenseAmount</code>, <code>infocodeDiscGroup</code>, <code>InvoiceComment</code>, <code>itemsPosted</code>, <code>numberOfInvoices</code>, <code>numberOfItemLines</code>, <code>numberOfItems</code>, <code>numberOfPaymentLines</code>, <code>paymentAmount</code>, <code>postAsShipment</code>, <code>receiptEmail</code>, <code>receiptEmailSent</code>, <code>refundReceiptId</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>retrievedFromReceiptId</code>, <code>roundedAmount</code>, <code>saleIsReturnSale</code>, <code>salesInvoiceAmount</code>, <code>salesOrderAmount</code>, <code>salesPaymentDifference</code>, <code>sellToContactId</code>, <code>SkipAggregation</code>, <code>timeWhenTotalPressed</code>, <code>timeWhenTransClosed</code>, <code>toAccount</code>, <code>TotalManualDiscountAmount</code>, <code>TotalManualDiscountPercentage</code>, <code>transCode</code>, <code>wrongShift</code>, <code>CustAccountAsync</code>, <code>FTCExempt</code>, <code>OutOfBalanceReleaseType</code>, <code>PaymOutOfBalanceType</code>, <code>InstallmentBillingPrompt</code>, <code>AllocationPriority</code>, <code>TaxCalculationType</code>, <code>ValidationStatus</code>, <code>ValidationDateTime</code>, <code>IsTaxIncludedInPrice</code>, <code>SuspendedTransactionId</code>, <code>GiftCardActiveFrom</code>, <code>GiftCardExpireDate</code>, <code>GiftCardIssueAmount</code>, <code>GiftCardHistoryDetails</code>, <code>GiftCardIdMasked</code>, <code>RetailTransactionAggregationFieldList</code>, <code>TransactionOrderType</code>, <code>BeginDateTime</code>, <code>DefaultDimensionStamped</code>, <code>IsTaxExemptedForPriceInclusive</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>amountToAccount</code>, <code>BatchTerminalId</code>, <code>ChannelReferenceId</code>, <code>CreatedOffline</code>, <code>createdOnPosTerminal</code>, <code>FiscalDocumentId</code>, <code>FiscalSerialId</code>, <code>includedInStatistics</code>, <code>incomeExpenseAmount</code>, <code>infocodeDiscGroup</code>, <code>InvoiceComment</code>, <code>itemsPosted</code>, <code>numberOfInvoices</code>, <code>numberOfItemLines</code>, <code>numberOfPaymentLines</code>, <code>postAsShipment</code>, <code>receiptEmailSent</code>, <code>replicated</code>, <code>replicationCounterFromOrigin</code>, <code>retrievedFromReceiptId</code>, <code>roundedAmount</code>, <code>salesInvoiceAmount</code>, <code>salesOrderAmount</code>, <code>salesPaymentDifference</code>, <code>sellToContactId</code>, <code>SkipAggregation</code>, <code>timeWhenTotalPressed</code>, <code>timeWhenTransClosed</code>, <code>toAccount</code>, <code>TotalManualDiscountAmount</code>, <code>TotalManualDiscountPercentage</code>, <code>transCode</code>, <code>wrongShift</code>, <code>CustAccountAsync</code>, <code>FTCExempt</code>, <code>OutOfBalanceReleaseType</code>, <code>PaymOutOfBalanceType</code>, <code>InstallmentBillingPrompt</code>, <code>AllocationPriority</code>, <code>TaxCalculationType</code>, <code>ValidationStatus</code>, <code>ValidationDateTime</code>, <code>IsTaxIncludedInPrice</code>, <code>SuspendedTransactionId</code>, <code>GiftCardActiveFrom</code>, <code>GiftCardExpireDate</code>, <code>GiftCardIssueAmount</code>, <code>GiftCardHistoryDetails</code>, <code>GiftCardIdMasked</code>, <code>RetailTransactionAggregationFieldList</code>, <code>TransactionOrderType</code>, <code>BeginDateTime</code>, <code>DefaultDimensionStamped</code>, <code>IsTaxExemptedForPriceInclusive</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -38,7 +38,9 @@
 <tr><td><code>discAmount</code></td><td>İndirim tutarı</td><td>numeric</td></tr>
 <tr><td><code>discAmountWithoutTax</code></td><td>Vergisiz indirim tutarı</td><td>numeric</td></tr>
 <tr><td><code>DlvMode</code></td><td>Teslim şekli</td><td>nvarchar</td></tr>
+<tr><td><code>entryStatus</code></td><td>Kayıt durumu (geçerli, iptal)</td><td>int</td></tr>
 <tr><td><code>exchRate</code></td><td>Döviz kuru</td><td>numeric</td></tr>
+<tr><td><code>grossAmount</code></td><td>Brüt tutar</td><td>numeric</td></tr>
 <tr><td><code>InventLocationId</code></td><td>Depo</td><td>nvarchar</td></tr>
 <tr><td><code>InventSiteId</code></td><td>Site (tesis)</td><td>nvarchar</td></tr>
 <tr><td><code>invoiceId</code></td><td>Fatura numarası</td><td>nvarchar</td></tr>
@@ -46,10 +48,15 @@
 <tr><td><code>loyaltyCardId</code></td><td>Sadakat kartı</td><td>nvarchar</td></tr>
 <tr><td><code>netAmount</code></td><td>Net tutar</td><td>numeric</td></tr>
 <tr><td><code>netPrice</code></td><td>Net fiyat</td><td>numeric</td></tr>
+<tr><td><code>numberOfItems</code></td><td>Ürün adedi</td><td>numeric</td></tr>
 <tr><td><code>openDrawer</code></td><td>Kasa çekmecesini aç</td><td>int</td></tr>
 <tr><td><code>Origin</code></td><td>Kaynak</td><td>nvarchar</td></tr>
+<tr><td><code>paymentAmount</code></td><td>Ödeme tutarı</td><td>numeric</td></tr>
 <tr><td><code>ReceiptDateRequested</code></td><td>İstenen teslim alma tarihi</td><td>datetime</td></tr>
+<tr><td><code>receiptEmail</code></td><td>Fişin gönderildiği e-posta</td><td>nvarchar</td></tr>
 <tr><td><code>receiptId</code></td><td>Fiş numarası (mağaza)</td><td>nvarchar</td></tr>
+<tr><td><code>refundReceiptId</code></td><td>İade edilen fiş</td><td>nvarchar</td></tr>
+<tr><td><code>saleIsReturnSale</code></td><td>İade mi?</td><td>int</td></tr>
 <tr><td><code>salesOrderId</code></td><td>Satış siparişi kimliği</td><td>nvarchar</td></tr>
 <tr><td><code>shift</code></td><td>Vardiya</td><td>nvarchar</td></tr>
 <tr><td><code>shiftDate</code></td><td>Vardiya tarihi</td><td>datetime</td></tr>

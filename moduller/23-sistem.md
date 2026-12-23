@@ -8,18 +8,18 @@
 | [`DirPersonUser`](#dirpersonuser) | Kullanıcının bağlı olduğu kişi | 4 |
 | [`UserGroupInfo`](#usergroupinfo) | Kullanıcı grupları | 3 |
 | [`UserGroupList`](#usergrouplist) | Kullanıcı grubunun üyeleri | 3 |
-| [`NumberSequenceTable`](#numbersequencetable) | Numara serileri | 7 |
+| [`NumberSequenceTable`](#numbersequencetable) | Numara serileri | 13 |
 | [`NumberSequenceReference`](#numbersequencereference) | Numara serisinin kullanıldığı alanlar | 3 |
 | [`NumberSequenceScope`](#numbersequencescope) | Numara serisinin kapsamı | 5 |
 | [`NumberSequenceList`](#numbersequencelist) | Numara serisinde bekleyen numaralar | 8 |
-| [`BatchJob`](#batchjob) | Toplu işler | 13 |
-| [`Batch`](#batch) | Toplu iş görevleri | 13 |
+| [`BatchJob`](#batchjob) | Toplu işler | 14 |
+| [`Batch`](#batch) | Toplu iş görevleri | 16 |
 | [`BatchJobHistory`](#batchjobhistory) | Toplu iş geçmişi | 12 |
 | [`BatchGroup`](#batchgroup) | Toplu iş grupları | 4 |
-| [`SysDataBaseLog`](#sysdatabaselog) | Veritabanı değişiklik günlüğü | 5 |
+| [`SysDataBaseLog`](#sysdatabaselog) | Veritabanı değişiklik günlüğü | 10 |
 | [`SysUserLog`](#sysuserlog) | Kullanıcı oturum günlüğü | 4 |
 | [`WorkflowTable`](#workflowtable) | İş akışı tanımları | 7 |
-| [`WorkflowTrackingStatusTable`](#workflowtrackingstatustable) | İş akışı durumları | 8 |
+| [`WorkflowTrackingStatusTable`](#workflowtrackingstatustable) | İş akışı durumları | 14 |
 | [`WorkflowTrackingTable`](#workflowtrackingtable) | İş akışı izleme kayıtları | 6 |
 | [`WorkflowWorkItemTable`](#workflowworkitemtable) | Onay bekleyen iş öğeleri | 18 |
 | [`SysPolicy`](#syspolicy) | İlkeler | 4 |
@@ -114,7 +114,7 @@ Numara serileri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AllowChangeDown`, `AllowChangeUp`, `AnnotatedFormat`, `CleanAtAccess`, `CleanInterval`, `Continuous`, `Cyclic`, `FetchAhead`, `FetchAheadQty`, `Highest`, `InUse`, `LatestCleanDateTime`, `Lowest`, `NoIncrement`, `NumberSequence`, `SkipReferenceCheckOnDelete`, `DefaultRangeSizePerDeployment`, `SkipUpdateOnDeployment`
+> Açıklaması yazılmayan alanlar: `AllowChangeDown`, `AllowChangeUp`, `CleanAtAccess`, `CleanInterval`, `FetchAhead`, `FetchAheadQty`, `InUse`, `LatestCleanDateTime`, `NoIncrement`, `SkipReferenceCheckOnDelete`, `DefaultRangeSizePerDeployment`, `SkipUpdateOnDeployment`
 
 **Birincil anahtar:** `RecId`
 
@@ -122,10 +122,16 @@ Numara serileri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `AnnotatedFormat` | nvarchar |  | Numara biçimi |
 | `Blocked` | int |  | Bloke durumu |
+| `Continuous` | int |  | Boşluksuz mu? |
+| `Cyclic` | int |  | Başa döner mi? |
 | `Format` | nvarchar |  | Biçim |
+| `Highest` | int |  | En büyük numara |
+| `Lowest` | int |  | En küçük numara |
 | `Manual` | int |  | Elle |
 | `NextRec` | int |  | Sonraki numara |
+| `NumberSequence` | nvarchar |  | Numara serisi kodu |
 | `NumberSequenceScope` | bigint |  | Numara serisi kapsamı |
 | `Txt` | nvarchar |  | Açıklama metni |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -213,7 +219,7 @@ Toplu işler
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `LogLevel`, `recurrenceData`, `RuntimeJob`, `Critical`, `MonitoringCategory`, `Managed`, `ActivePeriod`, `ExecutingBy`, `SchedulingPriorityIsOverridden`, `BatchGroup`
+> Açıklaması yazılmayan alanlar: `LogLevel`, `recurrenceData`, `RuntimeJob`, `Critical`, `MonitoringCategory`, `Managed`, `ActivePeriod`, `SchedulingPriorityIsOverridden`, `BatchGroup`
 
 **Birincil anahtar:** `RecId`
 
@@ -232,6 +238,7 @@ Toplu işler
 | `Status` | int |  | Durum |
 | `StartDate` | datetime |  | Başlangıç tarihi |
 | `StartTime` | int |  | Başlama saati |
+| `ExecutingBy` | nvarchar |  | Çalıştıran kullanıcı |
 | `SchedulingPriority` | int |  | Çizelgeleme önceliği |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
@@ -241,7 +248,7 @@ Toplu iş görevleri
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `AutomaticTransaction`, `ClassNumber`, `ConstraintType`, `ExceptionCode`, `IgnoreOnFail`, `Info`, `PrivateTask`, `retriesOnFailure`, `retryCount`, `RunTimeTask`, `RunType`, `ServerId`, `SessionIdx`
+> Açıklaması yazılmayan alanlar: `AutomaticTransaction`, `ConstraintType`, `ExceptionCode`, `IgnoreOnFail`, `Info`, `PrivateTask`, `retriesOnFailure`, `RunTimeTask`, `RunType`, `SessionIdx`
 
 **Birincil anahtar:** `RecId`
 
@@ -251,6 +258,7 @@ Toplu iş görevleri
 |---|---|---|---|
 | `BatchJobId` | bigint |  | Toplu iş kimliği |
 | `Caption` | nvarchar |  | Başlık metni |
+| `ClassNumber` | int |  | Çalışan sınıf numarası |
 | `Company` | nvarchar |  | Şirket |
 | `DataPartition` | nvarchar |  | Veri bölümü |
 | `EndDateTime` | datetime |  | Bitiş tarihi ve saati |
@@ -258,6 +266,8 @@ Toplu iş görevleri
 | `GroupId` | nvarchar |  | Grup kodu |
 | `Parameters` | varbinary |  | Parametreler |
 | `Priority` | int |  | Öncelik |
+| `retryCount` | int |  | Deneme sayısı |
+| `ServerId` | nvarchar |  | Sunucu |
 | `SessionLoginDateTime` | datetime |  | Oturum açma zamanı |
 | `StartDateTime` | datetime |  | Başlangıç tarihi ve saati |
 | `Status` | int |  | Durum |
@@ -313,16 +323,19 @@ Veritabanı değişiklik günlüğü
 
 > Şirkete özeldir: `DataAreaId` süzgeci yazın.
 
-> Açıklaması yazılmayan alanlar: `Data`, `LogRecId`, `LogType`, `table`, `NewData`
-
 **Birincil anahtar:** `RecId`
 
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `Data` | varbinary |  | Eski ve yeni değerler (paketlenmiş) |
 | `Description` | nvarchar |  | Açıklama |
+| `LogRecId` | bigint |  | Değişen kaydın numarası |
+| `LogType` | int |  | Kayıt türü (ekleme, silme, güncelleme) |
+| `table` | int |  | Değişen kaydın tablosu |
 | `Username` | nvarchar |  | Kullanıcı adı |
+| `NewData` | nvarchar |  | Yeni değerler (paketlenmiş) |
 | `SequenceNumber` | bigint |  | Sıra numarası |
 | `DataAreaId` | nvarchar | 4 | Şirket kodu |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
@@ -374,7 +387,7 @@ Kullanıcı oturum günlüğü
 
 > Bütün şirketlerde ortaktır, `DataAreaId` sütunu yoktur.
 
-> Açıklaması yazılmayan alanlar: `InstanceNumber`, `ConfigurationName`, `ConfigurationNumber`, `ConfigurationVersionId`, `ContextCompanyId`, `ContextRecId`, `ContextTableId`, `Document`, `TrackingStatus`, `WorkflowType`, `WorkflowVersionTable`
+> Açıklaması yazılmayan alanlar: `InstanceNumber`, `ConfigurationNumber`, `ConfigurationVersionId`, `Document`, `WorkflowVersionTable`
 
 **Birincil anahtar:** `RecId`
 
@@ -382,6 +395,10 @@ Kullanıcı oturum günlüğü
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
+| `ConfigurationName` | nvarchar |  | İş akışı yapılandırması |
+| `ContextCompanyId` | nvarchar |  | İş akışındaki kaydın şirketi |
+| `ContextRecId` | bigint |  | İş akışındaki kayıt |
+| `ContextTableId` | int |  | İş akışındaki kaydın tablosu |
 | `CorrelationId` | uniqueidentifier |  | Bağıntı kimliği |
 | `DocumentType` | nvarchar |  | Belge türü |
 | `Originator` | nvarchar |  | Başlatan |
@@ -389,6 +406,8 @@ Kullanıcı oturum günlüğü
 | `ParentCorrelationId` | uniqueidentifier |  | Üst bağıntı kimliği |
 | `RootCorrelationId` | uniqueidentifier |  | Kök bağıntı kimliği |
 | `SubWorkflowId` | uniqueidentifier |  | Alt iş akışı |
+| `TrackingStatus` | int |  | İş akışı durumu |
+| `WorkflowType` | int |  | İş akışı türü |
 | `RecId` | bigint |  | Kayıt numarası (birincil anahtar) |
 
 ## WorkflowTrackingTable

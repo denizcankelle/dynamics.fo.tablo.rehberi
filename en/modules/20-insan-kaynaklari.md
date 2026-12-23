@@ -27,7 +27,7 @@ Expense report header
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `AntiCorruptionApproverFlag`, `AntiCorruptionSubmitterFlag`, `FinalApprover`, `PaymentVoucher`, `PreApprovalNumber`, `Txt1`, `Txt2`
+> Fields without a description: `AntiCorruptionApproverFlag`, `AntiCorruptionSubmitterFlag`, `PaymentVoucher`, `Txt1`, `Txt2`
 
 **Primary key:** `RecId`
 
@@ -41,10 +41,12 @@ Expense report header
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Destination` | nvarchar |  | Destination |
 | `ExpNumber` | nvarchar |  | Expense number |
+| `FinalApprover` | bigint |  | Final approver |
 | `LegalEntity` | bigint |  | Legal entity |
 | `InterCompanyLE` | nvarchar |  | Intercompany LE |
 | `InvoiceId` | nvarchar |  | Invoice ID |
 | `PaymentDate` | datetime |  | Payment date |
+| `PreApprovalNumber` | nvarchar |  | Pre approval number |
 | `PostedDate` | datetime |  | Posted date |
 | `ReferenceDataAreaId` | nvarchar |  | Reference data area ID |
 | `SourceDocumentHeader` | bigint |  | Source document header |
@@ -71,7 +73,7 @@ Expense report lines
 
 > Shared by all companies; there is no `DataAreaId` column.
 
-> Fields without a description: `ExpTransNumber`, `ExchangeCode`, `AccountingCurrencyOverBudgetAmount`, `AccountingCurrencyReconciledAmount`, `AdditionalInformation`, `AddressCity`, `AddressZipCode`, `AmountCurr`, `BillIssuedTo`, `BusinessPurpose`, `CashAdvanceRecId`, `CorrectedTaxAmount`, `CorrectedTaxAmountMST`, `CountryRegion`, `CreditCardTransactionCurrency`, `CreditCardTransactionCurrencyAmount`, `DateFrom`, `DateTo`, `Deduktion`, `DeduktionBreakfest`, `DeduktionDinner`, `DeduktionLunch`, `EntertainmentLocation`, `IntercompanyBilled`, `InterCompanyCategory`, `IntercompanySalesCurrency`, `IntercompanySalesPrice`, `IntercompanyTransferCurrency`, `IntercompanyTransferPrice`, `InvoiceAmt`, `IsPreAuthorized`, `IsSplit`, `KMOwnCar`, `KMPrice`, `MappedToRequisitionLine`, `MerchantId`, `MileageFromAddress`, `MileageToAddress`, `NetTransactionAmount`, `NotApprovedDate`, `NumberOfPassengers`, `OriginalReceiptsRecvd`, `OriginalSourceDocumentLine`, `PBS_Statement`, `PBSRecId`, `PostingErrors`, `ReceiptNumber`, `ReceiptRequired`, `ReceiptsAttached`, `ReimburseAmt`, `SubCategoryRecId`, `TicketClass`, `TicketNumber`, `TicketUsed`, `TransactionText`, `TransRowNum`, `TrvExpTable`, `VehicleType`, `Mobile_Statement`, `AddressState`, `LineLevelPosting`, `PostAccount`, `PostAccountType`, `SplitLineType`
+> Fields without a description: `ExchangeCode`, `AccountingCurrencyOverBudgetAmount`, `AccountingCurrencyReconciledAmount`, `AdditionalInformation`, `AddressCity`, `AddressZipCode`, `BillIssuedTo`, `CashAdvanceRecId`, `CorrectedTaxAmount`, `CorrectedTaxAmountMST`, `CountryRegion`, `CreditCardTransactionCurrency`, `CreditCardTransactionCurrencyAmount`, `Deduktion`, `DeduktionBreakfest`, `DeduktionDinner`, `DeduktionLunch`, `EntertainmentLocation`, `IntercompanyBilled`, `InterCompanyCategory`, `IntercompanySalesCurrency`, `IntercompanySalesPrice`, `IntercompanyTransferCurrency`, `IntercompanyTransferPrice`, `InvoiceAmt`, `IsPreAuthorized`, `IsSplit`, `KMOwnCar`, `KMPrice`, `MappedToRequisitionLine`, `MileageFromAddress`, `MileageToAddress`, `NetTransactionAmount`, `NotApprovedDate`, `NumberOfPassengers`, `OriginalReceiptsRecvd`, `OriginalSourceDocumentLine`, `PBS_Statement`, `PBSRecId`, `PostingErrors`, `ReceiptRequired`, `ReceiptsAttached`, `ReimburseAmt`, `SubCategoryRecId`, `TicketClass`, `TicketNumber`, `TicketUsed`, `TransactionText`, `TransRowNum`, `TrvExpTable`, `VehicleType`, `Mobile_Statement`, `AddressState`, `LineLevelPosting`, `PostAccount`, `PostAccountType`, `SplitLineType`
 
 **Primary key:** `RecId`
 
@@ -79,14 +81,19 @@ Expense report lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
+| `ExpTransNumber` | nvarchar |  | Expense line number |
+| `AmountCurr` | numeric |  | Expense amount (transaction currency) |
 | `AmountMST` | numeric |  | Amount in company currency |
 | `ApplyAction` | int |  | Apply action |
 | `ApprovalStatus` | int |  | Approval status |
 | `ApprovedDate` | datetime |  | Approved date |
+| `BusinessPurpose` | nvarchar |  | Business purpose |
 | `City` | nvarchar |  | City |
 | `CostOwner` | int |  | Cost owner |
 | `CostType` | nvarchar |  | Cost type |
 | `CreatingWorker` | bigint |  | Creating worker |
+| `DateFrom` | datetime |  | Date from |
+| `DateTo` | datetime |  | Date to |
 | `DefaultDimension` | bigint |  | Default financial dimensions |
 | `Description` | nvarchar |  | Description |
 | `ExchangeRate` | numeric |  | Exchange rate |
@@ -98,6 +105,7 @@ Expense report lines
 | `LineNumber` | numeric |  | Line number |
 | `LineType` | int |  | Line type |
 | `Location` | nvarchar |  | Location |
+| `MerchantId` | nvarchar |  | Merchant ID |
 | `ParentRecId` | bigint |  | Parent record reference |
 | `PayMethod` | nvarchar |  | Pay method |
 | `ProjActivityNumber` | nvarchar |  | Project activity number |
@@ -106,6 +114,7 @@ Expense report lines
 | `ProjPolicyText` | nvarchar |  | Project policy text |
 | `ProjStatusId` | nvarchar |  | Project status ID |
 | `Reason` | nvarchar |  | Reason |
+| `ReceiptNumber` | nvarchar |  | Receipt number |
 | `ReferenceDataAreaId` | nvarchar |  | Reference data area ID |
 | `SourceDocumentLine` | bigint |  | Source document line |
 | `TaxGroup` | nvarchar |  | Tax group |

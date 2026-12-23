@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BankStmtISOReportEntry table: Bank statement lines | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BankStmtISOReportEntry: Bank statement lines. Descriptions and types of its 7 fields: Amount, Reconciled, SourceDocumentLine, TaxAmount, TaxId, DataAreaId.">
+<meta name="description" content="Dynamics 365 table BankStmtISOReportEntry: Bank statement lines. Descriptions and types of its 11 fields: Amount, AmountCreditDebitIndicator, BookingDateTime, EntryReference, Reconciled, ReferenceNumber.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankStmtISOReportEntry.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BankStmtISOReportEntry.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BankStmtISOReportEntry.html">
@@ -18,12 +18,16 @@
 <h1><code>BankStmtISOReportEntry</code> table</h1>
 <p>Bank statement lines. Part of the Cash and Bank module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>AccountServicerReference</code>, <code>AdditionalEntryInformation</code>, <code>AmountCreditDebitIndicator</code>, <code>BankDocumentNumber</code>, <code>BankStatementCounterCurrency</code>, <code>BankStatementCounterCurrencyAmount</code>, <code>BankStatementCounterExchangeRate</code>, <code>BankStatementLineStatus</code>, <code>BankStmtISOAccountStatement</code>, <code>BookingDateTime</code>, <code>ChargeRate</code>, <code>EntryReference</code>, <code>InterestRate</code>, <code>IsNewBankDocument</code>, <code>ParentBankStmtISOReportEntry</code>, <code>ProprietaryBankTransactionCode</code>, <code>ReferenceNumber</code>, <code>RelatedBankAccount</code>, <code>RelatedBankName</code>, <code>ReversalIndicator</code>, <code>TaxRate</code>, <code>TradingParty</code>, <code>BankStatementInstructedCurrency</code>, <code>BankStatementInstructedCurrencyAmt</code>, <code>BankStatementInstructedExchangeRate</code>, <code>CreditorReferenceInformation</code></p>
+<p class="not">Fields without a description: <code>AccountServicerReference</code>, <code>AdditionalEntryInformation</code>, <code>BankDocumentNumber</code>, <code>BankStatementCounterCurrency</code>, <code>BankStatementCounterCurrencyAmount</code>, <code>BankStatementCounterExchangeRate</code>, <code>BankStatementLineStatus</code>, <code>BankStmtISOAccountStatement</code>, <code>ChargeRate</code>, <code>InterestRate</code>, <code>IsNewBankDocument</code>, <code>ParentBankStmtISOReportEntry</code>, <code>ProprietaryBankTransactionCode</code>, <code>RelatedBankAccount</code>, <code>RelatedBankName</code>, <code>ReversalIndicator</code>, <code>TaxRate</code>, <code>TradingParty</code>, <code>BankStatementInstructedCurrency</code>, <code>BankStatementInstructedCurrencyAmt</code>, <code>BankStatementInstructedExchangeRate</code>, <code>CreditorReferenceInformation</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>Amount</code></td><td>Amount</td><td>numeric</td></tr>
+<tr><td><code>AmountCreditDebitIndicator</code></td><td>Credit/debit indicator</td><td>int</td></tr>
+<tr><td><code>BookingDateTime</code></td><td>Booking date and time</td><td>datetime</td></tr>
+<tr><td><code>EntryReference</code></td><td>Entry reference</td><td>nvarchar</td></tr>
 <tr><td><code>Reconciled</code></td><td>Reconciled</td><td>int</td></tr>
+<tr><td><code>ReferenceNumber</code></td><td>Reference number</td><td>nvarchar</td></tr>
 <tr><td><code>SourceDocumentLine</code></td><td>Source document line</td><td>bigint</td></tr>
 <tr><td><code>TaxAmount</code></td><td>Tax amount</td><td>numeric</td></tr>
 <tr><td><code>TaxId</code></td><td>Tax ID</td><td>nvarchar</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PurchReqTable tablosu: Satınalma talebi başlığı | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PurchReqTable tablosu: Satınalma talebi başlığı. 13 alanın Türkçe açıklaması ve tipi: BusinessJustification, IsModified, IsWorkflowToBeResubmitted, Originator, ProjId, ProjIdDataArea.">
+<meta name="description" content="Dynamics 365 PurchReqTable tablosu: Satınalma talebi başlığı. 18 alanın Türkçe açıklaması ve tipi: BusinessJustification, IsModified, IsWorkflowToBeResubmitted, OnHold, Originator, ProjId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PurchReqTable.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PurchReqTable.html">
@@ -18,21 +18,26 @@
 <h1><code>PurchReqTable</code> tablosu</h1>
 <p>Satınalma talebi başlığı. Dynamics 365 veritabanında, Satınalma modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>CompanyInfoDefault</code>, <code>HoldExplanation</code>, <code>OnHold</code>, <code>PurchReqName</code>, <code>PurchReqType</code>, <code>SubmittedBy</code>, <code>SubmittedDateTime</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CompanyInfoDefault</code>, <code>HoldExplanation</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>BusinessJustification</code></td><td>İş gerekçesi</td><td>bigint</td></tr>
 <tr><td><code>IsModified</code></td><td>Değiştirildi mi?</td><td>int</td></tr>
 <tr><td><code>IsWorkflowToBeResubmitted</code></td><td>İş akışına yeniden gönderilecek mi?</td><td>int</td></tr>
+<tr><td><code>OnHold</code></td><td>Beklemede mi?</td><td>int</td></tr>
 <tr><td><code>Originator</code></td><td>Başlatan</td><td>bigint</td></tr>
 <tr><td><code>ProjId</code></td><td>Proje</td><td>nvarchar</td></tr>
 <tr><td><code>ProjIdDataArea</code></td><td>Proje numarasının şirketi</td><td>nvarchar</td></tr>
 <tr><td><code>PurchReqId</code></td><td>Satınalma talebi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>PurchReqName</code></td><td>Satınalma talebi adı</td><td>nvarchar</td></tr>
+<tr><td><code>PurchReqType</code></td><td>Satınalma talebi türü</td><td>int</td></tr>
 <tr><td><code>RequiredDate</code></td><td>Gereken tarih</td><td>datetime</td></tr>
 <tr><td><code>RequisitionPurpose</code></td><td>Talep amacı</td><td>int</td></tr>
 <tr><td><code>RequisitionStatus</code></td><td>Talebin durumu</td><td>int</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td>Kaynak belge</td><td>bigint</td></tr>
+<tr><td><code>SubmittedBy</code></td><td>Gönderen</td><td>nvarchar</td></tr>
+<tr><td><code>SubmittedDateTime</code></td><td>Gönderilme zamanı</td><td>datetime</td></tr>
 <tr><td><code>TransDate</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>
@@ -41,6 +46,8 @@
 <tr><td><code>ProjId</code></td><td><a href="ProjTable.html"><code>ProjTable</code></a></td><td>ProjId ile eşleşir</td></tr>
 <tr><td><code>SourceDocumentHeader</code></td><td><a href="SourceDocumentHeader.html"><code>SourceDocumentHeader</code></a></td><td>RecId ile eşleşir</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PurchReqLine.html"><code>PurchReqLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/12-satinalma.md#purchreqtable">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo, alan ve tipler Microsoft'un Common Data Model kaynağından (CC BY 4.0) alındı, açıklamalar bu rehber için yazıldı. Ülkelere özel alanlar ve geçici tablolar yoktur. Microsoft'un resmî dokümanı değildir. Dynamics 365 ve Dynamics AX, Microsoft'un markalarıdır.</p>

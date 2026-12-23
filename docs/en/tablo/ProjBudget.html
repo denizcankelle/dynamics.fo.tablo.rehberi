@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ProjBudget table: Project budget | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table ProjBudget: Project budget. Descriptions and types of its 3 fields: Description, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table ProjBudget: Project budget. Descriptions and types of its 6 fields: BudgetId, BudgetState, Description, RootProjId, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjBudget.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/ProjBudget.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/ProjBudget.html">
@@ -18,14 +18,19 @@
 <h1><code>ProjBudget</code> table</h1>
 <p>Project budget. Part of the Project Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>BudgetId</code>, <code>BudgetState</code>, <code>BudgetWorkflowStatus</code>, <code>OriginalBudgetForecastModel</code>, <code>RemainingBudgetForecastModel</code>, <code>RootProjId</code></p>
+<p class="not">Fields without a description: <code>BudgetWorkflowStatus</code>, <code>OriginalBudgetForecastModel</code>, <code>RemainingBudgetForecastModel</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BudgetId</code></td><td>Budget ID</td><td>nvarchar</td></tr>
+<tr><td><code>BudgetState</code></td><td>Budget state</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>RootProjId</code></td><td>Root project ID</td><td>nvarchar</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="ProjBudgetLine.html"><code>ProjBudgetLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/18-proje.md#projbudget">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>

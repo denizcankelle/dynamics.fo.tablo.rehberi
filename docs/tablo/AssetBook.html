@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AssetBook tablosu: Varlığın defterleri ve amortisman bilgisi | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 AssetBook tablosu: Varlığın defterleri ve amortisman bilgisi. 29 alanın Türkçe açıklaması ve tipi: AcquisitionDate, AssetGroup, AssetId, BookId, CheckMaxPercentRB, CustAccount.">
+<meta name="description" content="Dynamics 365 AssetBook tablosu: Varlığın defterleri ve amortisman bilgisi. 41 alanın Türkçe açıklaması ve tipi: AcquisitionDate, AcquisitionMethod, AcquisitionPrice, AssetGroup, AssetId, BookId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/AssetBook.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/AssetBook.html">
@@ -18,11 +18,13 @@
 <h1><code>AssetBook</code> tablosu</h1>
 <p>Varlığın defterleri ve amortisman bilgisi. Dynamics 365 veritabanında, Duran Varlık modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AcquisitionMethod</code>, <code>AcquisitionPrice</code>, <code>AssetFairValue</code>, <code>ConsumptionFactorId</code>, <code>ConsumptionQtyEstimated</code>, <code>ConsumptionUnitId</code>, <code>DepreciationAmountUnit</code>, <code>DisposalDate</code>, <code>LastDepreciationDate</code>, <code>LastDepreciationDateExtraOrd</code>, <code>LifeTimeRest</code>, <code>MaxPercentRB</code>, <code>RBSLFactor</code>, <code>ReplacementDate</code>, <code>ReserveTypeId</code>, <code>RevaluationGroupId</code>, <code>SaleValue</code>, <code>ScrapValue</code>, <code>UsedFromDate</code>, <code>VendInvoiceId</code>, <code>AcquisitionPriceReportingCurrency</code>, <code>ScrapValueReportingCurrency</code>, <code>DepreciationAmountUnitReportingCurrency</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AssetFairValue</code>, <code>ConsumptionFactorId</code>, <code>ConsumptionQtyEstimated</code>, <code>ConsumptionUnitId</code>, <code>DepreciationAmountUnit</code>, <code>LastDepreciationDateExtraOrd</code>, <code>MaxPercentRB</code>, <code>RBSLFactor</code>, <code>ReserveTypeId</code>, <code>ScrapValueReportingCurrency</code>, <code>DepreciationAmountUnitReportingCurrency</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AcquisitionDate</code></td><td>Edinme tarihi</td><td>datetime</td></tr>
+<tr><td><code>AcquisitionMethod</code></td><td>Edinme yöntemi</td><td>nvarchar</td></tr>
+<tr><td><code>AcquisitionPrice</code></td><td>Edinme bedeli</td><td>numeric</td></tr>
 <tr><td><code>AssetGroup</code></td><td>Varlık grubu</td><td>nvarchar</td></tr>
 <tr><td><code>AssetId</code></td><td>Varlık numarası</td><td>nvarchar</td></tr>
 <tr><td><code>BookId</code></td><td>Defter kodu</td><td>nvarchar</td></tr>
@@ -33,22 +35,32 @@
 <tr><td><code>Depreciation</code></td><td>Amortismana tabi</td><td>int</td></tr>
 <tr><td><code>DepreciationConvention</code></td><td>Amortisman kuralı</td><td>int</td></tr>
 <tr><td><code>DepreciationStartDate</code></td><td>Amortisman başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>DisposalDate</code></td><td>Elden çıkarma tarihi</td><td>datetime</td></tr>
 <tr><td><code>ExceedingNetBookValue</code></td><td>Net defter değerini aşabilir</td><td>int</td></tr>
 <tr><td><code>IsDisposalSameYear</code></td><td>Aynı yıl elden çıkarıldı mı?</td><td>int</td></tr>
 <tr><td><code>IsTrueUpDepreciation</code></td><td>Düzeltme amortismanı mı?</td><td>int</td></tr>
+<tr><td><code>LastDepreciationDate</code></td><td>Son amortisman tarihi</td><td>datetime</td></tr>
 <tr><td><code>LifeTime</code></td><td>Ömür</td><td>int</td></tr>
+<tr><td><code>LifeTimeRest</code></td><td>Kalan ömür (dönem)</td><td>numeric</td></tr>
 <tr><td><code>NegativeNetBookValue</code></td><td>Eksi net defter değeri</td><td>int</td></tr>
 <tr><td><code>PostingProfile</code></td><td>Kayıt profili</td><td>nvarchar</td></tr>
 <tr><td><code>PurchId</code></td><td>Satınalma siparişi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ReplacementDate</code></td><td>Yenileme tarihi</td><td>datetime</td></tr>
+<tr><td><code>RevaluationGroupId</code></td><td>Yeniden değerleme grubu</td><td>nvarchar</td></tr>
+<tr><td><code>SaleValue</code></td><td>Satış değeri</td><td>numeric</td></tr>
+<tr><td><code>ScrapValue</code></td><td>Hurda değeri</td><td>numeric</td></tr>
 <tr><td><code>ServiceLife</code></td><td>Faydalı ömür (yıl)</td><td>numeric</td></tr>
 <tr><td><code>SortingId</code></td><td>Sıralama 1</td><td>nvarchar</td></tr>
 <tr><td><code>SortingId2</code></td><td>Sıralama 2</td><td>nvarchar</td></tr>
 <tr><td><code>SortingId3</code></td><td>Sıralama 3</td><td>nvarchar</td></tr>
 <tr><td><code>Status</code></td><td>Durum</td><td>int</td></tr>
+<tr><td><code>UsedFromDate</code></td><td>Kullanılmaya başlandığı tarih</td><td>datetime</td></tr>
 <tr><td><code>VendAccount</code></td><td>Satıcı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>VendInvoiceId</code></td><td>Satıcı fatura numarası</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationProfile</code></td><td>Amortisman profili</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationAltProfile</code></td><td>Alternatif amortisman profili</td><td>nvarchar</td></tr>
 <tr><td><code>DepreciationExtProfile</code></td><td>Olağanüstü amortisman profili</td><td>nvarchar</td></tr>
+<tr><td><code>AcquisitionPriceReportingCurrency</code></td><td>Edinme bedeli (raporlama para birimi)</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

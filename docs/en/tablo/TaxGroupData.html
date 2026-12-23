@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxGroupData table: Tax codes in a sales tax group | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table TaxGroupData: Tax codes in a sales tax group. Descriptions and types of its 7 fields: ExemptTax, IntracomVAT, TaxCode, TaxExemptCode, TaxGroup, DataAreaId.">
+<meta name="description" content="Dynamics 365 table TaxGroupData: Tax codes in a sales tax group. Descriptions and types of its 9 fields: ExemptTax, IntracomVAT, TaxCode, TaxExemptCode, TaxGroup, UseTax.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxGroupData.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxGroupData.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxGroupData.html">
@@ -18,7 +18,6 @@
 <h1><code>TaxGroupData</code> table</h1>
 <p>Tax codes in a sales tax group. Part of the Tax module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>UseTax</code>, <code>ReverseCharge</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -27,6 +26,8 @@
 <tr><td><code>TaxCode</code></td><td>Tax code</td><td>nvarchar</td></tr>
 <tr><td><code>TaxExemptCode</code></td><td>Tax exempt code</td><td>nvarchar</td></tr>
 <tr><td><code>TaxGroup</code></td><td>Tax group</td><td>nvarchar</td></tr>
+<tr><td><code>UseTax</code></td><td>Is it use tax?</td><td>int</td></tr>
+<tr><td><code>ReverseCharge</code></td><td>Is it reverse charge?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InventTransOrigin table: Origin of an inventory transaction (document and lot ID) | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table InventTransOrigin: Origin of an inventory transaction (document and lot ID). Descriptions and types of its 6 fields: InventTransId, ItemId, Party, IsExcludedFromInventoryValue, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 table InventTransOrigin: Origin of an inventory transaction (document and lot ID). Descriptions and types of its 9 fields: InventTransId, ItemId, ItemInventDimId, Party, ReferenceCategory, ReferenceId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransOrigin.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/InventTransOrigin.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/InventTransOrigin.html">
@@ -18,13 +18,15 @@
 <h1><code>InventTransOrigin</code> table</h1>
 <p>Origin of an inventory transaction (document and lot ID). Part of the Inventory Management module in the Dynamics 365 database.</p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
-<p class="not">Fields without a description: <code>ItemInventDimId</code>, <code>ReferenceCategory</code>, <code>ReferenceId</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>InventTransId</code></td><td>Lot ID (link to inventory transactions)</td><td>nvarchar</td></tr>
 <tr><td><code>ItemId</code></td><td>Item number</td><td>nvarchar</td></tr>
+<tr><td><code>ItemInventDimId</code></td><td>Default dimensions of the item</td><td>nvarchar</td></tr>
 <tr><td><code>Party</code></td><td>Party (person or organization record)</td><td>bigint</td></tr>
+<tr><td><code>ReferenceCategory</code></td><td>Reference category (0 sales order, 2 production, 3 purchase order, 4 inventory transaction, 5 inventory adjustment, 6 transfer journal, 7 weighted average closing, 8 production line, 9 BOM line, 10 BOM, 12 project, 13 counting, 15 quarantine order, 20 fixed assets, 21 transfer order shipment)</td><td>int</td></tr>
+<tr><td><code>ReferenceId</code></td><td>Reference number of the source document</td><td>nvarchar</td></tr>
 <tr><td><code>IsExcludedFromInventoryValue</code></td><td>Is excluded from inventory value?</td><td>int</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>

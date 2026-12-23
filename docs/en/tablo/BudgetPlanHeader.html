@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetPlanHeader table: Budget plan header | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table BudgetPlanHeader: Budget plan header. Descriptions and types of its 9 fields: DocumentNumber, DocumentStatus, IsHistorical, Name, Rank, WorkflowStatus.">
+<meta name="description" content="Dynamics 365 table BudgetPlanHeader: Budget plan header. Descriptions and types of its 11 fields: BudgetPlanningProcess, BudgetPlanningStage, DocumentNumber, DocumentStatus, IsHistorical, Name.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetPlanHeader.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetPlanHeader.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetPlanHeader.html">
@@ -18,10 +18,12 @@
 <h1><code>BudgetPlanHeader</code> table</h1>
 <p>Budget plan header. Part of the Budgeting module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>BudgetingOrganization</code>, <code>BudgetPlanningProcess</code>, <code>BudgetPlanningStage</code>, <code>BudgetPlanPreparer</code>, <code>BudgetPlanPriority</code>, <code>ParentBudgetPlanHeader</code>, <code>PlanningUserGroup</code>, <code>Layout</code>, <code>NeedsUpdate</code></p>
+<p class="not">Fields without a description: <code>BudgetingOrganization</code>, <code>BudgetPlanPreparer</code>, <code>BudgetPlanPriority</code>, <code>ParentBudgetPlanHeader</code>, <code>PlanningUserGroup</code>, <code>Layout</code>, <code>NeedsUpdate</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BudgetPlanningProcess</code></td><td>Budget planning process</td><td>bigint</td></tr>
+<tr><td><code>BudgetPlanningStage</code></td><td>Budget planning stage</td><td>bigint</td></tr>
 <tr><td><code>DocumentNumber</code></td><td>Document number</td><td>nvarchar</td></tr>
 <tr><td><code>DocumentStatus</code></td><td>Document status</td><td>int</td></tr>
 <tr><td><code>IsHistorical</code></td><td>Is historical?</td><td>int</td></tr>
@@ -34,8 +36,11 @@
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BudgetPlanningProcess</code></td><td><a href="BudgetPlanningProcess.html"><code>BudgetPlanningProcess</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>Currency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BudgetPlanLine.html"><code>BudgetPlanLine</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/03-butce.md#budgetplanheader">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>

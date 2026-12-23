@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PaymTerm tablosu: Ödeme koşulları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 PaymTerm tablosu: Ödeme koşulları. 9 alanın Türkçe açıklaması ve tipi: Description, NumOfDays, NumOfMonths, PaymDayId, PaymMethod, PaymSched.">
+<meta name="description" content="Dynamics 365 PaymTerm tablosu: Ödeme koşulları. 13 alanın Türkçe açıklaması ve tipi: AdditionalMonths, Cash, CashLedgerDimension, CutOffDay, Description, NumOfDays.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/PaymTerm.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/PaymTerm.html">
@@ -18,10 +18,14 @@
 <h1><code>PaymTerm</code> tablosu</h1>
 <p>Ödeme koşulları. Dynamics 365 veritabanında, Satıcı ve Borçlar modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AdditionalMonths</code>, <code>Cash</code>, <code>CashLedgerDimension</code>, <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>CutOffDay</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>CreditCardCreditCheck</code>, <code>CreditCardPaymentType</code>, <code>CustomerUpdateDueDate</code>, <code>PostOffsettingAR</code>, <code>ShipCarrierAncillaryCharge</code>, <code>ShipCarrierCertifiedCheck</code>, <code>VendorUpdateDueDate</code>, <code>CFMPaymentRequestTypePayment</code>, <code>CFMPaymentRequestTypePrepayment</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AdditionalMonths</code></td><td>Eklenen ay</td><td>int</td></tr>
+<tr><td><code>Cash</code></td><td>Peşin mi?</td><td>int</td></tr>
+<tr><td><code>CashLedgerDimension</code></td><td>Kasa hesabı</td><td>bigint</td></tr>
+<tr><td><code>CutOffDay</code></td><td>Kesim günü</td><td>int</td></tr>
 <tr><td><code>Description</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>NumOfDays</code></td><td>Gün sayısı</td><td>int</td></tr>
 <tr><td><code>NumOfMonths</code></td><td>Ay sayısı</td><td>int</td></tr>

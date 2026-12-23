@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BudgetTransactionLine tablosu: Bütçe kaydı satırları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 BudgetTransactionLine tablosu: Bütçe kaydı satırları. 13 alanın Türkçe açıklaması ve tipi: AccountingCurrencyAmount, Comment, Date, GeneralJournalEntry, LedgerDimension, LineNumber.">
+<meta name="description" content="Dynamics 365 BudgetTransactionLine tablosu: Bütçe kaydı satırları. 15 alanın Türkçe açıklaması ve tipi: AccountingCurrencyAmount, BudgetTransactionHeader, BudgetType, Comment, Date, GeneralJournalEntry.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionLine.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/BudgetTransactionLine.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/BudgetTransactionLine.html">
@@ -18,11 +18,13 @@
 <h1><code>BudgetTransactionLine</code> tablosu</h1>
 <p>Bütçe kaydı satırları. Dynamics 365 veritabanında, Bütçe modülünde yer alır.</p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>AssetBudget</code>, <code>BudgetTransactionHeader</code>, <code>BudgetType</code>, <code>IncludeInCashFlowForecast</code>, <code>ProjTransBudgetTransId</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>AssetBudget</code>, <code>IncludeInCashFlowForecast</code>, <code>ProjTransBudgetTransId</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>AccountingCurrencyAmount</code></td><td>Şirket para birimiyle tutar</td><td>numeric</td></tr>
+<tr><td><code>BudgetTransactionHeader</code></td><td>Bütçe kaydı başlığı</td><td>bigint</td></tr>
+<tr><td><code>BudgetType</code></td><td>Bütçe türü (gider, gelir)</td><td>int</td></tr>
 <tr><td><code>Comment</code></td><td>Yorum</td><td>nvarchar</td></tr>
 <tr><td><code>Date</code></td><td>Tarih</td><td>datetime</td></tr>
 <tr><td><code>GeneralJournalEntry</code></td><td>Muhasebe fişi</td><td>bigint</td></tr>
@@ -38,6 +40,7 @@
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BudgetTransactionHeader</code></td><td><a href="BudgetTransactionHeader.html"><code>BudgetTransactionHeader</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>GeneralJournalEntry</code></td><td><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>TaxGroup</code></td><td><a href="TaxGroupHeading.html"><code>TaxGroupHeading</code></a></td><td>TaxGroup ile eşleşir</td></tr>

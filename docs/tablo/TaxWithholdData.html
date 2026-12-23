@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TaxWithholdData tablosu: Stopaj oranları | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 TaxWithholdData tablosu: Stopaj oranları. 3 alanın Türkçe açıklaması ve tipi: TaxWithholdCode, DataAreaId, RecId.">
+<meta name="description" content="Dynamics 365 TaxWithholdData tablosu: Stopaj oranları. 6 alanın Türkçe açıklaması ve tipi: TaxWithholdCode, TaxWithholdFromDate, TaxWithholdToDate, TaxWithholdValue, DataAreaId, RecId.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxWithholdData.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/TaxWithholdData.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/TaxWithholdData.html">
@@ -18,11 +18,14 @@
 <h1><code>TaxWithholdData</code> tablosu</h1>
 <p>Stopaj oranları. Dynamics 365 veritabanında, Vergi modülünde yer alır.</p>
 <p class="not">Şirkete özeldir: <code>DataAreaId</code> süzgeci yazın.</p>
-<p class="not">Açıklaması yazılmayan alanlar: <code>TaxWithholdExclude</code>, <code>TaxWithholdFromDate</code>, <code>TaxWithholdLimitMax</code>, <code>TaxWithholdLimitMin</code>, <code>TaxWithholdToDate</code>, <code>TaxWithholdValue</code></p>
+<p class="not">Açıklaması yazılmayan alanlar: <code>TaxWithholdExclude</code>, <code>TaxWithholdLimitMax</code>, <code>TaxWithholdLimitMin</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>TaxWithholdCode</code></td><td>Stopaj kodu</td><td>nvarchar</td></tr>
+<tr><td><code>TaxWithholdFromDate</code></td><td>Stopaj başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>TaxWithholdToDate</code></td><td>Stopaj bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>TaxWithholdValue</code></td><td>Stopaj oranı</td><td>numeric</td></tr>
 <tr><td><code>DataAreaId</code></td><td>Şirket kodu</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Kayıt numarası (birincil anahtar)</td><td>bigint</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CompanyInfo table: Company (legal entity) information | Dynamics 365</title>
-<meta name="description" content="Dynamics 365 table CompanyInfo: Company (legal entity) information. Descriptions and types of its 15 fields: AddrFormat, DataArea, DBA, EnterpriseCode, Key, OrgId.">
+<meta name="description" content="Dynamics 365 table CompanyInfo: Company (legal entity) information. Descriptions and types of its 21 fields: ActivityCode, AddrFormat, CoRegNum, DataArea, DBA, EnterpriseCode.">
 <link rel="canonical" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/tablo/CompanyInfo.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/dynamics.fo.tablo.rehberi/en/tablo/CompanyInfo.html">
@@ -18,16 +18,22 @@
 <h1><code>CompanyInfo</code> table</h1>
 <p>Company (legal entity) information. Part of the Organization, Address and Currency module in the Dynamics 365 database.</p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
-<p class="not">Fields without a description: <code>AccountOfficeRefNum</code>, <code>ActivityCode</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>CoRegNum</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IsConsolidationCompany</code>, <code>IsEliminationCompany</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>PlanningCompany</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RegNum</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
+<p class="not">Fields without a description: <code>AccountOfficeRefNum</code>, <code>BranchId</code>, <code>CombinedFedStateFiler</code>, <code>CompanyRegComFR</code>, <code>ConversionDate</code>, <code>DVRid</code>, <code>ForeignEntityIndicator</code>, <code>Giro</code>, <code>GiroContract</code>, <code>GiroContractAccount</code>, <code>ImportVATNum</code>, <code>ImportVATNumBranchId</code>, <code>IntrastatCode</code>, <code>IssuingSignature</code>, <code>LastFilingIndicator</code>, <code>LegalFormFR</code>, <code>NameControl</code>, <code>PaymRoutingDNB</code>, <code>PaymTraderNumber</code>, <code>RAlienCorpCountry</code>, <code>RAlienCorpName</code>, <code>RFullName</code>, <code>SiaCode</code>, <code>Tax1099RegNum</code>, <code>TaxRepresentative</code>, <code>TCC</code>, <code>UPSNum</code>, <code>validate1099OnEntry</code>, <code>VATNumBranchId</code>, <code>SubordinateCode</code>, <code>LocalizationCountryRegionCode</code>, <code>DashboardImageType</code>, <code>NAICS</code>, <code>BankAcctUsedFor1099</code>, <code>CompanyNAFCode</code>, <code>ShippingCalendarId</code>, <code>PackMaterialFeeLicenseNum</code>, <code>EeEnablePersonalDataReadLog</code>, <code>EeEnableRoleChangeLog</code>, <code>ProfitMarginScheme_AE</code>, <code>VATRefund_AE</code>, <code>VATOnCustomerBehalf_AE</code>, <code>TaxablePersonName_AE</code>, <code>DeclarantName_AE</code>, <code>TaxableAgentName_AE</code>, <code>TaxableAgencyName_AE</code></p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ActivityCode</code></td><td>Activity code</td><td>nvarchar</td></tr>
 <tr><td><code>AddrFormat</code></td><td>Address format</td><td>nvarchar</td></tr>
+<tr><td><code>CoRegNum</code></td><td>Company registration number</td><td>nvarchar</td></tr>
 <tr><td><code>DataArea</code></td><td>Company code</td><td>nvarchar</td></tr>
 <tr><td><code>DBA</code></td><td>Trading name (DBA)</td><td>nvarchar</td></tr>
 <tr><td><code>EnterpriseCode</code></td><td>Enterprise code</td><td>nvarchar</td></tr>
+<tr><td><code>IsConsolidationCompany</code></td><td>Is it a consolidation company?</td><td>int</td></tr>
+<tr><td><code>IsEliminationCompany</code></td><td>Is it an elimination company?</td><td>int</td></tr>
 <tr><td><code>Key</code></td><td>Key</td><td>int</td></tr>
 <tr><td><code>OrgId</code></td><td>Org ID</td><td>nvarchar</td></tr>
+<tr><td><code>PlanningCompany</code></td><td>Is it a planning company?</td><td>int</td></tr>
+<tr><td><code>RegNum</code></td><td>Routing number of the company</td><td>nvarchar</td></tr>
 <tr><td><code>VATNum</code></td><td>VAT number</td><td>nvarchar</td></tr>
 <tr><td><code>Bank</code></td><td>Bank</td><td>nvarchar</td></tr>
 <tr><td><code>BankCentralBankPurposeText</code></td><td>Bank central bank purpose text</td><td>nvarchar</td></tr>
@@ -38,6 +44,8 @@
 <tr><td><code>PaymInstruction4</code></td><td>Payment instruction 4</td><td>bigint</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="Ledger.html"><code>Ledger</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/22-kurulus-adres.md#companyinfo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
