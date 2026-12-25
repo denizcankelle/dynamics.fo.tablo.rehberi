@@ -1,0 +1,14 @@
+[
+["dynamics-365-fo-acik-satinalma-siparisleri", "Dynamics 365 F&O açık satınalma siparişleri SQL sorgusu", "Dynamics 365 F&O: open purchase orders SQL query", ["PurchTable", "PurchLine"]],
+["dynamics-365-fo-acik-siparisler", "Dynamics 365 F&O (AX) açık satış siparişleri sorgusu", "Dynamics 365 F&O (AX): open sales orders query", ["SalesTable", "SalesLine"]],
+["dynamics-365-fo-acik-uretim-emirleri", "Dynamics 365 F&O açık üretim emirleri SQL sorgusu", "Dynamics 365 F&O: open production orders SQL query", ["ProdTable"]],
+["dynamics-365-fo-aylik-satis", "Dynamics 365 F&O aylık satış SQL sorgusu", "Dynamics 365 F&O: monthly sales SQL query", ["CustInvoiceTrans"]],
+["dynamics-365-fo-banka-bakiyeleri", "Dynamics 365 F&O banka bakiyesi SQL sorgusu", "Dynamics 365 F&O: bank balance SQL query", ["BankAccountTable", "BankAccountTrans"]],
+["dynamics-365-fo-en-cok-satan-urunler", "Dynamics 365 F&O en çok satan ürünler SQL sorgusu", "Dynamics 365 F&O: best-selling items SQL query", ["CustInvoiceTrans"]],
+["dynamics-365-fo-hareketsiz-stok", "Dynamics 365 F&O hareketsiz stok SQL sorgusu", "Dynamics 365 F&O: slow-moving stock SQL query", ["InventTable", "InventSum", "InventTrans", "InventTransOrigin"]],
+["dynamics-365-fo-kdv-ozeti", "Dynamics 365 F&O KDV özeti SQL sorgusu", "Dynamics 365 F&O: sales tax summary SQL query", ["TaxTrans", "TaxTable"]],
+["dynamics-365-fo-mizan", "Dynamics 365 F&O mizan SQL sorgusu", "Dynamics 365 F&O: trial balance SQL query", ["Ledger", "GeneralJournalEntry", "GeneralJournalAccountEntry", "MainAccount"]],
+["dynamics-365-fo-musteri-bakiyesi", "Dynamics 365 F&O (AX) müşteri bakiyesi sorgusu", "Dynamics 365 F&O (AX): customer balance query", ["CustTransOpen", "CustTable", "DirPartyTable"]],
+["dynamics-365-fo-stok-miktari", "Dynamics 365 F&O (AX) eldeki stok hangi tabloda?", "Dynamics 365 F&O (AX): which table holds on-hand inventory?", ["InventSum", "InventDim", "InventTable"]],
+["dynamics-365-fo-vadesi-gecen-alacaklar", "Dynamics 365 F&O vadesi geçen alacaklar SQL sorgusu", "Dynamics 365 F&O: overdue receivables SQL query", ["CustTable", "DirPartyTable", "CustTransOpen"]]
+]

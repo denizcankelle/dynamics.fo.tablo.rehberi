@@ -17,6 +17,7 @@
 <nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
 <h1><code>Ledger</code> table</h1>
 <p>Ledger of a company: chart of accounts, currency, fiscal calendar. Part of the General Ledger module in the Dynamics 365 database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p class="not">Shared by all companies; there is no <code>DataAreaId</code> column.</p>
 <p class="not">Fields without a description: <code>MostRecentYearEndClose</code></p>
 <p>Primary key: <code>RecId</code></p>
@@ -43,6 +44,8 @@
 <tr><td><code>PrimaryForLegalEntity</code></td><td><a href="CompanyInfo.html"><code>CompanyInfo</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>ReportingCurrency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>matches CurrencyCode</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance">Trial balance</a></li><li><a href="../?g=sorgular&amp;q=Account%20transactions">Account transactions</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dynamics-365-fo-mizan.html">Dynamics 365 F&amp;O: trial balance SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a>, <a href="LedgerExchAdjHist.html"><code>LedgerExchAdjHist</code></a>, <a href="SubledgerJournalEntry.html"><code>SubledgerJournalEntry</code></a>, <a href="LedgerFiscalCalendarPeriod.html"><code>LedgerFiscalCalendarPeriod</code></a>, <a href="BudgetPlanningProcess.html"><code>BudgetPlanningProcess</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#ledger">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

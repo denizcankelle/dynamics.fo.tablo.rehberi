@@ -17,6 +17,7 @@
 <nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m7">Fixed Assets</a></nav>
 <h1><code>AssetTrans</code> table</h1>
 <p>Fixed asset transactions (acquisition, depreciation, disposal). Part of the Fixed Assets module in the Dynamics 365 database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
 <p>Primary key: <code>RecId</code></p>
 <h2>Fields</h2>
@@ -64,6 +65,8 @@
 <tr><td><code>LedgerDimension</code></td><td><a href="DimensionAttributeValueCombination.html"><code>DimensionAttributeValueCombination</code></a></td><td>matches RecId</td></tr>
 <tr><td><code>PostingProfile</code></td><td><a href="AssetLedger.html"><code>AssetLedger</code></a></td><td>matches PostingProfile</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Net%20value%20of%20fixed%20assets">Net value of fixed assets</a></li></ul>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/08-duran-varlik.md#assettrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Tables, fields and types come from Microsoft's Common Data Model source (CC BY 4.0); the descriptions were written for this guide. Country-specific fields and temporary tables are not included. Not official Microsoft documentation. Dynamics 365 and Dynamics AX are trademarks of Microsoft.</p>
