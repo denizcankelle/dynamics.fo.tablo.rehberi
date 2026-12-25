@@ -289,7 +289,7 @@ Customer transactions
 | `CashDiscCode` | nvarchar |  | Cash discount code |
 | `CashDiscBaseDate` | datetime |  | Cash discount base date |
 | `CashPayment` | int |  | Cash payment |
-| `Closed` | datetime |  | Closed (date or flag) |
+| `Closed` | datetime |  | Closed date |
 | `CollectionLetter` | int |  | Collection letter |
 | `CollectionLetterCode` | int |  | Collection letter code |
 | `CompanyBankAccountId` | nvarchar |  | Company bank account ID |
@@ -1406,7 +1406,7 @@ Collection letters sent
 |---|---|---|---|
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `Block` | int |  | Block |
-| `Canceled` | datetime |  | Canceled |
+| `Canceled` | datetime |  | Cancellation date |
 | `CollectionLetterCode` | int |  | Collection letter code |
 | `CollectionLetterDate` | datetime |  | Collection letter date |
 | `CollectionLetterNum` | nvarchar |  | Collection letter number |
@@ -1580,7 +1580,7 @@ Interest note header
 |---|---|---|---|
 | `AccountNum` | nvarchar |  | Account number (customer, vendor or account code) |
 | `Block` | int |  | Block |
-| `Canceled` | datetime |  | Canceled |
+| `Canceled` | datetime |  | Cancellation date |
 | `CurrencyCode` | nvarchar |  | Currency code |
 | `CustBillingClassification` | bigint |  | Customer billing classification |
 | `DefaultDimension` | bigint |  | Default financial dimensions |

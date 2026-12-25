@@ -76,10 +76,10 @@ Duran varlık kartı
 | `ModelYear` | nvarchar |  | Model yılı |
 | `Name` | nvarchar |  | Ad |
 | `NameAlias` | nvarchar |  | Arama adı |
-| `NextMaintenance` | datetime |  | Sonraki bakım |
+| `NextMaintenance` | datetime |  | Sonraki bakım tarihi |
 | `Notes` | nvarchar |  | Notlar |
 | `ParcelId` | nvarchar |  | Koli takip numarası |
-| `PhysicalInventory` | datetime |  | Fiziksel stok miktarı |
+| `PhysicalInventory` | datetime |  | Son fiziksel sayım tarihi |
 | `PolicyAmount` | numeric |  | Poliçe tutarı |
 | `PolicyExpiration` | datetime |  | Poliçe bitiş tarihi |
 | `PropertyType` | int |  | Özellik türü |
@@ -538,7 +538,7 @@ Varlık eklemeleri
 | `ModelYear` | nvarchar |  | Model yılı |
 | `Name` | nvarchar |  | Ad |
 | `PaymentDate` | datetime |  | Ödeme tarihi |
-| `PhysicalInventory` | datetime |  | Fiziksel stok miktarı |
+| `PhysicalInventory` | datetime |  | Son fiziksel sayım tarihi |
 | `PurchaseOrder` | nvarchar |  | Satınalma siparişi |
 | `Quantity` | numeric |  | Adet miktarı |
 | `UnitCost` | numeric |  | Birim maliyet tutarı |

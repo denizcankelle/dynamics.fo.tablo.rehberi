@@ -574,7 +574,7 @@ Günlük satırları
 | `EUSalesList` | nvarchar |  | AB satış listesinde |
 | `ExchRate` | numeric |  | Döviz kuru |
 | `ExchRateSecond` | numeric |  | İkinci kur |
-| `FileCreated` | datetime |  | Dosya oluşturuldu |
+| `FileCreated` | datetime |  | Dosyanın oluşturulma tarihi |
 | `ForeignCompany` | nvarchar |  | Yabancı şirket |
 | `ForeignVoucher` | nvarchar |  | Karşı şirketteki fiş |
 | `FreqCode` | int |  | Sıklık kodu |
