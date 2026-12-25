@@ -17,6 +17,7 @@
 <nav><a href="../">Dynamics 365 Finance & Operations Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
 <h1><code>Ledger</code> tablosu</h1>
 <p>Şirketin defteri: hesap planı, para birimi, mali takvim. Dynamics 365 veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 3 hazır sorgu var</a></p>
 <p class="not">Bütün şirketlerde ortaktır, <code>DataAreaId</code> sütunu yoktur.</p>
 <p class="not">Açıklaması yazılmayan alanlar: <code>MostRecentYearEndClose</code></p>
 <p>Birincil anahtar: <code>RecId</code></p>
@@ -43,6 +44,8 @@
 <tr><td><code>PrimaryForLegalEntity</code></td><td><a href="CompanyInfo.html"><code>CompanyInfo</code></a></td><td>RecId ile eşleşir</td></tr>
 <tr><td><code>ReportingCurrency</code></td><td><a href="Currency.html"><code>Currency</code></a></td><td>CurrencyCode ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Mizan">Mizan</a></li><li><a href="../?g=sorgular&amp;q=Hesap%20hareketleri%20muavin">Hesap hareketleri (muavin)</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/dynamics-365-fo-mizan.html">Dynamics 365 F&amp;O mizan SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="GeneralJournalEntry.html"><code>GeneralJournalEntry</code></a>, <a href="LedgerExchAdjHist.html"><code>LedgerExchAdjHist</code></a>, <a href="SubledgerJournalEntry.html"><code>SubledgerJournalEntry</code></a>, <a href="LedgerFiscalCalendarPeriod.html"><code>LedgerFiscalCalendarPeriod</code></a>, <a href="BudgetPlanningProcess.html"><code>BudgetPlanningProcess</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#ledger">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

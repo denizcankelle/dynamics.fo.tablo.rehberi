@@ -17,6 +17,7 @@
 <nav><a href="../">Dynamics 365 Finance & Operations Table Guide</a> / <a href="../tablolar.html#m6">Tax</a></nav>
 <h1><code>TaxTable</code> table</h1>
 <p>Sales tax codes. Part of the Tax module in the Dynamics 365 database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Company-specific: filter on <code>DataAreaId</code>.</p>
 <p class="not">Fields without a description: <code>TaxPackagingSort</code>, <code>RetailSAFTStandardVATCode</code>, <code>RetailPrintCode</code></p>
 <p>Primary key: <code>RecId</code></p>
@@ -69,6 +70,8 @@
 <tr><td><code>DataAreaId</code></td><td>Company code</td><td>nvarchar (4)</td></tr>
 <tr><td><code>RecId</code></td><td>Record ID (primary key)</td><td>bigint</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Tax%20summary">Tax summary</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/dynamics-365-fo-kdv-ozeti.html">Dynamics 365 F&amp;O: sales tax summary SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="LedgerJournalTrans.html"><code>LedgerJournalTrans</code></a>, <a href="TaxData.html"><code>TaxData</code></a>, <a href="TaxTrans.html"><code>TaxTrans</code></a>, <a href="TaxUncommitted.html"><code>TaxUncommitted</code></a>, <a href="TaxGroupData.html"><code>TaxGroupData</code></a>, <a href="TaxOnItem.html"><code>TaxOnItem</code></a>, <a href="TaxCollectLimit.html"><code>TaxCollectLimit</code></a>, <a href="RetailTransactionTaxTrans.html"><code>RetailTransactionTaxTrans</code></a></p>
 <p><a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/blob/main/en/modules/07-vergi.md#taxtable">Open on GitHub</a>, <a href="https://github.com/denizcankelle/dynamics.fo.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
