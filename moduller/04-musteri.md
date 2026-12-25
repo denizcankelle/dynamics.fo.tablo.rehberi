@@ -289,7 +289,7 @@ Müşteri hareketleri
 | `CashDiscCode` | nvarchar |  | Nakit indirimi kodu |
 | `CashDiscBaseDate` | datetime |  | Nakit indiriminin başladığı tarih |
 | `CashPayment` | int |  | Nakit ödeme |
-| `Closed` | datetime |  | Kapalı |
+| `Closed` | datetime |  | Kapanış tarihi |
 | `CollectionLetter` | int |  | İhtar mektubu gönderilebilir |
 | `CollectionLetterCode` | int |  | İhtar mektubu aşaması |
 | `CompanyBankAccountId` | nvarchar |  | Şirketin banka hesabı |
@@ -1406,7 +1406,7 @@ Gönderilen ihtar mektupları
 |---|---|---|---|
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `Block` | int |  | Engelle |
-| `Canceled` | datetime |  | İptal edildi |
+| `Canceled` | datetime |  | İptal tarihi |
 | `CollectionLetterCode` | int |  | İhtar mektubu aşaması |
 | `CollectionLetterDate` | datetime |  | İhtar mektubu tarihi |
 | `CollectionLetterNum` | nvarchar |  | İhtar mektubu numarası |
@@ -1580,7 +1580,7 @@ Faiz notu başlığı
 |---|---|---|---|
 | `AccountNum` | nvarchar |  | Hesap numarası (cari veya hesap kodu) |
 | `Block` | int |  | Engelle |
-| `Canceled` | datetime |  | İptal edildi |
+| `Canceled` | datetime |  | İptal tarihi |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |
 | `CustBillingClassification` | bigint |  | Müşteri fatura sınıfı |
 | `DefaultDimension` | bigint |  | Varsayılan finansal boyutlar |

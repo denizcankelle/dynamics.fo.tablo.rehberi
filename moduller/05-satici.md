@@ -239,7 +239,7 @@ Satıcı hareketleri
 | `Cancel` | int |  | İptal |
 | `CashDiscBaseDate` | datetime |  | Nakit indiriminin başladığı tarih |
 | `CashDiscCode` | nvarchar |  | Nakit indirimi kodu |
-| `Closed` | datetime |  | Kapalı |
+| `Closed` | datetime |  | Kapanış tarihi |
 | `CompanyBankAccountId` | nvarchar |  | Şirketin banka hesabı |
 | `Correct` | int |  | Düzeltme mi? |
 | `CurrencyCode` | nvarchar |  | Para birimi kodu |

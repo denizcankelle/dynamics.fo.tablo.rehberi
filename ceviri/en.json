@@ -4473,5 +4473,9 @@
 "Tablo numarası": "Table number",
 "Alan numarası (0 ise tablonun kendisi)": "Field number (0 is the table itself)",
 "Uygulamadaki ad": "Name in the application",
-"SQL adı": "Name in SQL"
+"SQL adı": "Name in SQL",
+"Dosyanın oluşturulma tarihi": "Date the file was created",
+"İptal tarihi": "Cancellation date",
+"Sonraki bakım tarihi": "Next maintenance date",
+"Son fiziksel sayım tarihi": "Date of the last physical inventory"
 }

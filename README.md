@@ -44,7 +44,7 @@ Business Central (eski Navision) ayrı bir programdır, rehberi de ayrıdır: [B
 - [Hızlı başlangıç: en çok kullanılan tablolar, verilere ulaşma yolları, temel kavramlar ve kod listeleri](fo/tablolar.md)
 - [Hazır raporlar](fo/raporlar/README.md): yaşlandırma, cari bakiye, mizan, muavin, stok, açık siparişler, aylık satış, hareketsiz stok, üretim, vergi, duran varlık, banka, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - Nasıl yapılır? [Dynamics 365 F&O (AX) açık satış siparişleri sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/dynamics-365-fo-acik-siparisler.html), [Dynamics 365 F&O (AX) müşteri bakiyesi sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/dynamics-365-fo-musteri-bakiyesi.html), [Dynamics 365 F&O (AX) eldeki stok hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/dynamics-365-fo-stok-miktari.html)
-- [Tablo ilişki şeması](fo/iliski-semasi.md)
+- [Tablo ilişki şeması](fo/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/dynamics-365-fo.html))
 - [Sık yapılan hatalar](fo/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)

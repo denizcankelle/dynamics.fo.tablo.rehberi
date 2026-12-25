@@ -76,10 +76,10 @@ Fixed asset master
 | `ModelYear` | nvarchar |  | Model year |
 | `Name` | nvarchar |  | Name |
 | `NameAlias` | nvarchar |  | Name alias |
-| `NextMaintenance` | datetime |  | Next maintenance |
+| `NextMaintenance` | datetime |  | Next maintenance date |
 | `Notes` | nvarchar |  | Notes |
 | `ParcelId` | nvarchar |  | Parcel ID |
-| `PhysicalInventory` | datetime |  | Physical inventory |
+| `PhysicalInventory` | datetime |  | Date of the last physical inventory |
 | `PolicyAmount` | numeric |  | Policy amount |
 | `PolicyExpiration` | datetime |  | Policy expiration |
 | `PropertyType` | int |  | Property type |
@@ -538,7 +538,7 @@ Fixed asset additions
 | `ModelYear` | nvarchar |  | Model year |
 | `Name` | nvarchar |  | Name |
 | `PaymentDate` | datetime |  | Payment date |
-| `PhysicalInventory` | datetime |  | Physical inventory |
+| `PhysicalInventory` | datetime |  | Date of the last physical inventory |
 | `PurchaseOrder` | nvarchar |  | Purchase order |
 | `Quantity` | numeric |  | Quantity |
 | `UnitCost` | numeric |  | Unit cost |

@@ -574,7 +574,7 @@ Journal lines
 | `EUSalesList` | nvarchar |  | EU sales list |
 | `ExchRate` | numeric |  | Exchange rate |
 | `ExchRateSecond` | numeric |  | Exchange rate second |
-| `FileCreated` | datetime |  | File created |
+| `FileCreated` | datetime |  | Date the file was created |
 | `ForeignCompany` | nvarchar |  | Foreign company |
 | `ForeignVoucher` | nvarchar |  | Foreign voucher |
 | `FreqCode` | int |  | Freq code |

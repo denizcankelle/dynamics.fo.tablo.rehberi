@@ -239,7 +239,7 @@ Vendor transactions
 | `Cancel` | int |  | Cancel |
 | `CashDiscBaseDate` | datetime |  | Cash discount base date |
 | `CashDiscCode` | nvarchar |  | Cash discount code |
-| `Closed` | datetime |  | Closed (date or flag) |
+| `Closed` | datetime |  | Closed date |
 | `CompanyBankAccountId` | nvarchar |  | Company bank account ID |
 | `Correct` | int |  | Correct |
 | `CurrencyCode` | nvarchar |  | Currency code |
