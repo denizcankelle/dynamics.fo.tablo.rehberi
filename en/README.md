@@ -51,6 +51,8 @@ Business Central (formerly Navision) is a different product with its own guide: 
 
 Search across all programs and table equivalents: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Names:** table and field names are written as in the application. In SQL they mostly appear in capitals (`SALESTABLE`); SQL Server does not distinguish case.

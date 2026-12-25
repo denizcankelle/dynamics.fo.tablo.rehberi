@@ -51,6 +51,8 @@ Business Central (eski Navision) ayrı bir programdır, rehberi de ayrıdır: [B
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **Adlar:** tablo ve alan adları uygulamadaki yazımla verilir. SQL'de çoğunlukla büyük harfle görünür (`SALESTABLE`); SQL Server büyük küçük harf ayırmaz.
